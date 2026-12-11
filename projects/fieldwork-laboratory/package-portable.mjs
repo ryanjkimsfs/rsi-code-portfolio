@@ -1,0 +1,12 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const read=p=>readFile(p,'utf8');
+let html=await read('index.html');
+const css=await read('src/style.css');
+const physics=(await read('src/physics.js')).replace(/^export /gm,'');
+const artwork=(await read('src/artwork.js')).replace(/^export /gm,'');
+const scene=(await read('src/scene.js')).replace("import { terrainHeight } from './physics.js';","const {terrainHeight}=window.FieldworkPhysics;");
+let main=(await read('src/main.js')).replace("import { experiments, createSimulation } from './physics.js';","const {experiments,createSimulation}=window.FieldworkPhysics;").replace("import { drawArtwork } from './artwork.js';","const {drawArtwork}=window.FieldworkArtwork;").replace("import('./scene.js')",`import(URL.createObjectURL(new Blob([${JSON.stringify(scene)}],{type:'text/javascript'})))`);
+const code=`window.FieldworkPhysics=(()=>{${physics}\nreturn {experiments,createSimulation,terrainHeight};})();\nwindow.FieldworkArtwork=(()=>{${artwork}\nreturn {drawArtwork};})();\n${main}`;
+html=html.replace('<link rel="stylesheet" href="/src/style.css">',`<style>${css}</style>`).replace('<script type="module" src="/src/main.js"></script>',`<script type="module">${code.replaceAll('</script','<\\/script')}</script>`).replace('href="/favicon.svg"',`href="data:image/svg+xml,${encodeURIComponent(await read('public/favicon.svg'))}"`);
+await writeFile('../outputs/Fieldwork_Laboratory.html',html);
+console.log('Created portable browser application. Three.js and optional fonts load over HTTPS.');

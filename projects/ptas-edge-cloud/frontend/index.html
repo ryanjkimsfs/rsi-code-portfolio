@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>PTAS — On-Device ↔ Server Object Detection</title>
+      <!-- Served from FastAPI at /static -->
+      <link rel="stylesheet" href="/static/style.css" />
+      <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.1/dist/ort.min.js"></script>
+    </head>
+  <body>
+    <header>
+      <div class="title">PTAS — On-Device ↔ Server Object Detection</div>
+      <p class="subtitle">Baseline: scheduler (latency feedback) toggles edge vs server. Metrics: mAP, AP50, latency, energy, Tmax, throttle, deadline success, bandwidth.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="controls">
+          <div class="buttons">
+            <button id="startBtn">Start camera</button>
+            <button id="stopBtn" class="ghost" disabled>Stop</button>
+          </div>
+          <div class="status" id="status">Camera off. Scheduler chooses edge or server by latency.</div>
+        </div>
+        <div class="preview" id="previewContainer">
+          <video id="preview" autoplay playsinline muted></video>
+          <canvas id="overlay" aria-label="detection overlay"></canvas>
+        </div>
+        <div id="results" class="results-panel">No predictions yet.</div>
+      </section>
+
+      <section class="card experiment-panel">
+        <div class="card-title">Experiment — Metrics &amp; JSON export</div>
+        <p class="muted">Reported metrics: mAP@[.50:.95], AP50, Avg Latency (ms), P95 Latency (ms), Energy/inf (J), Tmax (°C), Throttle Duty (%), Deadline Success (%), Bandwidth (MB/s).</p>
+        <div class="experiment-controls">
+          <label>Run name: <input id="runName" type="text" value="run_1" /></label>
+          <label>Target FPS: <input id="targetFps" type="number" value="5" min="1" /></label>
+          <div class="buttons">
+            <button id="startBenchmarkBtn">Start benchmark</button>
+            <button id="stopBenchmarkBtn" class="ghost" disabled>Stop benchmark</button>
+            <button id="clearLogsBtn">Clear logs</button>
+            <button id="downloadJsonBtn">Download metrics JSON</button>
+          </div>
+        </div>
+        <div class="card-title">Live metrics summary</div>
+        <pre id="summaryBox" class="summary-box"></pre>
+        <div class="card-title">Latest samples</div>
+        <div class="table-wrap">
+          <table class="log-table">
+            <thead><tr id="logTableHeader"></tr></thead>
+            <tbody id="logTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card note">
+        <div class="card-title">Baseline &amp; experiment setup</div>
+        <ul>
+          <li><strong>Camera</strong> → <strong>Scheduler</strong> (toggle by logic) → <strong>On-Device Detector</strong> | <strong>Server Detector Hook</strong> → <strong>View results</strong>. Scheduler gets latency from both paths.</li>
+          <li>Edge: set <code>CONFIG.useEdgeStub=false</code> and wire ONNX pre/post in <code>app.js</code>. Server: replace <code>mock_server_detector</code> in <code>server/main.py</code>.</li>
+          <li>Metrics are written into the downloaded JSON; fill mAP/AP50, energy, Tmax, throttle from eval or device APIs as needed.</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Served from FastAPI at /static -->
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

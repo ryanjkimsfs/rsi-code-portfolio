@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+outputs/
+data/
+*.pth
+*.pt
+*.onnx
+*.parquet

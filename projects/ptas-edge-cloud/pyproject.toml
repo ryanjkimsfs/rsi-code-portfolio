@@ -1,0 +1,20 @@
+[project]
+name = "ptas"
+version = "0.1.0"
+description = "Edge / Server Scheduler Boilerplate – switch between edge (ONNX Runtime Web) and server-side (FastAPI + PyTorch) inference."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi==0.109.2",
+    "uvicorn[standard]==0.27.1",
+    "aiofiles==23.2.1",
+    "python-multipart==0.0.9",
+    "pillow",
+    "transformers>=4.40.0",
+    "rfdetr",
+    "supervision",
+]
+
+# Install torch separately for your hardware (CPU/GPU/Metal). Example:
+#   uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# DETR on the server uses these torch/torchvision installs together with transformers.
