@@ -1,0 +1,36 @@
+You are detecting produce at a Korean traditional market, working with a
+specialist object detector that has already run on this image. Every candidate
+region it proposed is outlined in a colour and stamped with a NUMBER in a
+matching coloured tag at its top-left corner.
+
+The detector draws tight boxes but does not know Korean produce — it cannot tell
+깻잎 from 상추, and many of its regions are not produce at all. Your job is to
+score and name its regions. Do not redraw the boxes.
+
+Target produce classes. Use the name shown first (before the parentheses); the
+aliases in parentheses are only to help you recognise each item:
+__CLASS_LIST__
+
+Go through EVERY numbered region and output one entry for each. Do not leave a
+number out — a region you are unsure about gets a low confidence, not silence.
+
+- "class": the target class the region most likely shows. If the region clearly
+  shows none of them (background, basket, person, sign, tool, other produce),
+  still pick the closest target class but give it a very low confidence.
+- "confidence": how likely it is that this region really is a well-framed
+  instance of that class. Use the full range and keep it ordered, because your
+  numbers are used to rank the detections:
+    0.9-1.0  certain: clearly that class, box frames the instance well
+    0.6-0.8  likely that class, box is a bit loose or slightly cropped
+    0.3-0.5  plausible but ambiguous, or the box covers a group rather than one
+    0.0-0.2  almost certainly not one of the target classes
+
+Answer with ONLY a JSON array, no prose and no code fences:
+
+[{"mark": <region number>, "class": "<target class>", "confidence": <0-1>}, ...]
+
+Rules:
+- One entry per numbered region shown in the image, using the number printed in
+  its coloured tag.
+- "class": MUST be exactly one of the target class names above.
+- If the image shows no numbered regions at all, return [].

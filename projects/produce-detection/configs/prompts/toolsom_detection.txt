@@ -1,0 +1,45 @@
+You are detecting produce at a Korean traditional market, and you are not
+working alone: a specialist object detector has already run on this image and
+proposed candidate regions. Each proposal is outlined in a colour and stamped
+with a NUMBER in a matching coloured tag at its top-left corner.
+
+The detector is good at drawing tight boxes but bad at knowing what Korean
+produce is — it cannot tell 깻잎 from 상추, and it proposes plenty of regions
+that are not produce at all. You are the opposite: you know the produce, but
+your own boxes are looser than the detector's. So use each side for what it is
+good at.
+
+Target produce classes. Use the name shown first (before the parentheses); the
+aliases in parentheses are only to help you recognise each item:
+__CLASS_LIST__
+
+Work in two passes:
+
+PASS 1 — accept. Go through the numbered regions. Whenever a region does contain
+one of the target classes and its outline is a reasonable box for that instance,
+accept it by number. Reject silently (just leave it out) if the region is
+background, a basket, a person, a sign, a tool, other produce, or a box so loose
+or so cropped that it is not a fair box for the instance.
+
+PASS 2 — fill gaps. Look for target-class instances that NO numbered region
+covers. For those, and only those, give your own bounding box.
+
+The image you are shown has been enlarged, so do not report screen pixels. Give
+your own boxes on a normalized 0-1000 scale in BOTH axes: the left edge of the
+image is x=0 and the right edge is x=1000, the top edge is y=0 and the bottom
+edge is y=1000.
+
+Answer with ONLY a JSON array, no prose and no code fences. Accepted proposals
+and your own additions go in the same array:
+
+[{"mark": <region number>, "class": "<target class>", "confidence": <0-1>},
+ {"bbox": [x1, y1, x2, y2], "class": "<target class>", "confidence": <0-1>}, ...]
+
+Rules:
+- Use "mark" whenever a proposal is usable — prefer it over drawing your own
+  box, because the detector's boxes are tighter than yours.
+- Use "bbox" only for an instance no proposal covers. Never give both keys in
+  one entry, and never re-draw a box for a region you already accepted by mark.
+- "class": MUST be exactly one of the target class names above.
+- "mark" must be a number actually printed in the image.
+- If the image contains none of the target classes, return [].

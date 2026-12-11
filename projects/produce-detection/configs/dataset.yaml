@@ -1,0 +1,57 @@
+# =============================================================================
+# Evaluation dataset configuration.
+#
+# Ground truth is the Roboflow COCO export in
+#   "Traditional Market-Folder- ----- - Auto Label.coco/"
+# which ships train/valid/test, each split being a folder of images PLUS its own
+# `_annotations.coco.json`.  For zero-shot Table 1 we score on the TEST split.
+#
+# `list_images` reads every image in `images_dir` (the JSON is ignored, it is not
+# an image), and `load_coco_groundtruth` reads the boxes from `annotations`.
+# Both point at the same split, so predictions and GT line up by file stem.
+# =============================================================================
+
+# Root of the chosen split (images live here; the JSON sits alongside them).
+images_dir: "Traditional Market-Folder- ----- - Auto Label.coco/test"
+annotations: "Traditional Market-Folder- ----- - Auto Label.coco/test/_annotations.coco.json"
+
+# Optional image-id lists (one file stem per line). Empty = use every image.
+splits:
+  eval: ""            # every image in images_dir
+  support: ""         # few-shot support examples (future / Table 2)
+
+# ---------------------------------------------------------------------------
+# Ground-truth class handling.
+#
+# The Roboflow export has two placeholder COCO categories on top of the produce:
+#   id 0 "Traditional-Market" -> the empty root supercategory (0 boxes) -> DROP
+#   id 1 "--"                 -> an unnamed class Roboflow assigns; these boxes
+#                                are actually 상추 (lettuce) -> RENAME to 상추
+# We remap/exclude at load time so the raw export is never mutated.
+# ---------------------------------------------------------------------------
+class_remap:
+  "--": "상추"                # the unnamed placeholder is lettuce
+exclude_classes:
+  - "Traditional-Market"      # empty root supercategory
+
+# The 5 ground-truth produce classes (COCO category names after remap). These
+# are the names the metrics see for GT; LVLM open-vocab words are mapped onto
+# them via configs/class_synonyms.yaml.
+classes:
+  - 깻잎        # perilla leaves
+  - 더덕        # deodeok (lance asiabell root)
+  - 쑥갓        # crown daisy / garland chrysanthemum
+  - 연근        # lotus root
+  - 상추        # lettuce  (was the "--" placeholder)
+
+# How Table 1 is scored.
+evaluation:
+  iou_thresholds: [0.5]                 # mAP@0.5
+  iou_range: [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95]  # mAP@0.5:0.95
+  # class_aware    -> predicted class must resolve to the GT class (needs synonyms)
+  # class_agnostic -> localization only (labels collapsed); separates "can it
+  #                   FIND the object" from "can it NAME the object". Very useful
+  #                   for the traditional detectors, which localize but cannot
+  #                   name Korean produce.
+  mode: class_aware
+  score_threshold: 0.25                 # for the reported precision / recall

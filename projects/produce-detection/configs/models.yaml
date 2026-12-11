@@ -1,0 +1,962 @@
+# =============================================================================
+# Model registry.  Add / remove / toggle a model HERE — the code reads this file
+# and never hard-codes a model name.  `scripts/run_detection.py --list` prints
+# the resolved list.
+#
+# Each entry:
+#   name      : unique id, also the output filename (results/predictions/<name>.json)
+#   family    : traditional | lvlm            (which folder of adapters to use)
+#   adapter   : which class handles it (see src/detectors/registry.py)
+#   enabled   : false = skipped by run-all helpers
+#   shot      : zero | few                    (few-shot is future work / Table 2)
+#   params    : adapter-specific settings
+#
+# RED-TEXT PRIORITY = the zero-shot rows below.  Few-shot rows are placeholders.
+# =============================================================================
+
+defaults:
+  # LVLMs are prompted with this template; traditional detectors ignore it.
+  # closed_vocab_detection.txt gives the model the target classes + their
+  # aliases (rendered from configs/class_synonyms.yaml via the __CLASS_LIST__
+  # marker), so the LVLM detects only those classes and names them consistently.
+  # Swap back to zero_shot_detection.txt for the pure open-vocabulary setting.
+  prompt_file: configs/prompts/closed_vocab_detection.txt
+  # Detections below this confidence are dropped before scoring.
+  score_threshold: 0.25
+
+# Open-vocabulary detectors are prompted with these English phrases; each must
+# resolve to a Korean GT class via configs/class_synonyms.yaml. Shared via a
+# YAML anchor so all three use an identical vocabulary.
+open_vocab_classes: &ov_classes
+  - perilla leaves      # 깻잎
+  - deodeok             # 더덕
+  - crown daisy         # 쑥갓
+  - lotus root          # 연근
+  - lettuce             # 상추
+
+models:
+
+  # ---- Traditional detectors (ultralytics) -------------------------------
+  - name: yolo26
+    family: traditional
+    adapter: ultralytics_yolo
+    enabled: true
+    shot: zero
+    params:
+      # WEIGHTS NOTE: `yolo26.pt` / `yolov13*.pt` only auto-download on a recent
+      # enough ultralytics. On older installs the download 404s and you get a
+      # "No such file or directory: yolo26.pt" error. To use YOLO26/YOLOv13:
+      #   1) pip install -U ultralytics        (gets YOLO26 auto-download), or
+      #   2) download the checkpoint yourself and point `weights` at the local
+      #      path — YOLO26: ultralytics docs/models/yolo26; YOLOv13:
+      #      https://github.com/iMoonLab/yolov13
+      # Interim baseline that auto-downloads on any 8.3.x: weights: yolo11x.pt
+      weights: yolo26x.pt         # real YOLO26 (needs ultralytics >= 8.4)
+      imgsz: 640
+
+  - name: rtdetr
+    family: traditional
+    adapter: ultralytics_rtdetr
+    enabled: true
+    shot: zero
+    params:
+      weights: rtdetr-l.pt
+      imgsz: 640
+
+  - name: rtdetrv2
+    family: traditional
+    adapter: rtdetrv2_hf          # runs out-of-the-box via HF transformers
+    enabled: true
+    shot: zero
+    params:
+      weights: PekingU/rtdetr_v2_r50vd   # COCO-pretrained; downloads from HF hub
+      device: cpu                        # "mps"/"cuda" if stable on your box
+      conf: 0.001
+    # Alternative: the original lyuwenyu checkout via adapter: rtdetrv2_repo
+    # (see src/detectors/traditional/rtdetrv2.py). Left available but not default.
+
+  # ---- Open-vocabulary traditional detectors (text-promptable) -----------
+  # Still specialized detection nets (not LVLMs), but they take the produce
+  # vocabulary, so they can score non-zero class-aware.
+  - name: yolo-world
+    family: traditional
+    adapter: ultralytics_yoloworld
+    enabled: true
+    shot: zero
+    params:
+      weights: yolov8x-worldv2.pt        # auto-downloads via ultralytics
+      imgsz: 640
+      conf: 0.001
+      classes: *ov_classes
+
+  - name: grounding-dino
+    family: traditional
+    adapter: grounding_dino
+    enabled: true
+    shot: zero
+    params:
+      weights: IDEA-Research/grounding-dino-tiny   # or -base for higher accuracy
+      device: cpu
+      conf: 0.05                          # GroundingDINO box threshold
+      text_threshold: 0.25
+      classes: *ov_classes
+
+  - name: owlv2
+    family: traditional
+    adapter: owlv2
+    enabled: true
+    shot: zero
+    params:
+      weights: google/owlv2-base-patch16-ensemble
+      device: cpu
+      conf: 0.05
+      classes: *ov_classes
+
+  # =========================================================================
+  # !! VERIFY MODEL IDs BEFORE RUNNING !!
+  # The `model:` strings below (gemma-4-31b-it, gpt-oss-120b, gpt-5.5,
+  # gemini-3.1-pro, ...) are the names from the ideation doc. The exact id your
+  # provider exposes may differ. List what is actually available and paste the
+  # real id into `model:`:
+  #   OpenAI:  python -c "from openai import OpenAI; print([m.id for m in OpenAI().models.list()])"
+  #   Gemini:  python -c "from google import genai; print([m.name for m in genai.Client().models.list()])"
+  #   Local:   curl $LOCAL_OPENAI_BASE_URL/models     (vLLM/Ollama/TGI)
+  # =========================================================================
+
+  # ---- Open-source LVLMs, zero-shot (red text) ---------------------------
+  # Served locally via an OpenAI-compatible endpoint (vLLM / Ollama / TGI).
+  # Gemma is served on Google AI Studio (same GOOGLE_API_KEY as Gemini), so we
+  # route it through the gemini adapter. Unlike Gemini, Gemma has no special
+  # box convention — it follows the prompt, i.e. pixel xyxy.
+  - name: gemma-4-31b-it
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx      # Gemma-4 uses Gemini's [ymin,xmin,ymax,xmax]/1000
+      coord_norm: thousand   #   convention (verified against Gemini on same img)
+
+  - name: gemma-4-26b-a4b-it
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- Open-source LVLMs, FEW-SHOT (Table 2) -----------------------------
+  # Same models, but each query is prepended with a fixed 5-shot support set
+  # (one labeled exemplar per class, drawn from the COCO train split by
+  # src/detectors/lvlm/fewshot.py). Output goes to <name>.json, so zero-shot
+  # Table 1 results are untouched.
+  - name: gemma-4-31b-it__fewshot
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: few
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx
+      coord_norm: thousand
+      few_shot:
+        method: one_per_class     # ManyICL arXiv:2405.09798 — 1 demo/class; many-
+        num_examples: 5           # shot (5/class) gave no gain on detection & broke Gemma
+        images_dir: "Traditional Market-Folder- ----- - Auto Label.coco/train"
+        annotations: "Traditional Market-Folder- ----- - Auto Label.coco/train/_annotations.coco.json"
+
+  - name: gemma-4-26b-a4b-it__fewshot
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: few
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx
+      coord_norm: thousand
+      few_shot:
+        method: one_per_class     # ManyICL arXiv:2405.09798 — 1 demo/class; many-
+        num_examples: 5           # shot (5/class) gave no gain on detection & broke Gemma
+        images_dir: "Traditional Market-Folder- ----- - Auto Label.coco/train"
+        annotations: "Traditional Market-Folder- ----- - Auto Label.coco/train/_annotations.coco.json"
+
+  - name: gpt-oss-120b
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-oss-120b
+      base_url_env: LOCAL_OPENAI_BASE_URL
+      api_key_env: LOCAL_OPENAI_API_KEY
+      coord_order: xyxy
+      coord_norm: pixel
+
+  # ---- Closed-source LVLMs, zero-shot (red text) -------------------------
+  - name: gpt-5.5
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY   # default OpenAI endpoint
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.4-mini
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gemini-3.1-pro
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview   # real API id (verified via check_lvlm.py)
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60          # fast model (~4s/img); short timeout recovers hangs
+      # Gemini returns box_2d as [ymin, xmin, ymax, xmax] normalized to 0-1000.
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemini-3.5-flash
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- Closed-source LVLMs, FEW-SHOT (Table 2) ---------------------------
+  # Same fixed 5-shot one-per-class support set as the open-source few-shot
+  # entries, shared via the &fs_support anchor. Output -> <name>.json.
+  - name: gpt-5.5__fewshot
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: few
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      coord_order: xyxy
+      coord_norm: pixel
+      few_shot: &fs_support
+        method: one_per_class     # ManyICL arXiv:2405.09798 — 1 demo/class; many-
+        num_examples: 5           # shot (5/class) gave no gain on detection & broke Gemma
+        images_dir: "Traditional Market-Folder- ----- - Auto Label.coco/train"
+        annotations: "Traditional Market-Folder- ----- - Auto Label.coco/train/_annotations.coco.json"
+
+  - name: gpt-5.4-mini__fewshot
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: few
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      coord_order: xyxy
+      coord_norm: pixel
+      few_shot: *fs_support
+
+  - name: gemini-3.1-pro__fewshot
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: few
+    params:
+      model: gemini-3.1-pro-preview
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60          # short timeout -> quick hang recovery (see gemini.py)
+      coord_order: yxyx
+      coord_norm: thousand
+      few_shot: *fs_support
+
+  - name: gemini-3.5-flash__fewshot
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: few
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      coord_order: yxyx
+      coord_norm: thousand
+      few_shot: *fs_support
+
+  # ---- 방법 3 + regional divide (DetToolChain's zoom-in tool) -------------
+  # The ruler alone buys precision and pays for it in recall: per-prediction IoU
+  # went 0.127 -> 0.285 but boxes/image went 4.1 -> 2.7 against 9.9 GT. Tiling
+  # gives each densely-packed instance enough pixels to be worth reporting.
+  # Cost: 1 + tiles^2 calls per image.
+  - name: gemini-3.5-flash__dtctile
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 150
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      dtc_tiles: 2            # whole image + 2x2 overlapping crops = 5 views
+      dtc_overlap: 0.15
+      dtc_merge_iou: 0.6
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- 방법 3, full toolkit --------------------------------------------
+  # Spatial measurement standard (ruler) + regional amplifier (tiles) +
+  # debugging prompts (predicted boxes rendered back for self-correction).
+  # 5 views x (1 detect + 1 debug round) = 10 calls per image.
+  - name: gemini-3.5-flash__dtcfull
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 150
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      debug_prompt_file: configs/prompts/dettoolchain_debug.txt
+      preprocess: grid_overlay
+      dtc_tiles: 2
+      dtc_overlap: 0.15
+      dtc_merge_iou: 0.6
+      dtc_debug_rounds: 1
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- 방법 2: Set-of-Mark visual prompting (arXiv:2310.11441) ------------
+  # The QUERY image is segmented into numbered candidate regions (SAM automatic
+  # mask generation) and the model answers by mark number, not by coordinates —
+  # boxes come from the segmenter. This is zero-shot: SoM adds no exemplars.
+  # Populate the proposal cache once with `scripts/precompute_som.py` before
+  # running these, so SAM does not run concurrently inside the LVLM thread pool.
+  - name: gemma-4-31b-it__som
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: &som_cfg
+        proposer: sam                 # faithful 방법2; "owlv2" = tool-proposal variant
+        sam_weights: facebook/sam-vit-base
+        points_per_crop: 24
+        device: cpu
+      # Unused on this path (marks carry the boxes) but kept so a misconfigured
+      # run falls back to this model family's real convention.
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemma-4-26b-a4b-it__som
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: *som_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gpt-5.5__som
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: *som_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.4-mini__som
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: *som_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gemini-3.1-pro__som
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: *som_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemini-3.5-flash__som
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/som_detection.txt
+      preprocess: set_of_mark
+      som: *som_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- OURS: tool-proposal marks + LVLM naming (agentic toolchain) --------
+  # Motivation, measured on this test split (see ANALYSIS_som_dtc_failure.md):
+  #   * LVLMs NAME well — 83-100% of their IoU>=0.5 boxes carry the right class.
+  #   * LVLMs LOCALIZE badly — their own boxes cap out at 16-21% oracle recall.
+  #   * OWLv2's boxes reach 48.8% oracle recall at ~33 proposals/image.
+  # So we mark the query with OWLv2's boxes (reusing results/predictions/owlv2
+  # .json — no re-inference) and let the LVLM accept/reject/name them, while
+  # still allowing it to draw its own box for anything the tool missed
+  # (allow_freehand). That last part is what makes this a workflow rather than
+  # a fixed pipeline: the tool's output is used directly where it is good.
+  - name: gemini-3.5-flash__toolsom
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: &toolsom_cfg
+        proposer: predictions       # reuse boxes already saved by a detector run
+        sources: [owlv2]            # OWLv2 alone matches a 6-tool union at K=40
+        allow_freehand: true        # LVLM may add boxes the tool missed
+        freehand_coord_norm: thousand   # marked image is upscaled -> normalized
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # Variant: instead of accepting/rejecting, the LVLM scores and names EVERY
+  # proposal. Measured on gemini-3.5-flash, the accept/reject version threw away
+  # 185 of the 286 usable marks while accepting 172 useless ones — an LVLM is a
+  # poor gatekeeper. mAP is a ranking metric, so keeping every proposal and
+  # letting confidence do the ordering wastes nothing.
+  - name: gemini-3.5-flash__toolrank
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: &toolrank_cfg
+        proposer: predictions
+        sources: [owlv2]
+        allow_freehand: false       # scoring only; the tool owns the boxes
+        # Prior injection = text coordinates over the clean image (not drawn
+        # marks). Ablation §8.3 showed text beats Set-of-Mark on every LVLM
+        # (marks + upscaling occlude the small produce), so it is the default.
+        injection: text
+        # Rank by LVLM semantic confidence x OWLv2 box score. Neither signal
+        # alone orders the detections well; their product does (0.24 -> 0.34
+        # class-aware mAP@0.5 on gemini-3.5-flash). geomean == product in
+        # ranking, but keeps the score on 0-1 so score_threshold still means
+        # something.
+        confidence: geomean
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemini-3.1-pro__toolrank
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gpt-5.5__toolrank
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      timeout_s: 150
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.4-mini__toolrank
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      timeout_s: 150
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gemma-4-26b-a4b-it__toolrank
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 60            # fail fast on stuck images so the run completes
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      # Same 10-mark cap as gemma-4-31b-it: its 16K TPM can't sustain naming ~23
+      # regions in text. Fewer proposals than the other models' 23.
+      som: {proposer: predictions, sources: [owlv2], injection: text, confidence: geomean, max_marks: 5}
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemma-4-31b-it__toolrank
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 300           # more headroom; Gemma reasons slowly
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      # Gemma's 16K TPM can't sustain naming ~23 regions in text (long reasoning
+      # -> >150s generation -> timeout stall). Cap at 10 marks so the per-request
+      # output fits. NOTE: fewer proposals than the other models' 23.
+      som: {proposer: predictions, sources: [owlv2], injection: text, confidence: geomean, max_marks: 10}
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemini-3.1-pro__toolsom
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: *toolsom_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gpt-5.5__toolsom
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: *toolsom_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.4-mini__toolsom
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: *toolsom_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gemma-4-26b-a4b-it__toolsom
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: *toolsom_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemma-4-31b-it__toolsom
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolsom_detection.txt
+      preprocess: set_of_mark
+      som: *toolsom_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- 방법 3: DetToolChain visual scaffolding (arXiv:2403.12488) ---------
+  # Zero example images; instead a labeled coordinate grid is overlaid on the
+  # QUERY image (preprocess: grid_overlay) and a detection chain-of-thought
+  # prompt tells the model to read box coords off the grid.
+  - name: gemma-4-31b-it__dtc
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemma-4-26b-a4b-it__dtc
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gpt-5.5__dtc
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.4-mini__dtc
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gemini-3.1-pro__dtc
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview
+      api_key_env: GOOGLE_API_KEY
+      timeout_s: 60
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: yxyx
+      coord_norm: thousand
+
+  - name: gemini-3.5-flash__dtc
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/dettoolchain_detection.txt
+      preprocess: grid_overlay
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- Ours v2: expand the proposal pool (OWLv2 + RT-DETRv2) --------------
+  # §5 of ANALYSIS_som_dtc_failure.md: box supply is the bottleneck. OWLv2 alone
+  # caps oracle recall@0.5 at 48.6%; OWLv2+RT-DETRv2 raises it to 73.4% (56-60%
+  # at a 60-80 mark budget). Same tool-proposal + LVLM-naming + confidence-fusion
+  # recipe, just a richer proposal source.
+  - name: gemini-3.5-flash__toolrank2
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.5-flash
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: &toolrank2_cfg
+        proposer: predictions
+        sources: [owlv2, rtdetrv2]
+        allow_freehand: false
+        confidence: geomean
+        max_marks: 80
+        dedup_iou: 0.7
+      coord_order: yxyx
+      coord_norm: thousand
+  - name: gemini-3.1-pro__toolrank2
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemini-3.1-pro-preview
+      timeout_s: 150
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank2_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+  - name: gpt-5.5__toolrank2
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank2_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+  - name: gpt-5.4-mini__toolrank2
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.4-mini
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank2_cfg
+      coord_order: xyxy
+      coord_norm: pixel
+  - name: gemma-4-31b-it__toolrank2
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-31b-it
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank2_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+  - name: gemma-4-26b-a4b-it__toolrank2
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params:
+      model: gemma-4-26b-a4b-it
+      api_key_env: GOOGLE_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: *toolrank2_cfg
+      coord_order: yxyx
+      coord_norm: thousand
+
+  # ---- Ablation: object proposer (swap OWLv2 for other detectors) ---------
+  - name: gpt-5.5__abl_prop_rtdetrv2
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: {proposer: predictions, sources: [rtdetrv2], allow_freehand: false, confidence: geomean}
+      coord_order: xyxy
+      coord_norm: pixel
+  - name: gpt-5.5__abl_prop_gdino
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: {proposer: predictions, sources: [grounding-dino], allow_freehand: false, confidence: geomean}
+      coord_order: xyxy
+      coord_norm: pixel
+
+  # ---- Ablation: prior injection (text coords vs Set-of-Mark) -------------
+  - name: gpt-5.5__abl_inject_text
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_text_detection.txt
+      preprocess: set_of_mark
+      som: {proposer: predictions, sources: [owlv2], injection: text, confidence: geomean}
+      coord_order: xyxy
+      coord_norm: pixel
+
+  - name: gpt-5.5__abl_prop_rtdetrv2f
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params:
+      model: gpt-5.5
+      api_key_env: OPENAI_API_KEY
+      prompt_file: configs/prompts/toolrank_detection.txt
+      preprocess: set_of_mark
+      som: {proposer: predictions, sources: [rtdetrv2], allow_freehand: false, confidence: geomean, max_marks: 20}
+      coord_order: xyxy
+      coord_norm: pixel
+
+  # ---- Ablation across LVLMs: Grounding-DINO proposer + text injection ----
+  - name: gpt-5.4-mini__abl_prop_gdino
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params: {model: gpt-5.4-mini, api_key_env: OPENAI_API_KEY, prompt_file: configs/prompts/toolrank_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], confidence: geomean}, coord_order: xyxy, coord_norm: pixel}
+  - name: gemini-3.5-flash__abl_prop_gdino
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params: {model: gemini-3.5-flash, api_key_env: GOOGLE_API_KEY, prompt_file: configs/prompts/toolrank_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], confidence: geomean}, coord_order: yxyx, coord_norm: thousand}
+  - name: gpt-5.4-mini__abl_inject_text
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params: {model: gpt-5.4-mini, api_key_env: OPENAI_API_KEY, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [owlv2], injection: text, confidence: geomean}, coord_order: xyxy, coord_norm: pixel}
+  - name: gemini-3.5-flash__abl_inject_text
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params: {model: gemini-3.5-flash, api_key_env: GOOGLE_API_KEY, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [owlv2], injection: text, confidence: geomean}, coord_order: yxyx, coord_norm: thousand}
+
+  # ---- Ablation (Text base): Grounding-DINO proposer with text injection --
+  - name: gpt-5.5__abl_gdino_text
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params: {model: gpt-5.5, api_key_env: OPENAI_API_KEY, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], injection: text, confidence: geomean}, coord_order: xyxy, coord_norm: pixel}
+  - name: gpt-5.4-mini__abl_gdino_text
+    family: lvlm
+    adapter: openai_compatible
+    enabled: true
+    shot: zero
+    params: {model: gpt-5.4-mini, api_key_env: OPENAI_API_KEY, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], injection: text, confidence: geomean}, coord_order: xyxy, coord_norm: pixel}
+  - name: gemini-3.5-flash__abl_gdino_text
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params: {model: gemini-3.5-flash, api_key_env: GOOGLE_API_KEY, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], injection: text, confidence: geomean}, coord_order: yxyx, coord_norm: thousand}
+  - name: gemini-3.1-pro__abl_gdino_text
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params: {model: gemini-3.1-pro-preview, api_key_env: GOOGLE_API_KEY, timeout_s: 60, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], injection: text, confidence: geomean}, coord_order: yxyx, coord_norm: thousand}
+  - name: gemma-4-31b-it__abl_gdino_text
+    family: lvlm
+    adapter: gemini
+    enabled: true
+    shot: zero
+    params: {model: gemma-4-31b-it, api_key_env: GOOGLE_API_KEY, timeout_s: 300, prompt_file: configs/prompts/toolrank_text_detection.txt, preprocess: set_of_mark, som: {proposer: predictions, sources: [grounding-dino], injection: text, confidence: geomean, max_marks: 10}, coord_order: yxyx, coord_norm: thousand}

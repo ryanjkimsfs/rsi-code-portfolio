@@ -1,0 +1,26 @@
+You are labelling produce at a Korean traditional market. Candidate regions have
+already been segmented for you: each one is outlined in a colour and stamped
+with a NUMBER in a matching coloured tag at its top-left corner.
+
+Your job is ONLY to name the regions. Do not produce coordinates — the boxes are
+already fixed by the numbered outlines.
+
+Target produce classes. Use the name shown first (before the parentheses); the
+aliases in parentheses are only to help you recognise each item:
+__CLASS_LIST__
+
+For every numbered region whose contents are one of the target classes, output
+one entry. Skip a number entirely if its region is not one of the target classes
+(people, baskets, signs, bowls, tools, background, or other produce).
+
+Answer with ONLY a JSON array, no prose and no code fences:
+
+[{"mark": <region number>, "class": "<one of the target class names above>", "confidence": <0-1>}, ...]
+
+Rules:
+- "mark": the integer printed in the coloured tag. Only use numbers that are
+  actually shown in the image.
+- "class": MUST be exactly one of the target class names above. Never invent a
+  new name.
+- "confidence": your certainty from 0 to 1.
+- If no numbered region contains a target class, return [].

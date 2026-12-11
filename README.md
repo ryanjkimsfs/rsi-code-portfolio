@@ -6,6 +6,8 @@ A curated source snapshot of research prototypes, analysis projects, and coursew
 
 | Folder | Description | Verification and limits |
 |---|---|---|
+| [Patent translation QA](projects/patent-translation-qa) | Document alignment and model-assisted translation review | Source only; no documents, data, reports or credentials; Python syntax checked |
+| [Produce detection](projects/produce-detection) | OWLv2 and vision-language recognition research pipeline | Python syntax checked; tests not run (pytest unavailable); raw data and third-party baseline downloads excluded |
 | [Fieldwork Laboratory](projects/fieldwork-laboratory) | Interactive browser-based physics and engineering models | 25 existing tests passed; educational simulations, not validated engineering tools |
 | [Box-office analysis](projects/box-office-analysis) | Movie-data preparation and visualization scripts | Python syntax checked; external CSV files are required |
 | [Arduino projects](projects/arduino-projects) | Fan control, keypad/display, RFID/servo and introductory sketches | Hardware not tested; example attribution retained |
@@ -18,7 +20,7 @@ A curated source snapshot of research prototypes, analysis projects, and coursew
 
 Each project retains its original filenames and existing documentation. The portfolio intentionally omits raw datasets, confidential documents, credentials, trained weights, caches, and notebook execution outputs. Some notebooks require external data or Colab paths. Refer to each project's imports and original README before running it. No new license is applied to coursework or third-party material.
 
-The portfolio is prepared privately. Repository visibility and project-level authorship must be reviewed before using it as an openly accessible submission link. API-backed experiments may incur charges; they were not executed during preparation.
+The owner authorized public release of these reviewed source snapshots. Coursework and examples are labeled separately from research prototypes. API-backed experiments may incur charges; they were not executed during preparation.
 
 ## Existing GitHub repositories
 

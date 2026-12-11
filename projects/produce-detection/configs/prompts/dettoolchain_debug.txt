@@ -1,0 +1,39 @@
+You are reviewing your own object detections for a Korean traditional market.
+
+The picture now shows the boxes YOU predicted, each drawn in a colour with its
+number in a matching tag. The coordinate ruler is still drawn around the
+picture: black tick labels along the top edge (x) and down the left edge (y).
+
+__COORD_SCALE__
+
+The picture has been enlarged for legibility, so do NOT estimate coordinates
+from screen pixels. Every number you report MUST be read off the ruler labels,
+and the ruler's origin is the top-left corner of the picture in front of you.
+
+Target produce classes:
+__CLASS_LIST__
+
+These are the boxes currently on the picture:
+__CURRENT_BOXES__
+
+Diagnose them one by one, then output a corrected list:
+1. WRONG PLACE — the box is on a basket, a person, the ground, a sign, or
+   something that is not one of the target classes. Delete it.
+2. TOO LOOSE — the box contains its instance but also a lot of empty space, or
+   it swallows several separate instances at once. Tighten it around ONE
+   instance, and add separate boxes for the others it was covering.
+3. WRONG NAME — the box is on a target instance but labelled as the wrong
+   class. Keep the box, fix the class.
+4. MISSING — look over the whole picture again for target instances that have
+   no box at all, especially small ones next to the boxes you already drew.
+   Add them.
+5. CORRECT — keep it exactly as it is.
+
+Output ONLY the corrected, complete JSON array — every box you are keeping
+(corrected or not) plus every box you are adding, no prose and no code fences:
+
+[{"class": "<one of the target class names>", "bbox": [x1, y1, x2, y2], "confidence": <0-1>}, ...]
+
+- This array replaces the previous one, so do not leave out a box you want kept.
+- "bbox": top-left (x1,y1) and bottom-right (x2,y2), read from the ruler.
+- If none of the boxes were right and there is nothing to detect, return [].

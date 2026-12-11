@@ -1,0 +1,69 @@
+# =============================================================================
+# Open-vocabulary label resolution.
+#
+# LVLMs answer with free-form English words ("lotus root", "perilla leaves",
+# "lettuce") that will not exactly equal our Korean GT class names.  To score
+# class-aware mAP we normalise a predicted word to a GT class here.
+#
+# Format:   <gt_class>: [list, of, lowercase, synonyms/aliases]
+#   - <gt_class> MUST be exactly the ground-truth COCO category name (Korean),
+#     because the metric compares predictions against those GT names.
+#   - Matching is case-insensitive and ignores surrounding whitespace.
+#   - A predicted word that matches nothing is kept as its own (unknown) class,
+#     so it correctly counts as a false positive under class-aware scoring.
+#
+# GROW THIS as you read real model outputs — dump a model's raw predictions and
+# add any new phrasing it uses (e.g. "renkon", "sesame leaf") to the right class.
+# =============================================================================
+
+# 깻잎 — perilla leaves (a.k.a. sesame leaves / Korean sesame leaf)
+깻잎:
+  - perilla
+  - perilla leaf
+  - perilla leaves
+  - sesame leaf
+  - sesame leaves
+  - korean sesame leaf
+  - kkaennip
+  - ggaennip
+
+# 더덕 — deodeok, the root of Codonopsis lanceolata (lance asiabell)
+더덕:
+  - deodeok
+  - deodok
+  - lance asiabell
+  - lance asiabell root
+  - codonopsis
+  - codonopsis lanceolata
+  - mountain herb root
+  - bonnet bellflower root
+
+# 쑥갓 — crown daisy / garland chrysanthemum (edible chrysanthemum greens)
+쑥갓:
+  - crown daisy
+  - garland chrysanthemum
+  - chrysanthemum greens
+  - edible chrysanthemum
+  - shungiku
+  - ssukgat
+  - ssuk-gat
+
+# 연근 — lotus root
+연근:
+  - lotus root
+  - lotus rhizome
+  - renkon
+  - yeongeun
+  - lotus
+
+# 상추 — lettuce (the "--" placeholder in the raw export; see dataset.yaml remap)
+상추:
+  - lettuce
+  - leaf lettuce
+  - red lettuce
+  - green lettuce
+  - korean lettuce
+  - salad greens
+  - ssam vegetables
+  - sangchu
+  - sang-chu

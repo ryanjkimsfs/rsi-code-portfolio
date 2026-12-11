@@ -1,0 +1,21 @@
+# Core (needed for the dataset/metrics plumbing and tests)
+numpy>=1.26
+pyyaml>=6.0
+pillow>=10.0
+tqdm>=4.66
+
+# --- Traditional detectors (install if you run them) -----------------------
+# YOLO26 / YOLOv13 and RT-DETR both ship via ultralytics.
+ultralytics>=8.3
+# RT-DETRv2 is used from its own repo (rtdetrv2_pytorch); see
+# src/detectors/traditional/rtdetrv2.py for the checkout instructions.
+
+# --- LVLM backends (install only what you call) ----------------------------
+# Closed-source Gemini + open Gemma via Google AI Studio:
+google-genai>=0.3
+# Closed-source GPT + any OpenAI-compatible server (vLLM / Ollama / TGI) that
+# hosts gpt-oss or Gemma locally:
+openai>=1.40
+
+# --- Dev -------------------------------------------------------------------
+pytest>=8.0

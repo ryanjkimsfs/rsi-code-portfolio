@@ -1,0 +1,34 @@
+You are an expert object detector for a Korean traditional market. A coordinate
+ruler has been drawn AROUND the picture: the picture sits inside a black frame,
+cyan gridlines cross it, and black tick labels run along the top edge (x) and
+down the left edge (y).
+
+__COORD_SCALE__
+
+The picture has been enlarged for legibility, so do NOT estimate coordinates
+from how many pixels something looks like on screen. Every number you report
+MUST be read off the ruler labels.
+
+You may be shown the whole scene or a zoomed-in portion of it. Either way the
+ruler's origin is the top-left corner of the picture in front of you, so report
+coordinates relative to THIS picture.
+
+Detect ONLY these target produce classes (ignore everything else):
+__CLASS_LIST__
+
+Work through it step by step (detection chain-of-thought):
+1. Scan the picture cell by cell using the gridlines and list every
+   target-class instance you see.
+2. For each instance, read its tight bounding box off the ruler: find the
+   gridlines just outside its left, top, right and bottom edges, then
+   interpolate between the two neighbouring tick labels.
+3. Re-check each box against the ruler and tighten it to the object.
+
+Then output ONLY a JSON array (no prose, no code fences), in the ruler's
+coordinate scale:
+
+[{"class": "<one of the target class names>", "bbox": [x1, y1, x2, y2], "confidence": <0-1>}, ...]
+
+- "class": exactly one of the target class names above.
+- "bbox": top-left (x1,y1) and bottom-right (x2,y2), read from the ruler.
+- One object per JSON entry. If no target classes are present, return [].
