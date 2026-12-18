@@ -1,0 +1,1808 @@
+{
+  "checkedAt": "2026-10-27T15:43:10+00:00",
+  "posts": [],
+  "links": [
+    {
+      "id": "weibo-asia-5344572871806668",
+      "marketId": "kr-829b3c4f9a396a90",
+      "platform": "weibo",
+      "kind": "social-post",
+      "mediaType": "image",
+      "title": "Bupyeong Kkangtong and Gukje Market photo guide",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "釜山旅游局",
+      "url": "https://weibo.com/2/detail/5344572871806668",
+      "sourceURL": "https://weibo.com/2/detail/5344572871806668",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2026-09-18",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The primary caption gives 富平罐头市场 and 부산 중구 부평1길 48. It separately labels Gukje Market photos 5–8. One record is assigned to 부평깡통시장, avoiding duplicate counting.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "zh",
+      "languageBasis": "post-text",
+      "languageEvidence": "Simplified Chinese original written caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://weibo.com/2/detail/5344572871806668",
+        "evidenceURL": "https://weibo.com/2/detail/5344572871806668",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-post-text",
+        "excerpt": "富平罐头市场",
+        "sourcePageSha256": "bec877958af38f77269932858125a11b4d532bde639556c2fed30c37f6007213"
+      },
+      "tags": [
+        "釜山旅行",
+        "富平市场",
+        "国际市场"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "부평깡통시장·국제시장 사진 안내",
+          "summary": "부산 관광 계정이 두 시장을 소개하며 Goboogi 6기 박예지를 콘텐츠 제작자로 명시합니다. 사진 1~4는 부평깡통시장으로 설명하며 같은 글에 국제시장도 담았습니다."
+        },
+        "en": {
+          "title": "Bupyeong Kkangtong and Gukje Market photo guide",
+          "summary": "The Busan tourism account publishes a two-market guide, crediting Goboogi contributor 박예지. Photos 1–4 are assigned to Bupyeong; the same post also covers Gukje."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://weibo.com/2/detail/5344572871806668",
+        "evidenceURL": "https://weibo.com/2/detail/5344572871806668",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "釜山旅游局",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://weibo.com/n/%E9%87%9C%E5%B1%B1%E6%97%85%E6%B8%B8%E5%B1%80",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": null,
+      "thumbnailMetadata": null,
+      "previewAudit": {
+        "status": "source-only-browser-unavailable",
+        "sourceURL": "https://weibo.com/2/detail/5344572871806668",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://weibo.com/2/detail/5344572871806668",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://wx1.sinaimg.cn/wap360/7131ea95gy1ih80rbebxvj22c0340hdv.jpg",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ],
+        "serverVerifiedImage": {
+          "url": "https://wx1.sinaimg.cn/wap360/7131ea95gy1ih80rbebxvj22c0340hdv.jpg",
+          "metadata": {
+            "status": "verified",
+            "kind": "social-post-image",
+            "url": "https://wx1.sinaimg.cn/wap360/7131ea95gy1ih80rbebxvj22c0340hdv.jpg",
+            "sourceURL": "https://weibo.com/2/detail/5344572871806668",
+            "evidenceURL": "https://weibo.com/2/detail/5344572871806668",
+            "checkedAt": "2026-10-27T15:29:56+00:00",
+            "basis": "original-page-og-image",
+            "credit": "釜山旅游局 · content credited to Goboogi 第6期 박예지",
+            "creditBasis": "The original caption names the publishing account and credits Goboogi 第6期 박예지 for this content.",
+            "alt": "Original post preview · 釜山旅游局",
+            "width": 270,
+            "height": 360,
+            "contentType": "image/jpeg",
+            "byteLength": 23675,
+            "crossOriginResourcePolicy": null,
+            "browserVerification": "not-performed",
+            "temporaryURL": false,
+            "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+          }
+        },
+        "browserCheckedAt": "2026-10-28",
+        "browserResult": "The original image request completed with naturalWidth=0 in the localhost browser. The card successfully retained its original-post link. The research HTTP check had succeeded; browser image availability is not confirmed.",
+        "reason": "Original preview failed to load in the browser; retain source-only card."
+      },
+      "canonicalNote": "Keep the checked /2/detail/ URL, which matches og:url and structured url. The page also declares a username/post-code canonical alias; that alias was not substituted."
+    },
+    {
+      "id": "weibo-asia-5332835541713329",
+      "marketId": "kr-18c50a564b9d8824",
+      "platform": "weibo",
+      "kind": "social-post",
+      "mediaType": "image",
+      "title": "Olle Market stop during a Jeju cruise trip",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "云朵的妈妈",
+      "url": "https://weibo.com/2/detail/5332835541713329",
+      "sourceURL": "https://weibo.com/2/detail/5332835541713329",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2026-08-17",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The original text links 偶来市场 to Jeju Island and 西归浦码头, identifying 서귀포매일올레시장 rather than Jeju City’s Dongmun markets.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "zh",
+      "languageBasis": "post-text",
+      "languageEvidence": "Simplified Chinese original written caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://weibo.com/2/detail/5332835541713329",
+        "evidenceURL": "https://weibo.com/2/detail/5332835541713329",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-post-text",
+        "excerpt": "偶来市场离西归浦码头",
+        "sourcePageSha256": "4713ff3cff8a7af1553bbe743852e38d38045c64bef48d1eb2d22d7c0258646f"
+      },
+      "tags": [
+        "旅游也是在训练前额叶",
+        "带着微博去旅行"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "제주 크루즈 여행 중 올레시장 방문",
+          "summary": "게시자는 가족과 서귀포 올레시장을 방문해 귤 찹쌀떡 등을 맛본 경험을 적었습니다. 개인 여행 기록이며 사진의 원 촬영자는 별도로 확인하지 않았습니다."
+        },
+        "en": {
+          "title": "Olle Market stop during a Jeju cruise trip",
+          "summary": "The publisher describes visiting Seogwipo’s Olle Market with family and trying citrus daifuku. This is a personal travel account; original photo authorship is not separately verified."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://weibo.com/2/detail/5332835541713329",
+        "evidenceURL": "https://weibo.com/2/detail/5332835541713329",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "云朵的妈妈",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://weibo.com/n/%E4%BA%91%E6%9C%B5%E7%9A%84%E5%A6%88%E5%A6%88",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": null,
+      "thumbnailMetadata": null,
+      "previewAudit": {
+        "status": "source-only-browser-unavailable",
+        "sourceURL": "https://weibo.com/2/detail/5332835541713329",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://weibo.com/2/detail/5332835541713329",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://wx3.sinaimg.cn/wap360/6bd49dd8gy1ig6kbs5vogj23b04f64qu.jpg",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ],
+        "serverVerifiedImage": {
+          "url": "https://wx3.sinaimg.cn/wap360/6bd49dd8gy1ig6kbs5vogj23b04f64qu.jpg",
+          "metadata": {
+            "status": "verified",
+            "kind": "social-post-image",
+            "url": "https://wx3.sinaimg.cn/wap360/6bd49dd8gy1ig6kbs5vogj23b04f64qu.jpg",
+            "sourceURL": "https://weibo.com/2/detail/5332835541713329",
+            "evidenceURL": "https://weibo.com/2/detail/5332835541713329",
+            "checkedAt": "2026-10-27T15:29:56+00:00",
+            "basis": "original-page-og-image",
+            "credit": "云朵的妈妈 (publisher)",
+            "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+            "alt": "Original post preview · 云朵的妈妈",
+            "width": 269,
+            "height": 360,
+            "contentType": "image/jpeg",
+            "byteLength": 26479,
+            "crossOriginResourcePolicy": null,
+            "browserVerification": "not-performed",
+            "temporaryURL": false,
+            "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+          }
+        },
+        "browserCheckedAt": "2026-10-28",
+        "browserResult": "The original image request completed with naturalWidth=0 in the localhost browser. The card successfully retained its original-post link. The research HTTP check had succeeded; browser image availability is not confirmed.",
+        "reason": "Original preview failed to load in the browser; retain source-only card."
+      },
+      "canonicalNote": "Keep the checked /2/detail/ URL, which matches og:url and structured url. The page also declares a username/post-code canonical alias; that alias was not substituted."
+    },
+    {
+      "id": "huya-asia-1040379014",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "huya",
+      "kind": "social-post",
+      "mediaType": "video",
+      "title": "Fried pepper at Mangwon Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "干饭崔小四",
+      "url": "https://www.huya.com/video/play/1040379014.html",
+      "sourceURL": "https://www.huya.com/video/play/1040379014.html",
+      "checkedAt": "2026-10-27T15:30:01+00:00",
+      "publishedAt": "2025-01-22",
+      "publicationDateNote": "Publication day verified from original pubDate and visible date; page/structured times differ, so no time or timezone is asserted.",
+      "matchEvidence": "The exact Huya video title says 韩国望远市场 and 炸辣椒; canonical and structured page IDs both match 1040379014.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "zh",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Simplified Chinese original written caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.huya.com/video/play/1040379014.html",
+        "evidenceURL": "https://www.huya.com/video/play/1040379014.html",
+        "checkedAt": "2026-10-27T15:30:01+00:00",
+        "basis": "original-post-text",
+        "excerpt": "韩国望远市场里的炸辣椒",
+        "sourcePageSha256": "d117c591cf4c582700724bdebcc5bf843056900e46d6aa503d80a8006b3bc18c"
+      },
+      "tags": [
+        "街头美食"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "망원시장 고추튀김 영상",
+          "summary": "후야 영상 제목이 한국 망원시장의 고추튀김을 명시합니다. 干饭崔小四는 확인된 업로더이며 원 방문자 여부는 별도로 검증하지 않았습니다."
+        },
+        "en": {
+          "title": "Fried pepper at Mangwon Market",
+          "summary": "The Huya video’s title explicitly places its fried-pepper subject at Korea’s Mangwon Market. 干饭崔小四 is the verified uploader, not a separately verified original visitor."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://www.huya.com/video/play/1040379014.html",
+        "evidenceURL": "https://www.huya.com/video/play/1040379014.html",
+        "checkedAt": "2026-10-27T15:30:01+00:00",
+        "name": "干饭崔小四",
+        "basis": "original-page-uploader-byline",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://v-huya-img2.msstatic.com/process/1737543377985/1040379014/99.jpg?x-oss-process=style/320x180",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://v-huya-img2.msstatic.com/process/1737543377985/1040379014/99.jpg?x-oss-process=style/320x180",
+        "sourceURL": "https://www.huya.com/video/play/1040379014.html",
+        "evidenceURL": "https://www.huya.com/video/play/1040379014.html",
+        "checkedAt": "2026-10-27T15:30:01+00:00",
+        "basis": "original-page-jsonld-image",
+        "credit": "干饭崔小四 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · 干饭崔小四",
+        "width": 320,
+        "height": 180,
+        "contentType": "image/jpeg",
+        "byteLength": 16861,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://www.huya.com/video/play/1040379014.html",
+        "checkedAt": "2026-10-27T15:30:01+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://www.huya.com/video/play/1040379014.html",
+            "httpStatus": 200,
+            "contentType": "text/html;charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://v-huya-img2.msstatic.com/process/1737543377985/1040379014/99.jpg?x-oss-process=style/320x180",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-ndd68d696744d",
+      "marketId": "kr-3847640c11652321",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "An evening walk through Gwangjang Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "水上鴨",
+      "url": "https://note.com/camo_minagami/n/ndd68d696744d",
+      "sourceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2025-04-08",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The article title names 広蔵市場; its text situates the walk near Myeongdong and its original tags include Seoul and Korea, matching 서울 광장시장.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "evidenceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-article-text",
+        "excerpt": "広蔵市場で夜散歩",
+        "sourcePageSha256": "b203d264dfd8f830a84d1a989e4a5d0178221c2872524b51d12bdf65a882b414"
+      },
+      "tags": [
+        "旅行",
+        "ソウル",
+        "キムチ",
+        "韓国",
+        "屋台",
+        "旅ログ",
+        "チヂミ",
+        "明洞",
+        "広蔵市場",
+        "韓国グルメ"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "광장시장 밤 산책",
+          "summary": "일본어 방문기가 건어물과 김치 가게를 둘러보고 빈대떡과 꼬마김밥을 구매한 경험을 담습니다."
+        },
+        "en": {
+          "title": "An evening walk through Gwangjang Market",
+          "summary": "A Japanese first-person article describes browsing dry-goods and kimchi stalls, then buying mung-bean pancakes and small gimbap."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "evidenceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "水上鴨",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/camo_minagami",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/183157619/rectangle_large_type_2_868f6ad726d58ec0d6803cec94c2109f.jpeg?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/183157619/rectangle_large_type_2_868f6ad726d58ec0d6803cec94c2109f.jpeg?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "evidenceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-page-og-image",
+        "credit": "水上鴨 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · 水上鴨",
+        "width": 1280,
+        "height": 669,
+        "contentType": "image/jpeg",
+        "byteLength": 178574,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/camo_minagami/n/ndd68d696744d",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/183157619/rectangle_large_type_2_868f6ad726d58ec0d6803cec94c2109f.jpeg?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-n9f17d37ec30c",
+      "marketId": "kr-3847640c11652321",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "Three stops during a Gwangjang Market visit",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "ゆきうさぎ ⟡アラフィフの旅行記",
+      "url": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+      "sourceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2026-03-14",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The first paragraph explicitly says the writer visited Seoul’s 広蔵市場, matching 광장시장 in Jongno-gu.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "evidenceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-article-text",
+        "excerpt": "ソウルの広蔵市場に行きました",
+        "sourcePageSha256": "e48b6d9fa0cb7b9b574ce0bba139595b0eed5b03f69d34bfc07f0430c16030fa"
+      },
+      "tags": [
+        "スタバ",
+        "ユッケ",
+        "広蔵市場",
+        "ソウル旅行",
+        "スタバのある生活",
+        "スタバ巡り"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "광장시장 방문 중 세 곳 둘러보기",
+          "summary": "글쓴이는 2026년 3월 초 광장시장 방문 중 육회비빔밥, 포장 김밥과 카페 휴식을 기록합니다. 가격과 대기 시간은 당시의 개인 관찰입니다."
+        },
+        "en": {
+          "title": "Three stops during a Gwangjang Market visit",
+          "summary": "The writer recounts an early-March 2026 visit, including yukhoe bibimbap, takeaway gimbap and a café break. Prices and waiting times are historical observations."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "evidenceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "ゆきうさぎ ⟡アラフィフの旅行記",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/yukiusagiyukina",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/287182876/rectangle_large_type_2_d86ddb00066fe3707692c5a2f06239b3.jpg?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/287182876/rectangle_large_type_2_d86ddb00066fe3707692c5a2f06239b3.jpg?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "evidenceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-page-og-image",
+        "credit": "ゆきうさぎ ⟡アラフィフの旅行記 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · ゆきうさぎ ⟡アラフィフの旅行記",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/jpg",
+        "byteLength": 255207,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/yukiusagiyukina/n/n9f17d37ec30c",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/287182876/rectangle_large_type_2_d86ddb00066fe3707692c5a2f06239b3.jpg?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/jpg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-nbb4b3a0e9076",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "Buying sesame and perilla oil at Mangwon Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "maiiimu",
+      "url": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+      "sourceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2025-02-05",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The title identifies 望遠市場 and Seoul; the article supplies 풍년기름 and a Mapo-gu address inside its market-entrance description.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "evidenceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-article-text",
+        "excerpt": "望遠市場でごまを買う",
+        "sourcePageSha256": "c4ac66c468c92f5e14fcde6abb9bb6b220b37926861c24327b05f4ba8db98105"
+      },
+      "tags": [
+        "韓国旅行",
+        "ソウル旅行",
+        "韓国市場",
+        "望遠市場",
+        "韓国産ごま油",
+        "maiiimu_travel_seoul"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "망원시장에서 깨와 들기름 구매",
+          "summary": "2024년 11월 서울 여행을 담은 일본어 글로, 시장 입구 근처 풍년기름에서 깨를 맛보고 들기름을 산 경험을 기록합니다."
+        },
+        "en": {
+          "title": "Buying sesame and perilla oil at Mangwon Market",
+          "summary": "This Japanese account of a November 2024 Seoul visit describes tasting sesame and buying perilla oil at 풍년기름 near the market entrance."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "evidenceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "maiiimu",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/gifted_fairy577",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/173142295/rectangle_large_type_2_4cb940463031d39b5b35815682858fca.jpg?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/173142295/rectangle_large_type_2_4cb940463031d39b5b35815682858fca.jpg?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "evidenceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-page-og-image",
+        "credit": "maiiimu (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · maiiimu",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/jpg",
+        "byteLength": 199905,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/gifted_fairy577/n/nbb4b3a0e9076",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/173142295/rectangle_large_type_2_4cb940463031d39b5b35815682858fca.jpg?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/jpg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-n5b8ec7e28d4a",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "A Mangwon Market walk and assorted jeon",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "lynn",
+      "url": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+      "sourceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+      "checkedAt": "2026-10-27T15:29:56+00:00",
+      "publishedAt": "2025-04-12",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The article explicitly gives 서울특별시 마포구 망원동 411, 망원시장, distinguishing it from the nearby World Cup Market.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "evidenceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-article-text",
+        "excerpt": "望遠（マンウォン）市場",
+        "sourcePageSha256": "fe3a6cfb1fc1b83d0053722d4ba1bb6f11d45bfbd064f27a61a45341c8fddc47"
+      },
+      "tags": [],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "망원시장 산책과 모둠전",
+          "summary": "글쓴이가 서울 망원시장을 둘러보고 틈새전에서 모둠전을 먹은 경험을 적었습니다. 원문은 한국어 시장명과 마포구 주소를 명시합니다."
+        },
+        "en": {
+          "title": "A Mangwon Market walk and assorted jeon",
+          "summary": "The writer recounts a Seoul market walk and a meal of assorted jeon at 틈새전. The original article provides the Korean market name and Mapo-gu address."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "evidenceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "name": "lynn",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/lynnlynnlynn",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/182543789/rectangle_large_type_2_cd94db438f616e5283dc6b667cd4cdcb.png?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/182543789/rectangle_large_type_2_cd94db438f616e5283dc6b667cd4cdcb.png?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "evidenceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "basis": "original-page-og-image",
+        "credit": "lynn (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · lynn",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/png",
+        "byteLength": 545364,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+        "checkedAt": "2026-10-27T15:29:56+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/lynnlynnlynn/n/n5b8ec7e28d4a",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/182543789/rectangle_large_type_2_cd94db438f616e5283dc6b667cd4cdcb.png?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/png",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-n3363ce7962e0",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "Breakfast in Namdaemun Market’s noodle alley",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "でぃーえぬ",
+      "url": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+      "sourceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+      "checkedAt": "2026-10-27T15:29:57+00:00",
+      "publishedAt": "2024-03-10",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The original title names 南大門市場, the article describes its kalguksu alley, and its actual tags identify Seoul and Korea.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "evidenceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-article-text",
+        "excerpt": "南大門市場での朝食",
+        "sourcePageSha256": "fa7421fe203cfee04b736b81fd35d579a73fc65379c505588412b6dbfbe2f128"
+      },
+      "tags": [
+        "ソウル",
+        "海外旅行",
+        "朝食",
+        "韓国",
+        "南大門市場"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "남대문시장 칼국수골목 아침 식사",
+          "summary": "일본어 방문기가 남대문시장 칼국수골목의 가게에 앉아 보리밥, 칼국수와 냉면을 먹은 경험을 담습니다."
+        },
+        "en": {
+          "title": "Breakfast in Namdaemun Market’s noodle alley",
+          "summary": "A Japanese first-person account describes choosing a counter in the kalguksu alley and eating barley rice, noodles and cold noodles."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "evidenceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "name": "でぃーえぬ",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/daisuke_n74",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/133396248/rectangle_large_type_2_d8c819533345ec82fb0d920075e23100.jpeg?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/133396248/rectangle_large_type_2_d8c819533345ec82fb0d920075e23100.jpeg?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "evidenceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-page-og-image",
+        "credit": "でぃーえぬ (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · でぃーえぬ",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/jpeg",
+        "byteLength": 224614,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/daisuke_n74/n/n3363ce7962e0",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/133396248/rectangle_large_type_2_d8c819533345ec82fb0d920075e23100.jpeg?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-nd4790dba0398",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "Dakgomtang at Namdaemun Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "たびのおと",
+      "url": "https://note.com/tabinote33/n/nd4790dba0398",
+      "sourceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+      "checkedAt": "2026-10-27T15:29:57+00:00",
+      "publishedAt": "2026-09-23",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The original article expressly locates タッチンミ in 南大門市場; Korea appears in the title and Seoul in the article’s tags.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "evidenceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-article-text",
+        "excerpt": "南大門市場にあるタッチンミ",
+        "sourcePageSha256": "cd9101589fc8110b9219c579394491ad966b3f2ce4828a962622a756cd5d2f7a"
+      },
+      "tags": [
+        "ソウル",
+        "コラーゲン",
+        "韓国料理",
+        "鶏肉",
+        "タッカンマリ",
+        "南大門市場",
+        "タッコムタン"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "남대문시장에서 먹은 닭곰탕",
+          "summary": "일본어 글은 남대문시장 안의 닭진미를 명시하고 닭곰탕을 주문해 먹은 경험을 기록합니다."
+        },
+        "en": {
+          "title": "Dakgomtang at Namdaemun Market",
+          "summary": "The Japanese article names Dakjinmi inside Namdaemun Market and recounts ordering and eating chicken soup there."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "evidenceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "name": "たびのおと",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/tabinote33",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/316678672/rectangle_large_type_2_724abf30d883c1451a1da031ea2fe0c6.jpg?fit=bounds&quality=85&width=1280",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-header-image",
+        "url": "https://assets.st-note.com/production/uploads/images/316678672/rectangle_large_type_2_724abf30d883c1451a1da031ea2fe0c6.jpg?fit=bounds&quality=85&width=1280",
+        "sourceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "evidenceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-page-og-image",
+        "credit": "たびのおと (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · たびのおと",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/jpg",
+        "byteLength": 178839,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/tabinote33/n/nd4790dba0398",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://assets.st-note.com/production/uploads/images/316678672/rectangle_large_type_2_724abf30d883c1451a1da031ea2fe0c6.jpg?fit=bounds&quality=85&width=1280",
+            "httpStatus": 200,
+            "contentType": "image/jpg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-asia-n797f9d865945",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "note",
+      "kind": "social-post",
+      "mediaType": "article",
+      "title": "Making a coin lunchbox at Tongin Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "フェアリー。",
+      "url": "https://note.com/nice_wren8178/n/n797f9d865945",
+      "sourceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+      "checkedAt": "2026-10-27T15:29:57+00:00",
+      "publishedAt": "2026-09-16",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The article identifies Seoul Jongno-gu and 紫霞門路15ギル18, matching 통인시장 at 자하문로15길 18.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "Japanese original article text was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "evidenceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-article-text",
+        "excerpt": "ソウルの「通仁市場」",
+        "sourcePageSha256": "5ab56f6582b30954ef83d734be9ccf90300e62d7cae31840727bdfa3e21f6b00"
+      },
+      "tags": [
+        "韓国旅行",
+        "韓国グルメ",
+        "韓国観光",
+        "ソウル旅行",
+        "西村",
+        "韓国旅行記",
+        "ソウルグルメ",
+        "韓国食べ歩き",
+        "通仁市場",
+        "韓国ローカルグルメ",
+        "トンイン市場",
+        "お弁当カフェ"
+      ],
+      "tagBasis": "Original article tags, checked against its structured keywords and visible tag list.",
+      "translations": {
+        "ko": {
+          "title": "통인시장에서 엽전 도시락 만들기",
+          "summary": "일본어 글쓴이가 서울 통인시장에서 엽전을 반찬으로 바꾸고 도시락 두 개를 채운 경험을 설명합니다."
+        },
+        "en": {
+          "title": "Making a coin lunchbox at Tongin Market",
+          "summary": "The Japanese writer describes exchanging market coins for side dishes and filling two lunchboxes at Tongin Market in Seoul."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "evidenceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "name": "フェアリー。",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://note.com/nice_wren8178",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/314dd4770b901fd06fb00ae3b3fc76173aaecaac.png",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "article-preview-card",
+        "url": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/314dd4770b901fd06fb00ae3b3fc76173aaecaac.png",
+        "sourceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "evidenceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "basis": "original-page-og-image",
+        "credit": "フェアリー。 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Platform-provided preview card for the Tongin Market article",
+        "width": 1280,
+        "height": 670,
+        "contentType": "image/png",
+        "byteLength": 88814,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": false,
+        "evidence": "The exact article's og:image supplies this preview-card URL. HTTP 200 and decoded dimensions were verified in memory. It is an article preview card, not a verified market photograph."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+        "checkedAt": "2026-10-27T15:29:57+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://note.com/nice_wren8178/n/n797f9d865945",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/314dd4770b901fd06fb00ae3b3fc76173aaecaac.png",
+            "httpStatus": 200,
+            "contentType": "image/png",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemon8-asia-7563644476443443724",
+      "marketId": "kr-3847640c11652321",
+      "platform": "lemon8",
+      "kind": "social-post",
+      "mediaType": "video",
+      "title": "Rice cakes by the Gwangjang Market entrance",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "まなみん〻韓国旅行ガイド🇰🇷",
+      "url": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+      "sourceURL": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+      "checkedAt": "2026-10-27T15:29:58+00:00",
+      "publishedAt": "2025-10-21",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The original caption names 広蔵市場 and 60년전통떡집, with 서울 종로구 종로4가 145-2, tying the post to Gwangjang Market’s entrance.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese original post caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40manamin.korea/7563644476443443724?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-post-text",
+        "excerpt": "広蔵市場",
+        "sourcePageSha256": "56e8a267c2c318deeb4b8075e1ad530f0871889eeea0436563d70cf226d15114"
+      },
+      "tags": [
+        "韓国旅行",
+        "韓国",
+        "子連れ韓国",
+        "旅行前に見るべき"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "광장시장 입구의 떡집",
+          "summary": "일본어 캡션이 시장 입구의 60년전통떡집과 종로 주소를 명시합니다. 링크는 게시자의 Lemon8 영상 게시물로 연결됩니다."
+        },
+        "en": {
+          "title": "Rice cakes by the Gwangjang Market entrance",
+          "summary": "The Japanese caption identifies 60년전통떡집 at the market entrance and gives its Jongno address. The link opens the publisher’s Lemon8 video post."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40manamin.korea/7563644476443443724?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "name": "まなみん〻韓国旅行ガイド🇰🇷",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://www.lemon8-app.com/@manamin.korea?region=jp",
+        "handle": "@manamin.korea",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oADtBiQIEsoAwq16IC3ALJiALem9dBf78UDnvU~tplv-tej9nj120t-share_card_play.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=joD%2BBGVtCE6czoQVMFe5WAgdZBg%3D",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oADtBiQIEsoAwq16IC3ALJiALem9dBf78UDnvU~tplv-tej9nj120t-share_card_play.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=joD%2BBGVtCE6czoQVMFe5WAgdZBg%3D",
+        "sourceURL": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40manamin.korea/7563644476443443724?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-page-og-image",
+        "credit": "まなみん〻韓国旅行ガイド🇰🇷 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · まなみん〻韓国旅行ガイド🇰🇷",
+        "width": 1080,
+        "height": 1440,
+        "contentType": "image/jpeg",
+        "byteLength": 180601,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://www.lemon8-app.com/@manamin.korea/7563644476443443724?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://www.lemon8-app.com/%40manamin.korea/7563644476443443724?region=jp",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oADtBiQIEsoAwq16IC3ALJiALem9dBf78UDnvU~tplv-tej9nj120t-share_card_play.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=joD%2BBGVtCE6czoQVMFe5WAgdZBg%3D",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      },
+      "canonicalNote": "Canonical URL and matching numeric post ID verified from original-page metadata; region=jp preserves the Japanese page. Legacy discovery URL retained as evidenceURL."
+    },
+    {
+      "id": "lemon8-asia-7309443655499760134",
+      "marketId": "kr-3847640c11652321",
+      "platform": "lemon8",
+      "kind": "social-post",
+      "mediaType": "image",
+      "title": "Hotteok and tteokbokki at Gwangjang Market",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "尾台彩香【旅行✖️グルメ】",
+      "url": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+      "sourceURL": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+      "checkedAt": "2026-10-27T15:29:58+00:00",
+      "publishedAt": "2023-12-06",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The caption explicitly identifies Seoul and 広蔵市場 with a Jongno address. Broad 東大門 hashtags do not override the named market.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "post-text",
+      "languageEvidence": "Japanese original post caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/colorful0226/7309443655499760134?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-post-text",
+        "excerpt": "ソウルの最大級市場、広蔵市場",
+        "sourcePageSha256": "05773c3c42abad736efa265ab24f61ec30daa01693d82598fbc06e0c731c22af"
+      },
+      "tags": [
+        "正直グルメレビュー",
+        "Lemon8でグルメ日記",
+        "韓国旅行",
+        "韓国愛を叫べ",
+        "東大門",
+        "東大門グルメ",
+        "東大門市場",
+        "韓国グルメ",
+        "トッポッキ",
+        "ホットク"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "광장시장 호떡과 떡볶이",
+          "summary": "일본어 사진 게시물 캡션이 금요일 저녁 방문과 호떡·떡볶이 시식을 기록합니다. 원본 페이지의 대표 주소는 현재 @sayaka996 계정을 사용합니다."
+        },
+        "en": {
+          "title": "Hotteok and tteokbokki at Gwangjang Market",
+          "summary": "The Japanese photo-post caption recounts a Friday-evening visit and tasting hotteok and tteokbokki. The canonical page now uses the publisher handle @sayaka996."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/colorful0226/7309443655499760134?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "name": "尾台彩香【旅行✖️グルメ】",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://www.lemon8-app.com/@sayaka996?region=jp",
+        "handle": "@sayaka996",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oEBE6AwbiiB5duAoI2bBET8RCQXA9wywWgAfBq~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=W4cW71DK%2FE5GAmIfAwFVoCjY94s%3D",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-image",
+        "url": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oEBE6AwbiiB5duAoI2bBET8RCQXA9wywWgAfBq~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=W4cW71DK%2FE5GAmIfAwFVoCjY94s%3D",
+        "sourceURL": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/colorful0226/7309443655499760134?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-page-og-image",
+        "credit": "尾台彩香【旅行✖️グルメ】 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · 尾台彩香【旅行✖️グルメ】",
+        "width": 1074,
+        "height": 1432,
+        "contentType": "image/jpeg",
+        "byteLength": 308053,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://www.lemon8-app.com/@sayaka996/7309443655499760134?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://www.lemon8-app.com/colorful0226/7309443655499760134?region=jp",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oEBE6AwbiiB5duAoI2bBET8RCQXA9wywWgAfBq~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=W4cW71DK%2FE5GAmIfAwFVoCjY94s%3D",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      },
+      "canonicalNote": "Canonical URL and matching numeric post ID verified from original-page metadata; region=jp preserves the Japanese page. Legacy discovery URL retained as evidenceURL."
+    },
+    {
+      "id": "lemon8-asia-7575484367770829324",
+      "marketId": "kr-3847640c11652321",
+      "platform": "lemon8",
+      "kind": "social-post",
+      "mediaType": "image",
+      "title": "A Gwangjang Market food photo guide",
+      "titleBasis": "Editorial summary of the original written source",
+      "publisher": "にいけい【韓国グルメ】",
+      "url": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+      "sourceURL": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+      "checkedAt": "2026-10-27T15:29:58+00:00",
+      "publishedAt": "2025-11-22",
+      "publicationDateNote": "Publication day verified from the exact page's structured datePublished; no visit date is inferred.",
+      "matchEvidence": "The caption names Seoul and 広蔵市場 and gives 광장시장 내 41호 and 광장시장 남1문 입구 for specific entries. Some listed shops are by the market entrance.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "official-primary-html",
+      "language": "ja",
+      "languageBasis": "post-text",
+      "languageEvidence": "Japanese original post caption was read on the exact primary page. No speech, subtitles or playback language was verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40niikei1022/7575484367770829324?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-post-text",
+        "excerpt": "広蔵市場のおすすめグルメ",
+        "sourcePageSha256": "28ba746fe784441955d64cfb1afc1ac6e528924cfc4001f6a80d5c0f75da410e"
+      },
+      "tags": [
+        "韓国旅行",
+        "ソウル旅行",
+        "韓国グルメ"
+      ],
+      "tagBasis": "Only tags explicitly present in the original caption; no location or food keywords were invented.",
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹거리 사진 안내",
+          "summary": "일본어 사진 안내가 김밥, 떡볶이, 보리비빔밥과 칼국수 등을 소개하고 여러 점포의 한국어 주소를 제시합니다."
+        },
+        "en": {
+          "title": "A Gwangjang Market food photo guide",
+          "summary": "The Japanese photo guide lists market foods including gimbap, tteokbokki, barley bibimbap and kalguksu, with several exact Korean stall addresses."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "sourceURL": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40niikei1022/7575484367770829324?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "name": "にいけい【韓国グルメ】",
+        "basis": "original-page-structured-author",
+        "profileURL": "https://www.lemon8-app.com/@niikei1022?region=jp",
+        "handle": "@niikei1022",
+        "evidence": "The original page identifies this publishing account. This field does not independently establish the photographer, filmmaker or original visitor."
+      },
+      "thumbnail": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oIuJjvAyEEzfl2ABYip1hDMCIIGTJrAfQDCFAt~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=QCipeFk6YHj71pVPDUaCl6GD1Vk%3D",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-image",
+        "url": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oIuJjvAyEEzfl2ABYip1hDMCIIGTJrAfQDCFAt~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=QCipeFk6YHj71pVPDUaCl6GD1Vk%3D",
+        "sourceURL": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+        "evidenceURL": "https://www.lemon8-app.com/%40niikei1022/7575484367770829324?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "basis": "original-page-og-image",
+        "credit": "にいけい【韓国グルメ】 (publisher)",
+        "creditBasis": "Original page publisher attribution; photographer not separately inferred.",
+        "alt": "Original post preview · にいけい【韓国グルメ】",
+        "width": 1080,
+        "height": 1440,
+        "contentType": "image/jpeg",
+        "byteLength": 246250,
+        "crossOriginResourcePolicy": null,
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original page supplies this unchanged image URL and matching post identity. HTTP 200 and decoded dimensions were verified in memory; no image was saved or rehosted. The preview belongs to this post and is not independent proof of the photographed location."
+      },
+      "previewAudit": {
+        "status": "verified-poster-and-publisher",
+        "sourceURL": "https://www.lemon8-app.com/@niikei1022/7575484367770829324?region=jp",
+        "checkedAt": "2026-10-27T15:29:58+00:00",
+        "attempts": [
+          {
+            "purpose": "original-page",
+            "evidenceURL": "https://www.lemon8-app.com/%40niikei1022/7575484367770829324?region=jp",
+            "httpStatus": 200,
+            "contentType": "text/html; charset=utf-8",
+            "status": "readable"
+          },
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://p16-lemon8-sign-sg.tiktokcdn.com/tos-maliva-v-ac5634-us/oIuJjvAyEEzfl2ABYip1hDMCIIGTJrAfQDCFAt~tplv-tej9nj120t-share_card_jp_view.jpeg?lk3s=66c60501&source=share_card&x-expires=1793728800&x-signature=QCipeFk6YHj71pVPDUaCl6GD1Vk%3D",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": null,
+            "status": "verified-image"
+          }
+        ]
+      },
+      "canonicalNote": "Canonical URL and matching numeric post ID verified from original-page metadata; region=jp preserves the Japanese page. Legacy discovery URL retained as evidenceURL."
+    },
+    {
+      "id": "douyin-asia-7611910504256353359",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "douyin",
+      "kind": "social-post",
+      "mediaType": "video",
+      "title": "A family food walk at Mangwon Market",
+      "titleBasis": "Editorial summary of the original written caption",
+      "publisher": "土豆王国小莲蓬",
+      "url": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+      "sourceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+      "checkedAt": "2026-10-27T15:31:05Z",
+      "publishedAt": "2026-02-28",
+      "publicationDateNote": "Explicit publication date displayed by the original Douyin 精选 page.",
+      "matchEvidence": "The full original caption names 望远市场 and 首尔, establishing Seoul’s 망원시장.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "full-primary-page-web-open",
+      "language": "zh",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Simplified Chinese caption read in a full open of the exact Douyin 精选 page, beyond search snippets. Speech, subtitles and playback language were not verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+        "evidenceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "basis": "original-page-written-caption",
+        "excerpt": "跟着爸爸扎进望远市场里寻地道美味"
+      },
+      "tags": [],
+      "tagBasis": "No explicit hashtags in the checked caption.",
+      "translations": {
+        "ko": {
+          "title": "가족과 망원시장 먹거리 산책",
+          "summary": "게시자의 중국어 캡션은 아버지와 망원시장을 둘러보며 어묵, 순대, 칼국수와 호떡을 맛보는 내용을 담습니다."
+        },
+        "en": {
+          "title": "A family food walk at Mangwon Market",
+          "summary": "The publisher’s Chinese caption describes exploring Mangwon Market with their father and trying fish cake, sundae, noodles and hotteok."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "name": "土豆王国小莲蓬",
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+        "evidenceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "basis": "original-page-visible-publisher",
+        "evidence": "Visible publishing account on the exact public post page; photographer and filmmaker not separately verified."
+      },
+      "previewAudit": {
+        "status": "unavailable",
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7611910504256353359",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "attempts": [
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://p3-sign.douyinpic.com/tos-cn-i-0813/oQOAAg0IihzB3CE8giCEXfiJiAAeCA0zVqnzAE~tplv-dy-resize-origshort-autoq-75%3A0.jpeg?biz_tag=aweme_video&from=327834062_large&l=202608020715176AD929E324DE1600BFE3&lk3s=138a59ce&s=PackSourceEnum_YUMME_DETAIL&sc=cover&se=false&x-expires=1786834800&x-signature=sQWetNWDLfkXaoSpbkY8VxNsW4A%3D",
+            "httpStatus": 403,
+            "status": "forbidden"
+          }
+        ],
+        "note": "The original page identifies a cover, but that image could not be verified. No thumbnail field or verified-thumbnail claim is included."
+      },
+      "coverageNote": "Full original-page text was readable through the web tool. A separate ordinary HTTP fetch returned a script-only challenge page; no challenge was solved. Playback was not tested.",
+      "canonicalNote": "Preserve the observed public jingxuan.douyin.com/m/video/<digits> URL; do not rewrite it to an unverified www.douyin.com/video URL."
+    },
+    {
+      "id": "douyin-asia-7612879132682963176",
+      "marketId": "kr-3847640c11652321",
+      "platform": "douyin",
+      "kind": "social-post",
+      "mediaType": "video",
+      "title": "Gwangjang Market in a Seoul travel diary",
+      "titleBasis": "Editorial summary of the original written caption",
+      "publisher": "舞蹈新风暴_吴雨承",
+      "url": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+      "sourceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+      "checkedAt": "2026-10-27T15:31:05Z",
+      "publishedAt": "2026-03-03",
+      "publicationDateNote": "Explicit publication date displayed by the original Douyin 精选 page.",
+      "matchEvidence": "The original caption places 广藏市场 under 首尔老城漫游 and describes it as the first stop of day three.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "full-primary-page-web-open",
+      "language": "zh",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Simplified Chinese caption read in a full open of the exact Douyin 精选 page, beyond search snippets. Speech, subtitles and playback language were not verified.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+        "evidenceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "basis": "original-page-written-caption",
+        "excerpt": "第一站广藏市场"
+      },
+      "tags": [],
+      "tagBasis": "No explicit hashtags in the checked caption.",
+      "translations": {
+        "ko": {
+          "title": "서울 여행 기록 속 광장시장",
+          "summary": "중국어 여행 기록은 서울 여행 3일차에 광장시장을 방문해 길거리 음식과 시장 카페를 둘러본 내용을 담습니다. 같은 글의 다른 여행지는 이 시장과 별개입니다."
+        },
+        "en": {
+          "title": "Gwangjang Market in a Seoul travel diary",
+          "summary": "The Chinese travel diary places Gwangjang Market on its third day in Seoul and describes street food and the market’s café stop. Other destinations in the post are outside this market."
+        }
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "role": "publisher",
+        "name": "舞蹈新风暴_吴雨承",
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+        "evidenceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "basis": "original-page-visible-publisher",
+        "evidence": "Visible publishing account on the exact public post page; photographer and filmmaker not separately verified."
+      },
+      "previewAudit": {
+        "status": "unavailable",
+        "sourceURL": "https://jingxuan.douyin.com/m/video/7612879132682963176",
+        "checkedAt": "2026-10-27T15:31:05Z",
+        "attempts": [
+          {
+            "purpose": "original-preview",
+            "evidenceURL": "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oEI9ZGTiP3hxjmwCngAPEoBaAYAcIAmP8Aiaa~tplv-dy-resize-origshort-autoq-75%3A0.jpeg?biz_tag=aweme_video&from=327834062_large&l=20261021132555386C479F57BE0E65BF6B&lk3s=138a59ce&s=PackSourceEnum_YUMME_DETAIL&sc=cover&se=false&x-expires=1793768400&x-signature=Sc50ekqyx2Db4GkVFyGcCMsnQwg%3D",
+            "httpStatus": null,
+            "status": "timeout"
+          }
+        ],
+        "note": "The original page identifies a cover, but that image could not be verified. No thumbnail field or verified-thumbnail claim is included."
+      },
+      "coverageNote": "Full original-page text was readable through the web tool. A separate ordinary HTTP fetch returned a script-only challenge page; no challenge was solved. Playback was not tested.",
+      "canonicalNote": "Preserve the observed public jingxuan.douyin.com/m/video/<digits> URL; do not rewrite it to an unverified www.douyin.com/video URL."
+    }
+  ],
+  "overrides": [],
+  "coverage": {
+    "status": "completed-bounded-discovery",
+    "records": 15,
+    "newExactPosts": 15,
+    "markets": 6,
+    "byPlatform": {
+      "douyin": {
+        "records": 2,
+        "verifiedPosters": 0,
+        "verifiedPublishers": 2
+      },
+      "xiaohongshu": {
+        "records": 0,
+        "verifiedPosters": 0,
+        "verifiedPublishers": 0
+      },
+      "bilibili": {
+        "records": 0,
+        "verifiedPosters": 0,
+        "verifiedPublishers": 0
+      },
+      "weibo": {
+        "records": 2,
+        "verifiedPosters": 0,
+        "verifiedPublishers": 2
+      },
+      "huya": {
+        "records": 1,
+        "verifiedPosters": 1,
+        "verifiedPublishers": 1
+      },
+      "lemon8": {
+        "records": 3,
+        "verifiedPosters": 3,
+        "verifiedPublishers": 3
+      },
+      "note": {
+        "records": 7,
+        "verifiedPosters": 7,
+        "verifiedPublishers": 7
+      }
+    },
+    "verifiedPosters": 11,
+    "verifiedPublishers": 15,
+    "missingPhotos": 4,
+    "articlePreviewCards": 1,
+    "playbackLanguageVerified": 0,
+    "featuredVisits": 0,
+    "verifiedPublicationDates": 15,
+    "primaryPageCandidatesRead": 18,
+    "acceptedURLPatterns": [
+      {
+        "platform": "douyin",
+        "host": "jingxuan.douyin.com",
+        "pathRegex": "^/m/video/[0-9]+/?$",
+        "query": [],
+        "note": "Observed public 精选 family accepted by the parent renderer at final validation; both accepted Douyin URLs are preserved."
+      },
+      {
+        "platform": "weibo",
+        "host": "weibo.com",
+        "pathRegex": "^/2/detail/[0-9]+/?$",
+        "query": [],
+        "note": "Checked exact detail URL matches og:url and structured url; do not substitute the separately declared username/post-code alias."
+      },
+      {
+        "platform": "huya",
+        "host": "www.huya.com",
+        "pathRegex": "^/video/play/[0-9]+\\.html$",
+        "query": []
+      },
+      {
+        "platform": "lemon8",
+        "host": "www.lemon8-app.com",
+        "pathRegex": "^/@[A-Za-z0-9._-]+/[0-9]+/?$",
+        "query": [
+          "region=jp"
+        ],
+        "note": "Legacy colorful0226 URL declares @sayaka996 for the same post ID. Percent-encoded @ normalizes to @ only after canonical metadata check."
+      },
+      {
+        "platform": "note",
+        "host": "note.com",
+        "pathRegex": "^/[A-Za-z0-9_-]+/n/n[0-9a-f]{12}/?$",
+        "query": []
+      }
+    ],
+    "platformAccess": [
+      {
+        "platform": "douyin",
+        "status": "partially-accessible",
+        "evidence": "Two full primary 精选 pages returned captions, publisher names and dates via web open. One direct HTTP check returned a script-only challenge. Both checked cover images failed (403 or timeout), so covers were omitted. www.douyin.com candidates returned empty or inaccessible pages."
+      },
+      {
+        "platform": "xiaohongshu",
+        "status": "no-verifiable-exact-post-discovered",
+        "evidence": "Bounded searches for 韩国市场, 广藏市场 and 望远市场 on xiaohongshu.com/explore and xiaohongshu.com did not produce an exact original post that could be verified. No fabricated post ID, share token, login flow or challenge bypass was used."
+      },
+      {
+        "platform": "bilibili",
+        "status": "access-blocked",
+        "evidence": "Direct original video opens for BV1vt4y1w76f and BV1T1421D76Q returned HTTP 412. Search excerpts were discovery only; no blocked candidate was accepted and no anti-bot workaround was attempted."
+      },
+      {
+        "platform": "weibo",
+        "status": "partially-accessible",
+        "evidence": "Exact numeric detail pages were readable with original text and structured author/date/image metadata. Three readable video candidates were excluded for unclear original authorship. One additional candidate returned 404. Search tool reported robots restrictions for some scoped requests."
+      },
+      {
+        "platform": "huya",
+        "status": "public-html-readable",
+        "evidence": "Web open timed out, but an ordinary unauthenticated HTTP GET returned the exact canonical video page and matching structured ID. Uploader is attributed without asserting original visitor/filmmaker identity."
+      },
+      {
+        "platform": "lemon8",
+        "status": "public-html-readable",
+        "evidence": "Japanese exact-post HTML, captions and SocialMediaPosting metadata were readable. Original og:image URLs were checked in memory; region=jp is retained. Auto-generated SEO additions, recommendation cards and translated foreign-language posts were not used as caption evidence."
+      },
+      {
+        "platform": "note",
+        "status": "public-articles-readable",
+        "evidence": "Seven Japanese original visit articles were read, with matching canonical article URLs and structured authors/dates. Tags come from original article tag lists. No paywall or member-only text was accessed."
+      }
+    ],
+    "rejectedExamples": [
+      {
+        "url": "https://weibo.com/2/detail/5336643977610168",
+        "status": "readable-primary-page-excluded",
+        "reason": "Original market caption and publishing account were verified, but original visitor/filmmaker attribution could not be established. Excluded from the final pack to avoid filling coverage with unclear video reposts."
+      },
+      {
+        "url": "https://weibo.com/2/detail/5333903910633893",
+        "status": "readable-primary-page-excluded",
+        "reason": "Original market caption and publishing account were verified, but original visitor/filmmaker attribution could not be established. Excluded from the final pack to avoid filling coverage with unclear video reposts."
+      },
+      {
+        "url": "https://weibo.com/2/detail/5331836205271150",
+        "status": "readable-primary-page-excluded",
+        "reason": "Original market caption and publishing account were verified, but original visitor/filmmaker attribution could not be established. Excluded from the final pack to avoid filling coverage with unclear video reposts."
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1vt4y1w76f/",
+        "status": "http-412",
+        "reason": "Original page access blocked; search title and snippet were insufficient."
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1T1421D76Q/",
+        "status": "http-412",
+        "reason": "Original page access blocked; publisher and visit evidence not accepted from search alone."
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1Ju411Y7pu/",
+        "status": "discovery-rejected",
+        "reason": "Discovery title explicitly describes Shenyang Xita in China. A Gwangjang namesake outside Korea must not match 서울 광장시장."
+      },
+      {
+        "url": "https://www.douyin.com/video/7217761093093985568",
+        "status": "empty-primary-open",
+        "reason": "No readable original-page content returned on open; not promoted from the search result."
+      },
+      {
+        "url": "https://www.douyin.com/video/7675391638709583802",
+        "status": "inaccessible-primary-open",
+        "reason": "Original could not be accessed through the web tool."
+      },
+      {
+        "url": "https://jingxuan.douyin.com/m/video/7598765824836787449",
+        "status": "timeout",
+        "reason": "Original-page opens timed out; search caption was not accepted."
+      },
+      {
+        "url": "https://weibo.com/2/detail/5344050515545709",
+        "status": "http-404",
+        "reason": "Original page unavailable; broad Jeju Dongmun naming also does not distinguish the adjacent canonical Dongmun records."
+      },
+      {
+        "url": "https://weibo.com/2/detail/5344050110792237",
+        "status": "unresolved-canonical-market",
+        "reason": "Discovery names Jeju Dongmun without distinguishing the dataset’s adjacent Dongmun market entities. No association was created."
+      },
+      {
+        "url": "https://www.lemon8-app.com/%40heychaaim/7476864727000433169?region=jp",
+        "status": "not-japanese-original-caption",
+        "reason": "Discovery indicated a Thai original with Japanese localization; not used as evidence of a Japanese-language original post."
+      }
+    ],
+    "previewVerification": {
+      "method": "Original primary-page og:image or matching Huya JSON-LD image; ordinary HTTP GET and PIL image decode in memory.",
+      "http200Images": 13,
+      "decodedInMemory": 13,
+      "browserVerification": "not-performed",
+      "imageFilesSaved": 0,
+      "generatedArticleCards": 1,
+      "note": "The Tongin note article uses its platform-generated social preview card; it is explicitly marked as a card, not a market photograph. Signed Lemon8 previews may expire."
+    },
+    "limitations": [
+      "Bounded research, not an exhaustive inventory. Exact original pages were opened or fetched; search-only snippets and generic profiles, tags, searches and discovery feeds are not accepted records.",
+      "Publisher verification is not independent verification of the original photographer, filmmaker or visitor. Huya is explicitly uploader-only; the Busan guide names its contributor in the source caption.",
+      "Language describes written captions, post text or article text only. No audio, subtitles, embedded playback, view/like counts, fame or GPS were verified or stored.",
+      "The Busan guide covers Bupyeong and Gukje, but is counted once under Bupyeong. The Olle post covers a wider family trip. A post preview is not proof that every pictured place is the assigned market.",
+      "Historical prices, hours, waiting times and travel advice are personal dated observations, not current independently checked facts.",
+      "Source pages and CDN images can change or disappear. No authentication, anti-bot bypass, cookie export, media download, rehosting or player/embed URL fabrication was used.",
+      "Only the Asia JSON pack, matching gzip and research note are owned here. Parent task handles loader and external-card rendering."
+    ],
+    "byMarket": [
+      {
+        "marketId": "kr-18c50a564b9d8824",
+        "name": "서귀포매일올레시장",
+        "records": 1
+      },
+      {
+        "marketId": "kr-1ce08e352957eaf6",
+        "name": "망원시장",
+        "records": 4
+      },
+      {
+        "marketId": "kr-3847640c11652321",
+        "name": "광장시장",
+        "records": 6
+      },
+      {
+        "marketId": "kr-4fbcea9988d9c27c",
+        "name": "남대문시장",
+        "records": 2
+      },
+      {
+        "marketId": "kr-829b3c4f9a396a90",
+        "name": "부평깡통시장",
+        "records": 1
+      },
+      {
+        "marketId": "kr-c3650ab71633b636",
+        "name": "통인시장",
+        "records": 1
+      }
+    ],
+    "deduplication": {
+      "checkedAt": "2026-10-27T15:43:10+00:00",
+      "existingRootJsonFiles": 31,
+      "scope": [
+        "korea-context-mask.json",
+        "market-archive.json",
+        "market-context-expansion.json",
+        "market-extras.json",
+        "market-visits-social.json",
+        "market-visits-youtube-en.json",
+        "market-visits-youtube-ko.json",
+        "markets.json",
+        "media-discovery-20261026.json",
+        "media-expansion-national.json",
+        "onnuri-catalog.json",
+        "onnuri-raw.json",
+        "onnuri-reconciliation.json",
+        "onnuri-shop-index.json",
+        "onnuri-summary.json",
+        "seoul-market-profiles.json",
+        "seoul-media-en.json",
+        "seoul-media-ko.json",
+        "seoul-media-world.json",
+        "seoul-social-posts.json",
+        "shop-photography.json",
+        "social-expansion-tiktok.json",
+        "social-previews.json",
+        "vendor-expansion-metro.json",
+        "vendor-expansion-regions.json",
+        "vendor-expansion-seoul.json",
+        "vendor-expansion-wonju.json",
+        "vendor-research-national.json",
+        "vendor-research-seoul.json",
+        "vendor-research-wonju.json",
+        "vendor-research-yeongdeungpo.json"
+      ],
+      "existingExactPostMatches": 0,
+      "method": "Canonical platform/post identity across all root assets/data JSON URL/source fields, including legacy Lemon8 handles and encoded @. Source IDs checked separately."
+    },
+    "validation": {
+      "requiredFields": "passed",
+      "canonicalMarkets": "passed",
+      "exactPostUniqueness": "passed",
+      "safeURLPatterns": "passed",
+      "writtenLanguageBasis": "passed",
+      "bilingualSummaries": "passed",
+      "originalTags": "passed",
+      "imageIdentityAndHTTP": "passed",
+      "gzipByteEquality": "passed",
+      "browserVerification": "not-performed",
+      "repositorySourceValidator": "blocked by missing parallel-task assets/data/social-expansion-x.json",
+      "isolatedActualRenderer": {
+        "status": "passed",
+        "locales": [
+          "ko",
+          "en"
+        ],
+        "cardsPerLocale": 15,
+        "verifiedPreviewsPerLocale": 13,
+        "externalLinksOnly": true,
+        "articlePreviewLabel": "passed"
+      }
+    },
+    "serverVerifiedPosters": 13,
+    "browserFollowup": "2026-10-28: all 7 note, 3 Lemon8 and 1 Huya previews loaded in the browser. Both Weibo image requests failed and were removed from display; source/evidence remain in previewAudit. Douyin remains source-only."
+  }
+}

@@ -13,3 +13,9 @@ data/
 *.pt
 *.onnx
 *.parquet
+
+!projects/marketmesh/assets/data/
+.runtime/
+*.sqlite3*
+*.onnx.data
+.pytest_cache/

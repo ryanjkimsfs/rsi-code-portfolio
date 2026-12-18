@@ -1,0 +1,2567 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "tongin-jungang-jeonju-banchan",
+      "marketId": "kr-c3650ab71633b636",
+      "name": "중앙전주반찬",
+      "category": "grocery",
+      "products": [
+        "반찬",
+        "닭강정",
+        "닭꼬치"
+      ],
+      "menu": [
+        "닭강정",
+        "닭꼬치"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 기름떡볶이·엽전도시락…맛있게 소통하는 통인시장 (2023-05-25)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008037"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 통인시장 기사에서 중앙전주반찬의 출처 명시 품목·메뉴: 반찬·닭강정·닭꼬치. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungang Jeonju Banchan",
+          "products": [
+            "Korean side dishes",
+            "Sweet crispy chicken",
+            "Chicken skewers"
+          ],
+          "menu": [
+            "Sweet crispy chicken",
+            "Chicken skewers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tongin-dokkaebi-hangwa",
+      "marketId": "kr-c3650ab71633b636",
+      "name": "도깨비한과강정",
+      "category": "grocery",
+      "products": [
+        "오란다",
+        "깨강정",
+        "씨앗강정"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 기름떡볶이·엽전도시락…맛있게 소통하는 통인시장 (2023-05-25)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008037"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 통인시장 기사에서 도깨비한과강정의 출처 명시 품목·메뉴: 오란다·깨강정·씨앗강정. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dokkaebi Hangwa Gangjeong",
+          "products": [
+            "Oranda puffed-grain sweets",
+            "Sesame brittle",
+            "Seed brittle"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "tongin-jeong-halmeoni",
+      "marketId": "kr-c3650ab71633b636",
+      "name": "원조정할머니기름떡볶이",
+      "category": "food",
+      "products": [
+        "고추장떡볶이",
+        "간장떡볶이"
+      ],
+      "menu": [
+        "고추장떡볶이",
+        "간장떡볶이"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 기름떡볶이·엽전도시락…맛있게 소통하는 통인시장 (2023-05-25)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008037"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 통인시장 기사에서 원조정할머니기름떡볶이의 출처 명시 품목·메뉴: 고추장떡볶이·간장떡볶이. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Original Grandma Jeong's Oil-Fried Tteokbokki",
+          "products": [
+            "Rice cakes stir-fried with red chili paste",
+            "Rice cakes stir-fried with soy sauce"
+          ],
+          "menu": [
+            "Rice cakes stir-fried with red chili paste",
+            "Rice cakes stir-fried with soy sauce"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tongin-seorya",
+      "marketId": "kr-c3650ab71633b636",
+      "name": "설야",
+      "category": "food",
+      "products": [
+        "김치만두",
+        "부추만두"
+      ],
+      "menu": [
+        "김치만두",
+        "부추만두"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 기름떡볶이·엽전도시락…맛있게 소통하는 통인시장 (2023-05-25)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008037"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 통인시장 기사에서 설야의 출처 명시 품목·메뉴: 김치만두·부추만두. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seorya",
+          "products": [
+            "Kimchi dumplings",
+            "Chive dumplings"
+          ],
+          "menu": [
+            "Kimchi dumplings",
+            "Chive dumplings"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongcheon-original-kkwabaegi",
+      "marketId": "kr-ef87142191886310",
+      "name": "영천원조꽈배기",
+      "category": "food",
+      "products": [
+        "찹쌀 꽈배기",
+        "찹쌀 도넛",
+        "팥 도넛"
+      ],
+      "menu": [
+        "찹쌀 꽈배기",
+        "찹쌀 도넛",
+        "팥 도넛"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장 (2023-10-06)",
+        "url": "https://mediahub.seoul.go.kr/archives/2009077"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 서대문구 독립문영천시장 기사에서 영천원조꽈배기의 출처 명시 품목·메뉴: 찹쌀 꽈배기·찹쌀 도넛·팥 도넛. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongcheon Original Twisted Doughnuts",
+          "products": [
+            "Glutinous-rice twisted doughnuts",
+            "Glutinous-rice doughnuts",
+            "Red-bean doughnuts"
+          ],
+          "menu": [
+            "Glutinous-rice twisted doughnuts",
+            "Glutinous-rice doughnuts",
+            "Red-bean doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongcheon-choega-sanghoe",
+      "marketId": "kr-ef87142191886310",
+      "name": "최가상회",
+      "category": "grocery",
+      "products": [
+        "참기름",
+        "반찬",
+        "샐러드",
+        "수제 떡갈비"
+      ],
+      "menu": [
+        "샐러드",
+        "수제 떡갈비"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장 (2023-10-06)",
+        "url": "https://mediahub.seoul.go.kr/archives/2009077"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 서대문구 독립문영천시장 기사에서 최가상회의 출처 명시 품목·메뉴: 참기름·반찬·샐러드·수제 떡갈비. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Choega Sanghoe",
+          "products": [
+            "Sesame oil",
+            "Korean side dishes",
+            "Salad",
+            "Handmade grilled minced-meat patties"
+          ],
+          "menu": [
+            "Salad",
+            "Handmade grilled minced-meat patties"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongcheon-vietnam-market-noodles",
+      "marketId": "kr-ef87142191886310",
+      "name": "베트남시장쌀국수",
+      "category": "food",
+      "products": [
+        "베트남 쌀국수",
+        "월남쌈",
+        "분짜",
+        "베트남 커피"
+      ],
+      "menu": [
+        "베트남 쌀국수",
+        "월남쌈",
+        "분짜",
+        "베트남 커피"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장 (2023-10-06)",
+        "url": "https://mediahub.seoul.go.kr/archives/2009077"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 서대문구 독립문영천시장 기사에서 베트남시장쌀국수의 출처 명시 품목·메뉴: 베트남 쌀국수·월남쌈·분짜·베트남 커피. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Vietnam Market Rice Noodles",
+          "products": [
+            "Vietnamese rice-noodle soup",
+            "Vietnamese rice-paper wraps",
+            "Bun cha grilled pork with rice noodles",
+            "Vietnamese coffee"
+          ],
+          "menu": [
+            "Vietnamese rice-noodle soup",
+            "Vietnamese rice-paper wraps",
+            "Bun cha grilled pork with rice noodles",
+            "Vietnamese coffee"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongcheon-daeseong-doganitang",
+      "marketId": "kr-ef87142191886310",
+      "name": "대성도가니탕",
+      "category": "food",
+      "products": [
+        "도가니탕",
+        "수육"
+      ],
+      "menu": [
+        "도가니탕",
+        "수육"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장 (2023-10-06)",
+        "url": "https://mediahub.seoul.go.kr/archives/2009077"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 서대문구 독립문영천시장 기사에서 대성도가니탕의 출처 명시 품목·메뉴: 도가니탕·수육. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeseong Doganitang",
+          "products": [
+            "Beef knee-cartilage soup",
+            "Boiled meat"
+          ],
+          "menu": [
+            "Beef knee-cartilage soup",
+            "Boiled meat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-golmokjip",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "골목집",
+      "category": "food",
+      "products": [
+        "잔치국수",
+        "팥죽",
+        "호박죽",
+        "콩국수"
+      ],
+      "menu": [
+        "잔치국수",
+        "팥죽",
+        "호박죽",
+        "콩국수"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 경동시장 기사에서 골목집의 출처 명시 품목·메뉴: 잔치국수·팥죽·호박죽·콩국수. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Golmokjip",
+          "products": [
+            "Noodles in broth",
+            "Red-bean porridge",
+            "Pumpkin porridge",
+            "Noodles in soybean broth"
+          ],
+          "menu": [
+            "Noodles in broth",
+            "Red-bean porridge",
+            "Pumpkin porridge",
+            "Noodles in soybean broth"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-pado-siktak",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "파도식탁",
+      "category": "food",
+      "products": [
+        "오늘의 초밥",
+        "매운탕 정식",
+        "미소 연어덮밥"
+      ],
+      "menu": [
+        "오늘의 초밥",
+        "매운탕 정식",
+        "미소 연어덮밥"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 경동시장 기사에서 파도식탁의 출처 명시 품목·메뉴: 오늘의 초밥·매운탕 정식·미소 연어덮밥. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pado Siktak",
+          "products": [
+            "Sushi of the day",
+            "Spicy fish-stew set meal",
+            "Miso salmon rice bowl"
+          ],
+          "menu": [
+            "Sushi of the day",
+            "Spicy fish-stew set meal",
+            "Miso salmon rice bowl"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-kwon-yeongsu-daega-jeongol",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "권영수대가전골",
+      "category": "food",
+      "products": [
+        "만두전골",
+        "곱창전골",
+        "낙곱창전골"
+      ],
+      "menu": [
+        "만두전골",
+        "곱창전골",
+        "낙곱창전골"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 경동시장 기사에서 권영수대가전골의 출처 명시 품목·메뉴: 만두전골·곱창전골·낙곱창전골. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kwon Yeongsu Daega Jeongol",
+          "products": [
+            "Dumpling hot pot",
+            "Intestine hot pot",
+            "Octopus and intestine hot pot"
+          ],
+          "menu": [
+            "Dumpling hot pot",
+            "Intestine hot pot",
+            "Octopus and intestine hot pot"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-cupbap",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "경동컵밥",
+      "category": "food",
+      "products": [
+        "꼬막장 컵밥",
+        "명란마요 컵밥",
+        "새싹참치 컵밥"
+      ],
+      "menu": [
+        "꼬막장 컵밥",
+        "명란마요 컵밥",
+        "새싹참치 컵밥"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 경동시장 기사에서 경동컵밥의 출처 명시 품목·메뉴: 꼬막장 컵밥·명란마요 컵밥·새싹참치 컵밥. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gyeongdong Cupbap",
+          "products": [
+            "Marinated-cockle rice cup",
+            "Pollock-roe mayonnaise rice cup",
+            "Sprout and tuna rice cup"
+          ],
+          "menu": [
+            "Marinated-cockle rice cup",
+            "Pollock-roe mayonnaise rice cup",
+            "Sprout and tuna rice cup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-starbucks-1960",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "스타벅스 경동1960점",
+      "category": "food",
+      "products": [
+        "커피"
+      ],
+      "menu": [
+        "커피"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 경동시장 기사에서 스타벅스 경동1960점의 출처 명시 품목·메뉴: 커피. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Starbucks Gyeongdong 1960",
+          "products": [
+            "Coffee"
+          ],
+          "menu": [
+            "Coffee"
+          ]
+        }
+      }
+    },
+    {
+      "id": "geumnam-geumnamjeong",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "name": "금남정",
+      "category": "food",
+      "products": [
+        "청어알 두부쌈",
+        "마라두부",
+        "제주 은갈치속젓 파스타"
+      ],
+      "menu": [
+        "청어알 두부쌈",
+        "마라두부",
+        "제주 은갈치속젓 파스타"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 화제의 맛 가득한 금남시장 (2023-08-22)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008703"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 성동구 금호동 금남시장 기사에서 금남정의 출처 명시 품목·메뉴: 청어알 두부쌈·마라두부·제주 은갈치속젓 파스타. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumnamjeong",
+          "products": [
+            "Tofu wraps with herring roe",
+            "Mala tofu",
+            "Pasta with Jeju fermented hairtail innards"
+          ],
+          "menu": [
+            "Tofu wraps with herring roe",
+            "Mala tofu",
+            "Pasta with Jeju fermented hairtail innards"
+          ]
+        }
+      }
+    },
+    {
+      "id": "geumnam-golmok-naengmyeon",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "name": "골목냉면",
+      "category": "food",
+      "products": [
+        "물냉면",
+        "비빔냉면"
+      ],
+      "menu": [
+        "물냉면",
+        "비빔냉면"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 화제의 맛 가득한 금남시장 (2023-08-22)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008703"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 성동구 금호동 금남시장 기사에서 골목냉면의 출처 명시 품목·메뉴: 물냉면·비빔냉면. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Golmok Naengmyeon",
+          "products": [
+            "Cold noodles in broth",
+            "Spicy mixed cold noodles"
+          ],
+          "menu": [
+            "Cold noodles in broth",
+            "Spicy mixed cold noodles"
+          ]
+        }
+      }
+    },
+    {
+      "id": "geumnam-kongnara-3000",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "name": "콩나라3000냥",
+      "category": "food",
+      "products": [
+        "양념두부",
+        "콩비지찌개",
+        "홍어애탕"
+      ],
+      "menu": [
+        "양념두부",
+        "콩비지찌개",
+        "홍어애탕"
+      ],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 화제의 맛 가득한 금남시장 (2023-08-22)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008703"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 성동구 금호동 금남시장 기사에서 콩나라3000냥의 출처 명시 품목·메뉴: 양념두부·콩비지찌개·홍어애탕. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kongnara 3000 Nyang",
+          "products": [
+            "Seasoned tofu",
+            "Soybean-pulp stew",
+            "Skate-liver soup"
+          ],
+          "menu": [
+            "Seasoned tofu",
+            "Soybean-pulp stew",
+            "Skate-liver soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cheongnyangni-sim-gane-tteok",
+      "marketId": "kr-7c6ae216e907df35",
+      "name": "심가네떡집",
+      "category": "grocery",
+      "products": [
+        "떡",
+        "가래떡"
+      ],
+      "menu": [],
+      "address": "동대문구 고산자로38길 22",
+      "source": {
+        "title": "서울특별시 서울사랑 — 30년은 기본! 대를 잇는 밀도 높은 맛 청량리종합시장 (2023-04-11)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007581"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 청량리종합시장 기사에서 심가네떡집의 출처 명시 품목·메뉴: 떡·가래떡. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sim Gane Rice Cakes",
+          "products": [
+            "Rice cakes",
+            "Long cylindrical rice cakes"
+          ],
+          "menu": []
+        }
+      },
+      "phone": "02-957-8948"
+    },
+    {
+      "id": "cheongnyangni-somunnan-naengmyeon",
+      "marketId": "kr-7c6ae216e907df35",
+      "name": "소문난냉면",
+      "category": "food",
+      "products": [
+        "냉면",
+        "접시만두"
+      ],
+      "menu": [
+        "냉면",
+        "접시만두"
+      ],
+      "address": "동대문구 고산자로38길 15-9",
+      "source": {
+        "title": "서울특별시 서울사랑 — 30년은 기본! 대를 잇는 밀도 높은 맛 청량리종합시장 (2023-04-11)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007581"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 청량리종합시장 기사에서 소문난냉면의 출처 명시 품목·메뉴: 냉면·접시만두. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Somunnan Naengmyeon",
+          "products": [
+            "Cold noodles",
+            "Dumpling plate"
+          ],
+          "menu": [
+            "Cold noodles",
+            "Dumpling plate"
+          ]
+        }
+      },
+      "phone": "02-967-4103"
+    },
+    {
+      "id": "cheongnyangni-geu-sijeol-geu-mat",
+      "marketId": "kr-7c6ae216e907df35",
+      "name": "그시절그맛",
+      "category": "food",
+      "products": [
+        "꽈배기",
+        "찹쌀도넛"
+      ],
+      "menu": [
+        "꽈배기",
+        "찹쌀도넛"
+      ],
+      "address": "동대문구 고산자로38길 25",
+      "source": {
+        "title": "서울특별시 서울사랑 — 30년은 기본! 대를 잇는 밀도 높은 맛 청량리종합시장 (2023-04-11)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007581"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 청량리종합시장 기사에서 그시절그맛의 출처 명시 품목·메뉴: 꽈배기·찹쌀도넛. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geu Sijeol Geu Mat",
+          "products": [
+            "Twisted doughnuts",
+            "Glutinous-rice doughnuts"
+          ],
+          "menu": [
+            "Twisted doughnuts",
+            "Glutinous-rice doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cheongnyangni-jongno-sonkalguksu",
+      "marketId": "kr-7c6ae216e907df35",
+      "name": "종로손칼국수",
+      "category": "food",
+      "products": [
+        "바지락칼국수",
+        "칼비빔국수"
+      ],
+      "menu": [
+        "바지락칼국수",
+        "칼비빔국수"
+      ],
+      "address": "동대문구 경동시장로 9",
+      "source": {
+        "title": "서울특별시 서울사랑 — 30년은 기본! 대를 잇는 밀도 높은 맛 청량리종합시장 (2023-04-11)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007581"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 동대문구 청량리종합시장 기사에서 종로손칼국수의 출처 명시 품목·메뉴: 바지락칼국수·칼비빔국수. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jongno Handmade Knife-Cut Noodles",
+          "products": [
+            "Clam knife-cut noodle soup",
+            "Spicy mixed knife-cut noodles"
+          ],
+          "menu": [
+            "Clam knife-cut noodle soup",
+            "Spicy mixed knife-cut noodles"
+          ]
+        }
+      },
+      "phone": "02-967-7608"
+    },
+    {
+      "id": "sinjin-naju-sikdang",
+      "marketId": "kr-d8af8139d0a82102",
+      "name": "나주식당",
+      "category": "food",
+      "products": [
+        "고등어구이",
+        "갈치구이"
+      ],
+      "menu": [
+        "고등어구이",
+        "갈치구이"
+      ],
+      "address": "종로구 종로40가길 19-1",
+      "source": {
+        "title": "서울특별시 서울사랑 — 먹자골목과 시장 사이에서 매력 폴폴~ 종로신진시장 (2023-03-23)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007354"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 종로신진시장 기사에서 나주식당의 출처 명시 품목·메뉴: 고등어구이·갈치구이. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Naju Sikdang",
+          "products": [
+            "Grilled mackerel",
+            "Grilled hairtail"
+          ],
+          "menu": [
+            "Grilled mackerel",
+            "Grilled hairtail"
+          ]
+        }
+      },
+      "phone": "02-2267-6838"
+    },
+    {
+      "id": "sinjin-somunnan-gwangju-gopchang",
+      "marketId": "kr-d8af8139d0a82102",
+      "name": "소문난 광주곱창",
+      "category": "food",
+      "products": [
+        "야채곱창",
+        "막창"
+      ],
+      "menu": [
+        "야채곱창",
+        "막창"
+      ],
+      "address": "종로구 종로40가길 31",
+      "source": {
+        "title": "서울특별시 서울사랑 — 먹자골목과 시장 사이에서 매력 폴폴~ 종로신진시장 (2023-03-23)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007354"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 종로신진시장 기사에서 소문난 광주곱창의 출처 명시 품목·메뉴: 야채곱창·막창. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Somunnan Gwangju Gopchang",
+          "products": [
+            "Pork intestines stir-fried with vegetables",
+            "Makchang (large intestine)"
+          ],
+          "menu": [
+            "Pork intestines stir-fried with vegetables",
+            "Makchang (large intestine)"
+          ]
+        }
+      },
+      "phone": "02-2279-1829"
+    },
+    {
+      "id": "sinjin-sinjin-sundaeguk",
+      "marketId": "kr-d8af8139d0a82102",
+      "name": "신진순대국",
+      "category": "food",
+      "products": [
+        "신진순대국",
+        "얼큰순대국"
+      ],
+      "menu": [
+        "신진순대국",
+        "얼큰순대국"
+      ],
+      "address": "종로구 종로40가길 28",
+      "source": {
+        "title": "서울특별시 서울사랑 — 먹자골목과 시장 사이에서 매력 폴폴~ 종로신진시장 (2023-03-23)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007354"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "서울 종로구 종로신진시장 기사에서 신진순대국의 출처 명시 품목·메뉴: 신진순대국·얼큰순대국. 2023년 자료이며 현재 영업 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinjin Sundaeguk",
+          "products": [
+            "Sinjin blood-sausage soup",
+            "Spicy blood-sausage soup"
+          ],
+          "menu": [
+            "Sinjin blood-sausage soup",
+            "Spicy blood-sausage soup"
+          ]
+        }
+      },
+      "phone": "02-2266-7091"
+    },
+    {
+      "id": "mangwon-mangwon-dakgangjeong",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원닭강정",
+      "category": "food",
+      "products": [
+        "닭강정"
+      ],
+      "menu": [
+        "닭강정"
+      ],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원닭강정",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464637"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원닭강정, B구역, 명시 품목: 닭강정. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon Dakgangjeong",
+          "products": [
+            "Sweet crispy chicken"
+          ],
+          "menu": [
+            "Sweet crispy chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-q-s",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "큐스",
+      "category": "food",
+      "products": [
+        "닭강정"
+      ],
+      "menu": [
+        "닭강정"
+      ],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 큐스",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464641"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 큐스, B구역, 명시 품목: 닭강정. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Q's Dakgangjeong",
+          "products": [
+            "Sweet crispy chicken"
+          ],
+          "menu": [
+            "Sweet crispy chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-teumsae-jeon",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원틈새전",
+      "category": "food",
+      "products": [
+        "전"
+      ],
+      "menu": [
+        "전"
+      ],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원틈새전",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464652"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원틈새전, B구역, 명시 품목: 전. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon Teumsae Jeon",
+          "products": [
+            "Korean savory pancakes"
+          ],
+          "menu": [
+            "Korean savory pancakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-minyeong-live-fish",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "민영활어공장",
+      "category": "food",
+      "products": [
+        "초밥"
+      ],
+      "menu": [
+        "초밥"
+      ],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 민영활어공장",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464625"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 민영활어공장, A구역, 명시 품목: 초밥. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Minyeong Live Fish Factory",
+          "products": [
+            "Sushi"
+          ],
+          "menu": [
+            "Sushi"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-seokgyune",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "석규네",
+      "category": "grocery",
+      "products": [
+        "한과"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 석규네",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464656"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 석규네, C구역, 명시 품목: 한과. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seokgyune",
+          "products": [
+            "Traditional Korean sweets"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-uirak",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "우이락",
+      "category": "food",
+      "products": [
+        "고추튀김"
+      ],
+      "menu": [
+        "고추튀김"
+      ],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 우이락",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464636"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 우이락, B구역, 명시 품목: 고추튀김. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Uirak",
+          "products": [
+            "Deep-fried chili peppers"
+          ],
+          "menu": [
+            "Deep-fried chili peppers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-eommason-mini-gimbap",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손(꼬마김밥)",
+      "category": "food",
+      "products": [
+        "분식"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 엄마손(꼬마김밥)",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464630"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 엄마손(꼬마김밥), A구역, 명시 품목: 분식. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eommason Mini Gimbap",
+          "products": [
+            "Korean snack foods"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-wondang-croquette",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "원당수제고로케",
+      "category": "food",
+      "products": [
+        "고로케"
+      ],
+      "menu": [
+        "고로케"
+      ],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 원당수제고로케",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464620"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 원당수제고로케, A구역, 명시 품목: 고로케. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wondang Handmade Croquettes",
+          "products": [
+            "Croquettes"
+          ],
+          "menu": [
+            "Croquettes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-ogongchan",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "오공찬",
+      "category": "grocery",
+      "products": [
+        "반찬"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 오공찬",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464643"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 오공찬, B구역, 명시 품목: 반찬. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ogongchan",
+          "products": [
+            "Korean side dishes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-handmade-croquette",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원수제고로케",
+      "category": "food",
+      "products": [
+        "고로케"
+      ],
+      "menu": [
+        "고로케"
+      ],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원수제고로케",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464613"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원수제고로케, A구역, 명시 품목: 고로케. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon Handmade Croquettes",
+          "products": [
+            "Croquettes"
+          ],
+          "menu": [
+            "Croquettes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-mangwon-meat",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원축산",
+      "category": "meat",
+      "products": [
+        "정육"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원축산",
+        "url": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462622"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원축산, C구역, 명시 품목: 정육. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon Meat",
+          "products": [
+            "Butchered meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-seoul-meat",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "서울축산",
+      "category": "meat",
+      "products": [
+        "정육"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 서울축산",
+        "url": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462621"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 서울축산, C구역, 명시 품목: 정육. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seoul Meat",
+          "products": [
+            "Butchered meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-daebak-seafood",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "대박수산",
+      "category": "seafood",
+      "products": [
+        "생선"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 대박수산",
+        "url": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463200"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 대박수산, C구역, 명시 품목: 생선. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daebak Seafood",
+          "products": [
+            "Fish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-sea-loving-brothers",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "바다를사랑하는형제들",
+      "category": "seafood",
+      "products": [
+        "생선"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 바다를사랑하는형제들",
+        "url": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463202"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 바다를사랑하는형제들, C구역, 명시 품목: 생선. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sea-Loving Brothers",
+          "products": [
+            "Fish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-madangsoe",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "마당쇠",
+      "category": "grocery",
+      "products": [
+        "참기름"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 마당쇠",
+        "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461227"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 마당쇠, B구역, 명시 품목: 참기름. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Madangsoe",
+          "products": [
+            "Sesame oil"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-buja-sanghoe",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "부자상회",
+      "category": "produce",
+      "products": [
+        "야채"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 부자상회",
+        "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461229"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 부자상회, C구역, 명시 품목: 야채. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Buja Sanghoe",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-jinyeong-fruit",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "진영청과",
+      "category": "produce",
+      "products": [
+        "청과"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 진영청과",
+        "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461225"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 진영청과, B구역, 명시 품목: 청과. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jinyeong Fruit",
+          "products": [
+            "Fresh fruit"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-pungnyeon-oil",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "풍년기름",
+      "category": "grocery",
+      "products": [
+        "참기름"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 풍년기름",
+        "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167464660"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 풍년기름, C구역, 명시 품목: 참기름. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pungnyeon Oil",
+          "products": [
+            "Sesame oil"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-tteokgalbi",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원떡갈비",
+      "category": "food",
+      "products": [
+        "떡갈비"
+      ],
+      "menu": [
+        "떡갈비"
+      ],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원떡갈비",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464633"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원떡갈비, A구역, 명시 품목: 떡갈비. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon Tteokgalbi",
+          "products": [
+            "Grilled minced-meat patties"
+          ],
+          "menu": [
+            "Grilled minced-meat patties"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-beomgol-coffee",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "범골커피",
+      "category": "food",
+      "products": [
+        "커피"
+      ],
+      "menu": [
+        "커피"
+      ],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 범골커피",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464634"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 범골커피, A구역, 명시 품목: 커피. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beomgol Coffee",
+          "products": [
+            "Coffee"
+          ],
+          "menu": [
+            "Coffee"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-hunine-bindaetteok",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "훈이네 빈대떡",
+      "category": "food",
+      "products": [
+        "빈대떡"
+      ],
+      "menu": [
+        "빈대떡"
+      ],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 훈이네 빈대떡",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464635"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 훈이네 빈대떡, B구역, 명시 품목: 빈대떡. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hunine Bindaetteok",
+          "products": [
+            "Mung-bean pancakes"
+          ],
+          "menu": [
+            "Mung-bean pancakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-busan-daewon-eomuk",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "부산대원어묵",
+      "category": "food",
+      "products": [
+        "분식"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 부산대원어묵",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464639"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 부산대원어묵, B구역, 명시 품목: 분식. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Busan Daewon Eomuk",
+          "products": [
+            "Korean snack foods"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-solnamu-tteok",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "솔나무떡집",
+      "category": "grocery",
+      "products": [
+        "떡"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 솔나무떡집",
+        "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463542"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 솔나무떡집, B구역, 명시 품목: 떡. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Solnamu Rice Cakes",
+          "products": [
+            "Rice cakes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-eommason-banchan",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손반찬",
+      "category": "grocery",
+      "products": [
+        "반찬"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 엄마손반찬",
+        "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167464644"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 엄마손반찬, B구역, 명시 품목: 반찬. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eommason Banchan",
+          "products": [
+            "Korean side dishes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-eommason-tofu",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손왕두부",
+      "category": "grocery",
+      "products": [
+        "두부"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "B구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 엄마손왕두부",
+        "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463541"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 엄마손왕두부, B구역, 명시 품목: 두부. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eommason Wang Tofu",
+          "products": [
+            "Tofu"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-mojanara",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "모자나라",
+      "category": "other",
+      "products": [
+        "잡화"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "C구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 모자나라",
+        "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463901"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 모자나라, C구역, 명시 품목: 잡화. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Moja Nara",
+          "products": [
+            "General merchandise"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-byc",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원BYC",
+      "category": "clothing",
+      "products": [
+        "속옷"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 망원BYC",
+        "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463899"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 망원BYC, A구역, 명시 품목: 속옷. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mangwon BYC",
+          "products": [
+            "Underwear"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "mangwon-try",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "트라이망원점",
+      "category": "clothing",
+      "products": [
+        "속옷"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "A구역",
+      "source": {
+        "title": "망원시장상인회 — 매장 안내: 트라이망원점",
+        "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463897"
+      },
+      "sourceAccess": "search-index-only",
+      "checkedAt": "2026-10-06",
+      "evidence": "서울 마포구 망원시장상인회 점포 상세 검색 색인에서 트라이망원점, A구역, 명시 품목: 속옷. 동일 사이트 직접 열람 시 403 차단 응답을 받아 색인만 사용했고, 하단 상인회사무실 주소·전화는 점포 정보로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "TRY Mangwon",
+          "products": [
+            "Underwear"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "gwangjang-ganggane-tteokbokki",
+      "marketId": "kr-3847640c11652321",
+      "name": "강가네 떡볶이",
+      "category": "food",
+      "products": [
+        "떡볶이",
+        "튀김",
+        "소떡소떡 꼬치",
+        "순대 꼬치"
+      ],
+      "menu": [
+        "떡볶이",
+        "튀김",
+        "소떡소떡 꼬치",
+        "순대 꼬치"
+      ],
+      "address": "종로구 종로32길 2 아케이드 101호",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 종로구 광장시장(창경궁로 88) 항목에서 강가네 떡볶이의 출처 명시 품목·메뉴: 떡볶이·튀김·소떡소떡 꼬치·순대 꼬치. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ganggane Tteokbokki",
+          "products": [
+            "Spicy rice cakes",
+            "Deep-fried snacks",
+            "Sausage and rice-cake skewers",
+            "Blood-sausage skewers"
+          ],
+          "menu": [
+            "Spicy rice cakes",
+            "Deep-fried snacks",
+            "Sausage and rice-cake skewers",
+            "Blood-sausage skewers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-chonggakne-bungeoppang",
+      "marketId": "kr-3847640c11652321",
+      "name": "총각네 붕어빵",
+      "category": "food",
+      "products": [
+        "팥호두 붕어빵",
+        "슈크림 붕어빵",
+        "고구마 크림치즈 붕어빵",
+        "피자 붕어빵"
+      ],
+      "menu": [
+        "팥호두 붕어빵",
+        "슈크림 붕어빵",
+        "고구마 크림치즈 붕어빵",
+        "피자 붕어빵"
+      ],
+      "address": "종로구 창경궁로 88 광장시장 남1문 입구 동부 A4호",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 종로구 광장시장(창경궁로 88) 항목에서 총각네 붕어빵의 출처 명시 품목·메뉴: 팥호두 붕어빵·슈크림 붕어빵·고구마 크림치즈 붕어빵·피자 붕어빵. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chonggakne Fish-Shaped Pastries",
+          "products": [
+            "Red-bean and walnut fish-shaped pastries",
+            "Custard fish-shaped pastries",
+            "Sweet-potato and cream-cheese fish-shaped pastries",
+            "Pizza-filled fish-shaped pastries"
+          ],
+          "menu": [
+            "Red-bean and walnut fish-shaped pastries",
+            "Custard fish-shaped pastries",
+            "Sweet-potato and cream-cheese fish-shaped pastries",
+            "Pizza-filled fish-shaped pastries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-chingune-juice",
+      "marketId": "kr-3847640c11652321",
+      "name": "친구네 생과일주스",
+      "category": "food",
+      "products": [
+        "생과일주스"
+      ],
+      "menu": [
+        "생과일주스"
+      ],
+      "address": "종로구 창경궁로 88 광장시장 남1문 입구 동부 A15호",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 종로구 광장시장(창경궁로 88) 항목에서 친구네 생과일주스의 출처 명시 품목·메뉴: 생과일주스. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chingune Fresh Fruit Juice",
+          "products": [
+            "Fresh fruit juice"
+          ],
+          "menu": [
+            "Fresh fruit juice"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-chapssal-kkwabaegi",
+      "marketId": "kr-3847640c11652321",
+      "name": "광장시장 찹쌀꽈배기",
+      "category": "food",
+      "products": [
+        "찹쌀꽈배기"
+      ],
+      "menu": [
+        "찹쌀꽈배기"
+      ],
+      "address": "종로구 종로32길 2 아케이드 105호",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 종로구 광장시장(창경궁로 88) 항목에서 광장시장 찹쌀꽈배기의 출처 명시 품목·메뉴: 찹쌀꽈배기. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gwangjang Market Glutinous-Rice Twisted Doughnuts",
+          "products": [
+            "Glutinous-rice twisted doughnuts"
+          ],
+          "menu": [
+            "Glutinous-rice twisted doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-365-iljang",
+      "marketId": "kr-3847640c11652321",
+      "name": "365일장",
+      "category": "grocery",
+      "products": [
+        "광장시장 굿즈",
+        "전통주"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 종로구 광장시장(창경궁로 88) 항목에서 365일장의 출처 명시 품목·메뉴: 광장시장 굿즈·전통주. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "365 Iljang",
+          "products": [
+            "Gwangjang Market merchandise",
+            "Traditional Korean alcoholic drinks"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "jungang-la-calle",
+      "marketId": "kr-4d47482ed3095ca5",
+      "name": "라까예",
+      "category": "food",
+      "products": [
+        "타코"
+      ],
+      "menu": [
+        "타코"
+      ],
+      "address": "중구 퇴계로85길 42 1층",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 중구 서울중앙시장(퇴계로85길 일대) 항목에서 라까예의 출처 명시 품목·메뉴: 타코. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "La Calle",
+          "products": [
+            "Tacos"
+          ],
+          "menu": [
+            "Tacos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "jungang-sanjeon",
+      "marketId": "kr-4d47482ed3095ca5",
+      "name": "산전",
+      "category": "food",
+      "products": [
+        "수제 어묵꼬지"
+      ],
+      "menu": [
+        "수제 어묵꼬지"
+      ],
+      "address": "중구 퇴계로85길 25",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 중구 서울중앙시장(퇴계로85길 일대) 항목에서 산전의 출처 명시 품목·메뉴: 수제 어묵꼬지. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sanjeon",
+          "products": [
+            "Handmade fish-cake skewers"
+          ],
+          "menu": [
+            "Handmade fish-cake skewers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yongmun-busan-spicy-eomuk",
+      "marketId": "kr-03ca6e5697b91ba1",
+      "name": "부산 매운 어묵",
+      "category": "food",
+      "products": [
+        "매운 어묵"
+      ],
+      "menu": [
+        "매운 어묵"
+      ],
+      "address": "용산구 효창원로 42길 6",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 용산구 용문시장(효창원로 일대) 항목에서 부산 매운 어묵의 출처 명시 품목·메뉴: 매운 어묵. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Busan Spicy Fish Cakes",
+          "products": [
+            "Spicy fish cakes"
+          ],
+          "menu": [
+            "Spicy fish cakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "daerim-shoujiejie",
+      "marketId": "kr-b167282909dab7a1",
+      "name": "쇼우제제",
+      "category": "food",
+      "products": [
+        "냉면구이"
+      ],
+      "menu": [
+        "냉면구이"
+      ],
+      "address": "영등포구 도림로38길 8",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2025",
+      "evidence": "2025년 10월 서울사랑의 서울 영등포구 대림중앙시장(대림동) 항목에서 쇼우제제의 출처 명시 품목·메뉴: 냉면구이. 기사 시점의 소개이며 현재 판매를 보장하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Shoujiejie",
+          "products": [
+            "Grilled cold-noodle sheets"
+          ],
+          "menu": [
+            "Grilled cold-noodle sheets"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bangsan-candle-nara",
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "name": "캔들나라",
+      "category": "home",
+      "products": [
+        "캔들",
+        "디퓨저",
+        "향수",
+        "프래그런스 오일",
+        "섬유탈취제",
+        "비누"
+      ],
+      "menu": [],
+      "address": "서울 특별시 중구 동호로37길 20 방산종합시장 A동 212~215호",
+      "stall": "A동 212~215호",
+      "phone": "010-9082-5524",
+      "source": {
+        "title": "캔들나라 — 공식 매장·상품 안내",
+        "url": "https://candlenara.kr/shopinfo/company.html"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "판매자 공식 사이트의 서울 중구 방산종합시장 점포 주소가 동호로37길 20 또는 지번 주교동 19-1과 일치한다. 소개문·상품분류에 명시된 품목: 캔들·디퓨저·향수·프래그런스 오일·섬유탈취제·비누. 게시·갱신일 미표기이며 온라인 목록이 매장 재고를 뜻하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Candle Nara",
+          "products": [
+            "Candles",
+            "Reed diffusers",
+            "Perfume",
+            "Fragrance oils",
+            "Fabric deodorizers",
+            "Soap"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "bangsan-candle-babo",
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "name": "캔들바보",
+      "category": "home",
+      "products": [
+        "캔들 재료",
+        "디퓨저 재료",
+        "비누재료",
+        "석고방향제",
+        "향수"
+      ],
+      "menu": [],
+      "address": "서울시 중구 주교동 19-1 방산종합시장 A동 1층 A-223. 224호",
+      "stall": "A동 1층 A-223·224호",
+      "phone": "070-7560-9978",
+      "source": {
+        "title": "캔들바보 — 공식 매장·상품 안내",
+        "url": "https://candlebabo.kr/shopinfo/company.html"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "판매자 공식 사이트의 서울 중구 방산종합시장 점포 주소가 동호로37길 20 또는 지번 주교동 19-1과 일치한다. 소개문·상품분류에 명시된 품목: 캔들 재료·디퓨저 재료·비누재료·석고방향제·향수. 게시·갱신일 미표기이며 온라인 목록이 매장 재고를 뜻하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Candle Babo",
+          "products": [
+            "Candle-making supplies",
+            "Reed-diffuser supplies",
+            "Soap-making supplies",
+            "Scented plaster ornaments",
+            "Perfume"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "bangsan-star-candle",
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "name": "별님캔들",
+      "category": "home",
+      "products": [
+        "캔들 재료",
+        "디퓨저 재료",
+        "몰드",
+        "프래그런스 오일",
+        "포장 상자"
+      ],
+      "menu": [],
+      "address": "서울특별시 중구 동호로37길 20 A-219호 (주교동, 방산종합시장1층)",
+      "stall": "A동 1층 219호",
+      "phone": "02-2277-0077",
+      "source": {
+        "title": "별님캔들 — 공식 매장·상품 안내",
+        "url": "https://www.star-candle.com/m/main.html"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "판매자 공식 사이트의 서울 중구 방산종합시장 점포 주소가 동호로37길 20 또는 지번 주교동 19-1과 일치한다. 소개문·상품분류에 명시된 품목: 캔들 재료·디퓨저 재료·몰드·프래그런스 오일·포장 상자. 게시·갱신일 미표기이며 온라인 목록이 매장 재고를 뜻하지 않는다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Star Candle",
+          "products": [
+            "Candle-making supplies",
+            "Reed-diffuser supplies",
+            "Molds",
+            "Fragrance oils",
+            "Packaging boxes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "majang-yeolgwang-hanwoo",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "name": "열광한우",
+      "category": "meat",
+      "products": [
+        "한우"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "매일경제 — 마장동 한우도 집으로 배송된다 (우아한형제들 발표 보도, 2026-01-13)",
+        "url": "https://www.mk.co.kr/news/business/11931373"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2026",
+      "evidence": "2026-01-13 보도는 서울 성동구 마장축산물시장 한우 판매 참여업체 명단에 열광한우 상호를 명시한다. 공통 상품 설명의 개별 부위는 업체별 근거가 없어 제외했다. 점포 주소·전화·현재 배달 가능 여부는 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeolgwang Hanwoo",
+          "products": [
+            "Korean Hanwoo beef"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "majang-yuwon-meat",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "name": "유원미트",
+      "category": "meat",
+      "products": [
+        "한우"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "매일경제 — 마장동 한우도 집으로 배송된다 (우아한형제들 발표 보도, 2026-01-13)",
+        "url": "https://www.mk.co.kr/news/business/11931373"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2026",
+      "evidence": "2026-01-13 보도는 서울 성동구 마장축산물시장 한우 판매 참여업체 명단에 유원미트 상호를 명시한다. 공통 상품 설명의 개별 부위는 업체별 근거가 없어 제외했다. 점포 주소·전화·현재 배달 가능 여부는 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yuwon Meat",
+          "products": [
+            "Korean Hanwoo beef"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "majang-sinseonseol-hanwoo",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "name": "신선설한우",
+      "category": "meat",
+      "products": [
+        "한우"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "매일경제 — 마장동 한우도 집으로 배송된다 (우아한형제들 발표 보도, 2026-01-13)",
+        "url": "https://www.mk.co.kr/news/business/11931373"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2026",
+      "evidence": "2026-01-13 보도는 서울 성동구 마장축산물시장 한우 판매 참여업체 명단에 신선설한우 상호를 명시한다. 공통 상품 설명의 개별 부위는 업체별 근거가 없어 제외했다. 점포 주소·전화·현재 배달 가능 여부는 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinseonseol Hanwoo",
+          "products": [
+            "Korean Hanwoo beef"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "gwangjang-onion",
+      "marketId": "kr-3847640c11652321",
+      "name": "어니언 광장시장점",
+      "category": "food",
+      "products": [
+        "페이스트리피자"
+      ],
+      "menu": [
+        "페이스트리피자"
+      ],
+      "address": null,
+      "source": {
+        "title": "한국관광공사 — 365일장부터 새로고침센터까지, 전통시장의 가치를 바꾼 갓플레이스 (2023년 2월)",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f754b289-992b-41cc-bdd6-65f01a506ee5"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2023",
+      "evidence": "한국관광공사 본문은 서울 종로구 광장시장의 어니언 광장시장점과 대표 메뉴인 수제 딸기잼을 곁들인 페이스트리피자를 명시한다. 2023년 2월 작성 자료로 현재 영업·판매 확인은 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Onion Gwangjang Market",
+          "products": [
+            "Pastry pizza with strawberry jam"
+          ],
+          "menu": [
+            "Pastry pizza with strawberry jam"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-yukhoe-jamaejip",
+      "marketId": "kr-3847640c11652321",
+      "name": "육회자매집",
+      "category": "food",
+      "products": [
+        "육회",
+        "간천엽",
+        "육회덮밥"
+      ],
+      "menu": [
+        "육회",
+        "간천엽",
+        "육회덮밥"
+      ],
+      "address": null,
+      "source": {
+        "title": "한국관광공사 — 동대문시장 별미 오형제를 소개합니다! (2019년 10월 갱신)",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=de8330df-272b-476c-9240-9fb2fbf8ca06"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2019",
+      "evidence": "한국관광공사 본문은 종로5가역 10번 출구 인근 광장시장통 자매집과 육회·간천엽·육회덮밥을 명시한다. 2019년 10월 갱신 자료로 현재 영업 확인은 아니며, 별도 종로 자매집 지점과 합치지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yukhoe Jamaejip",
+          "products": [
+            "Seasoned raw beef",
+            "Raw beef liver and omasum",
+            "Seasoned raw-beef rice bowl"
+          ],
+          "menu": [
+            "Seasoned raw beef",
+            "Raw beef liver and omasum",
+            "Seasoned raw-beef rice bowl"
+          ]
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-3847640c11652321",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "종로구 창경궁로 88 광장시장에 대해 서울시 2025년 기사와 한국관광공사 2019·2023년 본문에서 7곳을 선별했다. 기존 순희네빈대떡은 중복 제외했다. 음식점·식품점 중심이며 직물·한복 점포나 전체 상인 명부를 포괄하지 않는다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Seven shops were selected from Seoul City's 2025 article and Korea Tourism Organization articles from 2019 and 2023 for Gwangjang Market at 88 Changgyeonggung-ro, Jongno-gu. The existing Sunhui's Bindaetteok record was excluded. Coverage is food-focused, not a complete merchant, textile or hanbok directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-af6138e980db1c11",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 맛집 가득! 신흥 핫플로 떠오른 경동시장 (2023-06-30)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008229"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "동대문구 제기동 경동시장의 2023년 서울시 기사에서 5곳을 선별했다. 기존 안동집 손칼국시는 중복 제외했다. 청년몰·음식점·카페 위주이며 도매 점포 전수조사가 아니다. 인근 청량리시장이나 약령시장 점포를 경동시장으로 합치지 않았다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Five shops were selected from Seoul City's 2023 article about Gyeongdong Market in Jegi-dong, Dongdaemun-gu. The existing Andongjip record was excluded. Coverage focuses on youth-mall dining and a cafe, not a wholesale directory. Nearby Cheongnyangni and herbal-market shops were not merged into Gyeongdong. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-1ce08e352957eaf6",
+      "status": "partial",
+      "source": {
+        "title": "망원시장상인회 — 점포 안내 검색 색인",
+        "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464637"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "마포구 망원시장상인회 점포 안내의 검색 색인에서 상호·구역·품목이 명시된 28곳을 선별했다. 동일 사이트 직접 열람 시 403 응답을 받아 모두 sourceAccess: search-index-only로 표시했고 제한을 우회하지 않았다. 게시연도는 확인되지 않아 sourceYear를 생략했다. 기존 바삭마차는 중복 제외했으며 망원동월드컵시장과 구분했다. 상인회사무실의 주소·전화는 개별 점포 정보로 쓰지 않았다. 전체 점포 목록이 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Twenty-eight shops with explicit names, sections and goods were selected from search-index results for the Mangwon Market merchants' directory in Mapo-gu. Direct access to the same site returned HTTP 403; all 28 records are marked sourceAccess: search-index-only, with no bypass attempted. Publication years were unavailable, so sourceYear is omitted. The existing Basak Macha record was excluded, and the separate Mangwon-dong World Cup Market was not merged. Association-office contact details were not assigned to shops. This is not the full directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "status": "partial",
+      "source": {
+        "title": "매일경제 — 마장동 한우도 집으로 배송된다 (우아한형제들 발표 보도, 2026-01-13)",
+        "url": "https://www.mk.co.kr/news/business/11931373"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "성동구 마장축산물시장에 관한 2026-01-13 발표 보도에서 실명이 나온 한우 판매업체 3곳만 수록했다. 기사에서 언급한 7곳 중 이름이 없는 나머지 업체는 제외했다. 업체별 부위·점포 주소·전화·현재 배달 가능 여부는 확인되지 않았다. 시장 전체 정육점 명부가 아니며 공식 상인회 명부 대신 공개 보도를 근거로 삼았다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Only the three named Hanwoo sellers were included from a January 13, 2026 news report of an announcement about Majang Meat Market in Seongdong-gu. The report mentions seven participants but does not name the other four. Shop-specific cuts, addresses, phones and present delivery availability were not verified. This is not a complete butcher directory and relies on public reporting rather than an association roster. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-c3650ab71633b636",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 기름떡볶이·엽전도시락…맛있게 소통하는 통인시장 (2023-05-25)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008037"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "종로구 자하문로15길 일대 통인시장의 2023년 서울시 기사에서 4곳을 선별했다. 개별 점포 주소·호수는 기사에서 확정할 수 없어 비워 두었다. 전체 상인 명부나 현재 엽전도시락 참여 점포 목록이 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Four shops were selected from Seoul City's 2023 article about Tongin Market around Jahamun-ro 15-gil, Jongno-gu. Individual addresses and stall numbers were not established from the article and are left unspecified. This is neither a full merchant list nor confirmation of current token-lunchbox participation. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-ef87142191886310",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장 (2023-10-06)",
+        "url": "https://mediahub.seoul.go.kr/archives/2009077"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "서울 서대문구 통일로의 독립문영천시장에 관한 2023년 서울시 기사에서 4곳을 선별했다. 경북 영천 등 다른 지역 동명 시장과 구분했다. 개별 점포 주소는 확정하지 않았으며 전체 식품·생활용품 점포 명부가 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Four shops were selected from Seoul City's 2023 article about Dongnimmun Yeongcheon Market on Tongil-ro in Seodaemun-gu, Seoul, not similarly named markets in other cities. Individual shop addresses were not established. This is not a complete food or household-goods directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "status": "partial",
+      "source": {
+        "title": "캔들나라 — 공식 매장·상품 안내",
+        "url": "https://candlenara.kr/shopinfo/company.html"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "서울 중구 동호로37길 20·주교동 19-1 방산종합시장 A동 주소를 명시한 판매자 공식 사이트 3곳을 수록했다. 각 사이트의 상품 분류·소개와 공개 매장 연락처만 사용했다. 게시·갱신연도는 없어 sourceYear를 생략했다. 온라인 상품 목록은 매장 재고 확인이 아니며 주변 포장·인쇄업체나 전체 시장 상인을 포괄하지 않는다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Three merchants' official websites explicitly identify stores in Building A of Bangsan Market at 20 Dongho-ro 37-gil / 19-1 Jugyo-dong, Jung-gu, Seoul. Only their product descriptions, categories and public business contacts were used. Publication/update years were unavailable, so sourceYear is omitted. Online categories do not establish in-store stock, and coverage does not include all market or surrounding packaging and printing businesses. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 화제의 맛 가득한 금남시장 (2023-08-22)",
+        "url": "https://mediahub.seoul.go.kr/archives/2008703"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "성동구 금호동 금남시장의 2023년 서울시 기사에서 시장 안으로 소개된 3곳을 선별했다. 주변 상권으로 소개된 소설옥은 제외했다. 음식점 중심으로, 전체 상인 명부가 아니며 개별 점포 주소는 확정하지 않았다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Three businesses described as inside Geumnam Market in Geumho-dong, Seongdong-gu were selected from Seoul City's 2023 article. Soseorok, described in the surrounding commercial area, was excluded. Coverage is restaurant-focused, not a full merchant directory; individual shop addresses were not established. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-7c6ae216e907df35",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 30년은 기본! 대를 잇는 밀도 높은 맛 청량리종합시장 (2023-04-11)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007581"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "동대문구 제기동 청량리종합시장을 명시한 2023년 서울시 기사에서 4곳과 기사에 적힌 주소를 수록했다. 인접 청량리전통시장·청과물시장·농수산물시장·경동시장과 이름만으로 합치지 않았다. 음식·떡 점포 위주의 일부 소개로 도소매 점포 전수 목록이 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Four shops and their article-listed addresses were included from Seoul City's 2023 article explicitly identifying Cheongnyangni General Market in Jegi-dong, Dongdaemun-gu. Nearby Cheongnyangni Traditional, produce, agricultural/fisheries and Gyeongdong markets were not merged by name alone. These selected food and rice-cake shops are not a complete wholesale or retail directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-d8af8139d0a82102",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 먹자골목과 시장 사이에서 매력 폴폴~ 종로신진시장 (2023-03-23)",
+        "url": "https://mediahub.seoul.go.kr/archives/2007354"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "종로구 종로40가길 일대 종로신진시장의 2023년 서울시 기사에서 3곳과 주소를 수록했다. 주변 점포 중 시장 소속이 불명확한 덕성각은 제외했다. 음식점 일부이며 닭한마리 골목이나 전체 상인 명부를 포괄하지 않는다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Three shops and their addresses were included from Seoul City's 2023 article about Jongno Sinjin Market around Jongno 40ga-gil. Deokseonggak was excluded because its market membership was unclear. This is a selection of restaurants, not the complete chicken-restaurant alley or merchant directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-4d47482ed3095ca5",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025년 서울시 기사가 서울중앙시장으로 명시한 중구 퇴계로85길 음식점 2곳만 수록했다. 같은 일대의 별도 표준시장 항목인 신중앙시장·황학시장에 자동 중복 연결하지 않았다. 의류·식재료 등 전체 점포 명부가 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Only two restaurants on Toegye-ro 85-gil, Jung-gu, explicitly presented as Seoul Jungang Market in Seoul City's 2025 article were included. They were not automatically duplicated into the nearby, separately catalogued Sinjungang or Hwanghak markets. This does not cover the full clothing, ingredients or merchant directory. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-03ca6e5697b91ba1",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025년 서울시 기사의 용산구 효창원로 일대 용문시장 소개에서 음식점 1곳만 수록했다. 다른 지역의 용문시장과 구분했으며, 전체 상인 명부나 다른 업종의 범위를 확보한 것은 아니다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "One food business was included from Seoul City's 2025 article about Yongmun Market around Hyochangwon-ro in Yongsan-gu. It is distinguished from similarly named markets elsewhere. This does not establish a complete merchant list or coverage of other trades. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    },
+    {
+      "marketId": "kr-b167282909dab7a1",
+      "status": "partial",
+      "source": {
+        "title": "서울특별시 서울사랑 — 레트로 감성 물씬, 전통시장의 재발견 (2025년 10월호)",
+        "url": "https://love.seoul.go.kr/articles/10431"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025년 서울시 기사가 영등포구 대림동 대림중앙시장으로 명시한 음식점 1곳만 수록했다. 기존 영등포전통시장 9곳 및 은평구 대림시장과 구분했다. 중국 식품·잡화 등 전체 상인 명부를 포괄하지 않는다. 2026-10-06은 출처 확인일이며 현재 영업·메뉴·가격·재고의 확인일이 아니다. 점포 좌표는 제공하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "One restaurant explicitly identified with Daerim Jungang Market in Daerim-dong, Yeongdeungpo-gu in Seoul City's 2025 article was included. It is distinct from the nine existing Yeongdeungpo Traditional Market records and from Daerim Market in Eunpyeong-gu. Coverage does not encompass all Chinese-food, grocery or general-merchandise shops. October 6, 2026 is the source-check date, not verification of current operation, menus, prices or stock. Shop coordinates are not provided."
+        }
+      }
+    }
+  ]
+}

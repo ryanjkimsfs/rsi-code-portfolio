@@ -1,0 +1,343 @@
+{
+  "checkedAt": "2026-10-28",
+  "posts": [
+    {
+      "id": "youtube-nO0pIKHUgyc",
+      "platform": "youtube",
+      "videoId": "nO0pIKHUgyc",
+      "marketId": "kr-3847640c11652321",
+      "title": "【ソウル在住YouTuberお気に入り店】ここなら味も価格も安心‼︎広蔵市場でつい寄ってしまう個人的に好きな店",
+      "author": "ノスタルジック KOREA by花緒Kao",
+      "source": "https://www.youtube.com/watch?v=nO0pIKHUgyc",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-01-07",
+      "matchEvidence": "Original creator title names 広蔵市場; the original description explicitly equates 광장시장 with 広蔵市場 and describes personally visited favorite stalls.",
+      "language": "ja",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Japanese text is visibly burned into the original video frames around 00:40–00:50, including 「ぼったくり?!」 and a longer Japanese sentence about the featured shops. Verification method: visual inspection of YouTube’s original-player storyboard video frames from i.ytimg.com; timestamps are approximate grid offsets. Spoken language and complete subtitle coverage were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "가오의 광장시장 단골 가게",
+          "summary": "광장시장에서 가오가 즐겨 찾는 먹거리 가게를 소개하는 2024년 방문 영상입니다. 원본 영상 프레임에서 일본어 화면 문구를 확인했습니다."
+        },
+        "en": {
+          "title": "Kao’s favorite Gwangjang stalls",
+          "summary": "A 2024 visit to the creator’s favorite food stalls in Gwangjang Market. Japanese text is visible in sampled original video frames."
+        }
+      },
+      "sourceMetadata": {
+        "method": "public-original-watch-player-json-and-official-oembed",
+        "watchURL": "https://www.youtube.com/watch?v=nO0pIKHUgyc",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DnO0pIKHUgyc&format=json",
+        "authorURL": "https://www.youtube.com/@kao_in_seoul",
+        "channelId": "UCqvy85cli7yRKCUIpm-pm6Q",
+        "originalPublishDate": "2024-01-07T02:00:25-08:00",
+        "publishedAtTimezone": "Asia/Seoul",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "browserPlaybackVerified": false,
+        "playerMetadataSHA256": "b98999e11d510498accd740f5d52c6204026c001edb67366dd3949c376b79675",
+        "checkedAt": "2026-10-28"
+      },
+      "languageVerification": {
+        "method": "visual-inspection-of-original-player-storyboard-frames",
+        "assetHost": "i.ytimg.com",
+        "storyboardLevel": 3,
+        "sheetNumber": 0,
+        "frameWidth": 320,
+        "frameHeight": 180,
+        "columns": 3,
+        "rows": 3,
+        "frameIntervalMs": 10000,
+        "sampleSecondsApprox": [
+          40,
+          50
+        ],
+        "storyboardSHA256": "d172dfdf07648e16b99bbe8fcfaa4f76ee13a86498deee7d255af930f421f48e",
+        "audioVerified": false,
+        "completeSubtitleCoverageVerified": false,
+        "checkedAt": "2026-10-28"
+      }
+    },
+    {
+      "id": "youtube-Ek5IL5-1JTk",
+      "platform": "youtube",
+      "videoId": "Ek5IL5-1JTk",
+      "marketId": "kr-3847640c11652321",
+      "title": "女ひとり旅で韓国屋台グルメの聖地こと広蔵市場でお腹パンパンになるまでくいだおれツアーしたら楽しすぎた",
+      "author": "エミリンチャンネル",
+      "source": "https://www.youtube.com/watch?v=Ek5IL5-1JTk",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-06",
+      "matchEvidence": "Original creator title explicitly identifies 広蔵市場 as the food-tour destination; inspected meal footage also shows the 부촌육회 restaurant sign.",
+      "language": "ja",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Japanese captions are visible during the meal in original video frames around 07:40 (「まずご飯を入れる」) and 08:10 (「ごま油もちょっとかけます」). Verification method: visual inspection of YouTube’s original-player storyboard video frames from i.ytimg.com; timestamps are approximate grid offsets. Spoken language and complete subtitle coverage were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "에미린의 광장시장 먹거리 방문",
+          "summary": "에미린이 광장시장에서 음식을 맛보는 방문 영상입니다. 식사 장면의 원본 프레임에서 일본어 자막을 확인했습니다."
+        },
+        "en": {
+          "title": "Emirin’s Gwangjang food visit",
+          "summary": "Emirin visits Gwangjang Market for a food outing. Japanese captions are visible in sampled frames of the meal."
+        }
+      },
+      "sourceMetadata": {
+        "method": "public-original-watch-player-json-and-official-oembed",
+        "watchURL": "https://www.youtube.com/watch?v=Ek5IL5-1JTk",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEk5IL5-1JTk&format=json",
+        "authorURL": "https://www.youtube.com/@emirin",
+        "channelId": "UCq3YtFr5JWvID4iK9HyrM3Q",
+        "originalPublishDate": "2026-05-06T03:20:00-07:00",
+        "publishedAtTimezone": "Asia/Seoul",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "browserPlaybackVerified": false,
+        "playerMetadataSHA256": "9e3ec83aa1f0af5bede8227f2c954e8ee65d5bffb6f0ea35947a6273d3ddb716",
+        "checkedAt": "2026-10-28"
+      },
+      "languageVerification": {
+        "method": "visual-inspection-of-original-player-storyboard-frames",
+        "assetHost": "i.ytimg.com",
+        "storyboardLevel": 3,
+        "sheetNumber": 5,
+        "frameWidth": 320,
+        "frameHeight": 180,
+        "columns": 3,
+        "rows": 3,
+        "frameIntervalMs": 10000,
+        "sampleSecondsApprox": [
+          460,
+          490
+        ],
+        "storyboardSHA256": "300e4eacd86087b7d1b0f7f5b4eb2d348de9f323c485733f14174151c3c2af4b",
+        "audioVerified": false,
+        "completeSubtitleCoverageVerified": false,
+        "checkedAt": "2026-10-28"
+      }
+    },
+    {
+      "id": "youtube-4-fz2k6h3jI",
+      "platform": "youtube",
+      "videoId": "4-fz2k6h3jI",
+      "marketId": "kr-3847640c11652321",
+      "title": "〖卡特〗韓國超傳統市場「廣藏市場美食榜單」一路帶你吃遍道地傳統小吃！別再只去東大門吃飯！超奢華生海鮮值得吃嗎？這些沒吃過等於白來了😨‼️",
+      "author": "卡特Kart",
+      "source": "https://www.youtube.com/watch?v=4-fz2k6h3jI",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-02-26",
+      "matchEvidence": "Original creator title and description name 廣藏市場. The description identifies 광장시장 찹쌀꽈배기 and its Jongno 32-gil address, tying the outing to Gwangjang Market.",
+      "language": "zh",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Traditional Chinese captions are visibly embedded in multiple original video frames of the food visit; the frame around 03:40 includes 「認真欸」. Verification method: visual inspection of YouTube’s original-player storyboard video frames from i.ytimg.com; timestamps are approximate grid offsets. Spoken language and complete subtitle coverage were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "카트의 광장시장 먹거리 탐방",
+          "summary": "카트가 광장시장의 먹거리를 소개하는 2023년 방문 영상입니다. 원본 영상 프레임에서 중국어 번체 화면 문구를 확인했습니다."
+        },
+        "en": {
+          "title": "Kart’s Gwangjang street-food tour",
+          "summary": "A 2023 food outing through Gwangjang Market. Traditional Chinese text is visible in sampled original video frames."
+        }
+      },
+      "sourceMetadata": {
+        "method": "public-original-watch-player-json-and-official-oembed",
+        "watchURL": "https://www.youtube.com/watch?v=4-fz2k6h3jI",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D4-fz2k6h3jI&format=json",
+        "authorURL": "https://www.youtube.com/@kart9249",
+        "channelId": "UCSRA2BRDIWhKojNorNEY0Jg",
+        "originalPublishDate": "2023-02-26T03:44:54-08:00",
+        "publishedAtTimezone": "Asia/Seoul",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "browserPlaybackVerified": false,
+        "playerMetadataSHA256": "992541d7bf2ff3b169ad653da72ac2b384fd1c821891fd6109b0b21e33aec6f8",
+        "checkedAt": "2026-10-28"
+      },
+      "languageVerification": {
+        "method": "visual-inspection-of-original-player-storyboard-frames",
+        "assetHost": "i.ytimg.com",
+        "storyboardLevel": 2,
+        "sheetNumber": 0,
+        "frameWidth": 159,
+        "frameHeight": 90,
+        "columns": 5,
+        "rows": 5,
+        "frameIntervalMs": 10000,
+        "sampleSecondsApprox": [
+          220
+        ],
+        "storyboardSHA256": "620179089d641af8b724f92cb02d1d86ce359694d004094969928add6fd67f65",
+        "audioVerified": false,
+        "completeSubtitleCoverageVerified": false,
+        "checkedAt": "2026-10-28"
+      }
+    },
+    {
+      "id": "youtube-iPqZyIKLonc",
+      "platform": "youtube",
+      "videoId": "iPqZyIKLonc",
+      "marketId": "kr-1ce08e352957eaf6",
+      "title": "[VLOG] 廣藏市場/明洞NO!!🙅‍♀️ 港幣$140吃爆望遠市場!! 2024物價? 本地人最推小吃? 韓版煎釀三寶🌶️？比我臉大超足料糖餅? [合作]｜Lizzy Daily",
+      "author": "lizzydaily",
+      "source": "https://www.youtube.com/watch?v=iPqZyIKLonc",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-05-11",
+      "matchEvidence": "Original description explicitly says the creator visits 望遠市場 near Hongdae. 廣藏市場 and 明洞 in the title are comparisons, not this visit’s destination. Matched to 망원시장, not 망원동월드컵시장.",
+      "language": "zh",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Several lines of Traditional Chinese captions are visibly embedded in the original market and food footage sampled around 02:20–02:55, including the chicken-stall sequence. This is observed frame text, not an inference from the Chinese title. Verification method: visual inspection of YouTube’s original-player storyboard video frames from i.ytimg.com; timestamps are approximate grid offsets. Spoken language and complete subtitle coverage were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "리지의 망원시장 먹거리 방문",
+          "summary": "리지의 2024년 망원시장 먹거리 방문 영상입니다. 원본 영상에 중국어 번체 화면 문구가 있으며, 제작자는 Proven 협찬을 명시했습니다."
+        },
+        "en": {
+          "title": "Lizzy’s Mangwon Market food visit",
+          "summary": "A 2024 Mangwon Market food visit with visible Traditional Chinese captions. The creator discloses Proven sponsorship; promotional health claims are not repeated here."
+        }
+      },
+      "sourceMetadata": {
+        "method": "public-original-watch-player-json-and-official-oembed",
+        "watchURL": "https://www.youtube.com/watch?v=iPqZyIKLonc",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DiPqZyIKLonc&format=json",
+        "authorURL": "https://www.youtube.com/@MrLiz0908",
+        "channelId": "UCGPU0Z-UjKI2S03npo1QpcA",
+        "originalPublishDate": "2024-05-10T21:00:32-07:00",
+        "publishedAtTimezone": "Asia/Seoul",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "browserPlaybackVerified": false,
+        "playerMetadataSHA256": "9738c558d7e672fd731f44f268ff64f1d927980e4b9cbc1886447f26d66a50d9",
+        "checkedAt": "2026-10-28"
+      },
+      "languageVerification": {
+        "method": "visual-inspection-of-original-player-storyboard-frames",
+        "assetHost": "i.ytimg.com",
+        "storyboardLevel": 3,
+        "sheetNumber": 3,
+        "frameWidth": 320,
+        "frameHeight": 180,
+        "columns": 3,
+        "rows": 3,
+        "frameIntervalMs": 5000,
+        "sampleSecondsApprox": [
+          140,
+          160,
+          175
+        ],
+        "storyboardSHA256": "78309c6462f4f24b45072e923a7c5d372b9ddfd79756a4fbb49c66eb436e8461",
+        "audioVerified": false,
+        "completeSubtitleCoverageVerified": false,
+        "checkedAt": "2026-10-28"
+      }
+    },
+    {
+      "id": "youtube-eKMSO_-165M",
+      "platform": "youtube",
+      "videoId": "eKMSO_-165M",
+      "marketId": "kr-3847640c11652321",
+      "title": "韓國廣藏市場買棉被、吃韓國小吃！韓國棉被為什麼這麼夯？｜阿侖 Alun",
+      "author": "阿侖 Alun",
+      "source": "https://www.youtube.com/watch?v=eKMSO_-165M",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2019-09-24",
+      "matchEvidence": "Original title and description name 廣藏市場. The description identifies bedding shop 미도이불 at 창경궁로 88 and a food stall inside the market, establishing Gwangjang Market directly.",
+      "language": "zh",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Traditional Chinese sentences are visible in original video frames around 00:15–00:20, including on-screen text naming 廣藏市場 and discussing bedding. Multiple captioned market scenes are visible in the sampled sheet. Verification method: visual inspection of YouTube’s original-player storyboard video frames from i.ytimg.com; timestamps are approximate grid offsets. Spoken language and complete subtitle coverage were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "아룬의 광장시장 이불·먹거리 방문",
+          "summary": "아룬이 광장시장에서 이불과 먹거리를 둘러보는 2019년 영상입니다. 원본 영상 프레임에서 중국어 번체 화면 문구를 확인했으며 현재 영업 정보로 간주하지 않습니다."
+        },
+        "en": {
+          "title": "Alun’s Gwangjang bedding and food visit",
+          "summary": "A 2019 visit for bedding and snacks at Gwangjang Market, with visible Traditional Chinese captions. Historical shop references do not establish current opening status."
+        }
+      },
+      "sourceMetadata": {
+        "method": "public-original-watch-player-json-and-official-oembed",
+        "watchURL": "https://www.youtube.com/watch?v=eKMSO_-165M",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DeKMSO_-165M&format=json",
+        "authorURL": "https://www.youtube.com/@alun7385",
+        "channelId": "UCRyPSWkw-7QZxIIL3HoWdsg",
+        "originalPublishDate": "2019-09-24T04:00:07-07:00",
+        "publishedAtTimezone": "Asia/Seoul",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "browserPlaybackVerified": false,
+        "playerMetadataSHA256": "fbd502a682e2782b6730c79f8875859a50c1a0e87fa40bc2663dc80c4dd79bae",
+        "checkedAt": "2026-10-28"
+      },
+      "languageVerification": {
+        "method": "visual-inspection-of-original-player-storyboard-frames",
+        "assetHost": "i.ytimg.com",
+        "storyboardLevel": 2,
+        "sheetNumber": 0,
+        "frameWidth": 160,
+        "frameHeight": 90,
+        "columns": 5,
+        "rows": 5,
+        "frameIntervalMs": 5000,
+        "sampleSecondsApprox": [
+          15,
+          20
+        ],
+        "storyboardSHA256": "e148cd85d5c12b0c4338b2114ca664c91fb045a65749fe41f245058ab437fd0d",
+        "audioVerified": false,
+        "completeSubtitleCoverageVerified": false,
+        "checkedAt": "2026-10-28"
+      }
+    }
+  ],
+  "links": [],
+  "overrides": [],
+  "coverage": {
+    "acceptedPosts": 5,
+    "languages": {
+      "ja": 2,
+      "zh": 3
+    },
+    "markets": {
+      "kr-3847640c11652321": 4,
+      "kr-1ce08e352957eaf6": 1
+    },
+    "newUniqueVideos": 5,
+    "languageBasis": "on-screen",
+    "sourceScope": "Bounded original-creator YouTube research; approximately five minutes of discovery/verification followed by artifact preparation. No full crawl.",
+    "deduplication": "All existing assets/data/**/*.json scanned for candidate video IDs before writing; no matches.",
+    "limitations": [
+      "Language means observed Japanese or Traditional Chinese screen text in sampled original video frames, not verified audio.",
+      "Storyboard timestamps are approximate; full-video language coverage and browser playback were not checked.",
+      "Public player metadata reported OK and playableInEmbed for all five at check time; availability can change.",
+      "Caption track names alone were not accepted. Timedtext requests for the Kao candidate returned empty responses.",
+      "Lizzy video discloses Proven sponsorship. Historical prices, health claims, shop availability, view counts, GPS and celebrity classifications are not asserted.",
+      "No official tourism candidate qualified within the bounded pass."
+    ],
+    "exclusions": [
+      {
+        "videoId": "tMs9AQh92bU",
+        "reason": "Original player reports LOGIN_REQUIRED and 비공개 동영상 (private video); secondary Yonhap link cannot establish current playable language."
+      },
+      {
+        "videoId": "8UsOv4Zr9zY",
+        "reason": "Original player reports private video; excluded."
+      },
+      {
+        "videoId": "aAoTTEZ5pC8",
+        "reason": "Inspected storyboard did not establish Japanese screen text; title/caption tracks insufficient."
+      },
+      {
+        "videoId": "vY_OQzQnoVc",
+        "reason": "Original metadata found but qualifying playback-language evidence not inspected within bounded scope; excluded."
+      }
+    ]
+  }
+}

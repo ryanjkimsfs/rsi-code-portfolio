@@ -1,0 +1,306 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "yeongdeungpo-yeongdeungpo-sanghoe",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "영등포상회",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 영등포상회",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 과일 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongdeungpo Sanghoe",
+          "products": [
+            "Fruit"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-yetnal-kalguksu",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "옛날칼국수",
+      "category": "food",
+      "products": [
+        "칼국수",
+        "비빔국수"
+      ],
+      "menu": [
+        "칼국수",
+        "비빔국수"
+      ],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 옛날칼국수",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 칼국수·비빔국수 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yetnal Kalguksu",
+          "products": [
+            "Knife-cut noodles",
+            "Spicy mixed noodles"
+          ],
+          "menu": [
+            "Knife-cut noodles",
+            "Spicy mixed noodles"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-haeju-kkotge",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "해주꽃게",
+      "category": "seafood",
+      "products": [
+        "꽃게",
+        "양념게장",
+        "간장게장"
+      ],
+      "menu": [
+        "꽃게",
+        "양념게장",
+        "간장게장"
+      ],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 해주꽃게",
+        "url": "https://mysijang.com/m/market/1/stores/92853/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 꽃게·양념게장·간장게장 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Haeju Kkotge",
+          "products": [
+            "Blue crab",
+            "Spicy marinated crab",
+            "Soy-marinated crab"
+          ],
+          "menu": [
+            "Blue crab",
+            "Spicy marinated crab",
+            "Soy-marinated crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-chungnam-hanyak",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "충남한약 • 대보탕",
+      "category": "services",
+      "products": [
+        "한약"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 충남한약 • 대보탕",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 한약 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chungnam Hanyak · Daebotang",
+          "products": [
+            "Traditional herbal medicine"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-sijang-sikdang",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "시장식당",
+      "category": "food",
+      "products": [
+        "백반",
+        "삼겹살"
+      ],
+      "menu": [
+        "백반",
+        "삼겹살"
+      ],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 시장식당",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 백반·삼겹살 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sijang Sikdang",
+          "products": [
+            "Korean set meals",
+            "Pork belly"
+          ],
+          "menu": [
+            "Korean set meals",
+            "Pork belly"
+          ]
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-geochang-sanghoe",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "거창상회",
+      "category": "grocery",
+      "products": [
+        "건어물",
+        "김"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 거창상회",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 건어물·김 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geochang Sanghoe",
+          "products": [
+            "Dried seafood",
+            "Seaweed"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-boseong-banchan",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "보성반찬",
+      "category": "grocery",
+      "products": [
+        "반찬"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 보성반찬",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 반찬 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Boseong Banchan",
+          "products": [
+            "Korean side dishes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-dongjone-geoneomul",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "동조네건어물",
+      "category": "services",
+      "products": [
+        "김 굽기"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 동조네건어물",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 김 굽기 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dongjone Geoneomul",
+          "products": [
+            "Seaweed roasting service"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "yeongdeungpo-areumnara-ibul",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "아름나라이불",
+      "category": "home",
+      "products": [
+        "이불",
+        "베개"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "시장통 — 영등포 전통시장 아름나라이불",
+        "url": "https://mysijang.com/m/market/1/"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "영등포 전통시장 전용 공개 점포 목록에서 상호와 이불·베개 안내를 확인. 상세 주소·개별 점포 좌표는 별도 확인되지 않아 미입력.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Areumnara Ibul",
+          "products": [
+            "Bedding",
+            "Pillows"
+          ],
+          "menu": []
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-yeongdeungpo-traditional",
+      "status": "partial",
+      "source": {
+        "title": "시장통 — 영등포 전통시장 점포 안내",
+        "url": "https://mysijang.com/m/market/1/stores/"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "공개 목록·상세 페이지에서 품목을 명시한 점포만 수록했습니다. 명칭·품목의 사실 정보만 정리했으며 사진·후기·평점·이용 통계는 복제하지 않았습니다. 전체 입점 명부가 아닙니다.",
+      "translations": {
+        "en": {
+          "note": "Includes only shops with explicit goods in the public directory or detail page. Factual names and goods only; no copied photos, reviews, ratings or activity counts. Not a complete tenant register."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "photo-003": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-ec88b0de8ee4d6bc21d94b99",
+    "regions": [
+      {
+        "kind": "product",
+        "product": "포도",
+        "box": [
+          0.72683,
+          0.80984,
+          0.79295,
+          0.85055
+        ]
+      }
+    ]
+  },
+  "photo-011": {
+    "vendor": "kr-af6138e980db1c11-onnuri-bdd5dc438b24a0bed608309f",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.1686,
+          0.18895,
+          0.48256,
+          0.27907
+        ]
+      }
+    ]
+  },
+  "photo-021": {
+    "vendor": "photo-stall-6abc8dedb7cfcaca",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.22481,
+          0.04651,
+          0.63953,
+          0.16146
+        ]
+      }
+    ]
+  },
+  "photo-022": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-5c69a1bbe6b70e85a1f60ffa",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.42054,
+          0.06101,
+          0.74806,
+          0.18314
+        ]
+      }
+    ]
+  },
+  "photo-023": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-4b1183aeb7131d4a384d29e0",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.37984,
+          0.1875,
+          0.56589,
+          0.2748
+        ]
+      }
+    ]
+  },
+  "photo-024": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-e37c1054c7ed25c3739dd19a",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.40546,
+          0.13958,
+          0.66818,
+          0.22524
+        ]
+      }
+    ]
+  },
+  "photo-025": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-88bcc192c682bf73cc14f88e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.35606,
+          0.1617,
+          0.63812,
+          0.24092
+        ]
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.25194,
+          0.65253,
+          0.32558,
+          0.67297
+        ],
+        "won": 6000
+      }
+    ]
+  },
+  "photo-026": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-65ad7d603309c08032de81dc",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.31783,
+          0.21354,
+          0.59302,
+          0.29365
+        ]
+      },
+      {
+        "kind": "product",
+        "product": "포도",
+        "box": [
+          0.12327,
+          0.70881,
+          0.15015,
+          0.72819
+        ]
+      }
+    ]
+  },
+  "photo-032": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-4b47461efda5a47334c0556a",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.41858,
+          0.44948,
+          0.45497,
+          0.46331
+        ]
+      }
+    ]
+  },
+  "photo-033": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-251b5e1075c1a640b211a65e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.15635,
+          0.16461,
+          0.889,
+          0.28298
+        ]
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.2093,
+          0.81686,
+          0.25969,
+          0.83581
+        ],
+        "won": 8000
+      },
+      {
+        "kind": "product",
+        "product": "사과",
+        "box": [
+          0.20121,
+          0.6262,
+          0.2183,
+          0.63775
+        ]
+      }
+    ]
+  },
+  "photo-038": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-541df2105fb8396317331571",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.27559,
+          0.88511,
+          0.36993,
+          0.91286
+        ],
+        "won": 6000
+      },
+      {
+        "kind": "product",
+        "product": "사과",
+        "box": [
+          0.37452,
+          0.80642,
+          0.40458,
+          0.83444
+        ]
+      }
+    ]
+  },
+  "photo-039": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-dec15e7531f9aabc64e6f0ba",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.3469,
+          0.7476,
+          0.41672,
+          0.78268
+        ],
+        "won": 6000
+      },
+      {
+        "kind": "product",
+        "product": "사과",
+        "box": [
+          0.11239,
+          0.65633,
+          0.13204,
+          0.66904
+        ]
+      }
+    ]
+  },
+  "photo-040": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-dec15e7531f9aabc64e6f0ba",
+    "regions": [
+      {
+        "kind": "product",
+        "product": "사과",
+        "box": [
+          0.40819,
+          0.73066,
+          0.42742,
+          0.74373
+        ]
+      }
+    ]
+  },
+  "photo-043": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-5186844701601759e64b25af",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.32946,
+          0.20635,
+          0.62209,
+          0.30233
+        ]
+      }
+    ]
+  },
+  "photo-045": {
+    "vendor": "kr-7c6ae216e907df35-onnuri-41d9cb0bdcd3df28a1374b37",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.35606,
+          0.17768,
+          0.67495,
+          0.26709
+        ]
+      }
+    ]
+  },
+  "photo-048": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-8146dc273c6793ccc4456a9d",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.03275,
+          0.69371,
+          0.07886,
+          0.71913
+        ],
+        "won": 5000
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.72855,
+          0.80869,
+          0.90797,
+          0.8967
+        ],
+        "won": 3000
+      },
+      {
+        "kind": "product",
+        "product": "사과",
+        "box": [
+          0.59203,
+          0.70095,
+          0.61919,
+          0.72189
+        ]
+      }
+    ]
+  },
+  "photo-052": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-a5cdd8c6b74a32f0f68bca7e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.29596,
+          0.20757,
+          0.78136,
+          0.31555
+        ]
+      }
+    ]
+  },
+  "photo-063": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-875f12b18815e2356691cf3d",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.73643,
+          0.68895,
+          0.78682,
+          0.70064
+        ],
+        "won": 1000
+      }
+    ]
+  },
+  "photo-071": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-b39377a261b398359af2d72f",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.33311,
+          0.88468,
+          0.41882,
+          0.90747
+        ],
+        "won": 10000
+      }
+    ]
+  },
+  "photo-087": {
+    "vendor": "kr-8d634306a61c9647-onnuri-1a289c083b077c6624db2664",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.33544,
+          0.16045,
+          0.68012,
+          0.28758
+        ]
+      }
+    ]
+  },
+  "photo-090": {
+    "vendor": "kr-8d634306a61c9647-onnuri-dfadf0aa31f9cbf205eb5eac",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.26792,
+          0.05329,
+          0.68751,
+          0.14431
+        ]
+      }
+    ]
+  },
+  "photo-092": {
+    "vendor": "kr-8d634306a61c9647-onnuri-85aa4d3f8390ea4da4c53b51",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.29452,
+          0.14638,
+          0.78137,
+          0.28709
+        ]
+      }
+    ]
+  },
+  "photo-094": {
+    "vendor": "kr-8d634306a61c9647-onnuri-a97a4e4fcbe0c1dd6d989381",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.30695,
+          0.22972,
+          0.67742,
+          0.30414
+        ]
+      }
+    ]
+  },
+  "photo-097": {
+    "vendor": "kr-8d634306a61c9647-onnuri-5b7c5d9d660f62bb9e4a60f9",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.12696,
+          0.10205,
+          0.71594,
+          0.17854
+        ]
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.17248,
+          0.6468,
+          0.24225,
+          0.66146
+        ],
+        "won": 12000
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.78682,
+          0.56395,
+          0.83915,
+          0.57713
+        ],
+        "won": 5000
+      }
+    ]
+  },
+  "photo-102": {
+    "vendor": "kr-8d634306a61c9647-onnuri-2d4083b91c7a4fa7a76586c5",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.19796,
+          0.10716,
+          0.80809,
+          0.24459
+        ]
+      }
+    ]
+  },
+  "photo-103": {
+    "vendor": "kr-8d634306a61c9647-onnuri-6663e1cd84d0c7391477098e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.34604,
+          0.02082,
+          0.78577,
+          0.26495
+        ]
+      }
+    ]
+  },
+  "photo-104": {
+    "vendor": "kr-8d634306a61c9647-onnuri-6663e1cd84d0c7391477098e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.28973,
+          0.1075,
+          0.69634,
+          0.25676
+        ]
+      }
+    ]
+  },
+  "photo-105": {
+    "vendor": "kr-8d634306a61c9647-onnuri-6663e1cd84d0c7391477098e",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.3059,
+          0.06058,
+          0.78647,
+          0.24224
+        ]
+      }
+    ]
+  },
+  "photo-121": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-d8ef08f03721c2f7337b5cfc",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.21002,
+          0.14826,
+          0.66401,
+          0.25578
+        ]
+      }
+    ]
+  },
+  "photo-122": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-23ed3c9654bc2847db9371b8",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.26774,
+          0.08839,
+          0.83521,
+          0.17868
+        ]
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.65698,
+          0.64236,
+          0.70155,
+          0.65407
+        ],
+        "won": 7000
+      }
+    ]
+  },
+  "photo-123": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-23ed3c9654bc2847db9371b8",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.26309,
+          0.06657,
+          0.84605,
+          0.19254
+        ]
+      }
+    ]
+  },
+  "photo-124": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-23ed3c9654bc2847db9371b8",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.33871,
+          0.20789,
+          0.77168,
+          0.29886
+        ]
+      }
+    ]
+  },
+  "photo-125": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-450114bb99b7e40ca6d0ab45",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.24122,
+          0.15061,
+          0.72607,
+          0.22747
+        ]
+      }
+    ]
+  },
+  "photo-136": {
+    "vendor": "photo-stall-ee3490ca71cece11",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.39922,
+          0.29215,
+          0.55233,
+          0.34302
+        ]
+      }
+    ]
+  },
+  "photo-137": {
+    "vendor": "photo-stall-ee3490ca71cece11",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.4031,
+          0.28919,
+          0.55426,
+          0.34012
+        ]
+      }
+    ]
+  },
+  "photo-138": {
+    "vendor": "photo-stall-556578fe01ffd8a5",
+    "regions": [
+      {
+        "kind": "amount",
+        "box": [
+          0.41411,
+          0.18531,
+          0.50595,
+          0.21779
+        ],
+        "won": 14000
+      }
+    ]
+  },
+  "photo-139": {
+    "vendor": "photo-stall-556578fe01ffd8a5",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.30814,
+          0.17054,
+          0.50291,
+          0.25397
+        ]
+      }
+    ]
+  },
+  "photo-140": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-e977113a9a53960748bcde73",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.39812,
+          0.16421,
+          0.57571,
+          0.24664
+        ]
+      }
+    ]
+  },
+  "photo-142": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-e977113a9a53960748bcde73",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.42091,
+          0.14289,
+          0.59944,
+          0.22726
+        ]
+      }
+    ]
+  },
+  "photo-143": {
+    "vendor": "kr-2c8996b19cecae92-onnuri-03e175741ec0c100d7cd36b0",
+    "regions": [
+      {
+        "kind": "store",
+        "box": [
+          0.17185,
+          0.13662,
+          0.47738,
+          0.21513
+        ]
+      },
+      {
+        "kind": "amount",
+        "box": [
+          0.23643,
+          0.54936,
+          0.33721,
+          0.57564
+        ],
+        "won": 5000
+      }
+    ]
+  }
+}

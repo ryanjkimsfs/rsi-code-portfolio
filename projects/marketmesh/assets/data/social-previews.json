@@ -1,0 +1,1061 @@
+{
+  "checkedAt": "2026-10-27T14:42:47+00:00",
+  "policy": "Apply overrides only when id, marketId and sourceURL exactly match the existing record URL. Preview metadata does not change playback-language policy.",
+  "posts": [],
+  "links": [],
+  "overrides": [
+    {
+      "id": "instagram-mangwon-kto-india",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+      "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+      "checkedAt": "2026-10-27T14:42:38+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/474491949_18347960998149519_817761656345515926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzU0OTQ4OTY2NDYzOTE4NzUzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=F0Z-z2rCLJsQ7kNvwHkcpOf&_nc_oc=AdrR263pockWzLaTljziluOFgRN94wVkECQA7fQlAYMl_BpF4lzlfUPg40_lazl5An4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=XSxrkWNGdI55QQ2LBhASUQ&_nc_ss=7c60f&oh=00_AQMA4C2unkwj7QZLTUM8RzG9FDx00dEo6DtOekT2uNCy9g&oe=6AE685B6",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/474491949_18347960998149519_817761656345515926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzU0OTQ4OTY2NDYzOTE4NzUzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=F0Z-z2rCLJsQ7kNvwHkcpOf&_nc_oc=AdrR263pockWzLaTljziluOFgRN94wVkECQA7fQlAYMl_BpF4lzlfUPg40_lazl5An4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=XSxrkWNGdI55QQ2LBhASUQ&_nc_ss=7c60f&oh=00_AQMA4C2unkwj7QZLTUM8RzG9FDx00dEo6DtOekT2uNCy9g&oe=6AE685B6",
+        "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/embed/",
+        "credit": "Korea Tourism Organization New Delhi Office · @kto_india",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Korea Tourism Organization New Delhi Office",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 369770,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "name": "Korea Tourism Organization New Delhi Office",
+        "handle": "@kto_india",
+        "profileURL": "https://www.instagram.com/kto_india",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDFCUgtCvTpK%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDFCUgtCvTpK%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/474491949_18347960998149519_817761656345515926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzU0OTQ4OTY2NDYzOTE4NzUzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=F0Z-z2rCLJsQ7kNvwHkcpOf&_nc_oc=AdrR263pockWzLaTljziluOFgRN94wVkECQA7fQlAYMl_BpF4lzlfUPg40_lazl5An4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=XSxrkWNGdI55QQ2LBhASUQ&_nc_ss=7c60f&oh=00_AQMA4C2unkwj7QZLTUM8RzG9FDx00dEo6DtOekT2uNCy9g&oe=6AE685B6",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-gwangjang-baetrip",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DdJDV6RP91U/",
+      "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+      "checkedAt": "2026-10-27T14:42:38+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/799601881_1788513742182888_2578689987228069263_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=Mzk4MzczMDA0NTIwMDg4MzAyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=-ycK5Nx0LpAQ7kNvwGx-zNG&_nc_oc=Adqb73gEbOSLdd1meCwLXlIjywUuM365wo1sEsvLuORkR0gBHnnDFPIB6kdY-ba6Qoo&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=82luqRZu8woeVLfE8PkFFw&_nc_ss=7c60f&oh=00_AQPOxGnEpI6xg3T56N0k2j9vgMHvsBigHc2uYK9aMg6HPA&oe=6AE68B1D",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/799601881_1788513742182888_2578689987228069263_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=Mzk4MzczMDA0NTIwMDg4MzAyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=-ycK5Nx0LpAQ7kNvwGx-zNG&_nc_oc=Adqb73gEbOSLdd1meCwLXlIjywUuM365wo1sEsvLuORkR0gBHnnDFPIB6kdY-ba6Qoo&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=82luqRZu8woeVLfE8PkFFw&_nc_ss=7c60f&oh=00_AQPOxGnEpI6xg3T56N0k2j9vgMHvsBigHc2uYK9aMg6HPA&oe=6AE68B1D",
+        "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DdJDV6RP91U/embed/",
+        "credit": "Bae | South Korea Travel Guide · @baetrip_korea",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Bae | South Korea Travel Guide",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "byteLength": 94575,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "name": "Bae | South Korea Travel Guide",
+        "handle": "@baetrip_korea",
+        "profileURL": "https://www.instagram.com/baetrip_korea",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDdJDV6RP91U%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDdJDV6RP91U%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DdJDV6RP91U/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/799601881_1788513742182888_2578689987228069263_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=Mzk4MzczMDA0NTIwMDg4MzAyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=-ycK5Nx0LpAQ7kNvwGx-zNG&_nc_oc=Adqb73gEbOSLdd1meCwLXlIjywUuM365wo1sEsvLuORkR0gBHnnDFPIB6kdY-ba6Qoo&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=82luqRZu8woeVLfE8PkFFw&_nc_ss=7c60f&oh=00_AQPOxGnEpI6xg3T56N0k2j9vgMHvsBigHc2uYK9aMg6HPA&oe=6AE68B1D",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-mangwon-tteokgalbi-foodies",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/CxHokcLNx64/",
+      "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+      "checkedAt": "2026-10-27T14:42:38+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503016902_710411554832445_6390109040784833477_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzE5MDY5NzI4NzAyOTgyNTIwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Sd134vDcWzUQ7kNvwHjfpwQ&_nc_oc=Adowea-zf-LGffagQPiTkrKkm5YrKBkFEU1ZGnbWgmYYOVTNUAbMGraAuxpslc4lHLs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=3GLwEGj9cz2aLpT7aHNQxw&_nc_ss=7c60f&oh=00_AQP7T5MaMfAcb-5n36TEwmG_JlzMRBmNVTAMtibkszRFlg&oe=6AE67FE2",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503016902_710411554832445_6390109040784833477_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzE5MDY5NzI4NzAyOTgyNTIwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Sd134vDcWzUQ7kNvwHjfpwQ&_nc_oc=Adowea-zf-LGffagQPiTkrKkm5YrKBkFEU1ZGnbWgmYYOVTNUAbMGraAuxpslc4lHLs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=3GLwEGj9cz2aLpT7aHNQxw&_nc_ss=7c60f&oh=00_AQP7T5MaMfAcb-5n36TEwmG_JlzMRBmNVTAMtibkszRFlg&oe=6AE67FE2",
+        "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/CxHokcLNx64/embed/",
+        "credit": "푸디스 · @foodies_023",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 푸디스",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 373083,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "name": "푸디스",
+        "handle": "@foodies_023",
+        "profileURL": "https://www.instagram.com/foodies_023",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCxHokcLNx64%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+        "checkedAt": "2026-10-27T14:42:38+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCxHokcLNx64%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/CxHokcLNx64/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503016902_710411554832445_6390109040784833477_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzE5MDY5NzI4NzAyOTgyNTIwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Sd134vDcWzUQ7kNvwHjfpwQ&_nc_oc=Adowea-zf-LGffagQPiTkrKkm5YrKBkFEU1ZGnbWgmYYOVTNUAbMGraAuxpslc4lHLs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=3GLwEGj9cz2aLpT7aHNQxw&_nc_ss=7c60f&oh=00_AQP7T5MaMfAcb-5n36TEwmG_JlzMRBmNVTAMtibkszRFlg&oe=6AE67FE2",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-gyeongdong-kto-DG2v6v1hJGY",
+      "marketId": "kr-af6138e980db1c11",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+      "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+      "checkedAt": "2026-10-27T14:42:39+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503360860_1196816035556543_6802201105851758866_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzU4MjI2MTI5ODg5OTIyNzAzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Mq7JkbbBI4EQ7kNvwGGQDdE&_nc_oc=Ado6W6hP7WH0dJV1iPTnnf3PDkuPojE-juOPFcW8V5NiUZbKAuIVMUI4x151_jM0TrA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=SSrMeMNCxsANNU6O8nmd8g&_nc_ss=7c60f&oh=00_AQPUfDVkmkFQIGTQrBb2pA3eAhyyR8B8GRTWj8PO51Fmdg&oe=6AE68095",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503360860_1196816035556543_6802201105851758866_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzU4MjI2MTI5ODg5OTIyNzAzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Mq7JkbbBI4EQ7kNvwGGQDdE&_nc_oc=Ado6W6hP7WH0dJV1iPTnnf3PDkuPojE-juOPFcW8V5NiUZbKAuIVMUI4x151_jM0TrA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=SSrMeMNCxsANNU6O8nmd8g&_nc_ss=7c60f&oh=00_AQPUfDVkmkFQIGTQrBb2pA3eAhyyR8B8GRTWj8PO51Fmdg&oe=6AE68095",
+        "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/embed/",
+        "credit": "Korea Tourism Organization HQ · @visitkorea.official",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Korea Tourism Organization HQ",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 609692,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "name": "Korea Tourism Organization HQ",
+        "handle": "@visitkorea.official",
+        "profileURL": "https://www.instagram.com/visitkorea.official",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDG2v6v1hJGY%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDG2v6v1hJGY%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503360860_1196816035556543_6802201105851758866_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzU4MjI2MTI5ODg5OTIyNzAzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=Mq7JkbbBI4EQ7kNvwGGQDdE&_nc_oc=Ado6W6hP7WH0dJV1iPTnnf3PDkuPojE-juOPFcW8V5NiUZbKAuIVMUI4x151_jM0TrA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=SSrMeMNCxsANNU6O8nmd8g&_nc_ss=7c60f&oh=00_AQPUfDVkmkFQIGTQrBb2pA3eAhyyR8B8GRTWj8PO51Fmdg&oe=6AE68095",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-mangwon-kto-Cy0NsjbonXs",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+      "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+      "checkedAt": "2026-10-27T14:42:39+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/500862184_1429953794851629_8445608939633105673_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ig_cache_key=MzIyMTI1OTg2OTc4Mjk2MzY5Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=XDnydrOQ62AQ7kNvwHoISQQ&_nc_oc=AdpMKeJ0giXw4FSRoXQ7AbSXcuE9-qObxkb29Z5YfZQxtJsH9yYhrEiDHBjnViEPKKM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=KFD_wsA3oSN0yezzy8VZSA&_nc_ss=7c60f&oh=00_AQNixsWekq58QLnLFXdMCD-d-AhqRG7iufzUwULHpUz70w&oe=6AE698D8",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/500862184_1429953794851629_8445608939633105673_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ig_cache_key=MzIyMTI1OTg2OTc4Mjk2MzY5Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=XDnydrOQ62AQ7kNvwHoISQQ&_nc_oc=AdpMKeJ0giXw4FSRoXQ7AbSXcuE9-qObxkb29Z5YfZQxtJsH9yYhrEiDHBjnViEPKKM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=KFD_wsA3oSN0yezzy8VZSA&_nc_ss=7c60f&oh=00_AQNixsWekq58QLnLFXdMCD-d-AhqRG7iufzUwULHpUz70w&oe=6AE698D8",
+        "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/embed/",
+        "credit": "Korea Tourism Organization HQ · @visitkorea.official",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Korea Tourism Organization HQ",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 464908,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "name": "Korea Tourism Organization HQ",
+        "handle": "@visitkorea.official",
+        "profileURL": "https://www.instagram.com/visitkorea.official",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCy0NsjbonXs%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+        "checkedAt": "2026-10-27T14:42:39+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCy0NsjbonXs%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/500862184_1429953794851629_8445608939633105673_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ig_cache_key=MzIyMTI1OTg2OTc4Mjk2MzY5Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=XDnydrOQ62AQ7kNvwHoISQQ&_nc_oc=AdpMKeJ0giXw4FSRoXQ7AbSXcuE9-qObxkb29Z5YfZQxtJsH9yYhrEiDHBjnViEPKKM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=KFD_wsA3oSN0yezzy8VZSA&_nc_ss=7c60f&oh=00_AQNixsWekq58QLnLFXdMCD-d-AhqRG7iufzUwULHpUz70w&oe=6AE698D8",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-tongin-intaco-DMwb3tSPp3L",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+      "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+      "checkedAt": "2026-10-27T14:42:40+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/525323579_1094867562672101_8836396936424372458_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzY4ODU3MDY3MDI2NzkzMjEwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=BGenZnPMw1sQ7kNvwEgVVHI&_nc_oc=AdoSdhtRJk32RA5FjmfFVWwy2mVq19a82uYNJKD9pEUArGfrtXsgi0GsLLqQ-H_BHP0&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HauXfd4LtWJtHZGv0DhCew&_nc_ss=7c60f&oh=00_AQNKiDl1PfzSFslJxUjzlxi2pZZy6mvWxY51JsIBykEggw&oe=6AE67C51",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/525323579_1094867562672101_8836396936424372458_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzY4ODU3MDY3MDI2NzkzMjEwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=BGenZnPMw1sQ7kNvwEgVVHI&_nc_oc=AdoSdhtRJk32RA5FjmfFVWwy2mVq19a82uYNJKD9pEUArGfrtXsgi0GsLLqQ-H_BHP0&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HauXfd4LtWJtHZGv0DhCew&_nc_ss=7c60f&oh=00_AQNKiDl1PfzSFslJxUjzlxi2pZZy6mvWxY51JsIBykEggw&oe=6AE67C51",
+        "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/embed/",
+        "credit": "통인시장 공식계정 · @tongin_official",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 통인시장 공식계정",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "byteLength": 45251,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "name": "통인시장 공식계정",
+        "handle": "@tongin_official",
+        "profileURL": "https://www.instagram.com/tongin_official",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDMwb3tSPp3L%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDMwb3tSPp3L%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/525323579_1094867562672101_8836396936424372458_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzY4ODU3MDY3MDI2NzkzMjEwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=BGenZnPMw1sQ7kNvwEgVVHI&_nc_oc=AdoSdhtRJk32RA5FjmfFVWwy2mVq19a82uYNJKD9pEUArGfrtXsgi0GsLLqQ-H_BHP0&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HauXfd4LtWJtHZGv0DhCew&_nc_ss=7c60f&oh=00_AQNKiDl1PfzSFslJxUjzlxi2pZZy6mvWxY51JsIBykEggw&oe=6AE67C51",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-namdaemun-baetrip-DLcuxk9S5y5",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+      "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+      "checkedAt": "2026-10-27T14:42:40+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/514053573_683129471553410_7336503240645450243_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzY2NTAwOTkxMzg0OTY4MzEyOTEzNjAyMTYxNTIzODI4OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=Npa3V_rsMGIQ7kNvwG3GTQa&_nc_oc=Adp-TZXkHyvqAFHiAwAz7AQIQUpe_VOQvr_YVLfTQS4homAd4Qu_EEoSpz2mTAe7Cuw&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=nXIDbgY0wfpX61aiL0-jWg&_nc_ss=7c60f&oh=00_AQPTB_SNLN1bzvW5VYIp-9DCgMnjgd06FYwMXtk6Tm_3Bw&oe=6AE6885F",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/514053573_683129471553410_7336503240645450243_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzY2NTAwOTkxMzg0OTY4MzEyOTEzNjAyMTYxNTIzODI4OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=Npa3V_rsMGIQ7kNvwG3GTQa&_nc_oc=Adp-TZXkHyvqAFHiAwAz7AQIQUpe_VOQvr_YVLfTQS4homAd4Qu_EEoSpz2mTAe7Cuw&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=nXIDbgY0wfpX61aiL0-jWg&_nc_ss=7c60f&oh=00_AQPTB_SNLN1bzvW5VYIp-9DCgMnjgd06FYwMXtk6Tm_3Bw&oe=6AE6885F",
+        "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/embed/",
+        "credit": "Bae | South Korea Travel Guide · @baetrip_korea",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Bae | South Korea Travel Guide",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "byteLength": 68792,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "name": "Bae | South Korea Travel Guide",
+        "handle": "@baetrip_korea",
+        "profileURL": "https://www.instagram.com/baetrip_korea",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDLcuxk9S5y5%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+        "checkedAt": "2026-10-27T14:42:40+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDLcuxk9S5y5%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/514053573_683129471553410_7336503240645450243_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzY2NTAwOTkxMzg0OTY4MzEyOTEzNjAyMTYxNTIzODI4OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=Npa3V_rsMGIQ7kNvwG3GTQa&_nc_oc=Adp-TZXkHyvqAFHiAwAz7AQIQUpe_VOQvr_YVLfTQS4homAd4Qu_EEoSpz2mTAe7Cuw&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=nXIDbgY0wfpX61aiL0-jWg&_nc_ss=7c60f&oh=00_AQPTB_SNLN1bzvW5VYIp-9DCgMnjgd06FYwMXtk6Tm_3Bw&oe=6AE6885F",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "instagram-gwangjang-sessionrod-DUYUmIcj0bp",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+      "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+      "checkedAt": "2026-10-27T14:42:41+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/626834847_18562647832032275_8388067773085132134_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzgyNTg5ODQ2NDc5MDY2MDg0MTE4NTYyNjQ3ODI2MDMyMjc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=_rORW_lO01UQ7kNvwHGVXKc&_nc_oc=AdqHIR4sXuSkwumk-CuezOTolL6PRkN-6hFDu2xF9axCk0xo8PMXwjo8DyNTtB2zRSI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=NIy_68GWWrXqFXKGCYC3Yw&_nc_ss=7c60f&oh=00_AQMbz0LqYXgWNGUwSxYLYP7ZpeYIyVqwFt5hDmffnGATaw&oe=6AE693B8",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/626834847_18562647832032275_8388067773085132134_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzgyNTg5ODQ2NDc5MDY2MDg0MTE4NTYyNjQ3ODI2MDMyMjc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=_rORW_lO01UQ7kNvwHGVXKc&_nc_oc=AdqHIR4sXuSkwumk-CuezOTolL6PRkN-6hFDu2xF9axCk0xo8PMXwjo8DyNTtB2zRSI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=NIy_68GWWrXqFXKGCYC3Yw&_nc_ss=7c60f&oh=00_AQMbz0LqYXgWNGUwSxYLYP7ZpeYIyVqwFt5hDmffnGATaw&oe=6AE693B8",
+        "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/embed/",
+        "credit": "Rod Martin de Vera · @sessionrod",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Rod Martin de Vera",
+        "width": 720,
+        "height": 405,
+        "contentType": "image/jpeg",
+        "byteLength": 98548,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "name": "Rod Martin de Vera",
+        "handle": "@sessionrod",
+        "profileURL": "https://www.instagram.com/sessionrod",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDUYUmIcj0bp%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDUYUmIcj0bp%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/626834847_18562647832032275_8388067773085132134_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ig_cache_key=MzgyNTg5ODQ2NDc5MDY2MDg0MTE4NTYyNjQ3ODI2MDMyMjc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=_rORW_lO01UQ7kNvwHGVXKc&_nc_oc=AdqHIR4sXuSkwumk-CuezOTolL6PRkN-6hFDu2xF9axCk0xo8PMXwjo8DyNTtB2zRSI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=NIy_68GWWrXqFXKGCYC3Yw&_nc_ss=7c60f&oh=00_AQMbz0LqYXgWNGUwSxYLYP7ZpeYIyVqwFt5hDmffnGATaw&oe=6AE693B8",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiktok-7188464280075881729",
+      "marketId": "kr-3847640c11652321",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+      "sourceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+      "checkedAt": "2026-10-27T14:42:41+00:00",
+      "thumbnail": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8yugFhIEAwxN04tNjfoCqPvojcp0BA5zAUKBC~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=Fpek0SyfNAcdW%2F4NxcxIc13fFZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8yugFhIEAwxN04tNjfoCqPvojcp0BA5zAUKBC~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=Fpek0SyfNAcdW%2F4NxcxIc13fFZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+        "credit": "旅する2人 · @futaritrip1224",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 旅する2人",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 117475,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "name": "旅する2人",
+        "handle": "@futaritrip1224",
+        "profileURL": "https://www.tiktok.com/@futaritrip1224",
+        "evidenceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+        "checkedAt": "2026-10-27T14:42:41+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40futaritrip1224%2Fvideo%2F7188464280075881729",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8yugFhIEAwxN04tNjfoCqPvojcp0BA5zAUKBC~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=Fpek0SyfNAcdW%2F4NxcxIc13fFZk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiktok-7157252775460539650",
+      "marketId": "kr-3847640c11652321",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+      "sourceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+      "checkedAt": "2026-10-27T14:42:42+00:00",
+      "thumbnail": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8858b0ca3c140c983633082eada5a5b_1666427790~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=AHh%2FtIgTUxc8dBvZAGPFHOieOmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8858b0ca3c140c983633082eada5a5b_1666427790~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=AHh%2FtIgTUxc8dBvZAGPFHOieOmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+        "credit": "WAGYU JOURNAL【和牛ジャーナル】 · @wagyu_journal",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · WAGYU JOURNAL【和牛ジャーナル】",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 396591,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "name": "WAGYU JOURNAL【和牛ジャーナル】",
+        "handle": "@wagyu_journal",
+        "profileURL": "https://www.tiktok.com/@wagyu_journal",
+        "evidenceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40wagyu_journal%2Fvideo%2F7157252775460539650",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8858b0ca3c140c983633082eada5a5b_1666427790~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=AHh%2FtIgTUxc8dBvZAGPFHOieOmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiktok-7681275140189031688",
+      "marketId": "kr-3847640c11652321",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+      "sourceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+      "checkedAt": "2026-10-27T14:42:42+00:00",
+      "thumbnail": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYOQgE3RR6bQqAvfydkmsVi6MYVDEBFMcV4Bea~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=w0%2FpOoQQPHJXNWGQjB0Lc4suaaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYOQgE3RR6bQqAvfydkmsVi6MYVDEBFMcV4Bea~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=w0%2FpOoQQPHJXNWGQjB0Lc4suaaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+        "credit": "ないちゃんグルメ · @nai_cafe_gram",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · ないちゃんグルメ",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 564461,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "name": "ないちゃんグルメ",
+        "handle": "@nai_cafe_gram",
+        "profileURL": "https://www.tiktok.com/@nai_cafe_gram",
+        "evidenceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40nai_cafe_gram%2Fvideo%2F7681275140189031688",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYOQgE3RR6bQqAvfydkmsVi6MYVDEBFMcV4Bea~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=w0%2FpOoQQPHJXNWGQjB0Lc4suaaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiktok-7241896447363353863",
+      "marketId": "kr-3847640c11652321",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+      "sourceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+      "checkedAt": "2026-10-27T14:42:42+00:00",
+      "thumbnail": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/4ecc8561b9ba429783da5adeb705f2f1_1686135418~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=kcZJ8I3EGFYfZBVf15Cs7Faq9Gc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/4ecc8561b9ba429783da5adeb705f2f1_1686135418~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=kcZJ8I3EGFYfZBVf15Cs7Faq9Gc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+        "credit": "にいけい🇰🇷韓国旅行楽しむ人 · @niikei1022",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · にいけい🇰🇷韓国旅行楽しむ人",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 206800,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "name": "にいけい🇰🇷韓国旅行楽しむ人",
+        "handle": "@niikei1022",
+        "profileURL": "https://www.tiktok.com/@niikei1022",
+        "evidenceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+        "checkedAt": "2026-10-27T14:42:42+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40niikei1022%2Fvideo%2F7241896447363353863",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/4ecc8561b9ba429783da5adeb705f2f1_1686135418~tplv-tiktokx-origin.image?dr=14575&x-expires=1793282400&x-signature=kcZJ8I3EGFYfZBVf15Cs7Faq9Gc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiktok-7425629979712458000",
+      "marketId": "kr-829b3c4f9a396a90",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+      "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+      "checkedAt": "2026-10-27T14:42:43+00:00",
+      "thumbnail": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8b11513c51841d68642599fd48ccc93_1728914237~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/oQICdi5BwEABlGBifAzIAAAyEUNIzhITpckAyK.image?dr=14573&x-expires=1793282400&x-signature=BsgEz0a0Jjigo35u%2FPliLU%2B42qs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8b11513c51841d68642599fd48ccc93_1728914237~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/oQICdi5BwEABlGBifAzIAAAyEUNIzhITpckAyK.image?dr=14573&x-expires=1793282400&x-signature=BsgEz0a0Jjigo35u%2FPliLU%2B42qs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+        "credit": "biteswithlily · @biteswithlily",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · biteswithlily",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 273962,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "name": "biteswithlily",
+        "handle": "@biteswithlily",
+        "profileURL": "https://www.tiktok.com/@biteswithlily",
+        "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40biteswithlily%2Fvideo%2F7425629979712458000",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/c8b11513c51841d68642599fd48ccc93_1728914237~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/oQICdi5BwEABlGBifAzIAAAyEUNIzhITpckAyK.image?dr=14573&x-expires=1793282400&x-signature=BsgEz0a0Jjigo35u%2FPliLU%2B42qs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    },
+    {
+      "id": "x-1039300341089484800",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "x",
+      "url": "https://x.com/bizinfo1357/status/1039300341089484800",
+      "sourceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+      "checkedAt": "2026-10-27T14:42:43+00:00",
+      "thumbnail": "https://pbs.twimg.com/media/DmxRk6gUUAEXHLi?format=webp&name=large",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://pbs.twimg.com/media/DmxRk6gUUAEXHLi?format=webp&name=large",
+        "sourceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "basis": "original-page-og:image",
+        "evidenceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+        "credit": "중소벤처기업부 · @bizinfo1357",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 중소벤처기업부",
+        "width": 960,
+        "height": 720,
+        "contentType": "image/webp",
+        "byteLength": 158252,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "loaded-in-local-preview",
+        "temporaryURL": false,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language.",
+        "browserCheckedAt": "2026-10-27T14:50:53+00:00"
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "name": "중소벤처기업부",
+        "handle": "@bizinfo1357",
+        "profileURL": "https://x.com/bizinfo1357",
+        "evidenceURL": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fbizinfo1357%2Fstatus%2F1039300341089484800&omit_script=true",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+        "checkedAt": "2026-10-27T14:42:43+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fbizinfo1357%2Fstatus%2F1039300341089484800&omit_script=true",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "finalURL": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2Fbizinfo1357%2Fstatus%2F1039300341089484800&omit_script=true",
+            "status": "available",
+            "note": "oEmbed verifies the author but supplies no thumbnail."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://pbs.twimg.com/media/DmxRk6gUUAEXHLi?format=webp&name=large",
+            "httpStatus": 200,
+            "contentType": "image/webp",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      }
+    }
+  ],
+  "coverage": {
+    "status": "completed-bounded-refresh",
+    "records": 14,
+    "byPlatform": {
+      "instagram": {
+        "records": 8,
+        "verifiedPosters": 8,
+        "verifiedCreators": 8
+      },
+      "tiktok": {
+        "records": 5,
+        "verifiedPosters": 5,
+        "verifiedCreators": 5
+      },
+      "x": {
+        "records": 1,
+        "verifiedPosters": 1,
+        "verifiedCreators": 1
+      }
+    },
+    "verifiedPosters": 14,
+    "verifiedCreators": 14,
+    "verifiedAvatars": 0,
+    "playbackLanguageVerified": 0,
+    "browserPolicyBlockedResponses": 0,
+    "failures": [],
+    "limitations": [
+      "Only these 14 existing post IDs are refreshed; no posts or official channel records are added.",
+      "Instagram and TikTok CDN URLs are temporary and can expire or reject browser hotlinks. Re-run this script to refresh them; keep the source-link fallback.",
+      "HTTP/image decoding verifies server-side availability at checkedAt, not browser rendering or future availability.",
+      "Instagram prefers the exact author-matched EmbeddedMediaImage from public /embed/ HTML. A same-origin or same-site CORP image is excluded even when HTTP 200; no referrer is forged to bypass that policy.",
+      "Creator verification means exact-post authorship, not a platform verification badge. No avatars are inferred or added.",
+      "Existing language, caption-only evidence, media type and playback eligibility are unchanged. No audio, subtitle or on-screen language is verified.",
+      "Only public official pages/oEmbed and their original image URLs are used. No login, credentials, cookie jar, access bypass, media rehosting or substitute images."
+    ],
+    "rerun": "python3 scripts/refresh_social_previews.py",
+    "browserCheck": {
+      "checkedAt": "2026-10-27T14:50:53+00:00",
+      "surface": "Local homepage in in-app browser; all 14 post cards visited using carousel controls",
+      "loadedPosters": 14,
+      "platforms": {
+        "instagram": 8,
+        "tiktok": 5,
+        "x": 1
+      },
+      "mobile": "390px market detail page: first 3 Instagram images loaded; no document or card overflow",
+      "note": "Current availability only; signed original URLs may expire."
+    }
+  }
+}

@@ -1,0 +1,64 @@
+.national-page { --paper: #f5f3ee; --paper-2: #eae8e1; --ink: #162c48; --ink-2: #33465c; --muted: #626c75; --line: #d5d9dc; --line-2: #aab3bb; --green: #203e63; --green-2: #102a48; --green-soft: #e8edf4; --persimmon: #b74323; --radius: 4px; --radius-lg: 6px; }
+.national-page .ticker { background: #162c48; color: #f5f3ee; }
+.national-page .topbar { border-bottom: 1px solid #162c48; background: #f5f3ee; }
+.national-page .brand { letter-spacing: -.06em; color: #162c48; }
+.national-page .brand::before { content: 'M'; display: grid; place-items: center; width: 30px; height: 30px; background: #b74323; color: #fff; font-size: 20px; border-radius: 3px; transform: rotate(-5deg); }
+.national-page .btn,.national-page input,.national-page select,.national-page .panel { border-radius: 4px; }
+.national-page .btn--primary { background: #203e63; }
+.national-page :where(a,button,input,select):focus-visible { outline-color: #b74323; }
+.national-page .eyebrow,.atlas-index { color: #a5371c; font-size: .7rem; letter-spacing: .11em; font-weight: 750; }
+.national-intro { position: relative; border-bottom: 2px solid #162c48; padding: 46px 0 34px; margin-bottom: 24px; }
+.national-intro h1 { font-size: clamp(2.25rem,4.8vw,4.2rem); line-height: 1.14; letter-spacing: -.06em; max-width: 720px; font-weight: 800; }
+.national-intro .national-secondary { padding: 16px; border: 1px solid #162c48; text-decoration: none; background: #eae8e1; }
+.national-page .national-search { background: #eae8e1; border: 0; border-left: 4px solid #b74323; border-radius: 0; }
+.national-grid { gap: 0; border-top: 1px solid #162c48; border-left: 1px solid var(--line); }
+.national-card { border-radius: 0; border: 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fffefa; padding: 26px; position: relative; }
+.national-card:hover { background: #edf0f4; }
+.national-card h3 { font-size: 1.3rem; letter-spacing: -.035em; }
+.national-card__region { color: #a5371c; font-weight: 600; }
+.national-card__bottom { border-top-style: dashed; font-variant-numeric: tabular-nums; }
+.national-page .media-card { border-radius: 4px; background: #fffefa; }
+.national-page .media-caption { border-top: 3px solid #b74323; }
+.national-page .national-market-head { border-bottom: 3px solid #162c48; margin-bottom: 24px; }
+.national-page .national-market-head h1 { font-size: clamp(2.4rem,5vw,4rem); font-weight: 800; }
+.national-page .national-market-head .market-photo img { border-radius: 0; }
+.national-map h1 { margin-top: 34px; font-size: clamp(2rem,4vw,3.4rem); font-weight: 800; }
+.national-map #mapSearchForm { background: #eae8e1; border-left: 4px solid #b74323; padding: 18px; }
+.national-map .mapframe { border: 1px solid #162c48; border-radius: 4px; }
+.national-map .mrow { border-radius: 0; border: 0; border-bottom: 1px solid var(--line); padding: 16px 8px; }
+.national-map .mrow[aria-pressed="true"] { box-shadow: inset 3px 0 #b74323; background: #e8edf4; }
+.national-map .panel { background: #fffefa; }
+.archive-heading { display: flex; align-items: baseline; gap: 20px; border-top: 2px solid #162c48; padding-top: 20px; margin: 32px 0 16px; }
+.archive-heading h2 { margin: 0; font-size: 1.6rem; }
+.archive-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.archive-link { display: block; padding: 20px; border: 1px solid #d5d9dc; border-radius: 4px; color: #162c48; background: #fffefa; text-decoration: none; }
+.archive-link:hover { border-color: #203e63; background: #edf0f4; }
+.archive-link h3 { font-size: 1rem; margin: 12px 0; line-height: 1.5; }
+.archive-link h3 span { color: #b74323; }
+.archive-kind { font-size: .7rem; color: #a5371c; font-weight: 700; }
+.archive-link p,.archive-link small { color: #626c75; font-size: .78rem; }
+.archive-empty { grid-column: 1/-1; padding: 20px 0; color: #626c75; }
+.archive-detail-link { display: inline-block; margin: 16px 0; color: #203e63; text-decoration: underline; text-underline-offset: 4px; }
+.archive-dialog { width: min(1040px,calc(100% - 32px)); max-width: none; max-height: 90dvh; padding: 0; border: 1px solid #162c48; border-radius: 6px; background: #f5f3ee; color: #162c48; overflow: auto; }
+.archive-dialog::backdrop { background: #091b32b8; }
+.archive-dialog-head { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: start; gap: 16px; padding: 22px 28px; background: #f5f3ee; border-bottom: 1px solid #162c48; }
+.archive-dialog-head h2 { margin: 6px 0; font-size: 1.6rem; }
+.archive-dialog-head p { margin: 0; font-size: .82rem; }
+.archive-dialog-body { padding: 24px 28px; }
+.archive-plan-label { display: grid; gap: 8px; font-size: .8rem; font-weight: 600; }
+.archive-plan-select { padding: 12px; background: #fff; border: 1px solid #aab3bb; font: inherit; }
+.archive-zoom { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+.archive-zoom output { font-variant-numeric: tabular-nums; min-width: 42px; font-size: .85rem; }
+.archive-original { margin-left: auto; font-size: .85rem; text-decoration: underline; }
+.archive-image-stage { max-height: 55dvh; overflow: auto; background: #fff; border: 1px solid #d5d9dc; }
+.archive-plan-image { display: block; width: 100%; max-width: none; height: auto; }
+.archive-location { width: 100%; height: 380px; border: 1px solid #aab3bb; }
+.archive-fallback { padding: 16px; border-left: 3px solid #b74323; background: #eae8e1; line-height: 1.8; }
+.archive-image-error { color: #a5371c; }
+.archive-plan-meta a { text-decoration: underline; }
+.archive-open { margin: 6px 0 24px; }
+.archive-external-plan { padding: 20px; margin-bottom: 20px; border: 1px solid #aab3bb; background: #fffefa; }
+.national-page .market-jump { flex-wrap: wrap; row-gap: 12px; }
+.atlas-filter { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: .85rem; }
+.atlas-filter input { accent-color: #b74323; width: 18px; height: 18px; }
+@media(max-width:600px) { .archive-links { grid-template-columns: 1fr; }.archive-heading { flex-wrap: wrap; gap: 8px; }.archive-dialog-head,.archive-dialog-body { padding: 16px; }.archive-dialog-head h2 { font-size: 1.25rem; }.archive-dialog { width: calc(100% - 16px); max-height: 94dvh; }.archive-close { flex-shrink: 0; }.national-intro { padding-top: 30px; }.national-page .brand::before { width: 24px; height: 24px; font-size: 17px; } }

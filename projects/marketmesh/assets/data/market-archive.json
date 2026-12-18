@@ -1,0 +1,763 @@
+{
+  "checkedAt": "2026-10-05",
+  "policy": "Curated exact-market matches only. External originals are linked/embedded, not copied. A verified source does not certify the layout is current. Missing coverage is explicitly shown.",
+  "layouts": [
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "title": "남대문시장 상가·골목·편의시설 안내도",
+      "kind": "market-area-map",
+      "publisher": "남대문관광특구 남대문시장",
+      "source": "https://www.namdaemunmarket.co.kr/05_cst/02.php",
+      "image": "https://www.namdaemunmarket.co.kr/images/common/map_facilities_bg_kor.png",
+      "scope": "상가 건물 A·B·C·D·E·F·G동, 골목, 게이트 1–8 및 편의시설. 개별 층의 점포 배치도는 아닙니다.",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "inline",
+      "matchEvidence": "Official Namdaemun market Customer Center > Facilities page embeds this exact image. Visually checked labels identify the market's buildings, gates and alleys; it does not plot individual tenants.",
+      "translations": {
+        "en": {
+          "title": "Namdaemun Market · buildings, alleys & facilities",
+          "scope": "Market buildings A–G, alleys, gates 1–8 and facilities. Not an individual-floor stall plan."
+        }
+      }
+    },
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "title": "마포농수산물시장 · 1층 매장배치도",
+      "kind": "stall-plan",
+      "publisher": "서울특별시 마포구시설관리공단",
+      "source": "https://www.mfmc.or.kr/view/market/menu2_3.php",
+      "image": "https://www.mfmc.or.kr/images/nong/market_map_1f_20250829.jpg",
+      "scope": "1층 전체 평면: 채소매장·과일매장·수산매장의 개별 호수와 점포 구획, 다농마트, 통로, 출입구 1~9. 일부 작은 상호는 원본 해상도에서 판독이 어렵다.",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "inline",
+      "matchEvidence": "The municipal operator's page and original 1000×572 image explicitly identify 마포농수산물시장 1층 매장배치도, with numbered stalls and interior aisles. The operator address 월드컵로 235 matches the canonical market. Exact image URL observed on the source page. Visual inspection and cross-site image loading in the local preview succeeded on 2026-10-05. The drawing is dated 2025-07-31, not the date inferred from its filename. No media was copied locally.",
+      "shopNames": [
+        "다농마트"
+      ],
+      "translations": {
+        "en": {
+          "title": "Mapo Agricultural & Marine Products Market · first-floor shop layout",
+          "scope": "First-floor numbered vegetable, fruit and seafood stalls, Danong Mart, aisles and entrances 1–9. Some small shop labels are difficult to read at the publisher’s resolution."
+        }
+      },
+      "asOf": "2025-07-31"
+    },
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "title": "마포농수산물시장 · 2층 부대시설 배치도",
+      "kind": "stall-plan",
+      "publisher": "서울특별시 마포구시설관리공단",
+      "source": "https://www.mfmc.or.kr/view/market/menu2_4.php",
+      "image": "https://www.mfmc.or.kr/images/nong/market_map_2f_20250829.jpg",
+      "scope": "2층 부대시설 평면: 식당·사무실·상인회·체육시설의 호수와 구획, 계단·엘리베이터·화장실 및 1층 수산매장 연결 통로. 1층 농수산물 점포 배치와는 별도 층이다.",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "inline",
+      "matchEvidence": "The municipal operator's page and original 1000×698 image identify 마포농수산물시장 2층 부대시설 배치도. Observed numbered rooms include 213호 남도밥상, 214호 바다식당, 218호 전주식당 and 220호 신안밥상. Despite an incorrect 1층 HTML alt, the visible heading and drawing establish the second floor. The operator address 월드컵로 235 matches the canonical market. Exact image URL observed on the source page. Original image and cross-site local preview loading succeeded on 2026-10-05. No media was copied locally.",
+      "shopNames": [
+        "남도밥상",
+        "바다식당",
+        "전주식당",
+        "신안밥상"
+      ],
+      "translations": {
+        "en": {
+          "title": "Mapo Agricultural & Marine Products Market · second-floor facilities",
+          "scope": "Second-floor restaurants, offices, merchants’ association and sports facilities, stairs, lifts and toilets. Separate from the first-floor produce and seafood stalls."
+        }
+      },
+      "asOf": "2025-07-31"
+    },
+    {
+      "marketId": "kr-8d634306a61c9647",
+      "title": "동서시장 · 서울시 S-Map 1층 실내지도 공개 화면",
+      "kind": "indoor-map-preview",
+      "publisher": "서울특별시 · 내 손안에 서울",
+      "source": "https://mediahub.seoul.go.kr/archives/2017104",
+      "image": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/02/eMdklHbPqdPUgPmjDqJUqNbpSIKXHEUb.jpg",
+      "scope": "청량리동서시장 1F의 3차원 실내 점포지도 화면 예시. 통로를 따라 배치된 점포 라벨과 상점주소 목록이 보이는 부분 화면이며, 전체 점포를 판독할 수 있는 완전한 2D 평면도는 아니다. 경동시장이나 청량리전통시장에 배정하지 않는다.",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2026-02-10",
+      "display": "inline",
+      "matchEvidence": "Seoul's announcement captions the exact 760×456 image 청량리동서시장 실내지도; the screenshot selects 청량리동서시장 1F and shows mapped shop labels, aisles and 신화상사, 미과상회, 팔도상회 in its shop panel. The city register https://news.seoul.go.kr/economy/archives/574563 matches 동서시장 at 왕산로33길 13 / 제기동 650. This partial visual is assigned only to Dongseo, not the neighbouring markets also mentioned in the article. Source image URL and S-Map navigation instructions were observed on the publisher page. Image loading in the cross-site local preview succeeded on 2026-10-05; live S-Map interaction was not tested. No media was copied locally.",
+      "shopNames": [
+        "신화상사",
+        "미과상회",
+        "팔도상회"
+      ],
+      "translations": {
+        "en": {
+          "title": "Dongseo Market · official S-Map indoor-map preview",
+          "scope": "Partial screenshot of Cheongnyangni Dongseo Market’s first-floor indoor shop map. Not a complete, legible 2D floor plan; does not cover the neighbouring Gyeongdong Market.",
+          "interactiveInstructions": "In S-Map, choose Layers → Indoor map, then search 청량리동서시장. This opens the city service, not a direct market view."
+        }
+      },
+      "interactiveUrl": "https://smap.seoul.go.kr/",
+      "interactiveInstructions": "S-Map에서 우측 상단 ‘레이어’ → ‘실내지도’ → ‘청량리동서시장’을 검색하세요. 시장 바로가기가 아닌 서울시 서비스 첫 화면으로 연결합니다."
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "title": "원주중앙시장 · 가동 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/1_%EA%B0%80%EB%8F%99_1%EC%B8%B5_scale.jpg",
+      "scope": "가동 1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "title": "원주 자유시장 · 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/2__1%EC%B8%B5_scale.jpg",
+      "scope": "1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "title": "도래미시장 · 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/3__1%EC%B8%B5_scale.jpg",
+      "scope": "1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-a01b0b2c9eb24867",
+      "title": "민속풍물시장 · 가동 좌측",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/4_%EA%B0%80%EB%8F%99_%EC%A2%8C%EC%B8%A1_scale.jpg",
+      "scope": "가동 좌측",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-aa94bb9c6c986937",
+      "title": "원주남부시장 · 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/5__1%EC%B8%B5_scale.jpg",
+      "scope": "1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-025d45bea9d0c2ef",
+      "title": "북원상가시장 · 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/6__1%EC%B8%B5_scale.jpg",
+      "scope": "1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-b6b587024939a58e",
+      "title": "문막시장 · 1층",
+      "kind": "stall-plan",
+      "publisher": "원주시청",
+      "source": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+      "image": "https://www.wonju.go.kr/site/tdmarket/images/marketImg/7__1%EC%B8%B5_scale.jpg",
+      "scope": "1층",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "external"
+    },
+    {
+      "marketId": "kr-d3938ffdff72e723",
+      "title": "서산동부전통시장 · 구역 안내도",
+      "kind": "area-map",
+      "publisher": "서산시청",
+      "source": "https://www.seosan.go.kr/www/contents.do?key=1522",
+      "image": "https://www.seosan.go.kr/site/www/images/contents/cnt1522.jpg",
+      "scope": "시장 구역·주변시설 (개별 점포 배치도 아님)",
+      "checkedAt": "2026-10-05",
+      "publishedAt": null,
+      "display": "embedded"
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram-mangwon-kto-india",
+      "tags": [
+        "KTOIndia",
+        "VisitKorea",
+        "ImagineYourKorea",
+        "MangwonMarket",
+        "KoreaFoodTour",
+        "StreetFoodGoals",
+        "ExploreKorea",
+        "TasteKorea"
+      ],
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "social-post",
+      "platform": "instagram",
+      "title": "망원시장의 길거리 음식 · 한국관광공사",
+      "publisher": "한국관광공사 뉴델리 · @kto_india",
+      "url": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+      "publishedAt": "2025-01-19",
+      "checkedAt": "2026-10-05",
+      "embedStatus": "available-at-check",
+      "matchEvidence": "Public caption explicitly locates the video at Mangwon Market, Seoul, South Korea. KTO New Delhi's official page https://english.visitkorea.or.kr/svc/br/INDIAoffice links the publisher account.",
+      "context": "방문 영상입니다. 영상 속 가격과 영업 정보는 현재와 다를 수 있습니다."
+    },
+    {
+      "id": "instagram-gwangjang-baetrip",
+      "tags": [
+        "baetripkorea",
+        "gwangjangmarket",
+        "seoulfood",
+        "koreanfood",
+        "koreanstreetfood"
+      ],
+      "marketId": "kr-3847640c11652321",
+      "kind": "social-post",
+      "platform": "instagram",
+      "title": "광장시장 먹거리 방문기",
+      "publisher": "Bae · @baetrip_korea",
+      "url": "https://www.instagram.com/reel/DdJDV6RP91U/",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "embedStatus": "available-at-check",
+      "matchEvidence": "Public caption explicitly names Gwangjang Market and Seoul. Exact market identity corroborated by https://english.visitseoul.net/area/Gwangjang-Market/ENP000286.",
+      "context": "독립 제작자의 방문 기록이며 시장 공식 안내가 아닙니다."
+    },
+    {
+      "id": "instagram-mangwon-tteokgalbi-foodies",
+      "tags": [
+        "망원떡갈비",
+        "망원동맛집",
+        "망원시장맛집",
+        "망원시장가볼만한곳",
+        "길거리음식",
+        "떡갈비맛집",
+        "맛집",
+        "먹방",
+        "먹스타그램",
+        "홍대",
+        "망원동",
+        "합정"
+      ],
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "social-post",
+      "platform": "instagram",
+      "title": "망원시장 망원떡갈비 · 점포 방문 영상",
+      "publisher": "푸디스 · @foodies_023",
+      "url": "https://www.instagram.com/reel/CxHokcLNx64/",
+      "shops": [
+        "망원떡갈비"
+      ],
+      "publishedAt": "2023-09-12",
+      "checkedAt": "2026-10-05",
+      "embedStatus": "available-at-check",
+      "matchEvidence": "Public caption names 망원떡갈비 inside 망원시장, lists mild/spicy tteokgalbi and address 서울 마포구 포은로8길 25.",
+      "context": "2023년 게시물에 소개된 망원떡갈비입니다. 당시 소개 품목은 순한맛·매운맛 떡갈비이며, 현재 영업·메뉴·주소는 확인되지 않았습니다."
+    },
+    {
+      "id": "article-yna-sokcho-pedestrian-20260708",
+      "marketId": "kr-a728adb017db4641",
+      "kind": "article",
+      "title": "속초시, 관광수산시장 '시간제 차 없는 거리' 20일부터 시행",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20260708057400062",
+      "publishedAt": "2026-07-08",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "원문이 강원 속초시 속초관광수산시장·상인회를 명시하고 중앙시장로 및 중앙로147번길 보행환경 개선을 보도. 별도 속초종합중앙시장에 중복 배정하지 않음."
+    },
+    {
+      "id": "article-yna-gangneung-jungang-20251120",
+      "marketId": "kr-b34558a0f035869e",
+      "kind": "article",
+      "title": "강릉시, 60억 투입해 '중앙시장·곶감전길' 보행 안전 강화",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20251120048400062",
+      "publishedAt": "2025-11-20",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "강릉시 중앙시장, 남대천 공영주차장·곶감전길 주변 정비 기사. canonical 강릉시 금성로21 중앙시장과 도시·시장명 일치. 송고일 확인."
+    },
+    {
+      "id": "article-nongmin-danyang-garlic-20250811",
+      "marketId": "kr-6678b712779b7ce3",
+      "kind": "article",
+      "title": "드라큘라도 반한 OO…단양구경시장 ‘미식축제’ 흥행",
+      "publisher": "농민신문",
+      "url": "https://www.nongmin.com/article/20250811500144",
+      "publishedAt": "2025-08-11",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "제목·본문·사진의 충북 단양구경시장 마늘 음식 행사. canonical 단양구경시장(단양인정시장)과 일치. 입력일 기준, 수정일2025-08-13과 구분."
+    },
+    {
+      "id": "article-donga-cheongju-yukgeori-20251216",
+      "marketId": "kr-edfc0705b867538d",
+      "kind": "article",
+      "title": "육거리 夜시장 시즌3는 ‘포차 페스타’",
+      "publisher": "동아일보",
+      "url": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+      "publishedAt": "2025-12-16",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "충북 청주 육거리종합시장을 명시한 야시장 기사. URL날짜와 달리 본문 입력시각2025-12-16 03:00을 사용."
+    },
+    {
+      "id": "article-joongdo-gongju-sanseong-20260721",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "kind": "article",
+      "title": "공주산성시장 밤마실 야시장, 상반기 2만9천명 다녀갔다",
+      "publisher": "중도일보",
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20260721010005866",
+      "publishedAt": "2026-07-21",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "공주시 공주산성시장 밤마실야시장 운영 결과·먹거리·휴식공간 계획을 보도. 다른 지역 산성시장과 구분. 원문 승인2026-07-21 09:50 확인."
+    },
+    {
+      "id": "article-yna-gwangju-songjeong1913-20250909",
+      "marketId": "kr-950a1459533d7428",
+      "kind": "article",
+      "title": "[광주 광산소식] 12∼13일 광주 송정역시장 주변서 남도맛축제",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20250909107900054",
+      "publishedAt": "2025-09-09",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "본문 행사 장소가 광주 광산구1913송정역시장 일대로 명시. 송정매일시장·송정5일시장과 구분. 송고일 확인."
+    },
+    {
+      "id": "guide-visitjeju-dongmun-500745",
+      "marketId": "kr-f106398145bf73bb",
+      "kind": "guide",
+      "title": "동문재래시장",
+      "publisher": "제주관광공사 · 비짓제주",
+      "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "제주시 관덕로14길20, 이도일동1436-7과 시장명 일치. 동문공설시장·동문수산시장·동문시장(주)와 구분."
+    },
+    {
+      "id": "guide-visitjeju-seogwipo-olle-500731",
+      "marketId": "kr-18c50a564b9d8824",
+      "kind": "guide",
+      "title": "서귀포매일올레시장",
+      "publisher": "제주관광공사 · 비짓제주",
+      "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "서귀포시 중앙로62번길18, 서귀동277-1 및 정확한 시장명 일치."
+    },
+    {
+      "id": "article-yeongnam-hyeonpung-20260617",
+      "marketId": "kr-3d529cf1dc47c7df",
+      "kind": "article",
+      "title": "[대구 전통시장은 살아있다 ②] 성공한 인큐베이팅모델 현풍백년도깨비시장 청년몰",
+      "publisher": "영남일보",
+      "url": "https://www.yeongnam.com/web/view.php?key=20260617025385926",
+      "publishedAt": "2026-06-17",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "제목·현장 사진·본문에 대구 달성군 현풍읍 현풍백년도깨비시장 내부 청년몰 취재를 명시."
+    },
+    {
+      "id": "guide-daejeontour-hanmin-25",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "kind": "guide",
+      "title": "한민시장",
+      "publisher": "대전광역시 · 대전관광",
+      "url": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5",
+      "publishedAt": "2025-09-01",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "시장명과 대전 서구 도솔로308번길27 일치. 공식 게시 시각2025.09.01 표시."
+    },
+    {
+      "id": "guide-gwangju-songjeong1913-83",
+      "marketId": "kr-950a1459533d7428",
+      "kind": "guide",
+      "title": "1913 송정역시장",
+      "publisher": "광주관광 · 오매광주",
+      "url": "https://tour.gwangju.go.kr/home/tour/info/shopping/002.cs?act=view&infoId=83",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "광주송정역 건너 송정역전매일시장이라는 원문 설명으로 식별. 송정로8번길 번지는 원문13/원자료33으로 다름. 별도 송정매일시장·송정5일시장과 구분."
+    },
+    {
+      "id": "guide-kto-access-gwangju-yangdong",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "kind": "guide",
+      "title": "광주 양동시장",
+      "publisher": "한국관광공사 · 열린관광 모두의 여행",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2b187b38-6b85-48e0-90cb-ceacc640cc84",
+      "publishedAt": "2021-05-07",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "광주 서구 천변좌로238과 시장명 일치. 인접 양동복개상가·양동수산전통시장과 구분. 표시된 등록일."
+    },
+    {
+      "id": "guide-jeonju-nambu-nightmarket-16085",
+      "marketId": "kr-520f9403b2dba5a8",
+      "kind": "guide",
+      "title": "남부시장 한옥마을 야시장",
+      "publisher": "전주시 · 비짓전주",
+      "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16085&menuCd=DOM_000000101006003000&paging=ok&startPage=1",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "남부시장 내부 야시장 안내. 전주시 완산구 풍남문1길19-3 일치."
+    },
+    {
+      "id": "guide-kto-access-gangneung-jungang",
+      "marketId": "kr-b34558a0f035869e",
+      "kind": "guide",
+      "title": "강릉 중앙시장",
+      "publisher": "한국관광공사 · 열린관광 모두의 여행",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4",
+      "publishedAt": "2021-05-07",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "강릉시 금성로21(성남동) 일치. 본문 인접 성남시장을 별도로 설명. 등록일 기준."
+    },
+    {
+      "id": "guide-kto-kmarket-sokcho",
+      "marketId": "kr-a728adb017db4641",
+      "kind": "guide",
+      "title": "[K-관광마켓] 강원 속초관광수산시장",
+      "publisher": "한국관광공사 · 대한민국 구석구석",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=76685407-2662-47bf-a76f-bac4f4383b27",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "속초관광수산시장 및 중앙시장로6길4 일치. 속초종합중앙시장과 구분. 작성2023년6월까지 확인, 게시일 null."
+    },
+    {
+      "id": "guide-incheon-sinpo-ITD21122715161333869",
+      "marketId": "kr-ed403cdd3569f0cd",
+      "kind": "guide",
+      "title": "신포국제시장",
+      "publisher": "인천투어",
+      "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122715161333869",
+      "publishedAt": "2021-12-27",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "신포시장→신포국제시장 개명 원문 확인. 우현로49번길11-5 일치. 원문 제물포구/원자료 중구는 표기 차이. 최초등록일 기준."
+    },
+    {
+      "id": "guide-kto-access-suwon-motgol",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "kind": "guide",
+      "title": "못골종합시장 (못골시장)",
+      "publisher": "한국관광공사 · 열린관광 모두의 여행",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326",
+      "publishedAt": "2021-05-07",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "수원시 팔달구 지동 못골종합시장. 원문 수원천로258번길10-12/원자료 수원천로254로 주소 표기가 다름. 시장명·지역을 기준으로 연결했으며 주소를 수정하지 않음. 등록일 기준."
+    },
+    {
+      "id": "guide-kto-kmarket-danyang-gugyeong",
+      "marketId": "kr-6678b712779b7ce3",
+      "kind": "guide",
+      "title": "[K-관광마켓] 충북 단양구경시장",
+      "publisher": "한국관광공사 · 대한민국 구석구석",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5dd2c5bf-acf8-4461-8080-9ff2636d85e5",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "단양구경시장과 단양군 단양읍 도전5길31 일치. 작성2023년6월까지만 확인하여 게시일 null."
+    },
+    {
+      "id": "guide-chungnam-gongju-sanseong-1374",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "kind": "guide",
+      "title": "［전통시장］공주 산성시장",
+      "publisher": "충청남도 · 충남관광",
+      "url": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1374",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "공주산성시장 및 공주시 용당길22 일치. 국고개길11 산성시장활성화구역과 구분."
+    },
+    {
+      "id": "guide-kto-access-cheongju-yukgeori",
+      "marketId": "kr-edfc0705b867538d",
+      "kind": "guide",
+      "title": "청주 육거리종합시장",
+      "publisher": "한국관광공사 · 열린관광 모두의 여행",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99c0742d-6c6b-44fa-8de5-7d979a344032",
+      "publishedAt": "2021-05-07",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "청주시 상당구 석교동 육거리종합시장 명시. 원문 석교동131/원자료 석교동60-4는 주소 차이. 등록일 기준."
+    },
+    {
+      "id": "guide-yesan-tourstory-market-food",
+      "marketId": "kr-c98556213be66cfd",
+      "kind": "guide",
+      "title": "예산 문화관광 답사기_먹거리",
+      "publisher": "예산군",
+      "url": "https://www.yesan.go.kr/html/tour_story/story01.html",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "예산시장 전용 절에서 예산군 예산읍 형제고개로967을 명시. 다른 소개시장에 중복배정하지 않음."
+    },
+    {
+      "id": "ganghwa-kakao-june-2025",
+      "marketId": "kr-8146255588559174",
+      "kind": "social-post",
+      "platform": "kakao",
+      "title": "강화풍물시장 오!뉴월 축제",
+      "publisher": "강화풍물시장 · 카카오톡채널",
+      "url": "https://pf.kakao.com/_bxdnHG/109709868",
+      "thumbnail": "https://k.kakaocdn.net/dn/QfJZg/btsOArbuw2c/KjR0h97YMVeJo6Lhbx34JK/img_l.jpg",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "context": "지난 행사 기록 · 2025년 6월 20–21일 안내. 현재 행사 일정이 아닙니다.",
+      "matchEvidence": "Original Kakao og:title and og:article:author name 강화풍물시장; description locates June 2025 event at that market."
+    },
+    {
+      "id": "ganghwa-kakao-night-2025",
+      "marketId": "kr-8146255588559174",
+      "kind": "social-post",
+      "platform": "kakao",
+      "title": "강화풍물파머스마켓 · 야시장 개장 안내",
+      "publisher": "강화풍물시장 · 카카오톡채널",
+      "url": "https://pf.kakao.com/_bxdnHG/109158811",
+      "thumbnail": "https://k.kakaocdn.net/dn/oJHa3/btsNxBMMUJV/UbmvK6lIKc402QgGnK1tj0/img_l.jpg",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "context": "지난 행사 기록 · 2025년 4–5월 야시장 안내. 현재 행사 일정이 아닙니다.",
+      "matchEvidence": "Original Kakao metadata identifies 강화풍물시장 and April 25, 2025 opening at 강화풍물시장 앞 광장."
+    },
+    {
+      "id": "ganghwa-incheon-tour-20240612",
+      "marketId": "kr-8146255588559174",
+      "kind": "guide",
+      "title": "강화에서 사야 할 모든 것은 여기 있다, 강화풍물시장",
+      "publisher": "인천투어 · 인천관광공사",
+      "url": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA24061216292319067",
+      "publishedAt": "2024-06-12",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Publisher identifies 강화풍물시장 at 인천 강화군 강화읍 중앙로 17-9, matching the canonical address."
+    },
+    {
+      "id": "gajwa-incheon-tour-20211227",
+      "marketId": "kr-43ace9d1146056c7",
+      "kind": "guide",
+      "title": "가좌시장 · 인천투어 여행 안내",
+      "publisher": "인천투어 · 인천관광공사",
+      "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122710290336855",
+      "publishedAt": "2021-12-27",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Official tourism guide identifies 가좌시장 in Incheon 서구/서해구, same public phone 032-584-5006; alternate entrance address 원적로96번길26. No coordinates/address overwritten."
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "보도자료",
+      "title": "600년 역사 남대문시장, 편의 높이고 매력 더한 '감성가로'로 재탄생",
+      "language": "ko",
+      "translations": {
+        "en": {
+          "title": "Namdaemun Market street improvements",
+          "summary": "Jung-gu’s July 2026 announcement describes improvements to visitor convenience and the market streetscape. Read the dated announcement for the project details."
+        },
+        "ko": {
+          "title": "남대문시장 거리 환경 개선 소식",
+          "summary": "중구청이 2026년 7월 발표한 시장 거리 환경과 이용 편의 개선 소식입니다. 사업 내용은 당시 보도자료를 확인해주세요."
+        }
+      },
+      "publisher": "서울 중구청",
+      "url": "https://www.junggu.seoul.kr/news/content.do?cid=1459058425&cmsid=16207&mode=view",
+      "publishedAt": "2026-07-07",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-3847640c11652321",
+      "kind": "보도자료",
+      "title": "서울시, 광장시장 '위생·상거래·안전' 종합점검 실시… 신뢰 회복 총력",
+      "language": "ko",
+      "translations": {
+        "en": {
+          "title": "Seoul announces Gwangjang Market inspections",
+          "summary": "A May 2026 city announcement concerning hygiene, trading practices and safety checks at Gwangjang Market. This is a dated announcement, not a current inspection certificate."
+        },
+        "ko": {
+          "title": "광장시장 위생·상거래·안전 점검 안내",
+          "summary": "서울시가 2026년 5월 발표한 광장시장 종합점검 소식입니다. 과거 발표 자료이며 현재 상태를 인증하는 정보는 아닙니다."
+        }
+      },
+      "publisher": "서울특별시",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464",
+      "publishedAt": "2026-05-20",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "시민기사",
+      "title": "우리집 식탁이 맛집으로! '서울시 밀키트'로 든든하게 한 끼 해결",
+      "language": "ko",
+      "translations": {
+        "en": {
+          "title": "A citizen report on Seoul market meal kits",
+          "summary": "A May 2025 citizen article about Seoul’s market meal kits. Product availability and the program’s current status should be checked separately."
+        },
+        "ko": {
+          "title": "서울시 밀키트 시민 방문기",
+          "summary": "2025년 5월 게재된 서울시 밀키트 체험 기사입니다. 현재 판매 여부와 사업 운영 상태는 별도 확인이 필요합니다."
+        }
+      },
+      "publisher": "내 손안에 서울 · 안희진",
+      "url": "https://mediahub.seoul.go.kr/archives/2014597",
+      "publishedAt": "2025-05-28",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-829b3c4f9a396a90",
+      "kind": "관광안내",
+      "title": "부산 먹방의 성지 부평깡통시장",
+      "publisher": "비짓부산",
+      "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301003001000&uc_seq=400",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-659b702150eb431c",
+      "kind": "점포 리뷰 모음",
+      "title": "경창상가 내 마산집 · 방문자 리뷰",
+      "publisher": "다이닝코드",
+      "url": "https://www.diningcode.com/profile.php?rid=o4R7qcTcQzBY",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "공식 SNS 채널",
+      "title": "남대문시장 Instagram",
+      "translations": {
+        "en": {
+          "title": "Namdaemun Market on Instagram",
+          "summary": "An account linked from the market’s official website. This opens the profile, not an individual embedded Reel."
+        }
+      },
+      "publisher": "남대문시장 홈페이지에서 연결한 계정",
+      "url": "https://www.instagram.com/namdaemunglobalmarket/",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "공식 블로그",
+      "title": "남대문시장 네이버 블로그",
+      "translations": {
+        "en": {
+          "title": "Namdaemun Market’s Naver blog",
+          "summary": "A blog linked from the market’s official website. Open the original or use the translation link to read its posts."
+        }
+      },
+      "publisher": "남대문시장 홈페이지에서 연결한 계정",
+      "url": "https://blog.naver.com/namdaemunmarket",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "kind": "뉴스",
+      "title": "원주만두축제와 중앙동 전통시장",
+      "publisher": "뉴스핌 · 이형섭",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "publishedAt": "2025-10-26",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "kind": "뉴스",
+      "title": "원주만두축제와 중앙동 전통시장",
+      "publisher": "뉴스핌 · 이형섭",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "publishedAt": "2025-10-26",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "kind": "뉴스",
+      "title": "원주만두축제와 중앙동 전통시장",
+      "publisher": "뉴스핌 · 이형섭",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "publishedAt": "2025-10-26",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "kind": "공식 안내",
+      "title": "원주중앙시장 · 가동 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "kind": "공식 안내",
+      "title": "원주 자유시장 · 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "kind": "공식 안내",
+      "title": "도래미시장 · 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-a01b0b2c9eb24867",
+      "kind": "공식 안내",
+      "title": "민속풍물시장 · 가동 좌측",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-aa94bb9c6c986937",
+      "kind": "공식 안내",
+      "title": "원주남부시장 · 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-025d45bea9d0c2ef",
+      "kind": "공식 안내",
+      "title": "북원상가시장 · 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-b6b587024939a58e",
+      "kind": "공식 안내",
+      "title": "문막시장 · 1층",
+      "publisher": "원주시청",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "marketId": "kr-d3938ffdff72e723",
+      "kind": "공식 안내",
+      "title": "서산동부전통시장 · 구역 안내도",
+      "publisher": "서산시청",
+      "url": "https://www.seosan.go.kr/www/contents.do?key=1522",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    }
+  ]
+}

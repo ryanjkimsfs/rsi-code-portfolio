@@ -1,0 +1,132 @@
+{
+  "markets": [{
+    "id": "kr-yeongdeungpo-traditional", "name": "영등포전통시장",
+    "province": "서울특별시", "district": "영등포구",
+    "address": "서울 영등포구 영등포동2가 30-1", "landAddress": null,
+    "type": null, "schedule": null, "lat": null, "lng": null,
+    "stallCount": null, "products": [], "vouchers": null, "website": null,
+    "toilets": null, "parking": null, "since": "1956", "phone": null,
+    "asOf": null, "checkedAt": "2026-10-05",
+    "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e3b9bb30-9468-480c-9a78-86ecba27a94c",
+    "addressSource": "https://mysijang.com/m/market/1/",
+    "provider": "한국관광공사 · 주소: 시장통", "legacyId": "yeongdeungpo",
+    "supplemental": true
+  }],
+  "posts": [
+    {
+      "id": "youtube-6J0QtTw0VrM",
+      "marketId": "kr-a728adb017db4641",
+      "platform": "youtube",
+      "videoId": "6J0QtTw0VrM",
+      "title": "취향 저격! 관광객을 사로잡다 속초관광수산시장 [생활의 발견] | KBS 260623 방송",
+      "author": "에헤라 티비 : KBS LIFE",
+      "source": "https://www.youtube.com/watch?v=6J0QtTw0VrM",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "KBS original title and description name 속초관광수산시장, matching the Sokcho tourism fisheries market; not the separate 속초종합중앙시장."
+    },
+    {
+      "id": "youtube-Su3--kiVW9M",
+      "marketId": "kr-950a1459533d7428",
+      "platform": "youtube",
+      "videoId": "Su3--kiVW9M",
+      "title": "[흥미로 쇼츠(shorts)] 🎊 1913송정역시장 🎊",
+      "author": "광주인문스토리플랫폼",
+      "source": "https://www.youtube.com/watch?v=Su3--kiVW9M",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original description names 1913송정역시장 in 광주 광산구; source street numbers differ. Association uses the explicit market name and locality, without claiming an identical address."
+    },
+    {
+      "id": "youtube-aWtkR2NGiB8",
+      "marketId": "kr-edfc0705b867538d",
+      "platform": "youtube",
+      "videoId": "aWtkR2NGiB8",
+      "title": "동영상체험_육거리시장",
+      "author": "청주여기",
+      "source": "https://www.youtube.com/watch?v=aWtkR2NGiB8",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "청주여기 tourism page titled 육거리종합시장 embeds this video; original description identifies 청주시 상당구 석교동."
+    },
+    {
+      "id": "youtube-CSYcQgGkDBs",
+      "marketId": "kr-18c50a564b9d8824",
+      "platform": "youtube",
+      "videoId": "CSYcQgGkDBs",
+      "title": "한식이 너무 좋아서 한국을 떠나지 못하는 폴란드여자의 재래시장 먹거리투어!!",
+      "author": "코리안사파리 KoreanSafari",
+      "source": "https://www.youtube.com/watch?v=CSYcQgGkDBs",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original description tags 서귀포올레시장 and Seogwipo, matching 서귀포매일올레시장, not Dongmun markets."
+    },
+    {
+      "id": "youtube-6rVrlHn6w1A",
+      "marketId": "kr-520f9403b2dba5a8",
+      "platform": "youtube",
+      "videoId": "6rVrlHn6w1A",
+      "title": "Unique Korean Street Foods to Try | Nambu Night Market, Jeonju South Korea",
+      "author": "JohnandMalie",
+      "source": "https://www.youtube.com/watch?v=6rVrlHn6w1A",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original title identifies Nambu Market in Jeonju; description locates it beside Pungnammun Gate and Jeonju Hanok Village."
+    },
+    {
+      "id": "youtube-GEWawkUtO5o",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "platform": "youtube",
+      "videoId": "GEWawkUtO5o",
+      "title": "뷔페 부럽지 않은 시장 투어, 대전의 맛과 정이 넘치는 '한민시장' 나들이",
+      "author": "대전TV - 대전광역시 공식 유튜브 채널",
+      "source": "https://www.youtube.com/watch?v=GEWawkUtO5o",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Daejeon city's upload names 대전 한민시장; city tourism address 서구 도솔로308번길27 matches the canonical market."
+    },
+    {
+      "id": "youtube-RmoMRHVRS3M",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "platform": "youtube",
+      "videoId": "RmoMRHVRS3M",
+      "title": "충청권을 대표하는 90년 역사의 전통시장 공주산성시장!",
+      "author": "Gongju흥미진진 공주시",
+      "source": "https://www.youtube.com/watch?v=RmoMRHVRS3M",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Gongju city's original upload names 공주산성시장; linked to the market, not the separately listed 산성시장활성화구역."
+    },
+    {
+      "id": "youtube-BM4zWlGFDcg",
+      "marketId": "kr-ed403cdd3569f0cd",
+      "platform": "youtube",
+      "videoId": "BM4zWlGFDcg",
+      "title": "일제강점기때 자연발생된 인천에서 가장오래된 원조 국제시장 ~ 지금은 먹거리 골목시장으로 성업중인 신포국제시장 워킹투어",
+      "author": "인천갈매기",
+      "source": "https://www.youtube.com/watch?v=BM4zWlGFDcg",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original description identifies 인천 중구 신포동 신포국제시장; KTO lists 우현로49번길11-5, matching canonical 신포시장."
+    },
+    {
+      "id": "youtube-_J9sPeJnSKs",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "platform": "youtube",
+      "videoId": "_J9sPeJnSKs",
+      "title": "전통시장 좋아한다면 꼭 봐야 할 수원 못골시장",
+      "author": "미스터노을 MrNoul",
+      "source": "https://www.youtube.com/watch?v=_J9sPeJnSKs",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original title names 수원 못골시장 and description gives 수원천로258번길10-12; matches Suwon 못골종합시장, not Busan 못골골목시장."
+    },
+    {
+      "id": "youtube--TBlQpd3XoU",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "platform": "youtube",
+      "videoId": "-TBlQpd3XoU",
+      "title": "외국인 가면 쓰고 안동구시장 탐방하기",
+      "author": "레오티비 LEOTV",
+      "source": "https://www.youtube.com/watch?v=-TBlQpd3XoU",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Original title names 안동구시장 and description tags 안동; exact named market in canonical Andong record."
+    },
+    {"marketId":"kr-yeongdeungpo-traditional","platform":"youtube","videoId":"yp4FP_BjK10","title":"[4K SEOUL] Walking to Yeongdeungpo Market in Seoul, an old traditional market","author":"Korean Walker BOO","checkedAt":"2026-10-05","source":"https://www.youtube.com/watch?v=yp4FP_BjK10"},
+    {"marketId":"kr-4fbcea9988d9c27c","platform":"youtube","videoId":"YoANSsHT1Rs","title":"УЛИЧНАЯ ЕДА на КОРЕЙСКОМ РЫНКЕ Намдэмун | Пробую традиционный Пибимпаб, Калькуксу, Пигоди с Кимчи.","author":"FoodKor Рецепты Корейской кухни","checkedAt":"2026-10-05","source":"https://www.youtube.com/watch?v=YoANSsHT1Rs"},
+    {"marketId":"kr-3847640c11652321","platform":"youtube","videoId":"q10l_lIUSwc","title":"Non-Stop Order! Clean and Fresh Fruit Juice Making / GwangJang Market in Seoul - Korean street food","author":"FoodyTrip 푸디트립","checkedAt":"2026-10-05","source":"https://www.youtube.com/watch?v=q10l_lIUSwc"},
+    {"marketId":"kr-1ce08e352957eaf6","platform":"youtube","videoId":"OPeuAL-hUDw","title":"KOREAN STREET FOOD at Mangwon Market in Seoul","author":"sweetandtastyTV","checkedAt":"2026-10-05","source":"https://www.youtube.com/watch?v=OPeuAL-hUDw"},
+    {"marketId":"kr-829b3c4f9a396a90","platform":"youtube","videoId":"JeHXbp2HMsM","title":"4K Korea - Busan Walk, Bupyeong KKangtong Night Market & Food Alley","author":"Walking On","checkedAt":"2026-10-05","source":"https://www.youtube.com/watch?v=JeHXbp2HMsM"}
+  ]
+}

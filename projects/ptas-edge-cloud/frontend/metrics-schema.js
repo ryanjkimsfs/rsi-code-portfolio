@@ -55,7 +55,7 @@ export function emptySummary() {
 export function toExperimentJson({ runName, timestamp, env, summary, samples }) {
   return {
     experiment: 'PTAS on-device ↔ server object detection',
-    baseline: 'scheduler with latency feedback',
+    baseline: 'latency feedback with optional thermal hysteresis',
     run_name: runName,
     timestamp,
     env: env || null,

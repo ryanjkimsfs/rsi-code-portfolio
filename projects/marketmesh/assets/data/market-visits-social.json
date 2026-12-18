@@ -1,0 +1,1856 @@
+{
+  "checkedAt": "2026-10-27T15:07:20Z",
+  "posts": [],
+  "links": [
+    {
+      "id": "instagram-visit-DU9zvQAElq1",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DU9zvQAElq1/",
+      "sourceURL": "https://www.instagram.com/reel/DU9zvQAElq1/",
+      "checkedAt": "2026-10-27T15:04:35+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/639714419_1283794310336195_2771159700218820344_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&ig_cache_key=MzgzNjQ1MDAwNDk1ODA3NTU3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=MmzqPHiGAnAQ7kNvwF_SCZO&_nc_oc=Adrp6V9HIVd4ldQRHQAPvwyiHmRZ6m5ghMoJ-gpZhnJJU8btXQ5Ez73cf2kQTziA2cY&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=Ne1M-6kjOzLEmxtRAMo8iw&_nc_ss=7c60f&oh=00_AQO02kmwpwZk1GvuRRdeDy9PJ3lypM_LIPTjoR6hvlLUGA&oe=6AE67A09",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/639714419_1283794310336195_2771159700218820344_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&ig_cache_key=MzgzNjQ1MDAwNDk1ODA3NTU3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=MmzqPHiGAnAQ7kNvwF_SCZO&_nc_oc=Adrp6V9HIVd4ldQRHQAPvwyiHmRZ6m5ghMoJ-gpZhnJJU8btXQ5Ez73cf2kQTziA2cY&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=Ne1M-6kjOzLEmxtRAMo8iw&_nc_ss=7c60f&oh=00_AQO02kmwpwZk1GvuRRdeDy9PJ3lypM_LIPTjoR6hvlLUGA&oe=6AE67A09",
+        "sourceURL": "https://www.instagram.com/reel/DU9zvQAElq1/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DU9zvQAElq1/embed/",
+        "credit": "Mr Weeb 🇸🇬 · @therealtrafflock",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Mr Weeb 🇸🇬",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "byteLength": 102235,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DU9zvQAElq1/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "name": "Mr Weeb 🇸🇬",
+        "handle": "@therealtrafflock",
+        "profileURL": "https://www.instagram.com/therealtrafflock",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDU9zvQAElq1%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DU9zvQAElq1/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDU9zvQAElq1%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DU9zvQAElq1/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/639714419_1283794310336195_2771159700218820344_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&ig_cache_key=MzgzNjQ1MDAwNDk1ODA3NTU3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=MmzqPHiGAnAQ7kNvwF_SCZO&_nc_oc=Adrp6V9HIVd4ldQRHQAPvwyiHmRZ6m5ghMoJ-gpZhnJJU8btXQ5Ez73cf2kQTziA2cY&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=Ne1M-6kjOzLEmxtRAMo8iw&_nc_ss=7c60f&oh=00_AQO02kmwpwZk1GvuRRdeDy9PJ3lypM_LIPTjoR6hvlLUGA&oe=6AE67A09",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Gwangjang Market discovery · Mr Weeb",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Mr Weeb 🇸🇬 · @therealtrafflock",
+      "publishedAt": null,
+      "matchEvidence": "The original caption names Gwangjang market and tags seoul and gwangjangmarket, matching 광장시장 in Seoul Jongno-gu. No stall or specific shopping claim is inferred from the brief caption.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://imginn.com/p/DU9zvQAElq1/",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/DU9zvQAElq1/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDU9zvQAElq1%2F",
+        "checkedAt": "2026-10-27T15:04:35+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "Exposing Gwangjang market’s greatest secret.",
+        "captionSha256": "e901413ba5f3acf7d162c30639a0fb378a0450628f3afe79d02a2c92f8e979f4"
+      },
+      "tags": [
+        "koreatravel",
+        "seoultravel",
+        "seoul",
+        "gwangjangmarket",
+        "seoulshopping"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 발견 · Mr Weeb",
+          "summary": "Mr Weeb이 광장시장 방문을 소개하고 서울 여행·쇼핑 해시태그를 남겼습니다. 캡션에는 구체적인 점포명이 없습니다."
+        },
+        "en": {
+          "title": "Gwangjang Market discovery · Mr Weeb",
+          "summary": "Mr Weeb shares a Gwangjang Market discovery and tags Seoul travel and shopping. The caption gives no specific shop name."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-ByEChhqDp2n",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/ByEChhqDp2n/",
+      "sourceURL": "https://www.instagram.com/p/ByEChhqDp2n/",
+      "checkedAt": "2026-10-27T15:04:35+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650900672_18220447765312792_7049376589286440195_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MjA1NDc3ODQxNDQ4NTU2NzgyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=T9DvAKLfj7MQ7kNvwGRSLrO&_nc_oc=AdoO36X84r_H1Y2Ki_lPIFCMZ-MIeaf9WPI_bKorWmv2IwnpGgAwaDOUWTrSKPuP3YM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=4YqjRqot6ia2TyI2rkj5UQ&_nc_ss=7c60f&oh=00_AQP-Bo6x_hL3oLaq0117xXoAV4ruah5kdjNPc8JdrFFJGQ&oe=6AE69BD4",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650900672_18220447765312792_7049376589286440195_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MjA1NDc3ODQxNDQ4NTU2NzgyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=T9DvAKLfj7MQ7kNvwGRSLrO&_nc_oc=AdoO36X84r_H1Y2Ki_lPIFCMZ-MIeaf9WPI_bKorWmv2IwnpGgAwaDOUWTrSKPuP3YM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=4YqjRqot6ia2TyI2rkj5UQ&_nc_ss=7c60f&oh=00_AQP-Bo6x_hL3oLaq0117xXoAV4ruah5kdjNPc8JdrFFJGQ&oe=6AE69BD4",
+        "sourceURL": "https://www.instagram.com/p/ByEChhqDp2n/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/ByEChhqDp2n/embed/",
+        "credit": "Yunny | Foodie · @my.eatz",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Yunny | Foodie",
+        "width": 1440,
+        "height": 1800,
+        "contentType": "image/jpeg",
+        "byteLength": 230530,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/ByEChhqDp2n/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "name": "Yunny | Foodie",
+        "handle": "@my.eatz",
+        "profileURL": "https://www.instagram.com/my.eatz",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FByEChhqDp2n%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/ByEChhqDp2n/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FByEChhqDp2n%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/ByEChhqDp2n/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650900672_18220447765312792_7049376589286440195_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MjA1NDc3ODQxNDQ4NTU2NzgyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=T9DvAKLfj7MQ7kNvwGRSLrO&_nc_oc=AdoO36X84r_H1Y2Ki_lPIFCMZ-MIeaf9WPI_bKorWmv2IwnpGgAwaDOUWTrSKPuP3YM&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=4YqjRqot6ia2TyI2rkj5UQ&_nc_ss=7c60f&oh=00_AQP-Bo6x_hL3oLaq0117xXoAV4ruah5kdjNPc8JdrFFJGQ&oe=6AE69BD4",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Five foods at Gwangjang Market · Yunny",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Yunny | Foodie · @my.eatz",
+      "publishedAt": null,
+      "matchEvidence": "The original caption explicitly names Gwangjang Market and 廣藏市場, gives 서울특별시 종로구 예지동 6-1번지 and Jong No-5 Exit 8. This matches 광장시장 in Seoul Jongno-gu; the caption uses a lot address, not the canonical street address.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://www.popdaily.com.tw/forum/food/314862",
+      "language": "zh",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Traditional Chinese written caption with English sentences and Korean food names, read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/ByEChhqDp2n/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FByEChhqDp2n%2F",
+        "checkedAt": "2026-10-27T15:04:35+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "TOP 5 廣藏市場五大好吃推薦！",
+        "captionSha256": "c7b13ace90073926142721b42a1b93466d876d259ead715c5fa3e9ba31bd77e5"
+      },
+      "tags": [
+        "KoreaEatz",
+        "韓國eatz",
+        "首爾eatz"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 다섯 가지 먹거리 · Yunny",
+          "summary": "Yunny가 광장시장에서 먹은 김밥·수수부꾸미·빈대떡·떡볶이·어묵을 소개합니다. 번체 중국어와 영어 설명에 한국어 음식명이 함께 쓰였습니다."
+        },
+        "en": {
+          "title": "Five foods at Gwangjang Market · Yunny",
+          "summary": "Yunny lists gimbap, sorghum pancakes, mung-bean pancakes, tteokbokki and fish cakes from a Gwangjang Market visit. The caption mixes Traditional Chinese, English and Korean food names."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-C2FMtvhhgng",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/C2FMtvhhgng/",
+      "sourceURL": "https://www.instagram.com/reel/C2FMtvhhgng/",
+      "checkedAt": "2026-10-27T15:04:35+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503034878_1388362535548868_4309357982573179208_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzI4MDA4MzgyMzU3MjE1ODk0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=QFnm_bUqZ8IQ7kNvwF_QHMF&_nc_oc=AdqYsecqe9sjZcyGbXCBtUI5GRGlcY9zs4vk3Y8xosh0KsYkt7ciqaDta_4w2wX851g&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=z9mYGtSAM-kWfPuq0xti4w&_nc_ss=7c60f&oh=00_AQOi9m_0t7ljiV0FXIfYD4CmGpwI5x6so7hvrSTlbvDpMg&oe=6AE68525",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503034878_1388362535548868_4309357982573179208_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzI4MDA4MzgyMzU3MjE1ODk0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=QFnm_bUqZ8IQ7kNvwF_QHMF&_nc_oc=AdqYsecqe9sjZcyGbXCBtUI5GRGlcY9zs4vk3Y8xosh0KsYkt7ciqaDta_4w2wX851g&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=z9mYGtSAM-kWfPuq0xti4w&_nc_ss=7c60f&oh=00_AQOi9m_0t7ljiV0FXIfYD4CmGpwI5x6so7hvrSTlbvDpMg&oe=6AE68525",
+        "sourceURL": "https://www.instagram.com/reel/C2FMtvhhgng/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/C2FMtvhhgng/embed/",
+        "credit": "Korea Travel Guide 🇰🇷 · @ivisitkorea",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Korea Travel Guide 🇰🇷",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 291784,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/C2FMtvhhgng/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "name": "Korea Travel Guide 🇰🇷",
+        "handle": "@ivisitkorea",
+        "profileURL": "https://www.instagram.com/ivisitkorea",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2FMtvhhgng%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/C2FMtvhhgng/",
+        "checkedAt": "2026-10-27T15:00:52+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2FMtvhhgng%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/C2FMtvhhgng/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503034878_1388362535548868_4309357982573179208_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ig_cache_key=MzI4MDA4MzgyMzU3MjE1ODk0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=QFnm_bUqZ8IQ7kNvwF_QHMF&_nc_oc=AdqYsecqe9sjZcyGbXCBtUI5GRGlcY9zs4vk3Y8xosh0KsYkt7ciqaDta_4w2wX851g&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=z9mYGtSAM-kWfPuq0xti4w&_nc_ss=7c60f&oh=00_AQOi9m_0t7ljiV0FXIfYD4CmGpwI5x6so7hvrSTlbvDpMg&oe=6AE68525",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Gwangjang Market food ideas · IVisitKorea",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Korea Travel Guide 🇰🇷 · @ivisitkorea",
+      "publishedAt": null,
+      "matchEvidence": "The original caption explicitly names Gwangjang Market in Seoul and tags 광장시장, matching canonical 광장시장. The publisher's recommendations are not treated as independently verified current menu information.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://www.ivisitkorea.com/gwangjang-market-in-seoul/",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/C2FMtvhhgng/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2FMtvhhgng%2F",
+        "checkedAt": "2026-10-27T15:04:35+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "Gwangjang Market in Seoul",
+        "captionSha256": "3071f832bea57c8aa7b557ad39a6f19699d38ea7b02f9a19f52727f1be611625"
+      },
+      "tags": [
+        "GwangjangMarket",
+        "광장시장",
+        "KoreanFoodie",
+        "MustTryKoreanFoods",
+        "KoreanCuisine",
+        "SeoulFoodAdventure",
+        "SeoulTravelGuide",
+        "KoreanFoods",
+        "KoreanTraditionalMarket"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹거리 소개 · IVisitKorea",
+          "summary": "IVisitKorea가 광장시장의 빈대떡·마약김밥·육회·떡볶이를 소개한 게시글입니다."
+        },
+        "en": {
+          "title": "Gwangjang Market food ideas · IVisitKorea",
+          "summary": "IVisitKorea introduces bindaetteok, mayak gimbap, yukhoe and tteokbokki at Gwangjang Market. This is a publisher's market introduction."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-Ccp2VtgF6-e",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+      "sourceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+      "checkedAt": "2026-10-27T15:04:35+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/654153187_18138001990505981_3360946603421423086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ig_cache_key=MjgyMjAyNTYyNDI2MDI3NTg2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQzOS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Nd1qp64sFlAQ7kNvwEXaIj7&_nc_oc=AdoQwXy3yV_AYY1UUDdx5W28cHmdAuyMLa1GPm3AsOYEsV1XMZGavl-iWtKIt6wq1_Q&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=jXuSc8G8O3XAFB5wRWhnZw&_nc_ss=7c60f&oh=00_AQOHwrzJB2ShnhfmL25MJK0zasSBKDHEi_jJX3O2Cm86bA&oe=6AE6913A",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/654153187_18138001990505981_3360946603421423086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ig_cache_key=MjgyMjAyNTYyNDI2MDI3NTg2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQzOS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Nd1qp64sFlAQ7kNvwEXaIj7&_nc_oc=AdoQwXy3yV_AYY1UUDdx5W28cHmdAuyMLa1GPm3AsOYEsV1XMZGavl-iWtKIt6wq1_Q&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=jXuSc8G8O3XAFB5wRWhnZw&_nc_ss=7c60f&oh=00_AQOHwrzJB2ShnhfmL25MJK0zasSBKDHEi_jJX3O2Cm86bA&oe=6AE6913A",
+        "sourceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/embed/",
+        "credit": "요미 | 서울맛집 전국맛집 🇰🇷 · @biteofyommy",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 요미 | 서울맛집 전국맛집 🇰🇷",
+        "width": 1439,
+        "height": 1439,
+        "contentType": "image/jpeg",
+        "byteLength": 518909,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "name": "요미 | 서울맛집 전국맛집 🇰🇷",
+        "handle": "@biteofyommy",
+        "profileURL": "https://www.instagram.com/biteofyommy",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCcp2VtgF6-e%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCcp2VtgF6-e%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/654153187_18138001990505981_3360946603421423086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ig_cache_key=MjgyMjAyNTYyNDI2MDI3NTg2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQzOS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Nd1qp64sFlAQ7kNvwEXaIj7&_nc_oc=AdoQwXy3yV_AYY1UUDdx5W28cHmdAuyMLa1GPm3AsOYEsV1XMZGavl-iWtKIt6wq1_Q&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=jXuSc8G8O3XAFB5wRWhnZw&_nc_ss=7c60f&oh=00_AQOHwrzJB2ShnhfmL25MJK0zasSBKDHEi_jJX3O2Cm86bA&oe=6AE6913A",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Mangwon Market marshmallow ice cream · Yommy",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "요미 | 서울맛집 전국맛집 🇰🇷 · @biteofyommy",
+      "publishedAt": null,
+      "matchEvidence": "The original caption repeatedly names 망원시장, identifies 바삭마차 and gives 망원역 2번출구 334m. It matches 망원시장 in Seoul Mapo-gu, not the separate 망원동월드컵시장. The discovery article concerns Tongin, but that article placement is wrong for this post; the original caption controls the market assignment.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://www.ivisitkorea.com/tongin-market/",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/Ccp2VtgF6-e/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCcp2VtgF6-e%2F",
+        "checkedAt": "2026-10-27T15:04:35+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "바삭마차",
+        "captionSha256": "9fe34745b8f02d136f3453ef7102d25530b131206d45ac5ef036c9cc20b27322"
+      },
+      "tags": [
+        "바삭마차",
+        "망원시장맛집",
+        "요미_망원시장",
+        "요미_망원",
+        "요미_디저트"
+      ],
+      "translations": {
+        "ko": {
+          "title": "망원시장 마시멜로 아이스크림 · 요미",
+          "summary": "요미가 망원시장 바삭마차의 구운 마시멜로 아이스크림을 소개합니다. 캡션에는 돈가스도 언급됩니다."
+        },
+        "en": {
+          "title": "Mangwon Market marshmallow ice cream · Yommy",
+          "summary": "Yommy describes a visit to 바삭마차 at Mangwon Market for toasted marshmallow ice cream. The caption also mentions its pork cutlets."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-CB4ehtRJxym",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/CB4ehtRJxym/",
+      "sourceURL": "https://www.instagram.com/p/CB4ehtRJxym/",
+      "checkedAt": "2026-10-27T15:04:36+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650989804_18108684457783321_7174101042987520155_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MjMzOTc1NDI1OTU5MTI4NDA5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=0RmdwR2_6fkQ7kNvwEbxQx7&_nc_oc=AdrsHzfoFqNCZQSc-82DEgCv2Um-OS0rpLTpsdwJvGvWmvLSN1LBncksimJGH-7To3M&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=DY0vqskMlvh57WeviQzEtw&_nc_ss=7c60f&oh=00_AQNKAFE5sCSK4K9WrtFaoV-RrBtveOsPrRmojj448sBLdA&oe=6AE6A725",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650989804_18108684457783321_7174101042987520155_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MjMzOTc1NDI1OTU5MTI4NDA5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=0RmdwR2_6fkQ7kNvwEbxQx7&_nc_oc=AdrsHzfoFqNCZQSc-82DEgCv2Um-OS0rpLTpsdwJvGvWmvLSN1LBncksimJGH-7To3M&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=DY0vqskMlvh57WeviQzEtw&_nc_ss=7c60f&oh=00_AQNKAFE5sCSK4K9WrtFaoV-RrBtveOsPrRmojj448sBLdA&oe=6AE6A725",
+        "sourceURL": "https://www.instagram.com/p/CB4ehtRJxym/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/CB4ehtRJxym/embed/",
+        "credit": "광장시장_GwangJangMarket · @gwangjangmarket",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 광장시장_GwangJangMarket",
+        "width": 1080,
+        "height": 1080,
+        "contentType": "image/jpeg",
+        "byteLength": 160323,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/CB4ehtRJxym/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "name": "광장시장_GwangJangMarket",
+        "handle": "@gwangjangmarket",
+        "profileURL": "https://www.instagram.com/gwangjangmarket",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCB4ehtRJxym%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/CB4ehtRJxym/",
+        "checkedAt": "2026-10-27T15:00:53+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCB4ehtRJxym%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/CB4ehtRJxym/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/650989804_18108684457783321_7174101042987520155_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MjMzOTc1NDI1OTU5MTI4NDA5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=0RmdwR2_6fkQ7kNvwEbxQx7&_nc_oc=AdrsHzfoFqNCZQSc-82DEgCv2Um-OS0rpLTpsdwJvGvWmvLSN1LBncksimJGH-7To3M&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=DY0vqskMlvh57WeviQzEtw&_nc_ss=7c60f&oh=00_AQNKAFE5sCSK4K9WrtFaoV-RrBtveOsPrRmojj448sBLdA&oe=6AE6A725",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Gwangjang Market food stalls · @gwangjangmarket",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "광장시장_GwangJangMarket · @gwangjangmarket",
+      "publishedAt": null,
+      "matchEvidence": "The original Korean caption names 광장시장 먹거리장터 and uses 광장시장상인총연합회 and Gwangjangmarket tags, matching canonical 광장시장. Publisher attribution is verified from exact-post oEmbed; a platform verification badge is not inferred.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://www.kr-webmagazine.com/the-ultimate-guide-for-foodies-best-places-to-visit-in-seoul/",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/CB4ehtRJxym/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FCB4ehtRJxym%2F",
+        "checkedAt": "2026-10-27T15:04:36+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "광장시장 먹거리장터",
+        "captionSha256": "38d241159efb9b8be11cd7b9c7120908c997e3261c9a6ccef9bfd4b317fe8b9f"
+      },
+      "tags": [
+        "광장시장먹거리",
+        "먹거리",
+        "빈대떡",
+        "떡볶이",
+        "오뎅",
+        "마약김밥",
+        "전통시장",
+        "광장시장인스타그램",
+        "광장시장상인총연합회",
+        "Koreanmarket",
+        "Gwangjangmarket"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹거리장터 · @gwangjangmarket",
+          "summary": "광장시장 계정이 먹거리장터와 직접 녹두를 갈아 만든 빈대떡을 소개합니다. 떡볶이·오뎅·마약김밥도 캡션 해시태그에 담겼습니다."
+        },
+        "en": {
+          "title": "Gwangjang Market food stalls · @gwangjangmarket",
+          "summary": "The Gwangjang Market publisher introduces the food stalls and freshly ground mung-bean pancakes, with caption tags for tteokbokki, fish cakes and gimbap."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-DItbY6wzFPp",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/DItbY6wzFPp/",
+      "sourceURL": "https://www.instagram.com/p/DItbY6wzFPp/",
+      "checkedAt": "2026-10-27T15:04:36+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/491520021_18205447246306544_4254034305735811801_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=105&ig_cache_key=MzYxNTY2NjUyMTU1OTI1ODcyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5oZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=46r7UiKQLdQQ7kNvwHGljVG&_nc_oc=AdoWQv3hvBO884L3o-Mg5KSEOmVBUhjUHxFeTM_NYEi0Pvp2nfpvd7Lzq858RQai02s&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=uRFa6QfHrahPWQuxo5lQzQ&_nc_ss=7c60f&oh=00_AQMP4vXa9LK9wYehy6Vf9h39bJ9Udztg419K_UNXS2iKWA&oe=6AE68FC2",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/491520021_18205447246306544_4254034305735811801_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=105&ig_cache_key=MzYxNTY2NjUyMTU1OTI1ODcyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5oZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=46r7UiKQLdQQ7kNvwHGljVG&_nc_oc=AdoWQv3hvBO884L3o-Mg5KSEOmVBUhjUHxFeTM_NYEi0Pvp2nfpvd7Lzq858RQai02s&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=uRFa6QfHrahPWQuxo5lQzQ&_nc_ss=7c60f&oh=00_AQMP4vXa9LK9wYehy6Vf9h39bJ9Udztg419K_UNXS2iKWA&oe=6AE68FC2",
+        "sourceURL": "https://www.instagram.com/p/DItbY6wzFPp/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/DItbY6wzFPp/embed/",
+        "credit": "Dina (유인영) 妍馨 · @itsmeandina",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Dina (유인영) 妍馨",
+        "width": 1440,
+        "height": 1800,
+        "contentType": "image/jpeg",
+        "byteLength": 485477,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/DItbY6wzFPp/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "name": "Dina (유인영) 妍馨",
+        "handle": "@itsmeandina",
+        "profileURL": "https://www.instagram.com/itsmeandina",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDItbY6wzFPp%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/DItbY6wzFPp/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDItbY6wzFPp%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/DItbY6wzFPp/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.75761-15/491520021_18205447246306544_4254034305735811801_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=105&ig_cache_key=MzYxNTY2NjUyMTU1OTI1ODcyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5oZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=46r7UiKQLdQQ7kNvwHGljVG&_nc_oc=AdoWQv3hvBO884L3o-Mg5KSEOmVBUhjUHxFeTM_NYEi0Pvp2nfpvd7Lzq858RQai02s&_nc_zt=23&se=-1&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=uRFa6QfHrahPWQuxo5lQzQ&_nc_ss=7c60f&oh=00_AQMP4vXa9LK9wYehy6Vf9h39bJ9Udztg419K_UNXS2iKWA&oe=6AE68FC2",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Tteokbokki at Mangwon Market · Dina",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Dina (유인영) 妍馨 · @itsmeandina",
+      "publishedAt": null,
+      "matchEvidence": "The original Korean caption states 망원 시장에서 떡볶이 먹으러 왔다 and tags 망원시장, 서울 and 대한민국, matching canonical 망원시장 in Seoul Mapo-gu. No individual stall is identified.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://blog.trazy.com/mangwon-dong-guide/",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/DItbY6wzFPp/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDItbY6wzFPp%2F",
+        "checkedAt": "2026-10-27T15:04:36+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "망원 시장에서 떡볶이 먹으러 왔다",
+        "captionSha256": "eb62fe6f7c7a637f90a0fc15fed4884e1887938bffd6337245d65a8d9fe4e428"
+      },
+      "tags": [
+        "망원시장",
+        "서울",
+        "대한민국"
+      ],
+      "translations": {
+        "ko": {
+          "title": "망원시장 떡볶이 방문 · Dina",
+          "summary": "Dina가 떡볶이를 먹으러 망원시장에 온 방문 기록입니다. 한국어 캡션과 해시태그로 망원시장·서울이 확인되며 점포명은 없습니다."
+        },
+        "en": {
+          "title": "Tteokbokki at Mangwon Market · Dina",
+          "summary": "Dina shares a visit to Mangwon Market to eat tteokbokki. The brief Korean caption identifies the market and Seoul without naming a stall."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-C62_ZbhJg-P",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+      "sourceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+      "checkedAt": "2026-10-27T15:04:36+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503305465_1013414294300155_6569204119884698305_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzM2NjE1NjU5NTk3MDMxNDEyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjIxNjAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=kuRBwIOtAA4Q7kNvwGh7Ukn&_nc_oc=AdpI1iVkAsv4jUlg_1g6N0q0Sabk4aGcxSkW0d8dWKkhZdYEt233_2BwA9JsFeU-DVQ&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=F7Iz3nP_ynuS5Q1bcAzjsg&_nc_ss=7c60f&oh=00_AQO6wy44xETLMxCjwNB5dWgkpcK63iPtUZX7mWitHU_H4g&oe=6AE68CF2",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503305465_1013414294300155_6569204119884698305_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzM2NjE1NjU5NTk3MDMxNDEyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjIxNjAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=kuRBwIOtAA4Q7kNvwGh7Ukn&_nc_oc=AdpI1iVkAsv4jUlg_1g6N0q0Sabk4aGcxSkW0d8dWKkhZdYEt233_2BwA9JsFeU-DVQ&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=F7Iz3nP_ynuS5Q1bcAzjsg&_nc_ss=7c60f&oh=00_AQO6wy44xETLMxCjwNB5dWgkpcK63iPtUZX7mWitHU_H4g&oe=6AE68CF2",
+        "sourceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/embed/",
+        "credit": "ThoKoh Makan · @thokohmakan",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · ThoKoh Makan",
+        "width": 2160,
+        "height": 3840,
+        "contentType": "image/jpeg",
+        "byteLength": 477999,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "name": "ThoKoh Makan",
+        "handle": "@thokohmakan",
+        "profileURL": "https://www.instagram.com/thokohmakan",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC62_ZbhJg-P%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC62_ZbhJg-P%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503305465_1013414294300155_6569204119884698305_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=MzM2NjE1NjU5NTk3MDMxNDEyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjIxNjAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=kuRBwIOtAA4Q7kNvwGh7Ukn&_nc_oc=AdpI1iVkAsv4jUlg_1g6N0q0Sabk4aGcxSkW0d8dWKkhZdYEt233_2BwA9JsFeU-DVQ&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=F7Iz3nP_ynuS5Q1bcAzjsg&_nc_ss=7c60f&oh=00_AQO6wy44xETLMxCjwNB5dWgkpcK63iPtUZX7mWitHU_H4g&oe=6AE68CF2",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Namdaemun Market hotteok visit · ThoKoh Makan",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "ThoKoh Makan · @thokohmakan",
+      "publishedAt": null,
+      "matchEvidence": "The original English caption names Namdaemun Market in Seoul and 남대문 야채 호떡, matching canonical 남대문시장 in Seoul Jung-gu. The caption's queue timing is a past personal observation, not a current wait-time promise.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://thokohmakan.com/namdaemun-hotteok-seoul/",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/C62_ZbhJg-P/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC62_ZbhJg-P%2F",
+        "checkedAt": "2026-10-27T15:04:36+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "The hotteok at Namdaemun Market in Seoul",
+        "captionSha256": "af35cc79db18d4bb49b52e0aca24c77ee546ad7f684018a3081a96093e89e646"
+      },
+      "tags": [
+        "hotteok",
+        "namdaemun",
+        "seoul",
+        "seoultrip",
+        "thokohmakan",
+        "snack",
+        "남대문",
+        "야채",
+        "kfood",
+        "fyp",
+        "foodreel",
+        "seoulfood"
+      ],
+      "translations": {
+        "ko": {
+          "title": "남대문시장 야채호떡 방문 · ThoKoh Makan",
+          "summary": "ThoKoh Makan이 남대문 야채호떡에서 맛본 호떡들을 소개합니다. 잡채를 넣은 짭짤한 호떡과 당시 방문 경험을 전합니다."
+        },
+        "en": {
+          "title": "Namdaemun Market hotteok visit · ThoKoh Makan",
+          "summary": "ThoKoh Makan describes trying the hotteok varieties at the 남대문 야채 호떡 stall, including a savory japchae filling. Queue details describe the creator's visit only."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-Cjx0FHJJH8R",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+      "sourceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+      "checkedAt": "2026-10-27T15:04:36+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/497495873_1046334914095302_8004053574354157385_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&ig_cache_key=Mjk1MDM2ODI4MDU4OTkyNjE2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=9imkXHPmgP0Q7kNvwGqVOG1&_nc_oc=AdojmcKMUobmq1fB22o0qtLjvKL_Rjt4UlfgCAWwWA14RPPo6CsKHw1cU_F3IgKU6u4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=TpLAYbkFmiw3LkyB9ouLVg&_nc_ss=7c60f&oh=00_AQPgq-MvKSrwuvwRsYecQ7KMjfJp0Mpa5L3PIylix_YUwg&oe=6AE69D60",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/497495873_1046334914095302_8004053574354157385_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&ig_cache_key=Mjk1MDM2ODI4MDU4OTkyNjE2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=9imkXHPmgP0Q7kNvwGqVOG1&_nc_oc=AdojmcKMUobmq1fB22o0qtLjvKL_Rjt4UlfgCAWwWA14RPPo6CsKHw1cU_F3IgKU6u4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=TpLAYbkFmiw3LkyB9ouLVg&_nc_ss=7c60f&oh=00_AQPgq-MvKSrwuvwRsYecQ7KMjfJp0Mpa5L3PIylix_YUwg&oe=6AE69D60",
+        "sourceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/embed/",
+        "credit": "ThoKoh Makan · @thokohmakan",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · ThoKoh Makan",
+        "width": 1170,
+        "height": 2080,
+        "contentType": "image/jpeg",
+        "byteLength": 213949,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "name": "ThoKoh Makan",
+        "handle": "@thokohmakan",
+        "profileURL": "https://www.instagram.com/thokohmakan",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCjx0FHJJH8R%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+        "checkedAt": "2026-10-27T15:00:55+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCjx0FHJJH8R%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/497495873_1046334914095302_8004053574354157385_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&ig_cache_key=Mjk1MDM2ODI4MDU4OTkyNjE2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=9imkXHPmgP0Q7kNvwGqVOG1&_nc_oc=AdojmcKMUobmq1fB22o0qtLjvKL_Rjt4UlfgCAWwWA14RPPo6CsKHw1cU_F3IgKU6u4&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=TpLAYbkFmiw3LkyB9ouLVg&_nc_ss=7c60f&oh=00_AQPgq-MvKSrwuvwRsYecQ7KMjfJp0Mpa5L3PIylix_YUwg&oe=6AE69D60",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Hong Lim crab visit at Gwangjang · ThoKoh Makan",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "ThoKoh Makan · @thokohmakan",
+      "publishedAt": null,
+      "matchEvidence": "The original caption explicitly names Gwangjang traditional market in Seoul and Hong Lim Banchan Stall, with 광장시장 and 洪林홍림 tags. These identify canonical 광장시장 and the caption-named stall, without inferring its current operation.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://thokohmakan.com/hong-lim-gwangjang-market/",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/Cjx0FHJJH8R/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCjx0FHJJH8R%2F",
+        "checkedAt": "2026-10-27T15:04:36+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "Gwangjang traditional market in Seoul",
+        "captionSha256": "79b4541e9135e2f8f404acc4b896b9184d940a5d4c12ea8ba0ff92e28cdf366e"
+      },
+      "tags": [
+        "seoul",
+        "korea",
+        "gwangjangmarket",
+        "gwangjang",
+        "honglim",
+        "광장시장",
+        "southkorea",
+        "洪林홍림",
+        "fermentedfood",
+        "soysauce",
+        "rawcrab",
+        "marinatedcrab",
+        "ganjanggejang",
+        "게장",
+        "간장게장",
+        "koreanfood",
+        "koreanstreetfood",
+        "streetfood",
+        "netflixstreetfood",
+        "netflixseoul",
+        "foodinseoul",
+        "seoulfood",
+        "반찬"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 홍림 간장게장 방문 · ThoKoh Makan",
+          "summary": "ThoKoh Makan이 광장시장 홍림 반찬가게에서 맛본 간장게장과 반찬을 소개합니다. 게시자의 당시 방문 기록입니다."
+        },
+        "en": {
+          "title": "Hong Lim crab visit at Gwangjang · ThoKoh Makan",
+          "summary": "ThoKoh Makan recounts eating soy-sauce-marinated crab at Hong Lim Banchan Stall in Gwangjang Market and describes its side dishes."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-DBEZserpJhd",
+      "marketId": "kr-3847640c11652321",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DBEZserpJhd/",
+      "sourceURL": "https://www.instagram.com/reel/DBEZserpJhd/",
+      "checkedAt": "2026-10-27T15:04:36+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502957002_1235902694913918_787082165577560092_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ig_cache_key=MzQ3ODAxNzgyMDAwMTA4MTQzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=V430jnFHEYUQ7kNvwGrJYex&_nc_oc=AdqW0k4LaZakMdrT28HNcW-dTSumKOaKo6N7U5uLwjV9--0NafQfNGusGasfGb8gEdI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HO7i9dSUFCygI3xrhGVV-g&_nc_ss=7c60f&oh=00_AQPlSJc0qVRPYJGO7TQC_F_-PSqq870pfQftqn44PRdJ9A&oe=6AE69764",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502957002_1235902694913918_787082165577560092_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ig_cache_key=MzQ3ODAxNzgyMDAwMTA4MTQzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=V430jnFHEYUQ7kNvwGrJYex&_nc_oc=AdqW0k4LaZakMdrT28HNcW-dTSumKOaKo6N7U5uLwjV9--0NafQfNGusGasfGb8gEdI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HO7i9dSUFCygI3xrhGVV-g&_nc_ss=7c60f&oh=00_AQPlSJc0qVRPYJGO7TQC_F_-PSqq870pfQftqn44PRdJ9A&oe=6AE69764",
+        "sourceURL": "https://www.instagram.com/reel/DBEZserpJhd/",
+        "checkedAt": "2026-10-27T15:00:56+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/DBEZserpJhd/embed/",
+        "credit": "Nataly Hernandez Gonzalez · @nataly.h.gonzalez",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Nataly Hernandez Gonzalez",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 400806,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/DBEZserpJhd/",
+        "checkedAt": "2026-10-27T15:00:56+00:00",
+        "name": "Nataly Hernandez Gonzalez",
+        "handle": "@nataly.h.gonzalez",
+        "profileURL": "https://www.instagram.com/nataly.h.gonzalez",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDBEZserpJhd%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DBEZserpJhd/",
+        "checkedAt": "2026-10-27T15:00:56+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDBEZserpJhd%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/DBEZserpJhd/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502957002_1235902694913918_787082165577560092_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ig_cache_key=MzQ3ODAxNzgyMDAwMTA4MTQzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=V430jnFHEYUQ7kNvwGrJYex&_nc_oc=AdqW0k4LaZakMdrT28HNcW-dTSumKOaKo6N7U5uLwjV9--0NafQfNGusGasfGb8gEdI&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=HO7i9dSUFCygI3xrhGVV-g&_nc_ss=7c60f&oh=00_AQPlSJc0qVRPYJGO7TQC_F_-PSqq870pfQftqn44PRdJ9A&oe=6AE69764",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Noodle-making at Gwangjang Market · Nataly",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Nataly Hernandez Gonzalez · @nataly.h.gonzalez",
+      "publishedAt": null,
+      "matchEvidence": "The original caption explicitly names Gwangjang Food Market in Seoul, Korea, matching 광장시장. Cho Yonsoon is identified by the publisher as the noodle maker; she is not classified as a visiting public figure or added to featuredVisit.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://natitatravel.com/2024/10/18/seoul-k-pop-modern-architecture-great-food/",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/DBEZserpJhd/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDBEZserpJhd%2F",
+        "checkedAt": "2026-10-27T15:04:36+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "Cho Yonsoon making her noodles in Gwangjang Food Market in Seoul, Korea!",
+        "captionSha256": "811e551ba392d1ca00d02e5a5705131f7c5ee0e3d7634776c73dfb265c084ec2"
+      },
+      "tags": [],
+      "translations": {
+        "ko": {
+          "title": "광장시장 칼국수 만드는 모습 · Nataly",
+          "summary": "Nataly의 캡션은 서울 광장시장에서 국수를 만드는 사람을 Cho Yonsoon이라고 명시합니다. 이 이름은 방문 연예인이 아닌 국수 만드는 분을 가리킵니다."
+        },
+        "en": {
+          "title": "Noodle-making at Gwangjang Market · Nataly",
+          "summary": "Nataly's caption explicitly identifies Cho Yonsoon making noodles at Gwangjang Food Market in Seoul. It names the noodle maker, not a celebrity visitor."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-C2I-CflPsxj",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/C2I-CflPsxj/",
+      "sourceURL": "https://www.instagram.com/reel/C2I-CflPsxj/",
+      "checkedAt": "2026-10-27T15:04:37+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503763300_559998383854331_7367001494340037291_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzI4MTE0NTE3ODc3MjkxNzM0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNjYuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=oCBKifyj3xAQ7kNvwGbugDU&_nc_oc=Ado4RJ4vuGeE_sl_gPS50Mg68tT1OPYu5QMfrNU6JUUXII52CtJt4HYqdNhv557UifY&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=t-u31L94y7aq-pCtWHwHwg&_nc_ss=7c60f&oh=00_AQPajdw9Ryp6HyifvzyXZT51qfmTEE1PO4Gk3ajOQYkfDw&oe=6AE67B46",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503763300_559998383854331_7367001494340037291_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzI4MTE0NTE3ODc3MjkxNzM0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNjYuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=oCBKifyj3xAQ7kNvwGbugDU&_nc_oc=Ado4RJ4vuGeE_sl_gPS50Mg68tT1OPYu5QMfrNU6JUUXII52CtJt4HYqdNhv557UifY&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=t-u31L94y7aq-pCtWHwHwg&_nc_ss=7c60f&oh=00_AQPajdw9Ryp6HyifvzyXZT51qfmTEE1PO4Gk3ajOQYkfDw&oe=6AE67B46",
+        "sourceURL": "https://www.instagram.com/reel/C2I-CflPsxj/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/C2I-CflPsxj/embed/",
+        "credit": "Jamie Kim · @jjamee.kim",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Jamie Kim",
+        "width": 1166,
+        "height": 2072,
+        "contentType": "image/jpeg",
+        "byteLength": 269427,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/C2I-CflPsxj/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "name": "Jamie Kim",
+        "handle": "@jjamee.kim",
+        "profileURL": "https://www.instagram.com/jjamee.kim",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2I-CflPsxj%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/C2I-CflPsxj/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2I-CflPsxj%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/C2I-CflPsxj/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503763300_559998383854331_7367001494340037291_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ig_cache_key=MzI4MTE0NTE3ODc3MjkxNzM0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNjYuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=oCBKifyj3xAQ7kNvwGbugDU&_nc_oc=Ado4RJ4vuGeE_sl_gPS50Mg68tT1OPYu5QMfrNU6JUUXII52CtJt4HYqdNhv557UifY&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=t-u31L94y7aq-pCtWHwHwg&_nc_ss=7c60f&oh=00_AQPajdw9Ryp6HyifvzyXZT51qfmTEE1PO4Gk3ajOQYkfDw&oe=6AE67B46",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Tongin Market oil tteokbokki visit · Jamie Kim",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Jamie Kim · @jjamee.kim",
+      "publishedAt": null,
+      "matchEvidence": "The original caption names Tongin Sijang (Tongin Market) and gives 18, Jahamun-ro 15-gil, Jongno-gu, Seoul, exactly matching canonical 통인시장 at 서울특별시 종로구 자하문로15길 18. The caption's competing recipe-origin stories are not asserted as fact.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://airial.travel/attractions/south-korea/tongin-market-seoul-v7z4g-eo",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/C2I-CflPsxj/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC2I-CflPsxj%2F",
+        "checkedAt": "2026-10-27T15:04:37+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "Tongin Sijang (Tongin Market)",
+        "captionSha256": "8f5fea0dc40c5c6aed52ef7a4021160913eefa4c7aea48f7bc8d90c7032998ae"
+      },
+      "tags": [
+        "koreanfood",
+        "asianfood",
+        "koreafood",
+        "tteokbokki",
+        "topokki",
+        "korea",
+        "asia",
+        "koreatravel"
+      ],
+      "translations": {
+        "ko": {
+          "title": "통인시장 기름떡볶이 방문 · Jamie Kim",
+          "summary": "Jamie Kim이 통인시장을 방문해 엽전 도시락 체험과 기름떡볶이를 소개합니다. 캡션의 가격·이용 정보는 당시 기록입니다."
+        },
+        "en": {
+          "title": "Tongin Market oil tteokbokki visit · Jamie Kim",
+          "summary": "Jamie Kim describes visiting Tongin Market, its coin lunchbox experience and oil tteokbokki. Prices and operating details belong to the original visit."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "tiktok-7427417379753184529",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+      "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+      "checkedAt": "2026-10-27T15:04:37+00:00",
+      "thumbnail": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4B2QsURsEd3koDmBHgFiENRIffVnBEBnEx1mA~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/o8DBmNfzAVP3nFAE8A1CAWUEEEQBfIygRmAAYF.image?dr=14573&x-expires=1793286000&x-signature=mJPmFceVL0z%2BO7fosxNMiAcWDrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4B2QsURsEd3koDmBHgFiENRIffVnBEBnEx1mA~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/o8DBmNfzAVP3nFAE8A1CAWUEEEQBfIygRmAAYF.image?dr=14573&x-expires=1793286000&x-signature=mJPmFceVL0z%2BO7fosxNMiAcWDrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "credit": "biteswithlily · @biteswithlily",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · biteswithlily",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 208360,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "name": "biteswithlily",
+        "handle": "@biteswithlily",
+        "profileURL": "https://www.tiktok.com/@biteswithlily",
+        "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40biteswithlily%2Fvideo%2F7427417379753184529",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4B2QsURsEd3koDmBHgFiENRIffVnBEBnEx1mA~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/o8DBmNfzAVP3nFAE8A1CAWUEEEQBfIygRmAAYF.image?dr=14573&x-expires=1793286000&x-signature=mJPmFceVL0z%2BO7fosxNMiAcWDrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Building a lunchbox at Tongin Market · biteswithlily",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "biteswithlily · @biteswithlily",
+      "publishedAt": "2024-10-19",
+      "matchEvidence": "The original TikTok itemStruct.desc explicitly names Tongin Market, Seoul, South Korea, matching 통인시장 in Seoul Jongno-gu. The item's numeric ID and author uniqueId match the canonical URL. The same creator's Instagram cross-post DBTRAcmPV6i is excluded to avoid repeating this visit.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "original-page-metadata",
+      "discoveryURL": "https://airial.travel/attractions/south-korea/tongin-market-seoul-v7z4g-eo",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read from the exact original TikTok itemStruct.desc. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "evidenceURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+        "checkedAt": "2026-10-27T15:04:37+00:00",
+        "basis": "original-page-itemStruct.desc",
+        "excerpt": "Tongin Market, Seoul, South Korea",
+        "captionSha256": "4c81a77e183bbae0e946e0c49334036e7f639f110b15b85f91ad5c2a37e8e3b4"
+      },
+      "tags": [
+        "tonginmarket",
+        "lunchbox",
+        "market",
+        "foodmarket",
+        "streetfood",
+        "seoul",
+        "korea",
+        "food",
+        "tteokbokki",
+        "kimbap",
+        "foodreview"
+      ],
+      "translations": {
+        "ko": {
+          "title": "통인시장 도시락 만들기 · biteswithlily",
+          "summary": "biteswithlily가 통인시장 도시락 방문을 소개하고 떡볶이·김밥 해시태그를 남겼습니다. 영어는 작성된 캡션에서만 확인했습니다."
+        },
+        "en": {
+          "title": "Building a lunchbox at Tongin Market · biteswithlily",
+          "summary": "biteswithlily shares a Tongin Market lunchbox visit and tags tteokbokki and kimbap. English is established for the written caption only."
+        }
+      },
+      "mediaType": "video",
+      "publishedAtBasis": "Original TikTok itemStruct.createTime converted to a UTC calendar date; not inferred from a video ID or discovery article."
+    },
+    {
+      "id": "tiktok-7355345983217388846",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+      "sourceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+      "checkedAt": "2026-10-27T15:04:37+00:00",
+      "thumbnail": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAKEFhW4HDcJEkwTTIFAAfIEjAfCCWpfIRCM9t~tplv-tiktokx-origin.image?dr=14575&x-expires=1793286000&x-signature=o%2BtoFhgJQeGRZnBQHhnzCy%2Fcrlc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAKEFhW4HDcJEkwTTIFAAfIEjAfCCWpfIRCM9t~tplv-tiktokx-origin.image?dr=14575&x-expires=1793286000&x-signature=o%2BtoFhgJQeGRZnBQHhnzCy%2Fcrlc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+        "sourceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "checkedAt": "2026-10-27T15:01:00+00:00",
+        "basis": "original-page-itemStruct.video.cover",
+        "evidenceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "credit": "Sara Yoon · @madeinkorea____",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Sara Yoon",
+        "width": 1080,
+        "height": 1920,
+        "contentType": "image/jpeg",
+        "byteLength": 149456,
+        "crossOriginResourcePolicy": "not-present",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "checkedAt": "2026-10-27T15:01:00+00:00",
+        "name": "Sara Yoon",
+        "handle": "@madeinkorea____",
+        "profileURL": "https://www.tiktok.com/@madeinkorea____",
+        "evidenceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "basis": "original-page-itemStruct.author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "checkedAt": "2026-10-27T15:01:00+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40madeinkorea____%2Fvideo%2F7355345983217388846",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "accessControlAllowOrigin": "*",
+            "status": "available",
+            "note": "oEmbed supplies player markup but no thumbnail or author fields."
+          },
+          {
+            "purpose": "original-post-page",
+            "evidenceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "status": "available"
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAKEFhW4HDcJEkwTTIFAAfIEjAfCCWpfIRCM9t~tplv-tiktokx-origin.image?dr=14575&x-expires=1793286000&x-signature=o%2BtoFhgJQeGRZnBQHhnzCy%2Fcrlc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Tongin Market lunchbox post · Sara Yoon",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Sara Yoon · @madeinkorea____",
+      "publishedAt": "2024-04-08",
+      "matchEvidence": "The exact original TikTok itemStruct.desc contains 도시락, tonginmarket, 통인시장, seoultravelguide and gyeongbokgung tags. The specific bilingual market tags and Seoul context identify 통인시장; generic food tags alone are not used. The ID and author uniqueId match the canonical URL.",
+      "sourceAccess": "original-page-metadata",
+      "verificationMethod": "original-page-metadata",
+      "discoveryURL": "https://airial.travel/restaurants/south-korea/seoul/tongin-traditional-market-inJpUkjJ",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "The original TikTok itemStruct.desc consists only of Korean and English hashtags, predominantly English. The en language label describes the written tags only; no sentence-level language evidence is available. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "evidenceURL": "https://www.tiktok.com/@madeinkorea____/video/7355345983217388846",
+        "checkedAt": "2026-10-27T15:04:37+00:00",
+        "basis": "original-page-itemStruct.desc",
+        "excerpt": "#tonginmarket #통인시장",
+        "captionSha256": "f11fff91a1fc95ed49cbb86b2d97af39b370e38ab7b44d1e6e52a4c95a8e598e"
+      },
+      "tags": [
+        "도시락",
+        "tonginmarket",
+        "통인시장",
+        "seoultravelguide",
+        "koreanfood",
+        "thingstodoinseoul",
+        "gyeongbokgung",
+        "seoulitinerary",
+        "seoulfoodguide",
+        "koreanlunchbox"
+      ],
+      "translations": {
+        "ko": {
+          "title": "통인시장 도시락 게시글 · Sara Yoon",
+          "summary": "Sara Yoon의 해시태그 캡션에서 통인시장과 도시락이 확인됩니다. 문장형 설명 없이 한국어·영어 해시태그로 작성된 게시글입니다."
+        },
+        "en": {
+          "title": "Tongin Market lunchbox post · Sara Yoon",
+          "summary": "Sara Yoon's caption identifies Tongin Market through its Korean and English market tags and describes the topic through lunchbox tags. It contains hashtags only."
+        }
+      },
+      "mediaType": "video",
+      "publishedAtBasis": "Original TikTok itemStruct.createTime converted to a UTC calendar date; not inferred from a video ID or discovery article."
+    },
+    {
+      "id": "instagram-visit-C8Gu-_GyITI",
+      "marketId": "kr-c2f5b886f880c963",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/C8Gu-_GyITI/",
+      "sourceURL": "https://www.instagram.com/p/C8Gu-_GyITI/",
+      "checkedAt": "2026-10-27T15:04:37+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/622350463_18085467683328593_3185508555410469499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=MzM4ODYwMjQwODE0OTQ4NDc0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=zPRvpWZAVxEQ7kNvwHhtEx-&_nc_oc=AdpIbbC9soojRaW43pDjXumCtD1cqmZYwSK6BPu4FGkMFltk-eSPuSenjTalxGldUAs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=G84IVdpHxRq1Mt8eAA2Lpw&_nc_ss=7c60f&oh=00_AQOAQKLnaqKyblGJF14JbsdnwnA-QxA5dH5xwVr17VTl_w&oe=6AE67692",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/622350463_18085467683328593_3185508555410469499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=MzM4ODYwMjQwODE0OTQ4NDc0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=zPRvpWZAVxEQ7kNvwHhtEx-&_nc_oc=AdpIbbC9soojRaW43pDjXumCtD1cqmZYwSK6BPu4FGkMFltk-eSPuSenjTalxGldUAs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=G84IVdpHxRq1Mt8eAA2Lpw&_nc_ss=7c60f&oh=00_AQOAQKLnaqKyblGJF14JbsdnwnA-QxA5dH5xwVr17VTl_w&oe=6AE67692",
+        "sourceURL": "https://www.instagram.com/p/C8Gu-_GyITI/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/C8Gu-_GyITI/embed/",
+        "credit": "Akiyanbai · @akiyanbai",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · Akiyanbai",
+        "width": 1440,
+        "height": 1800,
+        "contentType": "image/jpeg",
+        "byteLength": 606671,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/C8Gu-_GyITI/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "name": "Akiyanbai",
+        "handle": "@akiyanbai",
+        "profileURL": "https://www.instagram.com/akiyanbai",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC8Gu-_GyITI%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/C8Gu-_GyITI/",
+        "checkedAt": "2026-10-27T15:00:57+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC8Gu-_GyITI%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/C8Gu-_GyITI/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/622350463_18085467683328593_3185508555410469499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=MzM4ODYwMjQwODE0OTQ4NDc0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=zPRvpWZAVxEQ7kNvwHhtEx-&_nc_oc=AdpIbbC9soojRaW43pDjXumCtD1cqmZYwSK6BPu4FGkMFltk-eSPuSenjTalxGldUAs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=G84IVdpHxRq1Mt8eAA2Lpw&_nc_ss=7c60f&oh=00_AQOAQKLnaqKyblGJF14JbsdnwnA-QxA5dH5xwVr17VTl_w&oe=6AE67692",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "A Gukje Market scene in Busan · Akiyanbai",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "Akiyanbai · @akiyanbai",
+      "publishedAt": null,
+      "matchEvidence": "The original Japanese caption states 釜山国際市場にて and tags 국제시장 and busan, matching canonical 국제시장 in Busan Jung-gu. The additional 자갈치 hashtag is not treated as proof that this post depicts 자갈치시장.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://blog.trazy.com/top-traditional-markets-to-visit-in-busan/",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese written caption with Korean and English hashtags, read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/C8Gu-_GyITI/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC8Gu-_GyITI%2F",
+        "checkedAt": "2026-10-27T15:04:37+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "釜山国際市場にて。",
+        "captionSha256": "ff3c40d3d0d6933fe7440ed4eb59b0040095a029b56304854f604bfe5f005f26"
+      },
+      "tags": [
+        "釜山",
+        "韓国",
+        "韓国好きな人と繋がりたい",
+        "韓国旅行",
+        "韓国ショッピング",
+        "ショッピング",
+        "買い物",
+        "食べ歩き",
+        "屋台",
+        "부산",
+        "국제시장",
+        "자갈치",
+        "busan",
+        "internationalmarket",
+        "korea",
+        "photo",
+        "koreaphotography",
+        "photography",
+        "レトロ",
+        "昭和",
+        "懐かしい",
+        "一度は行ってみたい"
+      ],
+      "translations": {
+        "ko": {
+          "title": "부산 국제시장 풍경 · Akiyanbai",
+          "summary": "Akiyanbai가 부산 국제시장이라고 명시한 풍경을 공유합니다. 자갈치 관련 해시태그도 있지만 본문이 가리키는 국제시장에 연결했습니다."
+        },
+        "en": {
+          "title": "A Gukje Market scene in Busan · Akiyanbai",
+          "summary": "Akiyanbai shares a scene explicitly captioned as Busan's Gukje Market. The market assignment follows that caption, despite a separate Jagalchi-related tag."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-C8uRYYiJgFc",
+      "marketId": "kr-829b3c4f9a396a90",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+      "sourceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+      "checkedAt": "2026-10-27T15:04:38+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502083776_3996706393979206_1418325451559958613_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzM5OTczMTIxMTExMjE1MzQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE4Njguc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=5ax2_EmomKsQ7kNvwF9ARD0&_nc_oc=Adrw2bG3t6Z7RJA0aa6TQx2_FTkDCuBVUZREhAUVW44_R6jbLHpCiwegDUXbzsDpsFA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=VzN9TKtg4wMcHFEgUiDppQ&_nc_ss=7c60f&oh=00_AQO7FWy_njwuw6TF66pMfSD3QfBGIlgzORgZfu8KaGpE3A&oe=6AE67F96",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502083776_3996706393979206_1418325451559958613_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzM5OTczMTIxMTExMjE1MzQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE4Njguc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=5ax2_EmomKsQ7kNvwF9ARD0&_nc_oc=Adrw2bG3t6Z7RJA0aa6TQx2_FTkDCuBVUZREhAUVW44_R6jbLHpCiwegDUXbzsDpsFA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=VzN9TKtg4wMcHFEgUiDppQ&_nc_ss=7c60f&oh=00_AQO7FWy_njwuw6TF66pMfSD3QfBGIlgzORgZfu8KaGpE3A&oe=6AE67F96",
+        "sourceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/embed/",
+        "credit": "명희펀~맛있게 재밌게 유연하게~ · @myungheefun",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 명희펀~맛있게 재밌게 유연하게~",
+        "width": 1868,
+        "height": 4000,
+        "contentType": "image/jpeg",
+        "byteLength": 942575,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "name": "명희펀~맛있게 재밌게 유연하게~",
+        "handle": "@myungheefun",
+        "profileURL": "https://www.instagram.com/myungheefun",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC8uRYYiJgFc%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC8uRYYiJgFc%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/502083776_3996706393979206_1418325451559958613_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ig_cache_key=MzM5OTczMTIxMTExMjE1MzQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE4Njguc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=5ax2_EmomKsQ7kNvwF9ARD0&_nc_oc=Adrw2bG3t6Z7RJA0aa6TQx2_FTkDCuBVUZREhAUVW44_R6jbLHpCiwegDUXbzsDpsFA&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=VzN9TKtg4wMcHFEgUiDppQ&_nc_ss=7c60f&oh=00_AQO7FWy_njwuw6TF66pMfSD3QfBGIlgzORgZfu8KaGpE3A&oe=6AE67F96",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Revisiting Busan's market streets · 명희펀",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "명희펀~맛있게 재밌게 유연하게~ · @myungheefun",
+      "publishedAt": null,
+      "matchEvidence": "The original caption describes returning to 부산 and names 깡통시장 and 국제시장; its specific 부평깡통시장 tag matches canonical 부평깡통시장 in Busan Jung-gu. This is a multi-stop visit, not an assertion that every image belongs to one market. The caption's 24.6.26 date is treated as a visit note, not a verified publication date.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://blog.trazy.com/top-traditional-markets-to-visit-in-busan/",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/reel/C8uRYYiJgFc/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FC8uRYYiJgFc%2F",
+        "checkedAt": "2026-10-27T15:04:38+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "#부평깡통시장",
+        "captionSha256": "24052b16fb3f6dec5c8e39d91738787ca7f0f80ca5220d71658f499194e66e31"
+      },
+      "tags": [
+        "6월26일",
+        "오후",
+        "부평깡통시장",
+        "국제시장",
+        "부산극장",
+        "남포동",
+        "명희펀부산",
+        "감사한하루"
+      ],
+      "translations": {
+        "ko": {
+          "title": "다시 찾은 부산 시장 골목 · 명희펀",
+          "summary": "명희펀이 부산의 추억을 따라 부평깡통시장·국제시장·부산극장 일대를 다시 걸은 기록입니다. 여러 장소를 함께 방문한 게시글입니다."
+        },
+        "en": {
+          "title": "Revisiting Busan's market streets · 명희펀",
+          "summary": "명희펀 recounts returning to familiar Busan streets, including Bupyeong Kkangtong Market, Gukje Market and Busan Theater. This is a multi-stop walk."
+        }
+      },
+      "mediaType": "video",
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    },
+    {
+      "id": "instagram-visit-C1KRKZgpQEP",
+      "marketId": "kr-829b3c4f9a396a90",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/C1KRKZgpQEP/",
+      "sourceURL": "https://www.instagram.com/p/C1KRKZgpQEP/",
+      "checkedAt": "2026-10-27T15:04:38+00:00",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/657339783_18102527695901510_5004844208067734482_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MzI2MzQ5NjM1NTg2NTUwOTQyMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=tYE3mZOKQFkQ7kNvwEZY_vD&_nc_oc=AdoE_m0Et2BJM-DpQs5HEqu7LUkPiL3aGcLwZwgSRj1a90Ri6Q-xjScSNgaYRhE7N-A&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=aO1Td6eGeZphG_XFo3rbXg&_nc_ss=7c60f&oh=00_AQOL0LtmAWN2ETej16X6ch4iGdMAweJPIKxTzxdnR5X4cg&oe=6AE68C84",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/657339783_18102527695901510_5004844208067734482_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MzI2MzQ5NjM1NTg2NTUwOTQyMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=tYE3mZOKQFkQ7kNvwEZY_vD&_nc_oc=AdoE_m0Et2BJM-DpQs5HEqu7LUkPiL3aGcLwZwgSRj1a90Ri6Q-xjScSNgaYRhE7N-A&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=aO1Td6eGeZphG_XFo3rbXg&_nc_ss=7c60f&oh=00_AQOL0LtmAWN2ETej16X6ch4iGdMAweJPIKxTzxdnR5X4cg&oe=6AE68C84",
+        "sourceURL": "https://www.instagram.com/p/C1KRKZgpQEP/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "basis": "official-embed-html-image",
+        "evidenceURL": "https://www.instagram.com/p/C1KRKZgpQEP/embed/",
+        "credit": "이루리 · @ruri_2",
+        "creditBasis": "Exact post author verified from official public metadata; photographer not separately inferred.",
+        "alt": "Original post image · 이루리",
+        "width": 1440,
+        "height": 1799,
+        "contentType": "image/jpeg",
+        "byteLength": 420487,
+        "crossOriginResourcePolicy": "cross-origin",
+        "browserVerification": "not-performed",
+        "temporaryURL": true,
+        "evidence": "The exact original post metadata supplies this unchanged image URL. The unauthenticated image returned HTTP 200 and was decoded in memory to verify its actual dimensions. The response did not restrict cross-origin embedding via same-origin or same-site CORP. Browser rendering was not tested by this script. No image file was saved. A poster does not establish spoken, subtitle or on-screen language."
+      },
+      "creatorMetadata": {
+        "status": "verified",
+        "sourceURL": "https://www.instagram.com/p/C1KRKZgpQEP/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "name": "이루리",
+        "handle": "@ruri_2",
+        "profileURL": "https://www.instagram.com/ruri_2",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC1KRKZgpQEP%2F",
+        "basis": "official-oembed-author"
+      },
+      "previewAudit": {
+        "sourceURL": "https://www.instagram.com/p/C1KRKZgpQEP/",
+        "checkedAt": "2026-10-27T15:00:58+00:00",
+        "status": "verified-poster-and-creator",
+        "attempts": [
+          {
+            "purpose": "official-oembed",
+            "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC1KRKZgpQEP%2F",
+            "httpStatus": 200,
+            "contentType": "application/json",
+            "status": "available"
+          },
+          {
+            "purpose": "official-post-embed",
+            "evidenceURL": "https://www.instagram.com/p/C1KRKZgpQEP/embed/",
+            "httpStatus": 200,
+            "contentType": "text/html",
+            "crossOriginResourcePolicy": "same-origin",
+            "status": "available",
+            "note": "Exact EmbeddedMedia post link, Username profile link and EmbeddedMediaImage author alt all match. Avatar and recommended images excluded."
+          },
+          {
+            "purpose": "original-poster-image",
+            "evidenceURL": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/657339783_18102527695901510_5004844208067734482_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MzI2MzQ5NjM1NTg2NTUwOTQyMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=tYE3mZOKQFkQ7kNvwEZY_vD&_nc_oc=AdoE_m0Et2BJM-DpQs5HEqu7LUkPiL3aGcLwZwgSRj1a90Ri6Q-xjScSNgaYRhE7N-A&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=aO1Td6eGeZphG_XFo3rbXg&_nc_ss=7c60f&oh=00_AQOL0LtmAWN2ETej16X6ch4iGdMAweJPIKxTzxdnR5X4cg&oe=6AE68C84",
+            "httpStatus": 200,
+            "contentType": "image/jpeg",
+            "crossOriginResourcePolicy": "cross-origin",
+            "accessControlAllowOrigin": "*",
+            "status": "verified-image"
+          }
+        ]
+      },
+      "kind": "social-post",
+      "title": "Bupyeong Kkangtong night-market visit · 이루리",
+      "titleBasis": "Editorial summary of the original public caption",
+      "publisher": "이루리 · @ruri_2",
+      "publishedAt": null,
+      "matchEvidence": "The original caption tags 부산여행, 부산, 부평깡통시장 and 부평깡통야시장, identifying canonical 부평깡통시장 in Busan Jung-gu, not Incheon's Bupyeong markets. No stall is inferred from the image.",
+      "sourceAccess": "official-oembed",
+      "verificationMethod": "official-oembed",
+      "discoveryURL": "https://blog.trazy.com/things-to-do-in-busan-after-dark/",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean written caption read from exact-post official oEmbed. Spoken, subtitle and on-screen language were not verified. A preview image does not establish playback language.",
+      "languageNeutral": false,
+      "embedStatus": "unverified",
+      "captionEvidence": {
+        "sourceURL": "https://www.instagram.com/p/C1KRKZgpQEP/",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FC1KRKZgpQEP%2F",
+        "checkedAt": "2026-10-27T15:04:38+00:00",
+        "basis": "official-oembed-title",
+        "excerpt": "#부평깡통시장 #깡통시장 #깡통야시장",
+        "captionSha256": "cee80dcbd86d398d28e2e93a7636b608b86fbe6992dac4ed1d6d20b76df3b2b2"
+      },
+      "tags": [
+        "부산여행",
+        "부평깡통시장",
+        "깡통시장",
+        "깡통야시장",
+        "부산",
+        "부평깡통야시장"
+      ],
+      "translations": {
+        "ko": {
+          "title": "부평깡통야시장 방문 · 이루리",
+          "summary": "이루리의 짧은 일상 게시글에 부산여행·부평깡통시장·깡통야시장 해시태그가 붙어 있습니다. 점포명이나 구체적인 음식 설명은 없습니다."
+        },
+        "en": {
+          "title": "Bupyeong Kkangtong night-market visit · 이루리",
+          "summary": "이루리 shares a short personal post tagged Busan travel and Bupyeong Kkangtong Night Market. No stall names or food details are supplied."
+        }
+      },
+      "publicationDateNote": "No publication date verified from original public metadata. Null is intentional; discovery-page dates and dates inside visit captions are not publication dates."
+    }
+  ],
+  "overrides": [],
+  "coverage": {
+    "status": "completed-bounded-discovery",
+    "records": 15,
+    "newExactPosts": 15,
+    "markets": 6,
+    "byPlatform": {
+      "instagram": {
+        "records": 13,
+        "verifiedPosters": 13,
+        "verifiedCreators": 13
+      },
+      "tiktok": {
+        "records": 2,
+        "verifiedPosters": 2,
+        "verifiedCreators": 2
+      }
+    },
+    "byMarket": [
+      {
+        "marketId": "kr-3847640c11652321",
+        "name": "광장시장",
+        "records": 6
+      },
+      {
+        "marketId": "kr-1ce08e352957eaf6",
+        "name": "망원시장",
+        "records": 2
+      },
+      {
+        "marketId": "kr-4fbcea9988d9c27c",
+        "name": "남대문시장",
+        "records": 1
+      },
+      {
+        "marketId": "kr-c3650ab71633b636",
+        "name": "통인시장",
+        "records": 3
+      },
+      {
+        "marketId": "kr-c2f5b886f880c963",
+        "name": "국제시장",
+        "records": 1
+      },
+      {
+        "marketId": "kr-829b3c4f9a396a90",
+        "name": "부평깡통시장",
+        "records": 2
+      }
+    ],
+    "verifiedPosters": 15,
+    "verifiedCreators": 15,
+    "missingPhotos": 0,
+    "verifiedAvatars": 0,
+    "captionOnly": 15,
+    "playbackLanguageVerified": 0,
+    "featuredVisits": 0,
+    "verifiedPublicationDates": 2,
+    "deduplication": {
+      "checkedAt": "2026-10-27T15:07:20Z",
+      "scope": "All 27 existing root assets/data JSON files, including all posts/links/overrides and social-previews.json; exact Instagram shortcode and TikTok post ID checked across URL variants.",
+      "existingPostMatches": 0,
+      "omittedCrossPosts": [
+        {
+          "url": "https://www.instagram.com/reel/DBTRAcmPV6i/",
+          "retainedURL": "https://www.tiktok.com/@biteswithlily/video/7427417379753184529",
+          "reason": "Same creator, Tongin Market lunchbox visit and matching caption; retain one platform record."
+        }
+      ]
+    },
+    "previewVerification": {
+      "method": "Read-only import of scripts/refresh_social_previews.py functions; Instagram exact-author/canonical-post /embed/ image, TikTok exact-ID/author original-page cover.",
+      "http200Images": 15,
+      "decodedInMemory": 15,
+      "instagramCORPCrossOrigin": 13,
+      "tiktokCORPNotPresent": 2,
+      "browserVerification": "not-performed",
+      "imageFilesSaved": 0
+    },
+    "rejectedExamples": [
+      {
+        "url": "https://www.instagram.com/p/k4ZlnVMRPQ/",
+        "reason": "Gizzi Erskine's public caption does not identify a market; celebrity identity alone is not location evidence."
+      },
+      {
+        "url": "https://www.instagram.com/p/C-bFkTEvRK7/",
+        "reason": "Caption describes Sungnyemun Gate and names Namdaemun Market as nearby; not a verified market visit."
+      },
+      {
+        "url": "https://www.instagram.com/p/BUGxI0qFCau/",
+        "reason": "Hairband shop on the way to Tongin Market; caption does not place the shop inside the market."
+      },
+      {
+        "url": "https://www.instagram.com/p/CjrPnrySciH/",
+        "reason": "Caption locates the shop in Busan Yeongdo-gu; market hashtags and article placement do not establish a Jagalchi or Bupyeong market visit."
+      },
+      {
+        "url": "https://www.instagram.com/reel/DKV7PS4Os9e/",
+        "reason": "Caption is tagged AI; omitted from this pack of documented market visits and publisher introductions."
+      },
+      {
+        "url": "https://www.instagram.com/p/DOH82Q44sWa/",
+        "reason": "No readable caption or author returned by the public official oEmbed check; omitted."
+      }
+    ],
+    "limitations": [
+      "Bounded discovery, not an exhaustive inventory of public market posts. No generic hashtag, search or profile pages are accepted as posts.",
+      "Original captions establish market associations. Discovery articles and aggregators are leads only and can misplace posts.",
+      "All language claims are caption-only. Mixed-language or hashtag-only captions are described explicitly. No audio, subtitle, on-screen text or in-page playback was verified.",
+      "All 15 original images returned HTTP 200 and decoded in memory. Thirteen Instagram image responses allow CORP cross-origin; two TikTok image responses have no restrictive CORP. Browser rendering was not tested in this pack.",
+      "Original CDN URLs are temporary and may expire; keep the source-link fallback and refresh using the shared refresh script. No images were downloaded to disk, rehosted or substituted.",
+      "Creator metadata verifies exact-post authorship, not a verification badge, fame, photographer identity or an independently confirmed visit by every named person.",
+      "No featuredVisit metadata is added. Nataly's caption identifies Cho Yonsoon as the noodle maker, not a visiting celebrity.",
+      "Thirteen Instagram publication dates remain null. A captioned visit date or discovery-article date is not treated as a publication date.",
+      "Food, price, queue and operating descriptions are historical publisher observations. Current availability and shop operation were not independently checked.",
+      "Multi-stop Busan posts retain their scope. Adjacent markets and unrelated market hashtags do not become aliases."
+    ]
+  }
+}

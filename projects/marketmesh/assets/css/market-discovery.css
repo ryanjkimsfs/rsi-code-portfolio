@@ -1,0 +1,37 @@
+.market-page #marketHead { padding: 0; overflow: hidden; border-radius: 10px; }
+.market-page .mhead { grid-template-columns: minmax(240px,.85fr) minmax(0,1.5fr); gap: 0; position: relative; }
+.market-page .mhead__img { height: 100%; min-height: 350px; border-radius: 0; object-fit: cover; }
+.market-page .mhead__body { padding: clamp(24px,3vw,40px); }
+.market-page .mhead__body h1 { font-family: 'Gowun Batang', Georgia, serif; letter-spacing: -.04em; }
+.market-page .mhead__side { grid-column: 1 / -1; display: flex; flex-wrap: wrap; padding: 18px 24px; gap: 12px; background: var(--paper-2); border-top: 1px solid var(--line); }
+.market-page .mhead__side .btn { min-height: 46px; }
+.market-page .mhead__side .btn:first-child { margin-right: auto; }
+.market-page .market-shop-search { margin-bottom: 18px; }
+.market-page .market-shop-search input { width: 100%; min-height: 50px; border-radius: 8px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line-2); }
+.market-page :is(input,button,a,select):focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+.market-page #catChips { gap: 8px; }
+.market-page #catChips button { min-height: 44px; }
+.market-page #storeGrid .scard { transition: transform .18s ease, box-shadow .18s ease; }
+.market-page #storeGrid .scard:focus-within { box-shadow: 0 0 0 2px var(--green); }
+.market-page .store-preview-button { width: 100%; min-height: 44px; margin-top: 12px; }
+.market-page #previewPanel { border-top: 3px solid var(--green); }
+.market-page #shops, .market-page #layout { scroll-margin-top: 105px; }
+.market-page .market-reset { margin-top: 16px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .market-page #storeGrid .scard:hover { transform: translateY(-3px); }
+}
+@media (max-width: 1040px) {
+  .market-page .storelayout--preview > aside { order: 2; position: static; }
+  .market-page .storelayout--preview > div { order: 1; }
+}
+@media (max-width: 700px) {
+  .market-page .mhead { grid-template-columns: 1fr; }
+  .market-page .mhead__img { min-height: 0; height: 210px; }
+  .market-page .mhead__body { padding: 24px 20px; }
+  .market-page .mhead__side { display: grid; grid-template-columns: 1fr 1fr; padding: 16px; gap: 8px; }
+  .market-page .mhead__side .btn:first-child { grid-column: 1 / -1; margin-right: 0; }
+  .market-page #marketHead { border-radius: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .market-page *, .market-page *::before, .market-page *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}

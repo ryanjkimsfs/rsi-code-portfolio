@@ -1,0 +1,5184 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "mapo-mfm-1101",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)에브리푸드서비스",
+      "category": "produce",
+      "products": [
+        "채소류",
+        "배추",
+        "무"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1101",
+      "phone": "02-336-9232",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1101호 (주)에브리푸드서비스: 주취급품목 '채소류(배추,무등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Every Food Service Co., Ltd.",
+          "products": [
+            "Vegetables",
+            "Napa cabbage",
+            "Radish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1102",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "마포마루농산",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1102",
+      "phone": "02-305-8102",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1102호 마포마루농산: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mapo Maru Nongsan",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1103",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "장터면옥",
+      "category": "food",
+      "products": [
+        "칼국수"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1103",
+      "phone": "02-376-9802",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1103호 장터면옥: 주취급품목 '칼국수'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jangteo Myeonok",
+          "products": [
+            "Knife-cut noodles"
+          ],
+          "menu": [
+            "Knife-cut noodles"
+          ]
+        }
+      },
+      "menu": [
+        "칼국수"
+      ]
+    },
+    {
+      "id": "mapo-mfm-1104",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "싱싱마을",
+      "category": "grocery",
+      "products": [
+        "식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1104",
+      "phone": "02-372-8169",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1104호 싱싱마을: 주취급품목 '식자재'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Singsing Maeul",
+          "products": [
+            "Food ingredients"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1201",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)베스트농산",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1201",
+      "phone": "02-304-3578",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1201호 (주)베스트농산: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Best Nongsan Co., Ltd.",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1202",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)은성통상",
+      "category": "produce",
+      "products": [
+        "배추",
+        "무"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1202",
+      "phone": "02-376-8548",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1202호 (주)은성통상: 주취급품목 '배추, 무 등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunseong Tongsang Co., Ltd.",
+          "products": [
+            "Napa cabbage",
+            "Radish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1204-1",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "펫페로유통",
+      "category": "other",
+      "products": [
+        "애완용품"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1204-1",
+      "phone": "02-372-5302",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1204-1호 펫페로유통: 주취급품목 '애완용품 등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Petpero Yutong",
+          "products": [
+            "Pet supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1204-2",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "소연쌀직판장",
+      "category": "grocery",
+      "products": [
+        "쌀",
+        "잡곡류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1204-2",
+      "phone": "02-373-6033",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1204-2호 소연쌀직판장: 주취급품목 '쌀,잡곡류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Soyeon Rice Store",
+          "products": [
+            "Rice",
+            "Mixed grains"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1205",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)복카페",
+      "category": "food",
+      "products": [
+        "커피",
+        "음료"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1205",
+      "phone": "02-3152-0908",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1205호 (주)복카페: 주취급품목 '카페(커피 및 음료 등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bok Cafe Co., Ltd.",
+          "products": [
+            "Coffee",
+            "Beverages"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1299",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "마포식자재",
+      "category": "grocery",
+      "products": [
+        "식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1299",
+      "phone": "02-304-8841",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1299호 마포식자재: 주취급품목 '식자재'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mapo Sikjajae",
+          "products": [
+            "Food ingredients"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1300",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "현경",
+      "category": "produce",
+      "products": [
+        "채소류",
+        "배추",
+        "상추"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1300",
+      "phone": "02-306-0037",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1300호 현경: 주취급품목 '채소류(배추,상추등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeongyeong",
+          "products": [
+            "Vegetables",
+            "Napa cabbage",
+            "Lettuce"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1301",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "대명상회",
+      "category": "grocery",
+      "products": [
+        "양념류",
+        "고추가루"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1301",
+      "phone": "02-309-7275",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1301호 대명상회: 주취급품목 '양념류(고추가루 등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daemyeong Sanghoe",
+          "products": [
+            "Seasonings",
+            "Chili powder"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1302",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "서천상회",
+      "category": "produce",
+      "products": [
+        "배추",
+        "상추",
+        "무",
+        "당근"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1302",
+      "phone": "02-372-8369",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1302호 서천상회: 주취급품목 '배추, 상추, 무, 당근등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seocheon Sanghoe",
+          "products": [
+            "Napa cabbage",
+            "Lettuce",
+            "Radish",
+            "Carrots"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1303",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "형제상회",
+      "category": "grocery",
+      "products": [
+        "양념류",
+        "고추가루",
+        "참기름"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1303",
+      "phone": "02-304-8967",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1303호 형제상회: 주취급품목 '양념류(고추가루, 참기름 등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeongje Sanghoe",
+          "products": [
+            "Seasonings",
+            "Chili powder",
+            "Sesame oil"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1402",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "동일농산",
+      "category": "produce",
+      "products": [
+        "마늘",
+        "양파",
+        "생강"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1402",
+      "phone": "02-308-1777",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1402호 동일농산: 주취급품목 '마늘, 양파, 생강등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dongil Nongsan",
+          "products": [
+            "Garlic",
+            "Onions",
+            "Ginger"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1403",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "고추마을",
+      "category": "grocery",
+      "products": [
+        "고추가루",
+        "참기름",
+        "들기름"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1403",
+      "phone": "02-373-5424",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1403호 고추마을: 주취급품목 '고추가루, 기름류(참기름, 들기름)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gochu Maeul",
+          "products": [
+            "Chili powder",
+            "Sesame oil",
+            "Perilla oil"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1405",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)청정농산",
+      "category": "grocery",
+      "products": [
+        "계란"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1405",
+      "phone": "02-372-8661",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1405호 (주)청정농산: 주취급품목 '계란매장'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Cheongjeong Nongsan Co., Ltd.",
+          "products": [
+            "Eggs"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1501",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "태성유통",
+      "category": "produce",
+      "products": [
+        "당근",
+        "우엉",
+        "양파"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1501",
+      "phone": "02-375-0188",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1501호 태성유통: 주취급품목 '당근, 우엉, 양파'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Taeseong Yutong",
+          "products": [
+            "Carrots",
+            "Burdock root",
+            "Onions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1502",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "한밭유통",
+      "category": "produce",
+      "products": [
+        "농산물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1502",
+      "phone": "02-375-0188",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1502호 한밭유통: 주취급품목 '농산물 도소매'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanbat Yutong",
+          "products": [
+            "Agricultural produce"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1503",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "부여원예",
+      "category": "grocery",
+      "products": [
+        "식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1503",
+      "phone": "02-372-0956",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1503호 부여원예: 주취급품목 '식자재매장'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Buyeo Wonye",
+          "products": [
+            "Food ingredients"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1504",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "화악산유통",
+      "category": "produce",
+      "products": [
+        "배추",
+        "무",
+        "당근"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1504",
+      "phone": "02-373-7277",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1504호 화악산유통: 주취급품목 '배추, 무, 당근등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hwaaksan Yutong",
+          "products": [
+            "Napa cabbage",
+            "Radish",
+            "Carrots"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1506",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "강동유통",
+      "category": "other",
+      "products": [
+        "횟집용 자재류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1506",
+      "phone": "02-308-5311",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1506호 강동유통: 주취급품목 '횟집용 자재류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gangdong Yutong",
+          "products": [
+            "Supplies for raw-fish restaurants"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1507",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "은진상회",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1507",
+      "phone": "02-306-1966",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1507호 은진상회: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunjin Sanghoe",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1508",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "은진농산",
+      "category": "grocery",
+      "products": [
+        "양념류",
+        "고추가루",
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1508",
+      "phone": "02-306-1966",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1508호 은진농산: 주취급품목 '양념류(고추가루), 채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunjin Nongsan",
+          "products": [
+            "Seasonings",
+            "Chili powder",
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1509",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "대광유통",
+      "category": "produce",
+      "products": [
+        "고추",
+        "깨"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1509",
+      "phone": "02-372-1374",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1509호 대광유통: 주취급품목 '고추, 깨등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daegwang Yutong",
+          "products": [
+            "Chili peppers",
+            "Sesame seeds"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1510",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "한국농산",
+      "category": "produce",
+      "products": [
+        "배추",
+        "무"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1510",
+      "phone": "02-307-7200",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1510호 한국농산: 주취급품목 '배추, 무등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanguk Nongsan",
+          "products": [
+            "Napa cabbage",
+            "Radish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1512",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "새농",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1512",
+      "phone": "02-376-6456",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1512호 새농: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Saenong",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1513",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "일성상회",
+      "category": "produce",
+      "products": [
+        "마늘",
+        "생강"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1513",
+      "phone": "02-309-8414",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1513호 일성상회: 주취급품목 '양념류(마늘, 생강등)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ilseong Sanghoe",
+          "products": [
+            "Garlic",
+            "Ginger"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1515",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "수정농산",
+      "category": "grocery",
+      "products": [
+        "계란"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1515",
+      "phone": "02-303-0331",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1515호 수정농산: 주취급품목 '계란'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sujeong Nongsan",
+          "products": [
+            "Eggs"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1601-1",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "충남상회",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1601-1",
+      "phone": "02-309-5800",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1601-1호 충남상회: 주취급품목 '건어물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chungnam Sanghoe",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1601-2",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)호평씨푸드",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1601-2",
+      "phone": "02-375-1601",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1601-2호 (주)호평씨푸드: 주취급품목 '건어물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hopyeong Seafood Co., Ltd.",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1602",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "진천농상(주)",
+      "category": "produce",
+      "products": [
+        "채소",
+        "양곡",
+        "잡곡"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1602",
+      "phone": "02-307-1277",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1602호 진천농상(주): 주취급품목 '채소, 양곡, 잡곡'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jincheon Nongsang Co., Ltd.",
+          "products": [
+            "Vegetables",
+            "Grains",
+            "Mixed grains"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1603",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "제주상회",
+      "category": "produce",
+      "products": [
+        "배추",
+        "나물류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1603",
+      "phone": "02-376-7242",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1603호 제주상회: 주취급품목 '배추, 나물류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jeju Sanghoe",
+          "products": [
+            "Napa cabbage",
+            "Edible greens"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1605",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "흥인농산",
+      "category": "produce",
+      "products": [
+        "고추",
+        "배추",
+        "무"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1605",
+      "phone": "02-303-8761",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1605호 흥인농산: 주취급품목 '고추, 배추, 무등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Heungin Nongsan",
+          "products": [
+            "Chili peppers",
+            "Napa cabbage",
+            "Radish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1606",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "서울상회",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1606",
+      "phone": "02-305-5606",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1606호 서울상회: 주취급품목 '채소'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seoul Sanghoe",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1607",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)삼진코리아",
+      "category": "grocery",
+      "products": [
+        "양념류",
+        "고추가루"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1607",
+      "phone": "02-3151-0662",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1607호 (주)삼진코리아: 주취급품목 '양념류(고추가루)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Samjin Korea Co., Ltd.",
+          "products": [
+            "Seasonings",
+            "Chili powder"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1608",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "녹채원(주)",
+      "category": "produce",
+      "products": [
+        "배추",
+        "무"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1608",
+      "phone": "02-309-0076",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1608호 녹채원(주): 주취급품목 '배추, 무등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nokchaewon Co., Ltd.",
+          "products": [
+            "Napa cabbage",
+            "Radish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1609",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "강원유통",
+      "category": "grocery",
+      "products": [
+        "식자재",
+        "김치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1609",
+      "phone": "02-309-3398",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1609호 강원유통: 주취급품목 '식자재, 김치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gangwon Yutong",
+          "products": [
+            "Food ingredients",
+            "Kimchi"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1610",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "김해농산",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1610",
+      "phone": "02-305-4716",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1610호 김해농산: 주취급품목 '채소'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gimhae Nongsan",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1612",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "유영유통",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1612",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1612호 유영유통: 주취급품목 '채소'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yuyeong Yutong",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1613",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "여수유통",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1613",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1613호 여수유통: 주취급품목 '채소'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeosu Yutong",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1615",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "보은유통",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1615",
+      "phone": "02-309-9568",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1615호 보은유통: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Boeun Yutong",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1616",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "미성유통",
+      "category": "produce",
+      "products": [
+        "채소류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1616",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1616호 미성유통: 주취급품목 '채소류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Miseong Yutong",
+          "products": [
+            "Vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-1617",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "삼진가",
+      "category": "grocery",
+      "products": [
+        "양념류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "1617",
+      "phone": "02-3151-0662",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 1617호 삼진가: 주취급품목 '양념류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Samjinga",
+          "products": [
+            "Seasonings"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2100",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "터사랑(1층)",
+      "category": "food",
+      "products": [
+        "담배",
+        "커피",
+        "식혜",
+        "팥빙수"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2100",
+      "phone": "02-306-0715",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2100호 터사랑(1층): 주취급품목 '담배, 커피, 식혜, 팥빙수 등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Teosarang (1st Floor)",
+          "products": [
+            "Tobacco",
+            "Coffee",
+            "Sweet rice drink",
+            "Shaved ice with red beans"
+          ],
+          "menu": [
+            "Coffee",
+            "Sweet rice drink",
+            "Shaved ice with red beans"
+          ]
+        }
+      },
+      "menu": [
+        "커피",
+        "식혜",
+        "팥빙수"
+      ]
+    },
+    {
+      "id": "mapo-mfm-2101",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "㈜시온",
+      "category": "food",
+      "products": [
+        "초밥"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2101",
+      "phone": "02-304-8333",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2101호 ㈜시온: 주취급품목 '초밥 등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sion Co., Ltd.",
+          "products": [
+            "Sushi"
+          ],
+          "menu": [
+            "Sushi"
+          ]
+        }
+      },
+      "menu": [
+        "초밥"
+      ]
+    },
+    {
+      "id": "mapo-mfm-2102",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "보은청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2102",
+      "phone": "02-375-3181",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2102호 보은청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Boeun Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2103",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "우리유통",
+      "category": "grocery",
+      "products": [
+        "식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2103",
+      "phone": "02-376-3383",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2103호 우리유통: 주취급품목 '식자재'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Uri Yutong",
+          "products": [
+            "Food ingredients"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2104",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)충남푸드",
+      "category": "food",
+      "products": [
+        "떡볶이",
+        "오뎅"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2104",
+      "phone": "02-376-5136",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2104호 (주)충남푸드: 주취급품목 '떡볶이, 오뎅'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chungnam Food Co., Ltd.",
+          "products": [
+            "Tteokbokki",
+            "Fish cakes"
+          ],
+          "menu": [
+            "Tteokbokki",
+            "Fish cakes"
+          ]
+        }
+      },
+      "menu": [
+        "떡볶이",
+        "오뎅"
+      ]
+    },
+    {
+      "id": "mapo-mfm-2201",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "태화청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2201",
+      "phone": "02-372-0626",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2201호 태화청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Taehwa Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2202",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "스마일",
+      "category": "grocery",
+      "products": [
+        "옛날과자",
+        "뻥튀기",
+        "사탕"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2202",
+      "phone": "02-372-6166",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2202호 스마일: 주취급품목 '옛날과자, 뻥튀기, 사탕'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Smile",
+          "products": [
+            "Traditional snacks",
+            "Puffed-grain snacks",
+            "Candy"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2204",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)나래청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2204",
+      "phone": "02-372-5643",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2204호 (주)나래청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Narae Cheonggwa Co., Ltd.",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2205",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "소울뷰티",
+      "category": "other",
+      "products": [
+        "화장품"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2205",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2205호 소울뷰티: 주취급품목 '화장품'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Soul Beauty",
+          "products": [
+            "Cosmetics"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2206",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "운대청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2206",
+      "phone": "02-373-5676",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2206호 운대청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Undae Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-225",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "하나얼음",
+      "category": "grocery",
+      "products": [
+        "얼음"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "225",
+      "phone": "02-308-5311",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=8"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 225호 하나얼음: 주취급품목 '얼음'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hana Eoreum",
+          "products": [
+            "Ice"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2301",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)대도미트",
+      "category": "meat",
+      "products": [
+        "정육"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2301",
+      "phone": "02-302-1382",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2301호 (주)대도미트: 주취급품목 '정육'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daedo Meat Co., Ltd.",
+          "products": [
+            "Meat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2304",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "과일나라",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2304",
+      "phone": "02-304-2304",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2304호 과일나라: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gwail Nara",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2305",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "햇님청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2305",
+      "phone": "02-372-2629",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2305호 햇님청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Haennim Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2401",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "낙원떡집",
+      "category": "food",
+      "products": [
+        "떡류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2401",
+      "phone": "02-304-8880",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2401호 낙원떡집: 주취급품목 '떡류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nagwon Tteokjip",
+          "products": [
+            "Rice cakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2402",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "금산인삼",
+      "category": "grocery",
+      "products": [
+        "건강식품"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2402",
+      "phone": "02-304-2349",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2402호 금산인삼: 주취급품목 '건강식품'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumsan Insam",
+          "products": [
+            "Health foods"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2403",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)번영씨푸드",
+      "category": "grocery",
+      "products": [
+        "중식용 식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2403",
+      "phone": "02-304-2131",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2403호 (주)번영씨푸드: 주취급품목 '중식용 식자재 전문매장'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beonyeong Seafood Co., Ltd.",
+          "products": [
+            "Ingredients for Chinese cuisine"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2405",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "평택청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2405",
+      "phone": "02-376-2631",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2405호 평택청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pyeongtaek Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2406",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)조광청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2406",
+      "phone": "02-304-0308",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2406호 (주)조광청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jogwang Cheonggwa Co., Ltd.",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2501",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "현대청과",
+      "category": "produce",
+      "products": [
+        "과일류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2501",
+      "phone": "02-305-6422",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2501호 현대청과: 주취급품목 '과일류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeondae Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2503",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "도운청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2503",
+      "phone": "02-307-1444",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2503호 도운청과: 주취급품목 '과일'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Doun Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2504",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)부부청과",
+      "category": "produce",
+      "products": [
+        "과일류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2504",
+      "phone": "02-303-5567",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2504호 (주)부부청과: 주취급품목 '과일류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bubu Cheonggwa Co., Ltd.",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-2505",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "희영청과",
+      "category": "produce",
+      "products": [
+        "과일류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "2505",
+      "phone": "02-376-3060",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 2505호 희영청과: 주취급품목 '과일류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Huiyeong Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3101",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "형제젓갈",
+      "category": "seafood",
+      "products": [
+        "젓갈"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3101",
+      "phone": "02-372-0667",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3101호 형제젓갈: 주취급품목 '젓갈'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeongje Jeotgal",
+          "products": [
+            "Salted fermented seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3102",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "영동수산(주)",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3102",
+      "phone": "02-307-0102",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3102호 영동수산(주): 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongdong Susan Co., Ltd.",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3103",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "금성유통",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3103",
+      "phone": "02-374-0086",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3103호 금성유통: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumseong Yutong",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3104",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "유진씨푸드",
+      "category": "seafood",
+      "products": [
+        "냉동수산물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3104",
+      "phone": "02-376-6201",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3104호 유진씨푸드: 주취급품목 '냉동수산물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yujin Seafood",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3106",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)삼양수산",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3106",
+      "phone": "02-375-9552",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3106호 (주)삼양수산: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Samyang Susan Co., Ltd.",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3107",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)우성수산",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3107",
+      "phone": "02-375-1437",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3107호 (주)우성수산: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Useong Susan Co., Ltd.",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3108",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "신성수산",
+      "category": "seafood",
+      "products": [
+        "수산냉동물",
+        "꽃게",
+        "아구"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3108",
+      "phone": "02-305-5029",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3108호 신성수산: 주취급품목 '수산냉동물(꽃게,아구)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinseong Susan",
+          "products": [
+            "Frozen seafood",
+            "Blue crab",
+            "Monkfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3109",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "목포수산",
+      "category": "seafood",
+      "products": [
+        "수산냉동물",
+        "홍어",
+        "아구"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3109",
+      "phone": "02-375-5001",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3109호 목포수산: 주취급품목 '수산냉동물(홍어,아구)'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mokpo Susan",
+          "products": [
+            "Frozen seafood",
+            "Skate",
+            "Monkfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3110",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)청정씨푸드",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3110",
+      "phone": "02-375-8841",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3110호 (주)청정씨푸드: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Cheongjeong Seafood Co., Ltd.",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3111",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "청정유통",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3111",
+      "phone": "02-305-3691",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3111호 청정유통: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Cheongjeong Yutong",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3112",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)유림상회",
+      "category": "seafood",
+      "products": [
+        "민물생선",
+        "대게",
+        "킹크랩"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3112",
+      "phone": "02-375-7205",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3112호 (주)유림상회: 주취급품목 '민물생선, 대게, 킹크랩'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yurim Sanghoe Co., Ltd.",
+          "products": [
+            "Freshwater fish",
+            "Snow crab",
+            "King crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3113",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "영광굴비(주)",
+      "category": "seafood",
+      "products": [
+        "굴비"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3113",
+      "phone": "02-305-3444",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3113호 영광굴비(주): 주취급품목 '굴비'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeonggwang Gulbi Co., Ltd.",
+          "products": [
+            "Dried yellow croaker"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3114",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "범양수산",
+      "category": "seafood",
+      "products": [
+        "수산냉동물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3114",
+      "phone": "02-306-0108",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3114호 범양수산: 주취급품목 '수산냉동물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beomyang Susan",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3115",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "송도어점(주)",
+      "category": "seafood",
+      "products": [
+        "생선",
+        "활게류",
+        "민물담수어"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3115",
+      "phone": "02-305-6772",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3115호 송도어점(주): 주취급품목 '고급생선, 활게류, 민물담수어'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Songdo Eojeom Co., Ltd.",
+          "products": [
+            "Fish",
+            "Live crabs",
+            "Freshwater fish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3201",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "영일수산(주)",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3201",
+      "phone": "02-307-0102",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3201호 영일수산(주): 주취급품목 '조개,멍개,해삼,꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongil Susan Co., Ltd.",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3202",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "영풍수산(주)",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3202",
+      "phone": "02-307-0136",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3202호 영풍수산(주): 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongpung Susan Co., Ltd.",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3203",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "고흥수산",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3203",
+      "phone": "02-303-6687",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3203호 고흥수산: 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Goheung Susan",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3205",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "연안수산",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3205",
+      "phone": "02-372-2692",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3205호 연안수산: 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeonan Susan",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3206",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)육구수산",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3206",
+      "phone": "02-375-8338",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3206호 (주)육구수산: 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yukgu Susan Co., Ltd.",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3207",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "유진참치",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3207",
+      "phone": "02-309-8544",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3207호 유진참치: 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yujin Chamchi",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3208",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)신중앙수산",
+      "category": "seafood",
+      "products": [
+        "조개",
+        "멍개",
+        "해삼",
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3208",
+      "phone": "02-306-8409",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3208호 (주)신중앙수산: 주취급품목 '조개,멍개,해삼 꽃게등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinjungang Susan Co., Ltd.",
+          "products": [
+            "Clams",
+            "Sea squirts",
+            "Sea cucumbers",
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3209",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "삼일수산",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3209",
+      "phone": "02-375-7300",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3209호 삼일수산: 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Samil Susan",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3210",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "용진수산",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3210",
+      "phone": "02-309-6598",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3210호 용진수산: 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yongjin Susan",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3211",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "남도수산(주)",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3211",
+      "phone": "02-372-0635",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3211호 남도수산(주): 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namdo Susan Co., Ltd.",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3213",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "목포수산(주)",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3213",
+      "phone": "02-376-1253",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3213호 목포수산(주): 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mokpo Susan Co., Ltd.",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3214",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "대영수산",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3214",
+      "phone": "02-374-3730",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3214호 대영수산: 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeyeong Susan",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3215",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "호남수산",
+      "category": "seafood",
+      "products": [
+        "고등어",
+        "자반",
+        "갈치"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3215",
+      "phone": "02-372-7181",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3215호 호남수산: 주취급품목 '고등어,자반,갈치등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Honam Susan",
+          "products": [
+            "Mackerel",
+            "Salted fish",
+            "Cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3216",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "남도젓갈(주)",
+      "category": "seafood",
+      "products": [
+        "젓갈류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3216",
+      "phone": "02-304-3444",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3216호 남도젓갈(주): 주취급품목 '젓갈류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namdo Jeotgal Co., Ltd.",
+          "products": [
+            "Salted fermented seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3217",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)미양수산",
+      "category": "seafood",
+      "products": [
+        "젓갈류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3217",
+      "phone": "02-305-0501",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3217호 (주)미양수산: 주취급품목 '젓갈류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Miyang Susan Co., Ltd.",
+          "products": [
+            "Salted fermented seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3218",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "호남건어물",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3218",
+      "phone": "02-304-0803",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3218호 호남건어물: 주취급품목 '건어물일체'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Honam Geoneomul",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3219",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)마포젓갈",
+      "category": "seafood",
+      "products": [
+        "젓갈류"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3219",
+      "phone": "02-308-7336",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3219호 (주)마포젓갈: 주취급품목 '젓갈류'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mapo Jeotgal Co., Ltd.",
+          "products": [
+            "Salted fermented seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3220",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "선신유통",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3220",
+      "phone": "02-307-9684",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3220호 선신유통: 주취급품목 '건어물일체'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seonsin Yutong",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3221",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "대한물산",
+      "category": "seafood",
+      "products": [
+        "활어"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3221",
+      "phone": "02-375-8841",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3221호 대한물산: 주취급품목 '활어'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daehan Mulsan",
+          "products": [
+            "Live fish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3301",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "풍어수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3301",
+      "phone": "02-373-7887",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3301호 풍어수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pungeo Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3302",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "형제수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3302",
+      "phone": "02-374-2114",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3302호 형제수산: 주취급품목 '광어,우럭,놀래미 등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeongje Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3303",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "정주수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3303",
+      "phone": "02-375-7157",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3303호 정주수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jeongju Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3304",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "번영수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3304",
+      "phone": "02-307-8008",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3304호 번영수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beonyeong Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3305",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "해남땅끝(주)",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3305",
+      "phone": "02-374-9122",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3305호 해남땅끝(주): 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Haenam Ttangkkeut Co., Ltd.",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3306",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)전남수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3306",
+      "phone": "02-304-5488",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3306호 (주)전남수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jeonnam Susan Co., Ltd.",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3307",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "바다수산(주)",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3307",
+      "phone": "02-305-6166",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3307호 바다수산(주): 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bada Susan Co., Ltd.",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3308",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(유)여수수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3308",
+      "phone": "02-308-2650",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3308호 (유)여수수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeosu Susan Ltd.",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3309",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "삼미수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3309",
+      "phone": "02-309-6223",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3309호 삼미수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sammi Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3310",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "남도수산",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3310",
+      "phone": "02-373-5631",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3310호 남도수산: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namdo Susan",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3311",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "태평양수산(주)",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3311",
+      "phone": "02-373-8448",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3311호 태평양수산(주): 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Taepyeongyang Susan Co., Ltd.",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3312",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "성원유통",
+      "category": "seafood",
+      "products": [
+        "광어",
+        "우럭",
+        "놀래미"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3312",
+      "phone": "02-376-4333",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3312호 성원유통: 주취급품목 '광어,우럭,놀래미등'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seongwon Yutong",
+          "products": [
+            "Olive flounder",
+            "Rockfish",
+            "Greenling"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3313",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "소현수산",
+      "category": "seafood",
+      "products": [
+        "꽃게"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3313",
+      "phone": "02-304-8900",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3313호 소현수산: 주취급품목 '동대포,꽃게'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sohyeon Susan",
+          "products": [
+            "Blue crab"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3314",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "소현수산 오션킹",
+      "category": "seafood",
+      "products": [
+        "홍어"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3314",
+      "phone": "02-304-8900",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3314호 소현수산 오션킹: 주취급품목 '홍어'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sohyeon Susan Ocean King",
+          "products": [
+            "Skate"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3315",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "동부수산(주)",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3315",
+      "phone": "02-372-3389",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3315호 동부수산(주): 주취급품목 '건어물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dongbu Susan Co., Ltd.",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3316",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "(주)성한유통",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3316",
+      "phone": "02-372-3103",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3316호 (주)성한유통: 주취급품목 '건어물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seonghan Yutong Co., Ltd.",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-3317",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "일조농수산(주)",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "3317",
+      "phone": "02-372-3515",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 3317호 일조농수산(주): 주취급품목 '건어물'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Iljo Nongsusan Co., Ltd.",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mapo-mfm-4016",
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "다농마트",
+      "category": "grocery",
+      "products": [
+        "식자재"
+      ],
+      "address": "서울시 마포구 월드컵로 235",
+      "stall": "4016",
+      "phone": "02-303-9896",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market&page=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "마포농수산물시장 공식 매장별안내의 4016호 다농마트: 주취급품목 '대형 식자재 마트'. 시장 주소는 서울시 마포구 월드컵로 235.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Danong Mart",
+          "products": [
+            "Food ingredients"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-359",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "거상",
+      "category": "home",
+      "products": [
+        "주방용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 28-9 유성상가 3F 59호",
+      "stall": "59호",
+      "phone": "010-5377-6369",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 거상",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 거상, 위치 '서울시 중구 남대문시장 4길 28-9 유성상가 3F 59호', 판매품목 '주방용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geosang",
+          "products": [
+            "Kitchenware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-400",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "길흥주방",
+      "category": "home",
+      "products": [
+        "업소용그릇"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-778-1010",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 길흥주방",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 길흥주방, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용그릇, 호텔, 일식, 중식, 퓨전'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gilheung Jubang",
+          "products": [
+            "Commercial tableware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-85",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "두경",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "잡화",
+        "삼미수저"
+      ],
+      "address": "서울시 중구 남대문시장 4길 9 대도종합상가 D동 2F",
+      "phone": "02-754-3047",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 두경",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 두경, 위치 '서울시 중구 남대문시장 4길 9 대도종합상가 D동 2F', 판매품목 '주방용품, 잡화, 삼미수저'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dugyeong",
+          "products": [
+            "Kitchenware",
+            "General merchandise",
+            "Sammi cutlery"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-394",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "명가주방",
+      "category": "home",
+      "products": [
+        "도자기",
+        "유리",
+        "유텐실",
+        "컷트러리"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-756-7823~5",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 명가주방",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 명가주방, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용, 도자기, 유리, 유텐실, 컷트러리'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Myeongga Jubang",
+          "products": [
+            "Ceramics",
+            "Glassware",
+            "Utensils",
+            "Cutlery"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-479",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "서울상회",
+      "category": "produce",
+      "products": [
+        "자연송이",
+        "고려인삼",
+        "홍삼"
+      ],
+      "address": "서울시 중구 남대문시장4길2 1층",
+      "phone": "02-778-8149",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 서울상회",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0601"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 서울상회, 위치 '서울시 중구 남대문시장4길2 1층', 판매품목 '자연송이, 고려인삼, 홍삼'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seoul Sanghoe",
+          "products": [
+            "Wild pine mushrooms",
+            "Korean ginseng",
+            "Red ginseng"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-376",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "썬플라워",
+      "category": "flowers",
+      "products": [
+        "동양난",
+        "서양난",
+        "꽃바구니",
+        "꽃다발",
+        "화환",
+        "관엽"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 대도꽃종합상가 E월드 3F 3호",
+      "stall": "3호",
+      "phone": "02-3789-1766 010-6787-0885",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 썬플라워",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0701"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 썬플라워, 위치 '서울시 중구 남대문시장 4길 21 대도꽃종합상가 E월드 3F 3호', 판매품목 '동양난, 서양난, 꽃바구니, 꽃다발, 화환, 근조, 관엽, 식품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sunflower",
+          "products": [
+            "Oriental orchids",
+            "Western orchids",
+            "Flower baskets",
+            "Bouquets",
+            "Flower wreaths",
+            "Foliage plants"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-436",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "7번가",
+      "category": "clothing",
+      "products": [
+        "일제신발",
+        "의류"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1",
+      "phone": "02-310-9623",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 7번가",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 7번가, 위치 '서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1', 판매품목 '일제신발, 의류'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "7th Avenue",
+          "products": [
+            "Japanese-made shoes",
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-242",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "경미네",
+      "category": "clothing",
+      "products": [
+        "스타킹"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1",
+      "phone": "02-757-3616",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 경미네",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 경미네, 위치 '서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1', 판매품목 '스타킹'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gyeongmine",
+          "products": [
+            "Stockings"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-220",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "넘버원",
+      "category": "clothing",
+      "products": [
+        "란제리"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1",
+      "phone": "02-756-9005",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 넘버원",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 넘버원, 위치 '서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1', 판매품목 '란제리'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Number One",
+          "products": [
+            "Lingerie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-417",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "넬보스코",
+      "category": "clothing",
+      "products": [
+        "의류",
+        "미쏘니(니트)"
+      ],
+      "address": "서울시 중구 남대문시장4길 21 도깨비수입상가 E월드 B1 159호",
+      "stall": "159호",
+      "phone": "02-318-0979 010-3756-4526",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 넬보스코",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 넬보스코, 위치 '서울시 중구 남대문시장4길 21 도깨비수입상가 E월드 B1 159호', 판매품목 '의류, 미쏘니(니트)'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nel Bosco",
+          "products": [
+            "Clothing",
+            "Missoni knitwear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-226",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "딸기공주",
+      "category": "clothing",
+      "products": [
+        "의류",
+        "악세서리",
+        "가방",
+        "머플러"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1",
+      "phone": "02-774-7772",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 딸기공주",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 딸기공주, 위치 '서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1', 판매품목 '의류, 악세서리, 가방, 머플러, 헤어'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ttalgi Gongju",
+          "products": [
+            "Clothing",
+            "Accessories",
+            "Bags",
+            "Scarves"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-228",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "라벤다",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1",
+      "phone": "02-776-9222",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 라벤다",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0501"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 라벤다, 위치 '서울시 중구 남대문시장 4길 21 E동 지하수입상가 E월드 B1', 판매품목 '도매,소매,의류'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Lavender",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-414",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "반도상사",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "도자기",
+        "멜라민",
+        "커틀러리"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-754-6464",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 반도상사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 반도상사, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 도자기, 멜라민, 커틀러리, 주문제작생산'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bando Sangsa",
+          "products": [
+            "Kitchenware",
+            "Ceramics",
+            "Melamine tableware",
+            "Cutlery"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-580",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "벨키친",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "수입그릇",
+        "뷔페용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-3789-2270 / 02-3789-2275",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 벨키친",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 벨키친, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 수입그릇, 뷔페용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bell Kitchen",
+          "products": [
+            "Kitchenware",
+            "Imported tableware",
+            "Buffet supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-579",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "빈키친",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "잡화"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "1522-4907",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 빈키친",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 빈키친, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 잡화'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bin Kitchen",
+          "products": [
+            "Kitchenware",
+            "General merchandise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-403",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "삼일상사",
+      "category": "home",
+      "products": [
+        "업소용그릇",
+        "주방기물",
+        "멜라민",
+        "글라스",
+        "커피용품",
+        "바용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-754-4625",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 삼일상사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 삼일상사, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용그릇, 주방기물, 멜라민, 글라스, 커피용품, 바용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Samil Sangsa",
+          "products": [
+            "Commercial tableware",
+            "Kitchen utensils",
+            "Melamine tableware",
+            "Glassware",
+            "Coffee supplies",
+            "Bar supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-450",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "수성지",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "밀폐병"
+      ],
+      "address": "서울시 중구 남대문시장 4길 9 대도종합상가 D동 2F 57호",
+      "stall": "57호",
+      "phone": "010-7238-7097",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 수성지",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 수성지, 위치 '서울시 중구 남대문시장 4길 9 대도종합상가 D동 2F 57호', 판매품목 '주방용품, 밀폐병'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Suseongji",
+          "products": [
+            "Kitchenware",
+            "Airtight jars"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-99",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "쉬즈리빙",
+      "category": "home",
+      "products": [
+        "생활주방용품",
+        "수입도자기"
+      ],
+      "address": "서울시 중구 남대문시장 4길 9 대도종합상가 D동 1F",
+      "phone": "02-774-3900",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 쉬즈리빙",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 쉬즈리빙, 위치 '서울시 중구 남대문시장 4길 9 대도종합상가 D동 1F', 판매품목 '생활주방용품, 수입도자기'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "She's Living",
+          "products": [
+            "Household kitchenware",
+            "Imported ceramics"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-462",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "유일사",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "수저"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-756-7275",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 유일사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 유일사, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 수저'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yuilsa",
+          "products": [
+            "Kitchenware",
+            "Spoons and chopsticks"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-358",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "임오통상",
+      "category": "home",
+      "products": [
+        "코렐"
+      ],
+      "address": "서울시 중구 남대문시장 4길 28-9 유성상가 3F 83호",
+      "stall": "83호",
+      "phone": "010-2267-6716",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 임오통상",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 임오통상, 위치 '서울시 중구 남대문시장 4길 28-9 유성상가 3F 83호', 판매품목 '코렐'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Imo Tongsang",
+          "products": [
+            "Corelle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-397",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "중앙상사",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "수입기물",
+        "도자기",
+        "유리"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-777-3111~2",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 중앙상사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 중앙상사, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 수입기물, 도자기, 유리'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungang Sangsa",
+          "products": [
+            "Kitchenware",
+            "Imported utensils",
+            "Ceramics",
+            "Glassware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-463",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "프라임키친",
+      "category": "home",
+      "products": [
+        "업소용그릇",
+        "스푼",
+        "주방용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-3789-4259",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 프라임키친",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 프라임키친, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용그릇, 스푼, 주방용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Prime Kitchen",
+          "products": [
+            "Commercial tableware",
+            "Spoons",
+            "Kitchenware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-412",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "한울주방",
+      "category": "home",
+      "products": [
+        "업소용식기",
+        "카페용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-756-6351",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 한울주방",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 한울주방, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용식기, 카페용품 외'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanul Jubang",
+          "products": [
+            "Commercial tableware",
+            "Cafe supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-415",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "한일주방㈜",
+      "category": "home",
+      "products": [
+        "업소용주방집기물",
+        "주방설비"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-777-3352",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 한일주방㈜",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 한일주방㈜, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용주방집기물, 주방설비 일체'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanil Jubang Co., Ltd.",
+          "products": [
+            "Commercial kitchen utensils and equipment",
+            "Kitchen installations"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-408",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "현대기물",
+      "category": "home",
+      "products": [
+        "업소용그릇",
+        "멜라민",
+        "스텐식기",
+        "일본접시",
+        "주방기물",
+        "커피용품",
+        "일식그릇",
+        "양식그릇"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-776-1850",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 현대기물",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 현대기물, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용그릇, 멜라민, 스텐식기, 일본접시, 주방기물, 커피용품, 일식그릇, 양식그릇'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeondae Gimul",
+          "products": [
+            "Commercial tableware",
+            "Melamine tableware",
+            "Stainless-steel tableware",
+            "Japanese plates",
+            "Kitchen utensils",
+            "Coffee supplies",
+            "Japanese-style tableware",
+            "Western-style tableware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-578",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "홍주방",
+      "category": "home",
+      "products": [
+        "주방용품",
+        "카페용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-778-0688 / 010-4381-0688",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 홍주방",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 홍주방, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '주방용품, 카페용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hong Jubang",
+          "products": [
+            "Kitchenware",
+            "Cafe supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-401",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "화성상사",
+      "category": "home",
+      "products": [
+        "업소용그릇",
+        "주방용품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F",
+      "phone": "02-754-4713",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 화성상사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0401&page_num=4"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 화성상사, 위치 '서울시 중구 남대문시장 4길 3 그릇도매상가 C동 3F', 판매품목 '업소용그릇, 주방용품, 한식, 일식, 중식, 호텔, 체인점'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hwaseong Sangsa",
+          "products": [
+            "Commercial tableware",
+            "Kitchenware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-584",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "거성물산",
+      "category": "seafood",
+      "products": [
+        "냉동수산물"
+      ],
+      "address": "서울시 중구 남대문시장길 16-19",
+      "phone": "02-774-1720 / 010-2345-1720",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 거성물산",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0602"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 거성물산, 위치 '서울시 중구 남대문시장길 16-19', 판매품목 '냉동수산물'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geoseong Mulsan",
+          "products": [
+            "Frozen seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-477",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "남산상회",
+      "category": "grocery",
+      "products": [
+        "김",
+        "유자차",
+        "인삼",
+        "한국전통식품"
+      ],
+      "address": "서울시 중구 남대문시장 4길21 1층",
+      "phone": "02-776-5269",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 남산상회",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0603"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 남산상회, 위치 '서울시 중구 남대문시장 4길21 1층', 판매품목 '김, 유자차, 인삼, 한국전통식품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namsan Sanghoe",
+          "products": [
+            "Laver",
+            "Citron tea",
+            "Ginseng",
+            "Traditional Korean foods"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-488",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "남산커피",
+      "category": "food",
+      "products": [
+        "커피",
+        "차종류",
+        "쉐이크(밀크,초코)",
+        "와플"
+      ],
+      "address": "서울시 중구 남대문시장2가길12 1,2층",
+      "phone": "02-771-6023",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 남산커피",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0503"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 남산커피, 위치 '서울시 중구 남대문시장2가길12 1,2층', 판매품목 '커피, 차종류, 쉐이크(밀크,초코), 와플'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namsan Coffee",
+          "products": [
+            "Coffee",
+            "Teas",
+            "Milk and chocolate shakes",
+            "Waffles"
+          ],
+          "menu": [
+            "Coffee",
+            "Milk and chocolate shakes",
+            "Waffles"
+          ]
+        }
+      },
+      "menu": [
+        "커피",
+        "쉐이크(밀크,초코)",
+        "와플"
+      ]
+    },
+    {
+      "id": "namdaemun-buy-589",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대영유통",
+      "category": "grocery",
+      "products": [
+        "건어물",
+        "견과류",
+        "브라질너트",
+        "사차인치",
+        "아몬드",
+        "호두",
+        "잣"
+      ],
+      "address": "서울시 중구 남창동54-95 1층",
+      "phone": "02-755-5035 / 010-2364-9387",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 대영유통",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0503"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 대영유통, 위치 '서울시 중구 남창동54-95 1층', 판매품목 '슈퍼푸드, 건어물, 견과류, 브라질너트, 사차인치, 아몬드, 호두, 잣, 햄프시트'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeyeong Yutong",
+          "products": [
+            "Dried seafood",
+            "Nuts",
+            "Brazil nuts",
+            "Sacha inchi",
+            "Almonds",
+            "Walnuts",
+            "Pine nuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-548",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대흥상사",
+      "category": "grocery",
+      "products": [
+        "수입견과류",
+        "수입냉동식품",
+        "건강보조식품"
+      ],
+      "address": "서울시 중구 남대문시장 4길 9 대도종합상가 D동 B1 230호",
+      "stall": "230호",
+      "phone": "02-318-3877",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 대흥상사",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0503"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 대흥상사, 위치 '서울시 중구 남대문시장 4길 9 대도종합상가 D동 B1 230호', 판매품목 '수입견과류, 수입냉동식품, 건강보조식품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeheung Sangsa",
+          "products": [
+            "Imported nuts",
+            "Imported frozen foods",
+            "Dietary supplements"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-544",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "맘모커피",
+      "category": "food",
+      "products": [
+        "커피",
+        "차종류"
+      ],
+      "address": "서울 중구 남대문시장길 12 1,2,3층",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 맘모커피",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0503"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 맘모커피, 위치 '서울 중구 남대문시장길 12 1,2,3층', 판매품목 '커피, 차종류'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mammo Coffee",
+          "products": [
+            "Coffee",
+            "Teas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-10",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "신앙촌상회",
+      "category": "grocery",
+      "products": [
+        "런요구르트",
+        "생명물간장",
+        "생명물두부",
+        "침구",
+        "속옷"
+      ],
+      "address": "서울시 중구 남대문시장 4길 21 대도쥬얼리 E-월드 1F 7-1호",
+      "stall": "7-1호",
+      "phone": "02-2658-7998 010-4221-7440",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 신앙촌상회",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0503"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 신앙촌상회, 위치 '서울시 중구 남대문시장 4길 21 대도쥬얼리 E-월드 1F 7-1호', 판매품목 '런요구르트, 생명물간장, 생명물두부, 침구, 속옷'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinangchon Sanghoe",
+          "products": [
+            "Run yogurt",
+            "Saengmyeongmul soy sauce",
+            "Saengmyeongmul tofu",
+            "Bedding",
+            "Underwear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-591",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대도",
+      "category": "other",
+      "products": [
+        "수입리본",
+        "리본장식",
+        "부자재",
+        "이벤트용품"
+      ],
+      "address": "서울시 중구 남대문시장길16",
+      "phone": "02-771-0883 / 02-771-0884",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 대도",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 대도, 위치 '서울시 중구 남대문시장길16', 판매품목 '수입리본, 리본장식, 부자재, 이벤트용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daedo",
+          "products": [
+            "Imported ribbons",
+            "Ribbon decorations",
+            "Accessory materials",
+            "Event supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-590",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대도지물",
+      "category": "other",
+      "products": [
+        "포장지",
+        "선물박스",
+        "포장리본",
+        "선물포장부자재"
+      ],
+      "address": "서울시 중구 남대문시장길15 1층",
+      "phone": "02-752-8202",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 대도지물",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 대도지물, 위치 '서울시 중구 남대문시장길15 1층', 판매품목 '포장지, 선물박스, 포장리본외, 선물포장부자재'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daedo Jimul",
+          "products": [
+            "Wrapping paper",
+            "Gift boxes",
+            "Wrapping ribbons",
+            "Gift-wrapping supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-526",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "서문포장",
+      "category": "other",
+      "products": [
+        "쇼핑백",
+        "포장지",
+        "리본",
+        "상자",
+        "비닐봉투"
+      ],
+      "address": "서울시 중구 남대문로4가20-32 1층",
+      "phone": "02-752-4753 010-3714-2526",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 서문포장",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 서문포장, 위치 '서울시 중구 남대문로4가20-32 1층', 판매품목 '쇼핑백, 포장지, 리본, 상자. 비닐봉투, 주문제작'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seomun Pojang",
+          "products": [
+            "Shopping bags",
+            "Wrapping paper",
+            "Ribbons",
+            "Boxes",
+            "Plastic bags"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-585",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "선흥오피스",
+      "category": "other",
+      "products": [
+        "사무용품",
+        "학용품",
+        "잡화"
+      ],
+      "address": "서울시 중구 남대문시장길 17-4",
+      "phone": "02-754-4334",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 선흥오피스",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 선흥오피스, 위치 '서울시 중구 남대문시장길 17-4', 판매품목 '사무용품, 학용품, 전산, 잡화'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seonheung Office",
+          "products": [
+            "Office supplies",
+            "School supplies",
+            "General merchandise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-486",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "알파문구",
+      "category": "other",
+      "products": [
+        "문구류",
+        "화방용품",
+        "사무용품"
+      ],
+      "address": "서울특별시 중구 남대문시장4길48 알파문구",
+      "phone": "02-752-0096",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 알파문구",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 알파문구, 위치 '서울특별시 중구 남대문시장4길48 알파문구', 판매품목 '문구류, 화방용품, 사무용품'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Alpha Mungu",
+          "products": [
+            "Stationery",
+            "Art supplies",
+            "Office supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-buy-587",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "진영포장",
+      "category": "other",
+      "products": [
+        "포장재료",
+        "리본",
+        "쇼핑백",
+        "비닐제품",
+        "상자",
+        "봉투류",
+        "OPP",
+        "PP봉투"
+      ],
+      "address": "서울시 중구 남대문로4가 18-5 1층",
+      "source": {
+        "title": "남대문시장 공식 상점안내 — 진영포장",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0504"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 살거리 명부에 진영포장, 위치 '서울시 중구 남대문로4가 18-5 1층', 판매품목 '포장재료, 리본, 쇼핑백, 비닐제품, 상자, 봉투류, OPP, PP봉투'가 함께 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jinyeong Pojang",
+          "products": [
+            "Packaging materials",
+            "Ribbons",
+            "Shopping bags",
+            "Plastic products",
+            "Boxes",
+            "Bags and envelopes",
+            "OPP packaging",
+            "Polypropylene bags"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-15",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "효자왕만두",
+      "category": "food",
+      "products": [
+        "손만두",
+        "찐빵",
+        "도너츠"
+      ],
+      "menu": [
+        "손만두",
+        "찐빵",
+        "도너츠"
+      ],
+      "address": "서울 중구 남창동34-126",
+      "phone": "02-3789-7940",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 효자왕만두",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=15"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 효자왕만두, 위치 '서울 중구 남창동34-126', 주요메뉴 '손만두, 찐빵, 도너츠'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyoja Wangmandu",
+          "products": [
+            "Handmade dumplings",
+            "Steamed buns",
+            "Doughnuts"
+          ],
+          "menu": [
+            "Handmade dumplings",
+            "Steamed buns",
+            "Doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-14",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "남대문숯불갈비",
+      "category": "food",
+      "products": [
+        "해물된장라면",
+        "비빔밥",
+        "돼지갈비"
+      ],
+      "menu": [
+        "해물된장라면",
+        "비빔밥",
+        "돼지갈비"
+      ],
+      "address": "서울 중구 남대문시장2길11",
+      "phone": "02-757-9242",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 남대문숯불갈비",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=14"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 남대문숯불갈비, 위치 '서울 중구 남대문시장2길11', 주요메뉴 '해물된장라면, 비빔밥, 돼지갈비'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namdaemun Sutbul Galbi",
+          "products": [
+            "Seafood ramen with soybean paste",
+            "Bibimbap",
+            "Pork ribs"
+          ],
+          "menu": [
+            "Seafood ramen with soybean paste",
+            "Bibimbap",
+            "Pork ribs"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-13",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대도식당",
+      "category": "food",
+      "products": [
+        "돼지목살(빨강고기)",
+        "생태",
+        "찌개류",
+        "볶음류",
+        "갈치조림"
+      ],
+      "menu": [
+        "돼지목살(빨강고기)",
+        "생태",
+        "갈치조림"
+      ],
+      "address": "서울시 중구 남창동 남대문시장길 12-15",
+      "phone": "02-754-2226",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 대도식당",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=13"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 대도식당, 위치 '서울시 중구 남창동 남대문시장길 12-15', 주요메뉴 '돼지목살(빨강고기), 생태, 찌개류, 볶음류, 갈치조림'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daedo Sikdang",
+          "products": [
+            "Pork neck (Ppalgang Gogi)",
+            "Fresh pollack",
+            "Stews",
+            "Stir-fried dishes",
+            "Braised cutlassfish"
+          ],
+          "menu": [
+            "Pork neck (Ppalgang Gogi)",
+            "Fresh pollack",
+            "Braised cutlassfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-12",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "닭진미 강원집",
+      "category": "food",
+      "products": [
+        "닭곰탕",
+        "고기백반",
+        "닭고기",
+        "통닭"
+      ],
+      "menu": [
+        "닭곰탕",
+        "고기백반",
+        "닭고기",
+        "통닭"
+      ],
+      "address": "서울 중구 남창동 34-139",
+      "phone": "02-753-9063",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 닭진미 강원집",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=12"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 닭진미 강원집, 위치 '서울 중구 남창동 34-139', 주요메뉴 '닭곰탕, 고기백반, 닭고기, 통닭'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dakjinmi Gangwonjip",
+          "products": [
+            "Chicken soup",
+            "Meat set meal",
+            "Chicken",
+            "Whole chicken"
+          ],
+          "menu": [
+            "Chicken soup",
+            "Meat set meal",
+            "Chicken",
+            "Whole chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-10",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "김진호 호떡",
+      "category": "food",
+      "products": [
+        "호떡",
+        "핫바",
+        "도너츠"
+      ],
+      "menu": [
+        "호떡",
+        "핫바",
+        "도너츠"
+      ],
+      "address": "서울 중구 남대문시장4길 21",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 김진호 호떡",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=10"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 김진호 호떡, 위치 '서울 중구 남대문시장4길 21', 주요메뉴 '호떡, 핫바, 도너츠'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kim Jinho Hotteok",
+          "products": [
+            "Hotteok pancakes",
+            "Fish-cake skewers",
+            "Doughnuts"
+          ],
+          "menu": [
+            "Hotteok pancakes",
+            "Fish-cake skewers",
+            "Doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-9",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "왕산골 왕만두",
+      "category": "food",
+      "products": [
+        "찹쌀도넛",
+        "꽈배기"
+      ],
+      "menu": [
+        "찹쌀도넛",
+        "꽈배기"
+      ],
+      "address": "서울시 중구 남대문시장길 25-9",
+      "phone": "02-3789-0657",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 왕산골 왕만두",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=9"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 왕산골 왕만두, 위치 '서울시 중구 남대문시장길 25-9', 주요메뉴 '찹쌀도넛, 꽈배기'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wangsangol Wangmandu",
+          "products": [
+            "Glutinous-rice doughnuts",
+            "Twisted doughnuts"
+          ],
+          "menu": [
+            "Glutinous-rice doughnuts",
+            "Twisted doughnuts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-7",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "야채호떡",
+      "category": "food",
+      "products": [
+        "야채호떡",
+        "꿀호떡"
+      ],
+      "menu": [
+        "야채호떡",
+        "꿀호떡"
+      ],
+      "address": "서울특별시 중구 남대문로 12",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 야채호떡",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 야채호떡, 위치 '서울특별시 중구 남대문로 12', 주요메뉴 '야채호떡, 꿀호떡'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yachae Hotteok",
+          "products": [
+            "Vegetable-filled hotteok",
+            "Honey hotteok"
+          ],
+          "menu": [
+            "Vegetable-filled hotteok",
+            "Honey hotteok"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-eat-6",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "부원면옥",
+      "category": "food",
+      "products": [
+        "물냉면",
+        "비빔냉면",
+        "온면",
+        "빈대떡",
+        "제육무침",
+        "닭무침"
+      ],
+      "menu": [
+        "물냉면",
+        "비빔냉면",
+        "온면",
+        "빈대떡",
+        "제육무침",
+        "닭무침"
+      ],
+      "address": "서울시 중구 남대문시장4길 41-6",
+      "phone": "02-753-7728",
+      "source": {
+        "title": "남대문시장 공식 먹을거리 안내 — 부원면옥",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "남대문시장 공식 먹을거리 개별 소개에 부원면옥, 위치 '서울시 중구 남대문시장4길 41-6', 주요메뉴 '물냉면, 비빔냉면, 온면, 빈대떡, 제육무침 닭무침 등'가 기재됨.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Buwon Myeonok",
+          "products": [
+            "Cold noodles in broth",
+            "Spicy mixed cold noodles",
+            "Warm noodles",
+            "Mung-bean pancakes",
+            "Seasoned pork",
+            "Seasoned chicken"
+          ],
+          "menu": [
+            "Cold noodles in broth",
+            "Spicy mixed cold noodles",
+            "Warm noodles",
+            "Mung-bean pancakes",
+            "Seasoned pork",
+            "Seasoned chicken"
+          ]
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "status": "partial",
+      "source": {
+        "title": "마포구시설관리공단 — 매장별 전화번호 및 취급품목 안내",
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "공식 홈페이지의 농수산물시장 > 시장안내 > 매장별안내 링크를 따라 1~15페이지 148개 행을 확인하고, 상품이 구체적으로 기재된 118개 업체를 수록했다. 시장현황의 명칭·서울시 마포구 월드컵로 235 주소를 canonical 시장과 대조했다. 각 업체의 address는 공통 시장 주소이며 stall은 원문 매장번호다. 공실, 사무실, 비판매 시설, 품목 없이 업종만 적힌 식당·회센터·축산매장와 불명확한 특산물 항목은 제외했다. 같은 상호·전화의 반복 행은 법인 표기 차이를 정규화해 대표 행 하나만 수록하여 나머지 매장번호·취급품목은 포함하지 않았다. 소현수산의 불명확한 '동대포'는 제품·번역 목록에서 제외했다. 명부의 갱신일, 개별 점포 영업 여부·시간, 구체적인 과일·채소 품종과 대부분의 음식점 메뉴는 확인되지 않았다. checkedAt은 페이지 확인일이며 전 점포 또는 전체 상품목록의 완전성을 뜻하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 118 businesses with explicit goods from 148 rows across 15 official directory pages. Each address is the shared market address at 235 World Cup-ro, Mapo-gu, Seoul; stall is the source-listed shop number. Vacancies, offices, ambiguous goods and duplicate business rows were excluded. Other stalls and products may be missing. Current operating status, hours, directory freshness and most restaurant menus remain unverified; checkedAt is the page review date."
+        }
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "status": "partial",
+      "source": {
+        "title": "남대문관광특구 남대문시장 공식 홈페이지 — 살거리·먹을거리",
+        "url": "https://www.namdaemunmarket.co.kr/"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "공식 살거리 명부에서 40개 상점, 먹을거리 개별 페이지에서 8개 음식점을 확인해 총 48개를 수록했다. 공식 사이트의 남대문시장 명칭과 서울시 중구 남대문시장4길 21 주소를 canonical 시장과 대조하고, 수록 점포는 공식 명부의 상호·소재지로 시장 소속을 확인했다. 기존 seoul-market-profiles.json의 8개 업체는 재수록하지 않았다. 업종만 '매점'으로 적힌 외곽커피, 여러 점포를 함께 소개하는 '왕족발' 페이지 및 상호 혼동을 피하기 위한 순희네 빈대떡 항목은 제외했다. 수록 범위는 주방용품·수입의류·식품·농수산물·인삼·생화·문구류의 확인한 일부 페이지이며 전체 시장 상점 수를 뜻하지 않는다. 원문의 오탈자·불명확한 상품명과 도소매·주문제작 등 상품이 아닌 표현은 제품 목록에서 제외했다. 원문 위치는 그대로 보존했으며 전화번호 미기재 상점은 phone을 생략했다. 영업 여부·시간, 가격, 점포 좌표와 자료 갱신일은 확인하지 않았다. 번역은 원문 상품·메뉴명에 대한 영어 표기이며 공식 영문 상호임을 뜻하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 48 shops (40 retail shops and 8 eateries) from selected official pages for kitchenware, imported clothing, food, produce, seafood, ginseng, flowers and stationery. This is not a complete market directory. Existing vendors and ambiguous listings were excluded. Source addresses are preserved; missing phones are omitted. Current operating status, hours, prices, shop coordinates and directory freshness remain unverified. English names are translations, not confirmed official branding."
+        }
+      }
+    }
+  ]
+}

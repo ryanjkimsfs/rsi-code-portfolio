@@ -1,0 +1,20 @@
+/* Shared language selector. Logo sizing belongs to the site's brand styles. */
+.site-language { display: inline-flex; align-items: center; flex-shrink: 0; gap: 6px; }
+.site-language-label { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.site-language select { min-height: 44px; max-width: 112px; padding: 8px; border: 1px solid var(--line-2); border-radius: 8px; color: var(--ink); background: var(--card); font: inherit; cursor: pointer; }
+.site-language select:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+:lang(ja) { --font: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif; }
+:lang(zh) { --font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+html:lang(ja) :is(h1,h2,h3,h4), html:lang(zh) :is(h1,h2,h3,h4) { word-break: normal; overflow-wrap: anywhere; }
+.media-site-language { margin: 0; font-weight: 600; }
+@media (max-width: 380px) { .site-language select { max-width: 92px; padding-inline: 4px; font-size: .85rem; } }
+
+/* Keep all navigation available while reserving space for the native selector. */
+.site-mobile-cart { display: none; }
+@media (max-width: 600px) {
+  .topactions #mm-cart-open { display: none; }
+  .mobilenav .site-mobile-cart { display: block; text-align: start; }
+}
+@media (max-width: 380px) {
+  .topbar { gap: 4px; padding-inline: 12px; }
+}

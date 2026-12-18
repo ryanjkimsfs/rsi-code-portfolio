@@ -1,0 +1,1207 @@
+{
+  "checkedAt": "2026-10-26",
+  "shops": [
+    {
+      "vendorId": "mangwon-daebak-seafood",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "대박수산",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/27a0b59d4c809.jpg",
+        "source": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463200",
+        "title": "대박수산 — 망원시장상인회",
+        "alt": "대박수산 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 대박수산",
+          "url": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463200"
+        }
+      ],
+      "summary": "수산물/생선",
+      "translations": {
+        "en": {
+          "summary": "Fish and seafood.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-beomgol-coffee",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "범골커피",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/4c2980d566a46.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464634",
+        "title": "범골커피 — 망원시장상인회",
+        "alt": "범골커피 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 범골커피",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464634"
+        }
+      ],
+      "summary": "음식점/커피",
+      "translations": {
+        "en": {
+          "summary": "Coffee.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-15",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "효자왕만두",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/152600171617.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=15",
+        "title": "효자왕만두 — 남대문시장 공식 홈페이지",
+        "alt": "효자왕만두 — shop entrance and sign",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 효자왕만두",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=15"
+        }
+      ],
+      "summary": "손만두, 찐빵, 도너츠",
+      "translations": {
+        "en": {
+          "summary": "Handmade dumplings, steamed buns and doughnuts.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-14",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "남대문숯불갈비",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/152481375523.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=14",
+        "title": "남대문숯불갈비 — 남대문시장 공식 홈페이지",
+        "alt": "남대문숯불갈비 — shop entrance and sign",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 남대문숯불갈비",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=14"
+        }
+      ],
+      "summary": "해물된장라면, 비빔밥, 돼지갈비",
+      "translations": {
+        "en": {
+          "summary": "Seafood and soybean-paste ramen, bibimbap and pork ribs.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-solnamu-tteok",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "솔나무떡집",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/0c8a97a6b976a.jpg",
+        "source": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463542",
+        "title": "솔나무떡집 — 망원시장상인회",
+        "alt": "솔나무떡집 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 솔나무떡집",
+          "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463542"
+        }
+      ],
+      "summary": "가공식품/떡",
+      "translations": {
+        "en": {
+          "summary": "Rice cakes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-eommason-tofu",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손왕두부",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/b0692231c964b.jpg",
+        "source": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463541",
+        "title": "엄마손왕두부 — 망원시장상인회",
+        "alt": "엄마손왕두부 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 엄마손왕두부",
+          "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167463541"
+        }
+      ],
+      "summary": "식품/두부",
+      "translations": {
+        "en": {
+          "summary": "Tofu.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-uirak",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "우이락",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/1f75b5859eb16.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464636",
+        "title": "우이락 — 망원시장상인회",
+        "alt": "우이락 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 우이락",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464636"
+        }
+      ],
+      "summary": "고추튀김",
+      "translations": {
+        "en": {
+          "summary": "Deep-fried chili peppers.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-q-s",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "큐스",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/e1531d2d05d10.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464641",
+        "title": "큐스 — 망원시장상인회",
+        "alt": "큐스 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 큐스",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464641"
+        }
+      ],
+      "summary": "닭강정",
+      "translations": {
+        "en": {
+          "summary": "Sweet glazed fried chicken.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-mangwon-dakgangjeong",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원닭강정",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/07677186c905f.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464637",
+        "title": "망원닭강정 — 망원시장상인회",
+        "alt": "망원닭강정 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원닭강정",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464637"
+        }
+      ],
+      "summary": "닭강정",
+      "translations": {
+        "en": {
+          "summary": "Sweet glazed fried chicken.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-teumsae-jeon",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원틈새전",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/f12979bd6c696.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464652",
+        "title": "망원틈새전 — 망원시장상인회",
+        "alt": "망원틈새전 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원틈새전",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464652"
+        }
+      ],
+      "summary": "음식점/전",
+      "translations": {
+        "en": {
+          "summary": "Savory Korean pancakes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-mangwon-meat",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원축산",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/0f76d9b7fb8f6.jpg",
+        "source": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462622",
+        "title": "망원축산 — 망원시장상인회",
+        "alt": "망원축산 — shop entrance and sign",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원축산",
+          "url": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462622"
+        }
+      ],
+      "summary": "축산판매/정육",
+      "translations": {
+        "en": {
+          "summary": "Meat and butchered cuts.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "regions-seogwipo-dajeongine",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "다정이네 올레시장 본점",
+      "image": {
+        "url": "https://api.cdn.visitjeju.net/photomng/imgpath/202201/04/78f143c0-51a5-426f-9061-b1bd132fb5c8.webp",
+        "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012717",
+        "title": "다정이네 올레시장 본점 — 제주관광공사 · Visit Jeju",
+        "alt": "다정이네 올레시장 본점 — shop entrance and sign",
+        "credit": "제주관광공사 · Visit Jeju",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "제주관광공사 · Visit Jeju — 다정이네 올레시장 본점",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012717"
+        }
+      ],
+      "summary": "다양한 김밥",
+      "translations": {
+        "en": {
+          "summary": "A variety of gimbap rice rolls.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "regions-seogwipo-swimeongga",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "쉬멍가",
+      "image": {
+        "url": "https://api.cdn.visitjeju.net/photomng/imgpath/202201/04/0c330fe3-5117-4418-9e34-89ee4e672018.webp",
+        "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012727",
+        "title": "쉬멍가 — 제주관광공사 · Visit Jeju",
+        "alt": "쉬멍가 — shop entrance and sign",
+        "credit": "제주관광공사 · Visit Jeju",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "제주관광공사 · Visit Jeju — 쉬멍가",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012727"
+        }
+      ],
+      "summary": "생과일 주스",
+      "translations": {
+        "en": {
+          "summary": "Fresh fruit juice.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "regions-seogwipo-vite-vite",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "비테비테",
+      "image": {
+        "url": "https://api.cdn.visitjeju.net/photomng/imgpath/202203/10/14c83df0-e95d-4e83-8b50-92bc709f37e1.webp",
+        "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013058",
+        "title": "비테비테 — 제주관광공사 · Visit Jeju",
+        "alt": "비테비테 — shop entrance and sign",
+        "credit": "제주관광공사 · Visit Jeju",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "제주관광공사 · Visit Jeju — 비테비테",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013058"
+        }
+      ],
+      "summary": "왕오징어 철판버터구이",
+      "translations": {
+        "en": {
+          "summary": "Griddle-cooked squid with butter.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "regions-seogwipo-gepan-five-minutes",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "게판5분전",
+      "image": {
+        "url": "https://api.cdn.visitjeju.net/photomng/imgpath/202201/04/7e5d598d-7def-4928-97f5-1c957ca91235.webp",
+        "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012728",
+        "title": "게판5분전 — 제주관광공사 · Visit Jeju",
+        "alt": "게판5분전 — shop entrance and sign",
+        "credit": "제주관광공사 · Visit Jeju",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "제주관광공사 · Visit Jeju — 게판5분전",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012728"
+        }
+      ],
+      "summary": "딱새우회",
+      "translations": {
+        "en": {
+          "summary": "Raw ttaksaeu shrimp.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "regions-changwon-myeongseo-geumsan-ginseng",
+      "marketId": "kr-2914234273979e8a",
+      "name": "금산인삼",
+      "image": {
+        "url": "https://msmarket.kr/data/shops/s21/68/mr_l.jpg?dmy=1793025222",
+        "source": "https://msmarket.kr/board/view.php?id=s21&uniq=68",
+        "title": "금산인삼 — 명서전통시장 공식 홈페이지",
+        "alt": "금산인삼 — produce and ginseng stall",
+        "credit": "명서전통시장 공식 홈페이지",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "명서전통시장 공식 홈페이지 — 금산인삼",
+          "url": "https://msmarket.kr/board/view.php?id=s21&uniq=68"
+        }
+      ],
+      "summary": "인삼류 외",
+      "translations": {
+        "en": {
+          "summary": "Ginseng and other goods.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "yangpyeong-yongmun-cheonnyeonjigi",
+      "marketId": "kr-199d6a6c3299c701",
+      "name": "천년지기",
+      "image": {
+        "url": "https://ymsijang.com/data/file/ym01_shop/982298749_yTMDg37U_0d629580f0adc720ebba3c6445f7b7a53cc05b4c.jpg",
+        "source": "https://ymsijang.com/ym01_shop/49",
+        "title": "천년지기 — 용문천년시장협동조합",
+        "alt": "천년지기 — shop entrance and sign",
+        "credit": "용문천년시장협동조합",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "용문천년시장협동조합 — 천년지기",
+          "url": "https://ymsijang.com/ym01_shop/49"
+        }
+      ]
+    },
+    {
+      "vendorId": "yangpyeong-yongmun-buja-gireumjip",
+      "marketId": "kr-199d6a6c3299c701",
+      "name": "부자기름집",
+      "image": {
+        "url": "https://ymsijang.com/data/file/ym01_shop/982298749_Ha8QnrJZ_f801ec2a51cc199cd4bd4dd46627bab0bc57300d.jpg",
+        "source": "https://ymsijang.com/ym01_shop/22",
+        "title": "부자기름집 — 용문천년시장협동조합",
+        "alt": "부자기름집 — shop entrance and sign",
+        "credit": "용문천년시장협동조합",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "용문천년시장협동조합 — 부자기름집",
+          "url": "https://ymsijang.com/ym01_shop/22"
+        }
+      ]
+    },
+    {
+      "vendorId": "yangpyeong-yongmun-yangpyeong-chae-gimbap",
+      "marketId": "kr-199d6a6c3299c701",
+      "name": "양평채김밥",
+      "image": {
+        "url": "https://ymsijang.com/data/file/ym01_shop/982298749_GncaIv5N_e7401658d26457a2014008dea4d8fd1ab91a04db.jpg",
+        "source": "https://ymsijang.com/ym01_shop/32",
+        "title": "양평채김밥 — 용문천년시장협동조합",
+        "alt": "양평채김밥 — shop entrance and sign",
+        "credit": "용문천년시장협동조합",
+        "checkedAt": "2026-10-26"
+      },
+      "sources": [
+        {
+          "title": "용문천년시장협동조합 — 양평채김밥",
+          "url": "https://ymsijang.com/ym01_shop/32"
+        }
+      ]
+    },
+    {
+      "vendorId": "namdaemun-gamegol-son-wangmandu",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "가메골손왕만두",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/147636060623.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=5",
+        "title": "가메골손왕만두 — 남대문시장 공식 홈페이지",
+        "alt": "가메골손왕만두 — Steamed dumplings on trays at 가메골손왕만두, from its own official gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 가메골손왕만두",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=5"
+        }
+      ],
+      "summary": "왕만두, 칼국수 등",
+      "translations": {
+        "en": {
+          "summary": "Large dumplings and knife-cut noodles, among other dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-jinjujip",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "진주집",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/147635879431.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=1",
+        "title": "진주집 — 남대문시장 공식 홈페이지",
+        "alt": "진주집 — A bowl of meat soup with scallions and side dishes, from 진주집 official gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 진주집",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=1"
+        }
+      ],
+      "summary": "설렁탕, 꼬리곰탕, 도가니탕, 내장곰탕, 양지수육, 꼬리토막 등",
+      "translations": {
+        "en": {
+          "summary": "Seolleongtang, oxtail soup, ox-knee soup, offal soup, boiled brisket and oxtail pieces, among other dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-13",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "대도식당",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/152472196110.png",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=13",
+        "title": "대도식당 — 남대문시장 공식 홈페이지",
+        "alt": "대도식당 — 대도식당 entrance with its red shop sign and address plaque 12-15.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 대도식당",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=13"
+        }
+      ],
+      "summary": "돼지목살(빨강고기), 생태, 찌개류, 볶음류, 갈치조림",
+      "translations": {
+        "en": {
+          "summary": "Pork neck (red pork), pollock, stews, stir-fries and braised cutlassfish.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-12",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "닭진미 강원집",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/149136016479.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=12",
+        "title": "닭진미 강원집 — 남대문시장 공식 홈페이지",
+        "alt": "닭진미 강원집 — A metal bowl of chicken soup with scallions and kimchi, from 닭진미 강원집 gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 닭진미 강원집",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=12"
+        }
+      ],
+      "summary": "닭곰탕, 고기백반, 닭고기, 통닭",
+      "translations": {
+        "en": {
+          "summary": "Chicken soup, soup-and-meat set meals, chicken and whole chicken.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-10",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "김진호 호떡",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/149135989923.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=10",
+        "title": "김진호 호떡 — 남대문시장 공식 홈페이지",
+        "alt": "김진호 호떡 — Hotteok pancakes cooking on a griddle in 김진호 호떡 official gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 김진호 호떡",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=10"
+        }
+      ],
+      "summary": "호떡, 핫바, 도너츠",
+      "translations": {
+        "en": {
+          "summary": "Hotteok pancakes, fish-cake skewers and doughnuts.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-9",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "왕산골 왕만두",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/147636137887.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=9",
+        "title": "왕산골 왕만두 — 남대문시장 공식 홈페이지",
+        "alt": "왕산골 왕만두 — A shop counter with doughnuts, twisted doughnuts and dumplings in 왕산골 왕만두 gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 왕산골 왕만두",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=9"
+        }
+      ],
+      "summary": "찹쌀도넛, 꽈배기",
+      "translations": {
+        "en": {
+          "summary": "Glutinous-rice doughnuts and twisted doughnuts.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-7",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "야채호떡",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/147636102098.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=7",
+        "title": "야채호떡 — 남대문시장 공식 홈페이지",
+        "alt": "야채호떡 — Hotteok pancakes frying on a griddle in 야채호떡 official gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 야채호떡",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=7"
+        }
+      ],
+      "summary": "야채호떡, 꿀호떡",
+      "translations": {
+        "en": {
+          "summary": "Vegetable-filled hotteok and honey hotteok.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "namdaemun-eat-6",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "부원면옥",
+      "image": {
+        "url": "https://www.namdaemunmarket.co.kr/upload_files/food/147636077734.jpg",
+        "source": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=6",
+        "title": "부원면옥 — 남대문시장 공식 홈페이지",
+        "alt": "부원면옥 — A bowl of cold noodles topped with cucumber and half an egg, from 부원면옥 official gallery.",
+        "credit": "남대문시장 공식 홈페이지",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "남대문시장 공식 홈페이지 — 부원면옥",
+          "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=6"
+        }
+      ],
+      "summary": "물냉면, 비빔냉면, 온면, 빈대떡, 제육무침 닭무침 등",
+      "translations": {
+        "en": {
+          "summary": "Cold noodles in broth, spicy cold noodles, warm noodles, mung-bean pancakes, seasoned pork and seasoned chicken, among other dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "seogwipo-olle-halla-tongdak",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "한라통닭",
+      "image": {
+        "url": "https://api.cdn.visitjeju.net/photomng/imgpath/201910/28/320621e5-173e-43ce-aa02-5647a651e783.webp",
+        "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000021993",
+        "title": "한라통닭 — 제주관광공사 VisitJeju",
+        "alt": "한라통닭 — Fried chicken pieces and cylindrical rice cakes on serving paper, attributed to 한라통닭 by VisitJeju gallery and alt.",
+        "credit": "제주관광공사 VisitJeju",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "제주관광공사 VisitJeju — 한라통닭",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000021993"
+        }
+      ],
+      "summary": "감자와 떡을 품은 마늘통닭",
+      "translations": {
+        "en": {
+          "summary": "Garlic fried chicken with potatoes and rice cakes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-minyeong-live-fish",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "민영활어공장",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/c574f3760f3b8.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464625",
+        "title": "민영활어공장 — 망원시장상인회",
+        "alt": "민영활어공장 — 민영활어공장 sign above a sushi display counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 민영활어공장",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464625"
+        }
+      ],
+      "summary": "음식점/초밥",
+      "translations": {
+        "en": {
+          "summary": "Sushi.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-seokgyune",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "석규네",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/b265fdad420fa.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464656",
+        "title": "석규네 — 망원시장상인회",
+        "alt": "석규네 — 석규네 수제한과 sign and packaged confectionery counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 석규네",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464656"
+        }
+      ],
+      "summary": "음식점/한과",
+      "translations": {
+        "en": {
+          "summary": "Traditional Korean confections.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-eommason-mini-gimbap",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손(꼬마김밥)",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/9be47403d1c01.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464630",
+        "title": "엄마손(꼬마김밥) — 망원시장상인회",
+        "alt": "엄마손(꼬마김밥) — 엄마손 counter with its yellow sign and packed mini gimbap; neighboring upper fascia is not the shop identity.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 엄마손(꼬마김밥)",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464630"
+        }
+      ],
+      "summary": "음식점/분식",
+      "translations": {
+        "en": {
+          "summary": "Korean snack dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-wondang-croquette",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "원당수제고로케",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/76f03292d5e74.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464620",
+        "title": "원당수제고로케 — 망원시장상인회",
+        "alt": "원당수제고로케 — 원당수제고로케 sign and glass croquette display with customers.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 원당수제고로케",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464620"
+        }
+      ],
+      "summary": "음식점/고로케",
+      "translations": {
+        "en": {
+          "summary": "Croquettes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-ogongchan",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "오공찬",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/32641c24dda75.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464643",
+        "title": "오공찬 — 망원시장상인회",
+        "alt": "오공찬 — 오공찬 sign and refrigerated side-dish counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 오공찬",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464643"
+        }
+      ],
+      "summary": "가공식품/반찬",
+      "translations": {
+        "en": {
+          "summary": "Prepared side dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-handmade-croquette",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원수제고로케",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/0aca64978b1f8.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464613",
+        "title": "망원수제고로케 — 망원시장상인회",
+        "alt": "망원수제고로케 — 망원고로케 sign, shop-name hanging sign and croquette counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원수제고로케",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464613"
+        }
+      ],
+      "summary": "음식점/고로케",
+      "translations": {
+        "en": {
+          "summary": "Croquettes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-seoul-meat",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "서울축산",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/2a4d6305f8292.jpg",
+        "source": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462621",
+        "title": "서울축산 — 망원시장상인회",
+        "alt": "서울축산 — 서울축산 sign and refrigerated meat display cases.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 서울축산",
+          "url": "https://www.mangwonmarket.com/stores-livestock-kr/?bmode=view&idx=167462621"
+        }
+      ],
+      "summary": "축산판매/정육",
+      "translations": {
+        "en": {
+          "summary": "Meat.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-sea-loving-brothers",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "바다를사랑하는형제들",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/f1c51e4af118c.jpg",
+        "source": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463202",
+        "title": "바다를사랑하는형제들 — 망원시장상인회",
+        "alt": "바다를사랑하는형제들 — Seafood tanks and packed seafood in the exact vendor page body; no readable shop sign in this frame.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 바다를사랑하는형제들",
+          "url": "https://www.mangwonmarket.com/stores-seafood-kr/?bmode=view&idx=167463202"
+        }
+      ],
+      "summary": "수산물/생선",
+      "translations": {
+        "en": {
+          "summary": "Fish and seafood.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-madangsoe",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "마당쇠",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/8e5fa314fa0fa.jpg",
+        "source": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461227",
+        "title": "마당쇠 — 망원시장상인회",
+        "alt": "마당쇠 — 마당쇠 sign over a counter with oil bottles, sacks and dry goods.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 마당쇠",
+          "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461227"
+        }
+      ],
+      "summary": "농산물/참기름",
+      "translations": {
+        "en": {
+          "summary": "Sesame oil.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-jinyeong-fruit",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "진영청과",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/ede01129b1e90.jpg",
+        "source": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461225",
+        "title": "진영청과 — 망원시장상인회",
+        "alt": "진영청과 — Pears and peaches in a fruit display photographed for 진영청과; not a storefront view.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "vendor-goods"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 진영청과",
+          "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167461225"
+        }
+      ],
+      "summary": "농산물/청과",
+      "translations": {
+        "en": {
+          "summary": "Fruit.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-pungnyeon-oil",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "풍년기름",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/7df8ccbb055fc.jpg",
+        "source": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167464660",
+        "title": "풍년기름 — 망원시장상인회",
+        "alt": "풍년기름 — 풍년 고추·참기름 sign over oil bottles, grain sacks and dried peppers.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 풍년기름",
+          "url": "https://www.mangwonmarket.com/stores-agriculture-kr/?bmode=view&idx=167464660"
+        }
+      ],
+      "summary": "농산물/참기름",
+      "translations": {
+        "en": {
+          "summary": "Sesame oil.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-tteokgalbi",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원떡갈비",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/03a548af3d090.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464633",
+        "title": "망원떡갈비 — 망원시장상인회",
+        "alt": "망원떡갈비 — 망원 떡갈비 signs above the cooking counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원떡갈비",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464633"
+        }
+      ],
+      "summary": "음식점/떡갈비",
+      "translations": {
+        "en": {
+          "summary": "Tteokgalbi (grilled minced-meat patties).",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-hunine-bindaetteok",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "훈이네 빈대떡",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/f7c69a62e47f7.jpeg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464635",
+        "title": "훈이네 빈대떡 — 망원시장상인회",
+        "alt": "훈이네 빈대떡 — 훈이네 빈대떡 banner above a counter with seated diners.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 훈이네 빈대떡",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464635"
+        }
+      ],
+      "summary": "음식점/빈대떡",
+      "translations": {
+        "en": {
+          "summary": "Mung-bean pancakes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-busan-daewon-eomuk",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "부산대원어묵",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/6f4427d8ad1b2.jpg",
+        "source": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464639",
+        "title": "부산대원어묵 — 망원시장상인회",
+        "alt": "부산대원어묵 — 부산대원어묵 sign above the fish-cake and skewer counter.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 부산대원어묵",
+          "url": "https://www.mangwonmarket.com/stores-restaurant-kr/?bmode=view&idx=167464639"
+        }
+      ],
+      "summary": "음식점/분식",
+      "translations": {
+        "en": {
+          "summary": "Korean snack dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-eommason-banchan",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "엄마손반찬",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/2dcf4d5773e3b.jpg",
+        "source": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167464644",
+        "title": "엄마손반찬 — 망원시장상인회",
+        "alt": "엄마손반찬 — 엄마손반찬 sign above trays of prepared side dishes.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 엄마손반찬",
+          "url": "https://www.mangwonmarket.com/stores-processed-kr/?bmode=view&idx=167464644"
+        }
+      ],
+      "summary": "가공식품/반찬",
+      "translations": {
+        "en": {
+          "summary": "Prepared side dishes.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-mojanara",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "모자나라",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/99af33a9acd1d.jpeg",
+        "source": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463901",
+        "title": "모자나라 — 망원시장상인회",
+        "alt": "모자나라 — 모자나라 sign above racks of hats and a counter of socks.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 모자나라",
+          "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463901"
+        }
+      ],
+      "summary": "잡화",
+      "translations": {
+        "en": {
+          "summary": "General goods.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-byc",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "망원BYC",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/a0f366e28a40e.jpg",
+        "source": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463899",
+        "title": "망원BYC — 망원시장상인회",
+        "alt": "망원BYC — BYC 망원상회 sign and clothing displays at the entrance.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 망원BYC",
+          "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463899"
+        }
+      ],
+      "summary": "의류/속옷",
+      "translations": {
+        "en": {
+          "summary": "Underwear.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    },
+    {
+      "vendorId": "mangwon-try",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "트라이망원점",
+      "image": {
+        "url": "https://cdn.imweb.me/upload/S20250716cde2ed46b87b5/2fdbc85dfd936.jpg",
+        "source": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463897",
+        "title": "트라이망원점 — 망원시장상인회",
+        "alt": "트라이망원점 — TRY storefront with underwear, socks and other clothing displays.",
+        "credit": "망원시장상인회",
+        "checkedAt": "2026-10-26",
+        "subjectType": "storefront"
+      },
+      "sources": [
+        {
+          "title": "망원시장상인회 — 트라이망원점",
+          "url": "https://www.mangwonmarket.com/stores-others-kr/?bmode=view&idx=167463897"
+        }
+      ],
+      "summary": "의류/속옷",
+      "translations": {
+        "en": {
+          "summary": "Underwear.",
+          "basis": "translation-of-cited-summary"
+        }
+      }
+    }
+  ]
+}

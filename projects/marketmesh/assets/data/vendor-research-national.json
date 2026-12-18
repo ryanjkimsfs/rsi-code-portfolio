@@ -1,0 +1,1989 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "daejeon-jungang-mega-useongsa",
+      "marketId": "kr-4a7869ea7ac1e934",
+      "name": "우성사",
+      "category": "home",
+      "products": [
+        "쿠션",
+        "인형베게",
+        "패브릭소품"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 1번: 중앙메가프라자 / 우성사 / 쿠션·인형베게·패브릭소품. 시장 식별 주소는 대전 동구 중앙로200번길 99; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Useongsa",
+          "products": [
+            "Cushions",
+            "Doll-shaped pillows",
+            "Fabric accessories"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-domae-chilseongsa",
+      "marketId": "kr-15b57f09fa40fa4f",
+      "name": "칠성사",
+      "category": "clothing",
+      "products": [
+        "벨트",
+        "방한장갑",
+        "우산"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 2번: 대전도매시장 / 칠성사 / 벨트·방한장갑·우산. 시장 식별 주소는 대전 동구 대전로785번길; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Chilseongsa",
+          "products": [
+            "Belts",
+            "Winter gloves",
+            "Umbrellas"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-domae-useoksa",
+      "marketId": "kr-15b57f09fa40fa4f",
+      "name": "우석사",
+      "category": "clothing",
+      "products": [
+        "등산장갑",
+        "겨울장갑",
+        "목도리"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 3번: 대전도매시장 / 우석사 / 등산장갑·겨울장갑·목도리. 시장 식별 주소는 대전 동구 대전로785번길; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Useoksa",
+          "products": [
+            "Hiking gloves",
+            "Winter gloves",
+            "Scarves"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-sinjungang-annes-attic",
+      "marketId": "kr-c7ee1c6ab93cb7f4",
+      "name": "앤의 다락방",
+      "category": "clothing",
+      "products": [
+        "핸드폰크로스팩",
+        "모자",
+        "가방"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 5번: 신중앙시장 / 앤의 다락방 / 핸드폰크로스팩·모자·가방. 시장 식별 주소는 대전 동구 중앙로200번길 85; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Anne's Attic",
+          "products": [
+            "Crossbody phone bags",
+            "Hats",
+            "Bags"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-sinjungang-terraroom",
+      "marketId": "kr-c7ee1c6ab93cb7f4",
+      "name": "테라룸",
+      "category": "clothing",
+      "products": [
+        "앞치마",
+        "속바지",
+        "조끼원피스"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 6번: 신중앙시장 / 테라룸 / 앞치마·속바지·조끼원피스. 시장 식별 주소는 대전 동구 중앙로200번길 85; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Terra Room",
+          "products": [
+            "Aprons",
+            "Undershorts",
+            "Vest dresses"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-sinjungang-hello-momo",
+      "marketId": "kr-c7ee1c6ab93cb7f4",
+      "name": "헬로모모",
+      "category": "clothing",
+      "products": [
+        "마실가방",
+        "체크가방",
+        "나뭇잎티코스터set"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 2번: 신중앙시장 / 헬로모모 / 마실가방·체크가방·나뭇잎티코스터set. 시장 식별 주소는 대전 동구 중앙로200번길 85; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hello Momo",
+          "products": [
+            "Everyday bags",
+            "Check-pattern bags",
+            "Leaf-shaped tea coaster set"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-sinjungang-kim-minju-homeart",
+      "marketId": "kr-c7ee1c6ab93cb7f4",
+      "name": "김민주홈아트",
+      "category": "home",
+      "products": [
+        "천마스크",
+        "팥눈찜질팩",
+        "원피스형 청앞치마"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 4번: 신중앙시장 / 김민주홈아트 / 천마스크·팥눈찜질팩·원피스형 청앞치마. 시장 식별 주소는 대전 동구 중앙로200번길 85; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kim Minju Home Art",
+          "products": [
+            "Cloth masks",
+            "Red-bean eye warming packs",
+            "Dress-style denim aprons"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-taepyeong-beoseot-jikmaejang",
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "name": "버섯직매장",
+      "category": "produce",
+      "products": [
+        "더덕",
+        "도라지",
+        "표고",
+        "뽕나무버섯",
+        "마"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 16번: 태평전통시장 / 버섯직매장 / 더덕·도라지·표고·뽕나무버섯·마. 시장 식별 주소는 대전 중구 수침로55번길 56; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beoseot Jikmaejang",
+          "products": [
+            "Deodeok roots",
+            "Balloon flower roots",
+            "Shiitake mushrooms",
+            "Mulberry mushrooms",
+            "Yams"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-taepyeong-ogam-manjok",
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "name": "오감만족",
+      "category": "food",
+      "products": [
+        "따듯한 족발",
+        "옛날족발"
+      ],
+      "menu": [
+        "따듯한 족발",
+        "옛날족발"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 17번: 태평전통시장 / 오감만족 / 따듯한 족발·옛날족발. 시장 식별 주소는 대전 중구 수침로55번길 56; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ogam Manjok",
+          "products": [
+            "Warm braised pig's trotters",
+            "Old-style braised pig's trotters"
+          ],
+          "menu": [
+            "Warm braised pig's trotters",
+            "Old-style braised pig's trotters"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-taepyeong-ttokttokhan-mandu",
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "name": "똑똑한만두",
+      "category": "food",
+      "products": [
+        "찐빵",
+        "김치만두",
+        "고기만두"
+      ],
+      "menu": [
+        "찐빵",
+        "김치만두",
+        "고기만두"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 6번: 태평전통시장 / 똑똑한만두 / 찐빵·김치만두·고기만두. 시장 식별 주소는 대전 중구 수침로55번길 56; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ttokttokhan Mandu",
+          "products": [
+            "Steamed buns",
+            "Kimchi dumplings",
+            "Meat dumplings"
+          ],
+          "menu": [
+            "Steamed buns",
+            "Kimchi dumplings",
+            "Meat dumplings"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-taepyeong-eommason-banchan",
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "name": "엄마손반찬",
+      "category": "grocery",
+      "products": [
+        "김치",
+        "동태전",
+        "홍어무침"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 7번: 태평전통시장 / 엄마손반찬 / 김치·동태전·홍어무침. 시장 식별 주소는 대전 중구 수침로55번길 56; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eommason Banchan",
+          "products": [
+            "Kimchi",
+            "Battered pollock pancakes",
+            "Seasoned skate salad"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-busa-banchan-eopseumyeon",
+      "marketId": "kr-e90b7aa81d51dea0",
+      "name": "반찬없으면밥못먹어요",
+      "category": "grocery",
+      "products": [
+        "김치류",
+        "홍어무침",
+        "반찬류"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 20번: 부사전통시장 / 반찬없으면밥못먹어요 / 김치류·홍어무침·반찬류. 시장 식별 주소는 대전 중구 대종로316번길 16; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Banchan Eopseumyeon Bap Mot Meogeoyo",
+          "products": [
+            "Kimchi",
+            "Seasoned skate salad",
+            "Side dishes"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-munchang-sejin-jeotgal",
+      "marketId": "kr-bc3f1820750120f4",
+      "name": "세진젓갈",
+      "category": "grocery",
+      "products": [
+        "새우젓",
+        "액젓",
+        "양념젓갈"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 21번: 문창전통시장 / 세진젓갈 / 새우젓·액젓·양념젓갈. 시장 식별 주소는 대전 중구 보문로20번길 22; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sejin Jeotgal",
+          "products": [
+            "Salted fermented shrimp",
+            "Fish sauce",
+            "Seasoned fermented seafood"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-munchang-gwaja-baekhwajeom",
+      "marketId": "kr-bc3f1820750120f4",
+      "name": "과자백화점",
+      "category": "grocery",
+      "products": [
+        "쌀뻥과자",
+        "강냉이",
+        "삶은 옥수수"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 6쪽 오프라인 22번: 문창전통시장 / 과자백화점 / 쌀뻥과자·강냉이·삶은 옥수수. 시장 식별 주소는 대전 중구 보문로20번길 22; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gwaja Baekhwajeom",
+          "products": [
+            "Puffed rice snacks",
+            "Puffed corn",
+            "Boiled corn"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-munchang-nondu-reong-chueo",
+      "marketId": "kr-bc3f1820750120f4",
+      "name": "논두렁추어칼국수",
+      "category": "food",
+      "products": [
+        "추어만두",
+        "추어탕",
+        "추어튀김"
+      ],
+      "menu": [
+        "추어만두",
+        "추어탕",
+        "추어튀김"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 9번: 문창전통시장 / 논두렁추어칼국수 / 추어만두·추어탕·추어튀김. 시장 식별 주소는 대전 중구 보문로20번길 22; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nondu-reong Chueo Kalguksu",
+          "products": [
+            "Loach dumplings",
+            "Loach soup",
+            "Fried loach"
+          ],
+          "menu": [
+            "Loach dumplings",
+            "Loach soup",
+            "Fried loach"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-hanmin-lee-miyoung-gim",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "name": "이미영김",
+      "category": "grocery",
+      "products": [
+        "조미김",
+        "곱창김",
+        "아귀포"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 오프라인 29번: 한민시장 / 이미영김 / 조미김·곱창김·아귀포. 시장 식별 주소는 대전 서구 도솔로308번길 27; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Lee Miyoung Gim",
+          "products": [
+            "Seasoned laver",
+            "Gopchang laver",
+            "Dried monkfish"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-hanmin-imone-gejang",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "name": "이모네양념게장",
+      "category": "grocery",
+      "products": [
+        "양념게장"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 1번: 한민시장 / 이모네양념게장 / 양념게장. 시장 식별 주소는 대전 서구 도솔로308번길 27; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Imone Yangnyeom Gejang",
+          "products": [
+            "Spicy marinated crab"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-hanmin-hongdukkae-kalguksu",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "name": "홍두깨칼국수",
+      "category": "grocery",
+      "products": [
+        "칼국수생면",
+        "콩국수생면"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 12번: 한민시장 / 홍두깨칼국수 / 칼국수생면·콩국수생면. 시장 식별 주소는 대전 서구 도솔로308번길 27; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hongdukkae Kalguksu",
+          "products": [
+            "Fresh knife-cut noodles",
+            "Fresh noodles for cold soybean broth"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-doma-wow-jokbal",
+      "marketId": "kr-07152e4fd91a853f",
+      "name": "와우족발",
+      "category": "food",
+      "products": [
+        "족발",
+        "마약닭발",
+        "머리편육"
+      ],
+      "menu": [
+        "족발",
+        "마약닭발",
+        "머리편육"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 오프라인 28번: 도마큰시장 / 와우족발 / 족발·마약닭발·머리편육. 시장 식별 주소는 대전 서구 도마4길 69; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wow Jokbal",
+          "products": [
+            "Braised pig's trotters",
+            "Mayak chicken feet",
+            "Pressed pork head slices"
+          ],
+          "menu": [
+            "Braised pig's trotters",
+            "Mayak chicken feet",
+            "Pressed pork head slices"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-doma-deo-gadeukhan",
+      "marketId": "kr-07152e4fd91a853f",
+      "name": "더가득한레스토랑",
+      "category": "food",
+      "products": [
+        "등심돈가스",
+        "치즈돈가스",
+        "피자"
+      ],
+      "menu": [
+        "등심돈가스",
+        "치즈돈가스",
+        "피자"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 14번: 도마큰시장 / 더가득한레스토랑 / 등심돈가스·치즈돈가스·피자. 시장 식별 주소는 대전 서구 도마4길 69; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Deo Gadeukhan Restaurant",
+          "products": [
+            "Pork loin cutlet",
+            "Cheese pork cutlet",
+            "Pizza"
+          ],
+          "menu": [
+            "Pork loin cutlet",
+            "Cheese pork cutlet",
+            "Pizza"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-jungni-uri-food",
+      "marketId": "kr-e429a3fbd3aab8e2",
+      "name": "우리푸드",
+      "category": "grocery",
+      "products": [
+        "전통한과"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 오프라인 31번: 중리시장 / 우리푸드 / 전통한과. 시장 식별 주소는 대전 대덕구 중리북로31번길 26; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Uri Food",
+          "products": [
+            "Traditional Korean sweets"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-jungni-bultina-mandu",
+      "marketId": "kr-e429a3fbd3aab8e2",
+      "name": "불티나만두찐빵",
+      "category": "food",
+      "products": [
+        "김치만두",
+        "고기만두",
+        "찐빵"
+      ],
+      "menu": [
+        "김치만두",
+        "고기만두",
+        "찐빵"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 16번: 중리시장 / 불티나만두찐빵 / 김치만두·고기만두·찐빵. 시장 식별 주소는 대전 대덕구 중리북로31번길 26; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bultina Mandu Jjinppang",
+          "products": [
+            "Kimchi dumplings",
+            "Meat dumplings",
+            "Steamed buns"
+          ],
+          "menu": [
+            "Kimchi dumplings",
+            "Meat dumplings",
+            "Steamed buns"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-jungni-cheongyang-sikpum",
+      "marketId": "kr-e429a3fbd3aab8e2",
+      "name": "청양식품",
+      "category": "grocery",
+      "products": [
+        "생배추김치",
+        "시골된장",
+        "총각김치"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 17번: 중리시장 / 청양식품 / 생배추김치·시골된장·총각김치. 시장 식별 주소는 대전 대덕구 중리북로31번길 26; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Cheongyang Sikpum",
+          "products": [
+            "Fresh napa cabbage kimchi",
+            "Country-style soybean paste",
+            "Ponytail radish kimchi"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-songgang-seogine-gim",
+      "marketId": "kr-251b8b96143e9662",
+      "name": "석이네즉석구이김",
+      "category": "grocery",
+      "products": [
+        "즉석구이 김"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 19번: 송강전통시장 / 석이네즉석구이김 / 즉석구이 김. 시장 식별 주소는 대전 유성구 구즉로 74-7; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seogine Jeukseok Gui Gim",
+          "products": [
+            "Freshly roasted laver"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "daejeon-songgang-haejin-geoneomul",
+      "marketId": "kr-251b8b96143e9662",
+      "name": "해진건어물",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": null,
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2021 명단 7쪽 온라인 20번: 송강전통시장 / 해진건어물 / 건어물. 시장 식별 주소는 대전 유성구 구즉로 74-7; 개별 점포 주소로 전용하지 않음.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Haejin Geoneomul",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      },
+      "sourceYear": "2021"
+    },
+    {
+      "id": "iksan-jungang-gicha-sand",
+      "marketId": "kr-5227bdbefe630f38",
+      "name": "익산기차샌드",
+      "category": "food",
+      "products": [
+        "익산기차샌드 쿠키",
+        "수제소세지",
+        "샌드핫도그"
+      ],
+      "address": "익산시 중앙로1길 24-14, 2층 201호",
+      "stall": "청년몰 2층 201호",
+      "phone": "010-2402-2162",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 121쪽: 익산 중앙시장 청년몰에서 익산기차샌드를 운영한다고 명시하고 쿠키·수제소세지·샌드핫도그를 소개한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Iksan Gicha Sand",
+          "products": [
+            "Iksan Gicha Sand cookies",
+            "Handmade sausages",
+            "Sandwich hot dogs"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "iksan-jungang-irioji",
+      "marketId": "kr-5227bdbefe630f38",
+      "name": "이리오지",
+      "category": "food",
+      "products": [
+        "츄러스",
+        "생과일 주스"
+      ],
+      "menu": [
+        "츄러스",
+        "생과일 주스"
+      ],
+      "address": "익산시 중앙로1길 24-14 청년몰",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 122쪽: 이리오지를 익산 중앙시장, 중앙로1길 24-14 청년몰로 표기하고 츄러스·생과일 주스를 출품 품목으로 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Irioji",
+          "products": [
+            "Churros",
+            "Fresh fruit juice"
+          ],
+          "menu": [
+            "Churros",
+            "Fresh fruit juice"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "iksan-jungang-iri-wang-banjeom",
+      "marketId": "kr-5227bdbefe630f38",
+      "name": "이리왕반점",
+      "category": "food",
+      "products": [
+        "고기 육전"
+      ],
+      "menu": [
+        "고기 육전"
+      ],
+      "address": "익산시 중앙로1길 24-14 익산 중앙시장 상상노리터 107호",
+      "stall": "상상노리터 107호",
+      "phone": "010-2655-9315",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 139쪽: 익산중앙시장 상상노리터 107호 이리왕반점과 품목 고기 육전을 함께 표기한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Iri Wang Banjeom",
+          "products": [
+            "Pan-fried battered meat"
+          ],
+          "menu": [
+            "Pan-fried battered meat"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "gunsan-gongseol-soapandle",
+      "marketId": "kr-bf167523e8e3de89",
+      "name": "솝앤들",
+      "category": "services",
+      "products": [
+        "고체치약 만들기",
+        "샤쉐 방향제 만들기"
+      ],
+      "address": "전북특별자치도 군산시 신금길 18 군산공설시장 2층 청년몰 물랑루즈",
+      "stall": "2층 청년몰 물랑루즈",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 125쪽: 솝앤들을 군산공설시장 2층 청년몰 업체로 명시하고 두 만들기 체험상품을 소개한다. 시장 공통 먹거리 항목은 이 업체 상품으로 옮기지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Soapandle",
+          "products": [
+            "Solid toothpaste making workshop",
+            "Sachet air freshener making workshop"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "gunsan-gongseol-sijang-gimbap",
+      "marketId": "kr-bf167523e8e3de89",
+      "name": "시장김밥",
+      "category": "food",
+      "products": [
+        "김밥",
+        "쌀떡볶이"
+      ],
+      "menu": [
+        "계란김밥",
+        "소세지김밥",
+        "쌀떡볶이"
+      ],
+      "address": "전북특별자치도 군산시 신금길 18 군산공설시장 2층 청년몰 물랑루즈 402호",
+      "stall": "청년몰 물랑루즈 402호",
+      "phone": "010-3959-7240",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 131쪽: 군산공설시장 청년몰 402호 시장김밥 2호점 주소와 계란김밥·소세지김밥·떡볶이를 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sijang Gimbap",
+          "products": [
+            "Gimbap",
+            "Rice-cake tteokbokki"
+          ],
+          "menu": [
+            "Egg gimbap",
+            "Sausage gimbap",
+            "Rice-cake tteokbokki"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "ansan-sinancoa-milky-tour",
+      "marketId": "kr-bcf32a067bed90e0",
+      "name": "밀키투어",
+      "category": "meat",
+      "products": [
+        "한우불고기 제로슈가"
+      ],
+      "address": null,
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 126쪽: 안산 신안코아전통시장, 상록구 석호로 315의 밀키투어를 명시하고 한우불고기 제로슈가 판매를 설명한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Milky Tour",
+          "products": [
+            "Zero-sugar Hanwoo bulgogi"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "cheongju-yukgeori-somunnan-mandu",
+      "marketId": "kr-edfc0705b867538d",
+      "name": "육거리소문난만두",
+      "category": "food",
+      "products": [
+        "만두"
+      ],
+      "menu": [
+        "튀김고기만두",
+        "튀김김치만두",
+        "딥치즈인스노우 만두"
+      ],
+      "address": "충청북도 청주시 상당구 청남로2197번길 46",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 127쪽: 청주육거리종합시장 내 육거리소문난만두와 청남로2197번길 46 주소, 세 가지 만두 메뉴를 표기한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yukgeori Somunnan Mandu",
+          "products": [
+            "Dumplings"
+          ],
+          "menu": [
+            "Fried meat dumplings",
+            "Fried kimchi dumplings",
+            "Deep Cheese in Snow dumplings"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "gimje-traditional-eye-lens",
+      "marketId": "kr-7ec24ace8c43efbd",
+      "name": "아이렌즈 안경원",
+      "category": "other",
+      "products": [
+        "안경",
+        "선글라스",
+        "성인 선글라스",
+        "소아 선글라스",
+        "스포츠고글"
+      ],
+      "address": "전북 김제시 성산길 138",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 128쪽: 김제전통시장 청년몰 입점을 명시하고 성산길 138 주소 및 안경·선글라스·스포츠고글을 제시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eye Lens Optical",
+          "products": [
+            "Eyeglasses",
+            "Sunglasses",
+            "Adult sunglasses",
+            "Children's sunglasses",
+            "Sports goggles"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "gimje-traditional-salsal-dessert",
+      "marketId": "kr-7ec24ace8c43efbd",
+      "name": "살살디저트",
+      "category": "food",
+      "products": [
+        "쌀식빵",
+        "쌀씨앗빵",
+        "쌀쿠키세트",
+        "커피"
+      ],
+      "address": null,
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 136쪽: 김제전통시장 살살디저트 상품 소개에 쌀식빵·쌀씨앗빵·쌀쿠키세트가 있고 출품 품목에 커피가 있다. 시장정보 공통 주소는 개별 점포 주소로 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Salsal Dessert",
+          "products": [
+            "Rice-flour loaf bread",
+            "Rice-flour seed bread",
+            "Rice-flour cookie set",
+            "Coffee"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "samcheok-jungang-nae-maeum-bada",
+      "marketId": "kr-7c2582257286b117",
+      "name": "내마음바다",
+      "category": "home",
+      "products": [
+        "캔들",
+        "디퓨저",
+        "미니 캔들"
+      ],
+      "address": null,
+      "stall": "청년몰",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 129쪽: 진주로 12-21 삼척중앙시장 청년몰의 내마음바다 소개에 캔들·디퓨저·미니 캔들을 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nae Maeum Bada",
+          "products": [
+            "Candles",
+            "Diffusers",
+            "Mini candles"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "samcheok-jungang-deundeun-express",
+      "marketId": "kr-7c2582257286b117",
+      "name": "든든 익스프레스",
+      "category": "food",
+      "products": [
+        "무뼈닭발",
+        "주먹밥",
+        "묵사발"
+      ],
+      "menu": [
+        "무뼈닭발",
+        "주먹밥",
+        "묵사발"
+      ],
+      "address": null,
+      "stall": "청년몰",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 133쪽: 진주로 12-21 삼척중앙시장 청년몰 든든 익스프레스와 무뼈닭발·주먹밥·묵사발 출품을 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Deundeun Express",
+          "products": [
+            "Boneless chicken feet",
+            "Rice balls",
+            "Chilled jelly soup"
+          ],
+          "menu": [
+            "Boneless chicken feet",
+            "Rice balls",
+            "Chilled jelly soup"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "samcheok-jungang-sodam-gotgan",
+      "marketId": "kr-7c2582257286b117",
+      "name": "소담곳간",
+      "category": "grocery",
+      "products": [
+        "오란다"
+      ],
+      "address": "삼척시 진주로 12-21 청년몰 2층 소담곳간",
+      "stall": "청년몰 2층",
+      "phone": "010-5142-3257",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 134쪽: 진주로 12-21 삼척중앙시장 청년몰 2층 소담곳간과 오란다 판매를 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sodam Gotgan",
+          "products": [
+            "Oranda puffed-grain sweets"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "daegu-yakryeong-bareun-cheongnyeon",
+      "marketId": "kr-93b079f66cd519ac",
+      "name": "바른청년",
+      "category": "grocery",
+      "products": [
+        "한방청",
+        "고농축착즙청",
+        "도라지정과",
+        "오란다",
+        "리얼스무디",
+        "수제곤약젤리"
+      ],
+      "address": "대구광역시 중구 중앙대로77길 45, 한방타운 305호",
+      "stall": "한방타운 305호",
+      "phone": "010-5267-1192",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2025 디렉토리북 135쪽: 대구 약령시장 청년몰 입점과 중앙대로77길 45 한방타운 305호를 명시하고 한방청·착즙청·도라지정과·오란다·스무디·곤약젤리 판매를 설명한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bareun Cheongnyeon",
+          "products": [
+            "Herbal syrups",
+            "Concentrated pressed-fruit syrups",
+            "Candied balloon flower roots",
+            "Oranda puffed-grain sweets",
+            "Real Smoothie",
+            "Handmade konjac jelly"
+          ]
+        }
+      },
+      "sourceYear": "2025"
+    },
+    {
+      "id": "gimje-traditional-dalnara-bangatgan",
+      "marketId": "kr-7ec24ace8c43efbd",
+      "name": "달나라 방앗간",
+      "category": "food",
+      "products": [
+        "콜드브루",
+        "돼지 떡 바"
+      ],
+      "address": "전라북도 김제시 성산길 138, 청년몰 107호",
+      "stall": "청년몰 107호",
+      "phone": "0507-1376-3674",
+      "source": {
+        "title": "KBS 6시 내고향 — 2022-04-15 김제전통시장 방송정보",
+        "url": "https://iaudience.kbs.co.kr/broadcast/9754"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "KBS 2022-04-15 '60초를 잡아라 - 김제전통시장' 항목에 달나라 방앗간, 청년몰 107호, 콜드브루·돼지 떡 바를 함께 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dalnara Bangatgan",
+          "products": [
+            "Cold brew coffee",
+            "Dwaeji rice-cake bar"
+          ]
+        }
+      },
+      "sourceYear": "2022"
+    },
+    {
+      "id": "gimje-traditional-miyu-sushi",
+      "marketId": "kr-7ec24ace8c43efbd",
+      "name": "미유스시",
+      "category": "food",
+      "products": [
+        "롤 초밥 3종"
+      ],
+      "address": "전라북도 김제시 성산길 138, 청년몰 102호",
+      "stall": "청년몰 102호",
+      "phone": "063-546-2201",
+      "source": {
+        "title": "KBS 6시 내고향 — 2022-04-15 김제전통시장 방송정보",
+        "url": "https://iaudience.kbs.co.kr/broadcast/9754"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "KBS 2022-04-15 '60초를 잡아라 - 김제전통시장' 항목에 미유스시, 청년몰 102호, 롤 초밥 3종를 함께 명시한다. 롤 초밥의 개별 3종 이름은 공개되지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Miyu Sushi",
+          "products": [
+            "Three varieties of sushi rolls"
+          ]
+        }
+      },
+      "sourceYear": "2022"
+    },
+    {
+      "id": "gimje-traditional-yeonhuidang",
+      "marketId": "kr-7ec24ace8c43efbd",
+      "name": "연희당",
+      "category": "grocery",
+      "products": [
+        "도라지 환",
+        "식혜"
+      ],
+      "address": "전라북도 김제시 성산길 138, 청년몰 101호",
+      "stall": "청년몰 101호",
+      "phone": "0507-1492-7023",
+      "source": {
+        "title": "KBS 6시 내고향 — 2022-04-15 김제전통시장 방송정보",
+        "url": "https://iaudience.kbs.co.kr/broadcast/9754"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "KBS 2022-04-15 '60초를 잡아라 - 김제전통시장' 항목에 연희당, 청년몰 101호, 도라지 환·식혜를 함께 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeonhuidang",
+          "products": [
+            "Balloon flower root pellets",
+            "Sweet rice drink"
+          ]
+        }
+      },
+      "sourceYear": "2022"
+    },
+    {
+      "id": "suwon-motgol-cham-susan",
+      "sourceAccess": "search-index-only",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "name": "못골참수산",
+      "category": "seafood",
+      "products": [
+        "수산물"
+      ],
+      "address": "수원시 팔달구 지동 397-8",
+      "stall": "C구역 n.52",
+      "phone": "010-5250-6586",
+      "source": {
+        "title": "못골시장 공식 점포안내 — 못골참수산 (n.52)",
+        "url": "https://www.motgol.com/bbs/board.php?bo_table=shop&wr_id=52"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "수원 못골시장 공식 C구역 n.52 항목이 못골참수산, 수원시 팔달구 지동 397-8, 취급품목 수산물을 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Motgol Cham Susan",
+          "products": [
+            "Seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "suwon-motgol-baengma-jeongi",
+      "sourceAccess": "search-index-only",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "name": "백마전기",
+      "category": "home",
+      "products": [
+        "전기재료",
+        "조명",
+        "LED"
+      ],
+      "address": null,
+      "stall": "D구역 n.83",
+      "phone": "010-6758-7895",
+      "source": {
+        "title": "못골시장 공식 점포안내 — D구역 3페이지",
+        "url": "https://motgol.com/bbs/board.php?bo_table=shop&page=3&sca=D%EA%B5%AC%EC%97%AD"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "수원 못골시장 공식 D구역 n.83 백마전기 항목의 취급품목은 전기재료 및 조명·LED이다. 목록의 잘린 주소는 사용하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Baengma Jeongi",
+          "products": [
+            "Electrical supplies",
+            "Lighting",
+            "LED lighting"
+          ]
+        }
+      }
+    },
+    {
+      "id": "suwon-motgol-x-sedae-shoes",
+      "sourceAccess": "search-index-only",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "name": "X세대 신발 백화점",
+      "category": "clothing",
+      "products": [
+        "신발",
+        "안전화",
+        "등산화",
+        "운동화",
+        "신사화"
+      ],
+      "address": null,
+      "stall": "D구역 n.85",
+      "phone": "017-314-5739",
+      "source": {
+        "title": "못골시장 공식 점포안내 — D구역 3페이지",
+        "url": "https://motgol.com/bbs/board.php?bo_table=shop&page=3&sca=D%EA%B5%AC%EC%97%AD"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "수원 못골시장 공식 D구역 n.85 제목은 X세대 신발 백화점이며 취급품목에 신발·안전화·등산화·운동화·신사화를 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "X Sedae Shoe Department Store",
+          "products": [
+            "Shoes",
+            "Safety shoes",
+            "Hiking boots",
+            "Sneakers",
+            "Men's dress shoes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "suwon-motgol-pungnyeon-seeds",
+      "sourceAccess": "search-index-only",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "name": "풍년 종묘 농약사",
+      "category": "other",
+      "products": [
+        "씨앗",
+        "농약",
+        "비료",
+        "농자재",
+        "각종 모종",
+        "과수묘목"
+      ],
+      "address": null,
+      "stall": "D구역 n.86",
+      "source": {
+        "title": "못골시장 공식 점포안내 — D구역 3페이지",
+        "url": "https://motgol.com/bbs/board.php?bo_table=shop&page=3&sca=D%EA%B5%AC%EC%97%AD"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "수원 못골시장 공식 D구역 n.86 항목이 풍년 종묘 농약사와 씨앗·농약·비료·농자재·각종 모종·과수묘목을 명시한다. 전화가 잘려 있어 수록하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pungnyeon Seeds and Agricultural Supplies",
+          "products": [
+            "Seeds",
+            "Agricultural pesticides",
+            "Fertilizers",
+            "Agricultural supplies",
+            "Seedlings",
+            "Fruit-tree saplings"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangju-1913-yeokseosaso",
+      "marketId": "kr-950a1459533d7428",
+      "name": "역서사소",
+      "category": "other",
+      "products": [
+        "편지지",
+        "엽서",
+        "노트",
+        "달력",
+        "볼펜",
+        "에코백",
+        "휴대폰 케이스",
+        "방향제"
+      ],
+      "address": "광주광역시 광산구 송정로8번길 7-4 1층",
+      "phone": "070-4111-2015",
+      "source": {
+        "title": "아시아태평양도시 관광진흥기구 — FOCUS ON 1913송정역시장",
+        "url": "https://www.aptpo.org/_public/uploadFiles/board_data/tourism/Z8536PTOK7BRZ6R4QXK6.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "1913송정역시장 특집이 역서사소의 시장 내 매장 개설, 송정로8번길 7-4 1층 주소와 문구·잡화 품목을 직접 명시한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeokseosaso",
+          "products": [
+            "Letter paper",
+            "Postcards",
+            "Notebooks",
+            "Calendars",
+            "Ballpoint pens",
+            "Tote bags",
+            "Phone cases",
+            "Air fresheners"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangju-1913-gaengsonyeon",
+      "marketId": "kr-950a1459533d7428",
+      "name": "갱소년",
+      "category": "food",
+      "products": [
+        "양갱모듬팩",
+        "양갱조각롤케이크",
+        "알양갱"
+      ],
+      "address": "광주광역시 광산구 송정로8번길 7-4",
+      "phone": "062-942-1913",
+      "source": {
+        "title": "아시아태평양도시 관광진흥기구 — FOCUS ON 1913송정역시장",
+        "url": "https://www.aptpo.org/_public/uploadFiles/board_data/tourism/Z8536PTOK7BRZ6R4QXK6.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "1913송정역시장 특집의 갱소년 항목이 송정로8번길 7-4 주소와 양갱모듬팩·양갱조각롤케이크·알양갱 상품을 명시한다. 가격은 수록하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gaengsonyeon",
+          "products": [
+            "Assorted yanggaeng jelly pack",
+            "Yanggaeng roll cake slice",
+            "Ball-shaped yanggaeng jellies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangju-1913-ttoa-bread",
+      "marketId": "kr-950a1459533d7428",
+      "name": "또아식빵",
+      "category": "food",
+      "products": [
+        "식빵"
+      ],
+      "address": "광주광역시 광산구 송정로8번길 11",
+      "phone": "062-955-6945",
+      "source": {
+        "title": "아시아태평양도시 관광진흥기구 — FOCUS ON 1913송정역시장",
+        "url": "https://www.aptpo.org/_public/uploadFiles/board_data/tourism/Z8536PTOK7BRZ6R4QXK6.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "1913송정역시장 특집이 송정로8번길 11의 또아식빵을 식빵 전문점으로 소개한다. 토핑 재료를 별도 메뉴명으로 만들어 넣지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ttoa Sikppang",
+          "products": [
+            "Loaf bread"
+          ]
+        }
+      }
+    },
+    {
+      "id": "seogwipo-olle-halla-tongdak",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "한라통닭",
+      "category": "food",
+      "products": [
+        "마늘통닭",
+        "감자튀김",
+        "떡튀김"
+      ],
+      "menu": [
+        "마농치킨",
+        "후라이드치킨"
+      ],
+      "address": "제주특별자치도 서귀포시 중정로73번길 13",
+      "phone": "064-762-4449",
+      "source": {
+        "title": "제주관광공사 Visit Jeju — 한라통닭",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000021993"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "Visit Jeju 본문은 한라통닭이 서귀포매일올레시장 안에 있다고 명시한다. 주소는 서귀동 275-37 / 중정로73번길 13이며 마늘통닭·감자·떡튀김을 설명하고 공식 사진 설명에 마농치킨·후라이드치킨을 표기한다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Halla Tongdak",
+          "products": [
+            "Garlic fried chicken",
+            "Fried potatoes",
+            "Fried rice cakes"
+          ],
+          "menu": [
+            "Manong garlic chicken",
+            "Fried chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "busan-bupyeong-igane-tteokbokki",
+      "marketId": "kr-829b3c4f9a396a90",
+      "name": "이가네떡볶이",
+      "category": "food",
+      "products": [
+        "떡볶이튀김세트"
+      ],
+      "menu": [
+        "떡볶이튀김세트"
+      ],
+      "address": "부산광역시 중구 부평1길 48",
+      "phone": "051-245-0413",
+      "source": {
+        "title": "한국관광공사 — 지갑이 얇아도 괜찮아! ‘가성비’ 넘치는 부산 시장 투어 (2022-10)",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=87d5b004-4f3f-4c51-8b7b-e0580034a22f"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "2022년 관광공사 기사 식당 정보가 이가네떡볶이 / 떡볶이튀김세트 / 중구 부평1길(부평깡통시장 내) / 051-245-0413을 함께 명시한다. Visit Busan 개별 소개의 부평1길 48 주소도 대조했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Igane Tteokbokki",
+          "products": [
+            "Tteokbokki and fried snack set"
+          ],
+          "menu": [
+            "Tteokbokki and fried snack set"
+          ]
+        }
+      },
+      "sourceYear": "2022"
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-4a7869ea7ac1e934",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 중앙메가프라자의 시장명과 대전 동구 중앙로200번길 99로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Jungang Mega Plaza by name and 99 Jungang-ro 200beon-gil, Dong-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-15b57f09fa40fa4f",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 대전도매시장의 시장명과 대전 동구 대전로785번길로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Daejeon Wholesale Market by name and Daejeon-ro 785beon-gil, Dong-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-c7ee1c6ab93cb7f4",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 신중앙시장의 시장명과 대전 동구 중앙로200번길 85로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Sinjungang Market by name and 85 Jungang-ro 200beon-gil, Dong-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 태평전통시장의 시장명과 대전 중구 수침로55번길 56로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Taepyeong Traditional Market by name and 56 Suchim-ro 55beon-gil, Jung-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-e90b7aa81d51dea0",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 부사전통시장의 시장명과 대전 중구 대종로316번길 16로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Busa Traditional Market by name and 16 Daejong-ro 316beon-gil, Jung-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-bc3f1820750120f4",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 문창전통시장의 시장명과 대전 중구 보문로20번길 22로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Munchang Traditional Market by name and 22 Bomun-ro 20beon-gil, Jung-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-ff5533e144d3ffd3",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 한민시장의 시장명과 대전 서구 도솔로308번길 27로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Hanmin Market by name and 27 Dosol-ro 308beon-gil, Seo-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-07152e4fd91a853f",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 도마큰시장의 시장명과 대전 서구 도마4길 69로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Doma Keun Market by name and 69 Doma 4-gil, Seo-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-e429a3fbd3aab8e2",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 중리시장의 시장명과 대전 대덕구 중리북로31번길 26로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Jungni Market by name and 26 Jungnibuk-ro 31beon-gil, Daedeok-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-251b8b96143e9662",
+      "status": "partial",
+      "source": {
+        "title": "대전테크노파크 공개자료 — 2021 대전지역상품전시회 참여상인(점포) 명단",
+        "url": "https://djtp.or.kr/attachFiles/board/0118/db960a36a059a5714103f43aa54705de.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2021년 전시회 참가 명단 일부만 수록. 송강전통시장의 시장명과 대전 유성구 구즉로 74-7로 원본 시장 ID를 대조했다. 명단은 여러 점포에 같은 시장·상인회 주소를 반복하므로 개별 점포 주소는 null로 두었다. 상품은 당시 출품 품목이며 현재 입점·재고·메뉴·연락처 유효성은 확인하지 않았다. 참가자 연락처는 점포 전화임이 확인되지 않아 제외했다.",
+      "translations": {
+        "en": {
+          "note": "Partial 2021 exhibitor list. Matched Songgang Traditional Market by name and 74-7 Gujeuk-ro, Yuseong-gu, Daejeon. Repeated market/association addresses are not individual shop addresses and remain null. Goods are historical exhibits; current tenancy, stock, menus and contact validity are unverified. Participant contacts were omitted because they were not established as shop phones."
+        }
+      }
+    },
+    {
+      "marketId": "kr-5227bdbefe630f38",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 익산시 중앙시장의 복합청년몰(중앙로1길 24-14)을 명시한 자료를 익산시 중앙로3길 27의 중앙시장과 대조했다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Matched Iksan Jungang Market's youth mall at 24-14 Jungang-ro 1-gil to the canonical market at 27 Jungang-ro 3-gil, Iksan. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-bf167523e8e3de89",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 신금길 18 군산공설시장 2층 청년몰 입점 기록만 사용했다. 역전종합시장에 있는 시장김밥 1호점과 구분했다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Only shops identified in Gunsan Gongseol Market's second-floor youth mall at 18 Singeum-gil are included. Sijang Gimbap's second branch is distinct from its first branch in Yeokjeon Jonghap Market. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-bcf32a067bed90e0",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 안산시 상록구 석호로 315의 신안코아전통시장과 대조했다. 별도 신안프라자전통시장과 구분했다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Matched Sinancoa Traditional Market at 315 Seokho-ro, Sangnok-gu, Ansan, not the separate Sinan Plaza Traditional Market. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-edfc0705b867538d",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 청주시 상당구 청남로2197번길의 육거리종합시장과 대조했다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Matched Yukgeori Jonghap Market on Cheongnam-ro 2197beon-gil, Sangdang-gu, Cheongju. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-7ec24ace8c43efbd",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 김제시 요촌동 김제전통시장과 그 청년몰(성산길 138)을 대조했다. 2022 KBS 시장 편에 실린 청년몰 점포도 포함하며 2026년 영업 확인은 아니다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Matched Gimje Traditional Market in Yochon-dong and its youth mall at 138 Seongsan-gil. Also includes youth-mall shops in KBS's 2022 market feature; this is not confirmation of operation in 2026. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-7c2582257286b117",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 삼척시 진주로 12-21의 삼척중앙시장과 정확히 대조했다. 청년몰 일부이며 시장 전체 명단이 아니다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Matched Samcheok Jungang Market at 12-21 Jinju-ro, Samcheok. This youth-mall selection is not a complete market directory. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-93b079f66cd519ac",
+      "status": "partial",
+      "source": {
+        "title": "2025 K 전통시장 FAIR in 청주 — 청년상인존 디렉토리북",
+        "url": "https://www.xn--3e0bz5qrvd4vh91a71ocybuvaz82h.com/thema/aThema024a/download/K%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%ED%8E%98%EC%96%B4_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81_%EC%B2%AD%EB%85%84%EC%83%81%EC%9D%B8%EC%A1%B4.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2025 청년상인존 출품업체 일부만 수록. 대구 중구 약령시장 청년몰의 한방타운 305호로 명시된 점포만 수록했다. 남성로 약령시장의 청년몰 기록이며 인근 일반 상점을 포함하지 않았다. 출품 품목은 상시 재고·현재 메뉴·입점 유지의 확인이 아니며, 시장 공통 연락처와 박람회 부스번호는 점포 정보로 사용하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from the 2025 youth-merchant exhibitor directory. Only the shop explicitly listed at Hanbang Town, unit 305, in Daegu Yakryeong Market's youth mall is included. This matches the Namseong-ro market, not unrelated nearby shops. Exhibit goods do not confirm current stock, menus or continued tenancy. Shared market contacts and fair booth numbers were not used as shop details."
+        }
+      }
+    },
+    {
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "status": "partial",
+      "source": {
+        "title": "못골시장 공식 점포안내 — D구역 3페이지",
+        "url": "https://motgol.com/bbs/board.php?bo_table=shop&page=3&sca=D%EA%B5%AC%EC%97%AD"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "수원시 팔달구 수원천로254의 못골종합시장 공식 점포안내에서 이름·품목이 함께 보이는 일부만 수록했다. 공개 검색 색인으로 확인했으며 직접 HTTPS 접속은 인증서 만료로 실패했다. 잘린 주소·전화는 추정하지 않았고 현 영업·연락처 유효성은 확인하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Partial selection from Motgol Market's official shop directory, matched to 254 Suwoncheon-ro, Paldal-gu, Suwon. Names and goods were visible in the public search index; direct HTTPS access failed because the certificate had expired. Source year is unverified. Truncated addresses and phone numbers were not reconstructed; current operation and contact validity are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-950a1459533d7428",
+      "status": "partial",
+      "source": {
+        "title": "아시아태평양도시 관광진흥기구 — FOCUS ON 1913송정역시장",
+        "url": "https://www.aptpo.org/_public/uploadFiles/board_data/tourism/Z8536PTOK7BRZ6R4QXK6.pdf"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "관광진흥기구의 1913송정역시장 소개에 실린 세 점포만 수록했다. 광주 광산구 송정로8번길 주소로 대조하여 송정5일시장·송정매일시장과 구분했다. 오래된 관광자료이며 현재 입점·메뉴·전화 유효성은 확인하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Only three shops from APTPO's 1913 Songjeong Station Market feature are included. Songjeong-ro 8beon-gil addresses in Gwangsan-gu, Gwangju distinguish this market from Songjeong Five-Day Market and Songjeong Daily Market. This is older tourism material with an unverified publication year; current tenancy, menus and phone validity are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-18c50a564b9d8824",
+      "status": "partial",
+      "source": {
+        "title": "제주관광공사 Visit Jeju — 한라통닭",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000021993"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "Visit Jeju 본문이 서귀포매일올레시장 안이라고 명시하고 서귀동의 개별 주소를 제공한 한라통닭만 수록했다. 시장 이름을 지점명에 쓰거나 시장 인근으로만 소개된 가게는 제외했다. 전체 점포명단이나 현재 영업·메뉴 제공 확인이 아니다.",
+      "translations": {
+        "en": {
+          "note": "Only Halla Tongdak is included: Visit Jeju explicitly places it inside Seogwipo Maeil Olle Market and gives an individual Seogwi-dong address. Shops merely using the market name as a branch name or described as nearby were excluded. Source year is unverified; this is neither a complete directory nor confirmation of current operation or menu availability."
+        }
+      }
+    },
+    {
+      "marketId": "kr-829b3c4f9a396a90",
+      "status": "partial",
+      "source": {
+        "title": "한국관광공사 — 지갑이 얇아도 괜찮아! ‘가성비’ 넘치는 부산 시장 투어 (2022-10)",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=87d5b004-4f3f-4c51-8b7b-e0580034a22f"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "관광공사 자료가 부평깡통시장 내라고 명시한 점포만 수록했다. 국제시장·자갈치시장과 가까운 식당은 포함하지 않았다. 2022년 기사에 기초한 일부이며 현 영업·메뉴 제공·전화 유효성은 확인하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Only the shop explicitly identified by the Korea Tourism Organization as inside Bupyeong Kkangtong Market is included, not restaurants merely near Gukje or Jagalchi markets. This partial selection relies on a 2022 article; current operation, menu availability and phone validity are unverified."
+        }
+      }
+    }
+  ]
+}

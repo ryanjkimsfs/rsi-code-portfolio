@@ -1,0 +1,499 @@
+{
+  "checkedAt": "2026-10-05",
+  "posts": [
+    {
+      "id": "youtube-kDWFfEwnRYI",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "kDWFfEwnRYI",
+      "title": "남대문시장 후회 없이 즐기는 팁! 쇼핑 맛집 볼거리 정리｜서울여행 서울데이트",
+      "author": "너도 가봤으면 해",
+      "source": "https://www.youtube.com/watch?v=kDWFfEwnRYI",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2026-03-11",
+      "matchEvidence": "Original YouTube title and description name 남대문시장 in Seoul; chapters identify its main street, market buildings and hairtail alley, matching canonical 남대문시장 in 중구. Original watch-page metadata and oEmbed confirm the video identity and author. Publication date is the calendar date of YouTube's player publishDate, not the check date.",
+      "language": "en",
+      "languageBasis": "creator-description",
+      "languageEvidence": "The original Korean description explicitly specifies English(Dub/Sub). The original watch page also lists English audio track en.3 alongside Korean ko.4 and a supplied English subtitle track .en. English accessibility is supported by that explicit dubbing declaration, not the localized English title; viewers may need to select English audio.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "남대문시장 먹거리 골목과 쇼핑 안내",
+          "summary": "시장 입구부터 상가와 갈치골목까지 살펴보는 안내 영상입니다. 영어 더빙을 선택할 수 있으며 소개된 점포와 운영 정보는 게시 당시 기록입니다."
+        },
+        "en": {
+          "title": "Food alleys and shopping at Namdaemun Market",
+          "summary": "A guide to market entrances, shopping buildings and the hairtail alley, with an explicitly offered English dub. Business details reflect the recorded visit."
+        }
+      },
+      "languageMode": "audio-option"
+    },
+    {
+      "id": "youtube-C3JY68mxTKo",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "C3JY68mxTKo",
+      "title": "Namdaemun Market, Seoul Walking Tour 4K 🇰🇷",
+      "author": "No Talking Walking 4K",
+      "source": "https://www.youtube.com/watch?v=C3JY68mxTKo",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2025-10-28",
+      "matchEvidence": "The original description explicitly locates the walk at Namdaemun Market in Seoul, near Seoul Station and Myeongdong, matching canonical 남대문시장. The original watch page and oEmbed confirm the exact video and creator.",
+      "language": "zxx",
+      "languageBasis": "silent-walkthrough",
+      "languageEvidence": "The original video description calls this a real-time, no-commentary walk and explicitly emphasizes market sounds. Neutral status is based on that description, not the channel name or absence of caption tracks. Ambient shoppers' voices may remain; no spoken narration is required.",
+      "languageNeutral": true,
+      "translations": {
+        "ko": {
+          "title": "해설 없이 걷는 남대문시장",
+          "summary": "제작자가 무해설 현장음 산책으로 명시한 남대문시장 방문 기록입니다. 시장 골목의 먹거리와 상품, 사람들의 움직임을 담습니다."
+        },
+        "en": {
+          "title": "A no-commentary walk through Namdaemun Market",
+          "summary": "A market walk explicitly described as having no commentary, with ambient sound and views of food stalls, merchandise and everyday activity."
+        }
+      }
+    },
+    {
+      "id": "youtube-v42L_AKXLx4",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "v42L_AKXLx4",
+      "title": "Namdaemun Market Daytime Walking Tour 4K 🇰🇷 | Seoul’s Oldest Traditional Market | No Talking",
+      "author": "Tahseen Raza",
+      "source": "https://www.youtube.com/watch?v=v42L_AKXLx4",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2026-03-15",
+      "matchEvidence": "The original title and location line explicitly identify Namdaemun Market, Seoul, South Korea. The description covers the market's daytime alleys, matching canonical 남대문시장; oEmbed confirms the exact video and author.",
+      "language": "zxx",
+      "languageBasis": "silent-walkthrough",
+      "languageEvidence": "Beyond its title, the original description explicitly specifies no talking and natural market sound, including an experience line describing real city sounds without narration. Multilingual promotional text does not establish a spoken language. Incidental market conversation is not ruled out.",
+      "languageNeutral": true,
+      "translations": {
+        "ko": {
+          "title": "남대문시장 낮 풍경과 현장음 산책",
+          "summary": "제작자가 내레이션 없는 현장음 영상으로 설명한 낮 시간 시장 산책입니다. 먹거리와 의류·기념품 골목의 모습을 담습니다."
+        },
+        "en": {
+          "title": "Namdaemun Market by day, with natural sound",
+          "summary": "A daytime walk through food, clothing and souvenir alleys, explicitly described by its creator as a no-talking recording with natural market sound."
+        }
+      }
+    },
+    {
+      "id": "youtube-__EMDwjTdT4",
+      "marketId": "kr-af6138e980db1c11",
+      "platform": "youtube",
+      "videoId": "__EMDwjTdT4",
+      "title": "경동시장 난리 난 먹거리 완벽 정리❗️청량리 맛집·카페·볼거리｜서울여행 경동시장맛집",
+      "author": "너도 가봤으면 해",
+      "source": "https://www.youtube.com/watch?v=__EMDwjTdT4",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2025-03-07",
+      "matchEvidence": "The original title explicitly names 경동시장 and Seoul; its 05:41 chapter specifically identifies 경동시장, matching the canonical 동대문구 market. Other chapters cover distinct Cheongnyangni markets and 약령시; those areas are not treated as aliases or as Gyeongdong tenants. Watch-page metadata and oEmbed confirm the identity.",
+      "language": "en",
+      "languageBasis": "creator-description",
+      "languageEvidence": "The original description explicitly offers English(Dub/Sub). The primary watch-page caption list contains supplied English track .en, and its audio list includes en.3 and ko.4. This verifies an English dub option; it does not assert that English is the default audio.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "경동시장과 청량리 일대 먹거리 안내",
+          "summary": "경동시장 구간과 인근 시장·약령시를 함께 소개하며 영어 더빙을 제공합니다. 주변 방문지는 경동시장 안의 점포로 간주하지 않습니다."
+        },
+        "en": {
+          "title": "Gyeongdong Market and nearby food stops",
+          "summary": "An English-dub option accompanies this visit to Gyeongdong and neighboring market areas. Separate Cheongnyangni and herbal-market stops are identified as part of the wider route."
+        }
+      },
+      "languageMode": "audio-option"
+    },
+    {
+      "id": "youtube-PtR_ef6Ea9Q",
+      "marketId": "kr-af6138e980db1c11",
+      "platform": "youtube",
+      "videoId": "PtR_ef6Ea9Q",
+      "title": "LIVE Walking Tour of Gyeongdong Market in Seoul, South Korea!  Chat + walking live",
+      "author": "Tastes Seoul Good테이스트서울굿",
+      "source": "https://www.youtube.com/watch?v=PtR_ef6Ea9Q",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-02-26",
+      "matchEvidence": "The creator explicitly names Gyeongdong Market in Seoul in the original title and description. Association is with canonical 경동시장, not a blanket merger with nearby 서울약령시장. The original watch page displays Streamed live on Feb 26, 2023, corroborated by player publishDate; a search result's conflicting Feb 25 date was not used. oEmbed confirms identity.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube transcript: the opening 00:00-00:23 contains English speech about starting the livestream, introducing the host and exploring a traditional market in downtown Seoul. YouTube lists the source English ASR track a.en. ASR misspells some place names, so location comes from the creator description. This is a narrated walk, not a silent tour.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "영어 해설과 함께 걷는 경동시장",
+          "summary": "진행자가 실시간 대화와 해설을 곁들여 경동시장을 둘러본 방송 기록입니다. 시장의 당시 풍경을 담으며 무해설 산책 영상은 아닙니다."
+        },
+        "en": {
+          "title": "A narrated live walk at Gyeongdong Market",
+          "summary": "An English-language livestream exploring the market with host commentary and conversation. It records a past visit and is not a no-talking walkthrough."
+        }
+      }
+    },
+    {
+      "id": "youtube-oncWdzt03Zo",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "youtube",
+      "videoId": "oncWdzt03Zo",
+      "title": "망원동에서 낭만적 하루🌅 맛집·카페 공유! 망리단길·망원시장·망원한강공원｜서울여행 서울데이트",
+      "author": "너도 가봤으면 해",
+      "source": "https://www.youtube.com/watch?v=oncWdzt03Zo",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2024-01-15",
+      "matchEvidence": "Original title, description and 02:23 chapter explicitly name 망원시장 in Seoul's Mangwon neighborhood, matching canonical 망원시장 in 마포구, not the separate 망원동월드컵시장. Mangridan-gil and the riverside park are separate itinerary stops. Watch-page metadata and oEmbed confirm identity.",
+      "language": "en",
+      "languageBasis": "creator-description",
+      "languageEvidence": "The original Korean description explicitly specifies English(Dub/Sub). Original player metadata lists English audio en.3, Korean audio ko.4 and supplied English subtitles .en. English audio is an available choice; the English localized title alone was not used as evidence.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "망원시장과 망원동 하루 코스",
+          "summary": "망원시장 먹거리 구간을 망리단길과 한강공원 산책에 연결한 방문 안내입니다. 영어 더빙을 제공하며 시장 밖 장소도 포함합니다."
+        },
+        "en": {
+          "title": "Mangwon Market within a neighborhood day out",
+          "summary": "An itinerary with an English-dub option, combining a Mangwon Market stop with nearby streets and the riverside park. Not every featured location is inside the market."
+        }
+      },
+      "languageMode": "audio-option"
+    },
+    {
+      "id": "youtube-08nKl5wylj8",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "youtube",
+      "videoId": "08nKl5wylj8",
+      "title": "EATING EVERYTHING at Mangwon Market ft. Jimmy Kim! | BEST FOOD MARKET IN SEOUL! | Korean Street Food",
+      "author": "Zermatt Neo",
+      "source": "https://www.youtube.com/watch?v=08nKl5wylj8",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2024-12-12",
+      "matchEvidence": "The original description identifies Mangwon Market in Seoul and a visit with Jimmy Kim, matching canonical 망원시장. The original English transcript at 00:42 identifies Mangwon as the day's destination; an earlier Gwangjang reference is a comparison with a previous visit. oEmbed confirms identity.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English transcript: 00:20 introduces the third day in Korea and 00:37-00:42 compares an earlier Gwangjang visit before naming Mangwon as today's destination. The watch page provides supplied English .en/.en-US tracks and source ASR a.en; this is dialogue evidence, not English promotional text.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "지미 김과 함께한 망원시장 먹거리 방문",
+          "summary": "두 제작자가 망원시장에서 고추튀김과 호떡 등 여러 음식을 맛보는 영어 방문 영상입니다. 가격과 대기 시간은 당시 경험입니다."
+        },
+        "en": {
+          "title": "Tasting Mangwon Market food with Jimmy Kim",
+          "summary": "An English-language tasting visit featuring foods such as stuffed fried peppers and hotteok. Any prices or queues describe the creators' recorded experience."
+        }
+      }
+    },
+    {
+      "id": "youtube-d1OOCb-KKm8",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "youtube",
+      "videoId": "d1OOCb-KKm8",
+      "title": "Street food tour in Tongin Market (통인시장) in Seoul",
+      "author": "KOREA NOW",
+      "source": "https://www.youtube.com/watch?v=d1OOCb-KKm8",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2018-12-21",
+      "matchEvidence": "The original description explicitly places Tongin Market in Tongin-dong, Jongno-gu, Seoul and describes its yeopjeon lunchbox experience, matching canonical 통인시장. Original watch-page metadata and oEmbed confirm the video and publisher.",
+      "language": "en",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Visually inspected the original playing video. Its rice-cake preparation segment contains baked-in English explanatory text naming Gireum Tteokbokki and explaining stir-frying rice cakes in oil and seasonings. Korean captions also appear, and player metadata exposes Korean ASR a.ko. This classification verifies English on-screen explanations, not English narration or a fully English soundtrack.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "영어 화면 설명으로 보는 통인시장 음식",
+          "summary": "엽전 도시락과 통인시장 먹거리를 소개하는 과거 방문 영상입니다. 기름떡볶이 조리 장면에 영어 설명이 표시되며 영어 음성으로 분류한 것은 아닙니다."
+        },
+        "en": {
+          "title": "Tongin Market food with English on-screen explanations",
+          "summary": "A historical visit introducing the market's lunchbox experience and food preparation. English explanatory graphics are verified; English spoken narration is not claimed."
+        }
+      }
+    },
+    {
+      "id": "youtube-TfwxEiOrjug",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "youtube",
+      "videoId": "TfwxEiOrjug",
+      "title": "Korean Street Food Extravaganza at Tongin Market (통인시장) 🇰🇷🍢🥢 Ultimate Seoul Street Food Tour 🌶️🍙🥞🥤",
+      "author": "Samuel and Audrey - Travel and Food Videos",
+      "source": "https://www.youtube.com/watch?v=TfwxEiOrjug",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2019-06-20",
+      "matchEvidence": "The original title and description identify 통인시장 in Seoul; the original transcript at 00:21 also names Tongin Market. The description's occasional Tongjin romanization is resolved by its explicit Korean name, matching canonical 통인시장. oEmbed confirms identity. Date follows the original player publishDate; the Korean-localized watch UI displays the following calendar day.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English transcript: 00:13 greets viewers from Seoul, 00:21 introduces a visit to Tongin Market, and 01:52 explains kimchi jeon in English. The page lists supplied .en and source ASR a.en tracks. Brief Korean ordering phrases also occur; a translated title is not the language evidence.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "통인시장에서 김치전과 길거리 음식 맛보기",
+          "summary": "영어로 진행하는 통인시장 방문기로 김치전·떡볶이 등 여러 음식을 맛봅니다. 소개된 가격과 시장 모습은 과거 촬영 기록입니다."
+        },
+        "en": {
+          "title": "Sampling kimchi pancakes and other Tongin Market food",
+          "summary": "An English-language visit sampling kimchi jeon, rice cakes and other market food. Prices and conditions belong to the historical recording."
+        }
+      }
+    },
+    {
+      "id": "youtube-89zeh0nmUn0",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "platform": "youtube",
+      "videoId": "89zeh0nmUn0",
+      "title": "British Uni Students try Authentic Korean Beef BBQ at a Meat Market!!",
+      "author": "영국남자 Korean Englishman",
+      "source": "https://www.youtube.com/watch?v=89zeh0nmUn0",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-06-28",
+      "matchEvidence": "The original English description explicitly names Majang Meat Market; the Korean description names 마장동 축산시장 and a filming location in 성동구 on 마장로37길. This matches canonical 마장축산물시장 in 성동구. oEmbed confirms identity; no current shop operation is inferred.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English ASR transcript: 00:08-00:33 introduces the students to the meat market and explains choosing meat from market butchers before barbecue. YouTube identifies source caption track a.en. The actual dialogue sample establishes English; nationality or the English title alone does not.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "마장축산물시장에서 한우를 고르고 맛보기",
+          "summary": "영국 대학생들이 시장에서 한우 부위를 고른 뒤 구워 먹는 영어 방문 영상입니다. 촬영 당시의 구매·식사 경험을 담습니다."
+        },
+        "en": {
+          "title": "Choosing and grilling hanwoo at Majang Meat Market",
+          "summary": "Students visit the market, select beef and cook it upstairs, with verified English dialogue. The video records their purchase and meal at the time."
+        }
+      }
+    },
+    {
+      "id": "youtube-gpGwwA_v9ao",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "gpGwwA_v9ao",
+      "title": "KOREAN FOOD TOUR (Gwangjang Market) - [한국어 자막] 🇰🇷",
+      "author": "Chris and Sara",
+      "source": "https://www.youtube.com/watch?v=gpGwwA_v9ao",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2022-11-12",
+      "matchEvidence": "The original description explicitly describes an evening food tour inside Gwangjang Market in Seoul; the chapter list names the market, tteokbokki, dumplings and other foods. This matches canonical 광장시장. oEmbed confirms identity. Date follows the original player publishDate; the Korean-localized watch UI displays Nov 13, 2022.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English transcript: 00:00-00:19 describes Korean food in English, 00:20 introduces that evening's market food tour, and 00:31-00:40 explains exploring before the tour. A supplied .en track and source ASR a.en are present alongside Korean subtitles .ko; the Korean-subtitle title label does not determine the narration language.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장 저녁 먹거리 투어",
+          "summary": "크리스와 사라가 시장을 둘러보고 일행과 함께 여러 음식을 맛보는 영어 방문기입니다. 떡볶이와 만두 등을 소개하며 당시 투어 경험을 담습니다."
+        },
+        "en": {
+          "title": "An evening food tour at Gwangjang Market",
+          "summary": "Chris and Sara explore the market and join a food tour, trying dishes including rice cakes and dumplings. English dialogue is verified in the original transcript."
+        }
+      }
+    },
+    {
+      "id": "youtube-XqQtsfpDjq4",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "XqQtsfpDjq4",
+      "title": "Gwangjang Market - Korean Street Food Tour 🍜💗",
+      "author": "biteswithlily",
+      "source": "https://www.youtube.com/watch?v=XqQtsfpDjq4",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-04-27",
+      "matchEvidence": "The original description explicitly identifies Gwangjang Market and gives 88 Changgyeonggung-ro, Jongno-gu, Seoul, matching canonical 광장시장 at 창경궁로 88. The chapter list describes the food tasting sequence; oEmbed confirms the source identity.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English ASR transcript: 00:00 introduces the market visit in English, 00:32 discusses trying kimchi dumplings, and 00:46-00:53 describes their texture and flavor. Source caption track is a.en. The ASR's misspelling of Gwangjang is not used for market matching; the creator's explicit address supplies that evidence.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장에서 만두와 국수 등 맛보기",
+          "summary": "만두·칼국수·김밥·빈대떡 등을 차례로 맛보는 영어 음식 방문기입니다. 점포와 메뉴의 현재 운영 여부는 확인하지 않았습니다."
+        },
+        "en": {
+          "title": "Dumplings, noodles and other Gwangjang Market tastes",
+          "summary": "An English-language tasting tour covering dumplings, knife-cut noodles, rice rolls and mung-bean pancakes. Current menus and business status are not verified."
+        }
+      }
+    },
+    {
+      "id": "youtube-zPuLGkluoTY",
+      "marketId": "kr-10879e8e5fbb8604",
+      "platform": "youtube",
+      "videoId": "zPuLGkluoTY",
+      "title": "Eating the BEST KOREAN STREET FOOD in SEOUL",
+      "author": "Doobydobap",
+      "source": "https://www.youtube.com/watch?v=zPuLGkluoTY",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2024-02-03",
+      "matchEvidence": "Original description identifies 신창시장 / Shinchang Sijang in 창2동, 도봉구, Seoul and describes its market-food stops, matching canonical 창동신창시장 rather than similarly named markets elsewhere. It also visits 광장시장 later; that separate segment is explicitly outside this association. Original watch-page metadata and oEmbed confirm identity.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English ASR transcript: 00:02-00:10 introduces a day eating through traditional markets, and 00:27-00:35 describes the dough used for the first food stop. The source track is a.en. English dialogue, rather than the title, establishes the language; Korean food names are also used.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "창동신창시장과 광장시장 먹거리 방문",
+          "summary": "도봉구 신창시장 먹거리부터 광장시장까지 이어지는 영어 방문 영상입니다. 두 시장을 별도 방문지로 구분하며 모든 음식점을 신창시장 점포로 보지 않습니다."
+        },
+        "en": {
+          "title": "Food stops at Changdong Sinchang and Gwangjang markets",
+          "summary": "An English-language market-food outing beginning with Sinchang in Dobong-gu and also visiting Gwangjang. The two markets and their separate stops are not conflated."
+        }
+      }
+    },
+    {
+      "id": "youtube-hbKRA9LtiLQ",
+      "marketId": "kr-b3ec32dbea41083c",
+      "platform": "youtube",
+      "videoId": "hbKRA9LtiLQ",
+      "title": "공덕시장에 핫한 전골목 탐험기. Gongdeok Jeon Town in Seoul! (Korean Pancake Alley)",
+      "author": "Tastes Seoul Good테이스트서울굿",
+      "source": "https://www.youtube.com/watch?v=hbKRA9LtiLQ",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2019-02-01",
+      "matchEvidence": "The original Korean title names 공덕시장, and the description locates its jeon alley by Exit 5 of Gongdeok Station in 마포구, Seoul. This matches canonical 공덕시장 in 마포구. The association concerns the named market alley, not every restaurant around the station. oEmbed confirms identity.",
+      "language": "en",
+      "languageBasis": "creator-description",
+      "languageEvidence": "The original video description starts with an English/CC designation and explicitly states that the channel's videos are produced in English with Korean subtitles. The same original page lists supplied English .en, source English ASR a.en and Korean .ko caption tracks. This is an explicit production-language declaration, not an inference from English marketing copy.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "공덕시장 전골목에서 전 맛보기",
+          "summary": "설을 앞두고 공덕시장 전골목을 찾아 여러 전을 소개하는 영어 방문 영상입니다. 음식과 골목의 모습은 2019년 기록입니다."
+        },
+        "en": {
+          "title": "Trying jeon in Gongdeok Market's pancake alley",
+          "summary": "An English-produced visit to the market's jeon alley ahead of Lunar New Year. It records the food and setting as encountered in 2019."
+        }
+      }
+    },
+    {
+      "id": "youtube-tCcTu4WWA00",
+      "marketId": "kr-b3ec32dbea41083c",
+      "platform": "youtube",
+      "videoId": "tCcTu4WWA00",
+      "title": "[Seoul Food Alley] Discovering Gongdeok Market's 'Food Alleys' : Jokbal and Jeon",
+      "author": "The Korea Herald",
+      "source": "https://www.youtube.com/watch?v=tCcTu4WWA00",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2019-05-01",
+      "matchEvidence": "The original title identifies Gongdeok Market in Seoul, and its description specifically identifies the market's jokbal and jeon alleys, matching canonical 공덕시장. The publisher links its own related article from the description. Watch-page metadata and oEmbed confirm the exact video and publisher.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Read English subtitles rendered in the original YouTube player at the opening: the presenter greets viewers and identifies The Korea Herald. The original page identifies the source automatic English subtitle track a.en. This is observed video subtitle text, not the language of the description; ASR wording may contain errors.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "코리아헤럴드의 공덕시장 족발·전 골목 소개",
+          "summary": "공덕시장의 족발골목과 전골목을 소개하는 짧은 영어 보도 영상입니다. 현재 영업 현황이 아닌 게시 당시의 시장 기록입니다."
+        },
+        "en": {
+          "title": "The Korea Herald visits Gongdeok's jokbal and jeon alleys",
+          "summary": "A short English report introducing two market food alleys. The visit is historical and does not verify present-day opening or menus."
+        }
+      }
+    },
+    {
+      "id": "youtube--3XEWblqq3M",
+      "marketId": "kr-fccb4ffe42904596",
+      "platform": "youtube",
+      "videoId": "-3XEWblqq3M",
+      "title": "Seoulscape Ep6 Seoul's Traditional Markets",
+      "author": "Arirang TV",
+      "source": "https://www.youtube.com/watch?v=-3XEWblqq3M",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2015-09-14",
+      "matchEvidence": "The original English description explicitly lists Seoul Yangnyeong Market in its traditional-market bus-route segment; the corresponding Korean description names 서울약령시. This matches canonical 서울약령시장 in 동대문구. The episode also visits other markets, which are separate stops and not aliases of Yangnyeong. Watch-page metadata and oEmbed confirm identity.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Read English subtitles rendered in the original YouTube player: the opening narration discusses the Seoul city tour bus introducing a new route. The original player lists source automatic English caption track a.en. This is observed subtitle content rather than an English title or translated description; automatic place-name spelling is not used as identity evidence.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "서울약령시를 포함한 서울 전통시장 기행",
+          "summary": "서울약령시와 여러 다른 시장을 방문하는 2015년 영어 방송입니다. 소개된 버스 노선과 결제 방식 등은 현재 안내가 아닌 당시 기록입니다."
+        },
+        "en": {
+          "title": "Seoul traditional markets, including Yangnyeong",
+          "summary": "A 2015 English program with a Seoul Yangnyeong Market segment and separate visits elsewhere. Transport and payment information belongs to that historical episode."
+        }
+      }
+    }
+  ],
+  "links": [],
+  "overrides": [
+    {
+      "source": "https://www.youtube.com/watch?v=yp4FP_BjK10",
+      "marketId": "kr-yeongdeungpo-traditional",
+      "language": "und",
+      "languageBasis": "caption-only",
+      "languageEvidence": "The original YouTube description is English and describes a walk through Yeongdeungpo Market. It does not explicitly promise no talking or no narration, and the original player returned no caption tracks. Neither an English description nor a walking format establishes spoken English or language neutrality. Spoken-language dependency remains unverified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "영등포전통시장 산책 기록",
+          "summary": "영등포동 시장 골목을 둘러보는 방문 영상입니다. 영어 제목과 설명만 확인되었으며 음성 언어와 무해설 여부는 확인하지 못했습니다."
+        },
+        "en": {
+          "title": "A walk through Yeongdeungpo Traditional Market",
+          "summary": "A recorded market walk with an English title and description. Its spoken language and no-commentary status are unverified, so it does not qualify as an English or neutral-language video."
+        }
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=YoANSsHT1Rs",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "language": "ru",
+      "languageBasis": "subtitles",
+      "languageEvidence": "The original YouTube player identifies both supplied Russian subtitles .ru and source Russian automatic captions a.ru. Supplied English .en and Korean .ko translations are also listed; the English transcript inspected in the UI is a translated track and is not evidence of spoken English. Russian classification uses the source caption-track metadata, supported by the original Russian description. The audio was not independently listened to in full.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "푸드코르의 남대문시장 음식 방문기",
+          "summary": "비빔밥·칼국수·만두와 생선 요리 등을 소개하는 남대문시장 방문기입니다. 러시아어 원문 자막과 영어 번역 자막이 확인되며 영어 음성으로 분류하지 않습니다."
+        },
+        "en": {
+          "title": "FoodKor's food visit to Namdaemun Market",
+          "summary": "A market visit featuring bibimbap, noodles, dumplings and fish. Russian source captions and an English translated subtitle track are available; English narration is not established."
+        }
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=q10l_lIUSwc",
+      "marketId": "kr-3847640c11652321",
+      "language": "und",
+      "languageBasis": "unknown",
+      "languageEvidence": "The original title and description are English, but the original YouTube player lists only Korean automatic captions a.ko. That track can reflect background conversation and does not verify the clip's dominant spoken language or spoken-language dependency without inspecting its content. No explicit no-talk declaration was found in the full original description. It is therefore neither verified English nor verified neutral.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장 과일주스 만드는 모습",
+          "summary": "광장시장에서 과일주스를 준비하는 과정을 담은 영상입니다. 영어 제목만으로 영어 음성이나 무해설 영상임을 판단할 수 없어 언어를 미확인으로 둡니다."
+        },
+        "en": {
+          "title": "Fruit-juice preparation at Gwangjang Market",
+          "summary": "A video of preparing fruit juice at the market. The English title does not verify spoken English, and the source does not explicitly establish a no-talking format."
+        }
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=OPeuAL-hUDw",
+      "marketId": "kr-1ce08e352957eaf6",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the supplied English transcript directly on the original YouTube page: at 00:06 Mina introduces their first Mangwon Market visit, at 00:13 she explains their approach from the station, and at 00:32 she explains fermented soybean blocks. The original caption track is .en. This is actual English dialogue/transcript evidence, not merely an English title; Korean greetings and food names also occur.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "미나와 어머니의 망원시장 첫 방문",
+          "summary": "망원시장을 처음 찾아 메주와 만두·칼국수 등 여러 음식을 살펴보는 영어 방문기입니다. 점포와 음식의 모습은 과거 촬영 기록입니다."
+        },
+        "en": {
+          "title": "Mina and her mother's first Mangwon Market visit",
+          "summary": "An English-language visit exploring fermented soybeans, dumplings, noodles and other market foods. The footage records the market as encountered on that visit."
+        }
+      }
+    }
+  ]
+}

@@ -1,134 +1,82 @@
-from pathlib import Path
-from typing import List
+"""DETR inference for the PTAS browser client. Load the model on first use."""
 import io
+import threading
+import time
+from functools import lru_cache
+from pathlib import Path
 
-import numpy as np
-import torch
-from fastapi import FastAPI, File, HTTPException, Request, UploadFile
-from fastapi.middleware.cors import CORSMiddleware
+from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.staticfiles import StaticFiles
-from PIL import Image
-from pydantic import BaseModel
-from starlette.middleware.base import BaseHTTPMiddleware
-from starlette.responses import Response, FileResponse
+from PIL import Image, ImageOps, UnidentifiedImageError
 
-from rfdetr import RFDETRBase
-from rfdetr.util.coco_classes import COCO_CLASSES
-
-# Resolve frontend path relative to repo root
-FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
-
-app = FastAPI(title="Edge/Server Toggle Boilerplate")
-
-# Load RF-DETR once at startup (server-side object detector)
-RF_DETR_MODEL = RFDETRBase()
-
-class NoCacheMiddleware(BaseHTTPMiddleware):
-    async def dispatch(self, request: Request, call_next):
-        response: Response = await call_next(request)
-        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
-        response.headers["Pragma"] = "no-cache"
-        response.headers["Expires"] = "0"
-        return response
+app = FastAPI(title="PTAS")
+MODEL = "facebook/detr-resnet-50"
+MAX_BYTES = 8 * 1024 * 1024
+gate = threading.BoundedSemaphore(1)
 
 
-app.add_middleware(NoCacheMiddleware)
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
-
-# Serve the static frontend under /static to avoid clashing with API routes
-app.mount("/static", StaticFiles(directory=FRONTEND_DIR, html=True), name="static")
+@lru_cache(maxsize=1)
+def detector():
+    import torch
+    from transformers import AutoImageProcessor, AutoModelForObjectDetection
+    torch.set_num_threads(min(4, torch.get_num_threads()))
+    processor = AutoImageProcessor.from_pretrained(MODEL, use_fast=False)
+    model = AutoModelForObjectDetection.from_pretrained(MODEL)
+    return processor, model.eval()
 
 
-@app.get("/")
-async def index():
-  """Serve the main frontend HTML."""
-  return FileResponse(FRONTEND_DIR / "index.html")
-
-
-class Detection(BaseModel):
-    label: str
-    score: float
-    box: List[float]  # [x1, y1, x2, y2] normalized 0-1
-
-
-class InferenceResponse(BaseModel):
-    mode: str
-    detections: List[Detection]
-    inference_ms: float | None = None  # server-side inference time for client metrics
-
-
-async def mock_server_detector(image_bytes: bytes) -> List[Detection]:
-    """Run RF-DETR and return normalized boxes.
-
-    Boxes are returned as [x1, y1, x2, y2] normalized to 0-1 in image coordinates,
-    matching the frontend overlay expectation.
-    """
-
-    image = Image.open(io.BytesIO(image_bytes)).convert("RGB")
-    width, height = image.size
-
-    # RF-DETR expects an RGB numpy array
-    np_img = np.array(image)
-
-    with torch.no_grad():
-        preds = RF_DETR_MODEL.predict(np_img, threshold=0.5)
-
-    detections: List[Detection] = []
-    for i in range(len(preds.class_id)):
-        class_id = int(preds.class_id[i])
-        score = float(preds.confidence[i])
-        x1, y1, x2, y2 = preds.xyxy[i]
-
-        label_str = COCO_CLASSES[class_id] if 0 <= class_id < len(COCO_CLASSES) else str(class_id)
-
-        detections.append(
-            Detection(
-                label=label_str,
-                score=score,
-                box=[x1 / width, y1 / height, x2 / width, y2 / height],
-            )
-        )
-
-    return detections
+def predict(image):
+    import torch
+    processor, model = detector()
+    with torch.inference_mode():
+        outputs = model(**processor(images=image, return_tensors="pt"))
+        predictions = processor.post_process_object_detection(outputs, threshold=.35)[0]
+    rows = []
+    for label, score, rect in zip(predictions["labels"], predictions["scores"], predictions["boxes"]):
+        name = model.config.id2label[int(label)]
+        x1, y1, x2, y2 = rect.clamp(0, 1).tolist()
+        if name != "N/A" and x2 > x1 and y2 > y1:
+            rows.append(dict(label=name, score=float(score), box=[x1, y1, x2, y2]))
+    return rows
 
 
 @app.get("/health")
-async def health():
-    return {"status": "ok"}
+def health():
+    return {"model": MODEL, "loaded": bool(detector.cache_info().currsize)}
 
 
-@app.get("/api/infer")
-async def infer_get():
-    """
-    Allow GET /infer so it doesn't return 405 in the browser.
-
-    The real model inference is still handled by POST /infer, which the
-    frontend uses. This endpoint is just for quick manual checks.
-    """
-    return {"detail": "Use POST /infer with an image file for predictions."}
-
-
-@app.post("/api/infer", response_model=InferenceResponse)
-async def infer(file: UploadFile = File(...)):
-    if file.content_type and not file.content_type.startswith("image/"):
-        raise HTTPException(status_code=400, detail="Only image uploads are supported.")
-
-    import time
-    t0 = time.perf_counter()
-    image_bytes = await file.read()
-    detections = await mock_server_detector(image_bytes)
-    inference_ms = (time.perf_counter() - t0) * 1000
-    return InferenceResponse(mode="server", detections=detections, inference_ms=round(inference_ms, 2))
+@app.get("/sensors")
+def sensors():
+    # Explicitly opt in on a co-located browser. Remote host temperatures are unrelated.
+    try:
+        value = float(Path("/sys/class/thermal/thermal_zone0/temp").read_text()) / 1000
+        if not -20 <= value <= 130:
+            value = None
+    except (ValueError, OSError):
+        value = None
+    return {"cpu_temp_c": value}
 
 
-if __name__ == "__main__":
-    import uvicorn
+@app.post("/infer")
+def infer(file: UploadFile = File(...)):
+    data = file.file.read(MAX_BYTES + 1)
+    if len(data) > MAX_BYTES:
+        raise HTTPException(413, "Frame exceeds 8 MiB")
+    try:
+        with Image.open(io.BytesIO(data), formats=("JPEG", "PNG", "WEBP")) as src:
+            if src.width * src.height > 12_000_000:
+                raise HTTPException(413, "Frame exceeds 12 megapixels")
+            image = ImageOps.exif_transpose(src).convert("RGB")
+    except (ValueError, OSError, Image.DecompressionBombError, UnidentifiedImageError) as e:
+        raise HTTPException(400, "Invalid JPEG, PNG or WebP frame") from e
+    if not gate.acquire(blocking=False):
+        raise HTTPException(503, "Detector busy")
+    try:
+        start = time.perf_counter()
+        rows = predict(image)
+        return dict(mode="server", detections=rows, inference_ms=(time.perf_counter()-start)*1000)
+    finally:
+        gate.release()
 
-    uvicorn.run("server.main:app", host="0.0.0.0", port=8000, reload=True)
+
+app.mount("/", StaticFiles(directory=Path(__file__).resolve().parents[1]/"frontend", html=True), name="ui")

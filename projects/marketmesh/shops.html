@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketMesh · 가게 둘러보기</title>
+<meta name="description" content="전통시장 안 가게의 사진과 판매 품목을 살펴보세요. 사진과 정보의 원문 출처를 함께 확인할 수 있습니다.">
+<meta name="theme-color" content="#faf9f6">
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/national.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/seoul-home.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/shop-discovery.css?v=20261026">
+<link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
+<link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
+<link rel="stylesheet" href="assets/css/stall-observations.css?v=20261218-20261117-product-names">
+</head>
+<body class="national-page discovery-home shop-discovery">
+<a class="skiplink" href="#main">본문 바로가기 / Skip to content</a><div id="mm-header"></div>
+<main id="main" class="wrap discovery-main" tabindex="-1">
+<section class="discovery-intro"><h1 data-ko="가게 둘러보기" data-en="Explore shops">가게 둘러보기</h1><p data-ko="사진으로 둘러보고, 판매 품목을 살펴보세요." data-en="Take a look inside and see what each shop sells.">사진으로 둘러보고, 판매 품목을 살펴보세요.</p></section>
+<section class="discovery-search" aria-label="가게 검색 / Shop search">
+<form id="marketSearch" role="search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="visually-hidden" for="marketQuery">가게·시장·상품 검색 / Search shops, markets or goods</label><input type="search" id="marketQuery" name="q" autocomplete="off" placeholder="가게, 시장 또는 상품을 검색하세요…" aria-controls="photoShopResults"><button type="submit" class="btn btn--primary" data-ko="검색" data-en="Search">검색</button></form>
+</section>
+<section aria-labelledby="photoResultsTitle">
+<div class="photo-directory-filters">
+<label for="photoShopProvince"><span data-ko="지역" data-en="Area">지역</span><select id="photoShopProvince" name="province"><option value="">지역 선택</option></select></label>
+<label for="photoShopMarket"><span data-ko="시장" data-en="Market">시장</span><select id="photoShopMarket" name="market"><option value="">시장 선택</option></select></label>
+<label for="photoShopCategory"><span data-ko="상품 분류" data-en="Goods">상품 분류</span><select id="photoShopCategory" name="category"><option value="" data-ko="전체 품목" data-en="All goods">전체 품목</option><option value="produce" data-ko="채소·과일" data-en="Produce & fruit">채소·과일</option><option value="seafood" data-ko="생선·해산물" data-en="Seafood">생선·해산물</option><option value="meat" data-ko="정육" data-en="Meat">정육</option><option value="grocery" data-ko="반찬·식료품" data-en="Groceries">반찬·식료품</option><option value="food" data-ko="먹거리" data-en="Food & dining">먹거리</option><option value="clothing" data-ko="의류·잡화" data-en="Clothing">의류·잡화</option><option value="home" data-ko="생활용품" data-en="Home & kitchen">생활용품</option><option value="other" data-ko="기타" data-en="Other">기타</option></select></label>
+<button type="button" id="photoNearMe" class="location-button" data-ko="내 주변" data-en="Near me">내 주변</button>
+<button type="button" id="photoShopReset" class="text-button" data-ko="초기화" data-en="Reset">초기화</button>
+</div>
+<label class="region-filter" hidden><input type="checkbox" id="withRegions"> <span></span></label>
+<p id="photoLocationStatus" class="section-note" role="status" aria-live="polite"></p>
+<div class="photo-directory-heading"><h2 id="photoResultsTitle" data-ko="사진으로 만나는 가게" data-en="Shops in pictures">사진으로 만나는 가게</h2><p id="photoShopCount" class="section-note" role="status" aria-live="polite">불러오는 중…</p></div>
+<div id="photoShopResults" class="photo-shop-grid" aria-busy="true"></div>
+<button id="photoShopMore" class="btn" type="button" hidden data-ko="가게 더 보기" data-en="Show more shops">가게 더 보기</button>
+<p class="photo-directory-note" data-ko="사진 출처가 확인된 가게를 소개합니다. 사진이 없는 가게도 각 시장의 가게 목록에서 찾을 수 있어요." data-en="This page features shops with sourced photographs. Shops without photographs remain in each market’s shop directory.">사진 출처가 확인된 가게를 소개합니다. 사진이 없는 가게도 각 시장의 가게 목록에서 찾을 수 있어요.</p>
+<a class="text-button photo-directory-link" href="index.html" data-ko="전체 시장과 가게 검색하기" data-en="Search all markets & shops">전체 시장과 가게 검색하기</a>
+</section>
+</main><div id="mm-footer"></div>
+<script src="assets/js/data.js"></script><script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script><script src="assets/js/stall-observations.js?v=20261117-face-privacy"></script><script src="assets/js/national-data.js?v=20261118-media-api"></script><script src="assets/js/market-profiles.js?v=20261118-site-finish"></script><script src="assets/js/shop-photography.js?v=20261116-photos"></script><script src="assets/js/shop-discovery.js?v=20261218-20261118-site-finish"></script>
+</body>
+</html>

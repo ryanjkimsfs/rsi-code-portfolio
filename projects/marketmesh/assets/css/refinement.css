@@ -1,0 +1,91 @@
+:root {
+  --paper: #f8f7f2;
+  --paper-2: #efeee7;
+  --card: #ffffff;
+  --ink: #1d3027;
+  --ink-2: #3f5148;
+  --muted: #626e65;
+  --line: #e0e5dd;
+  --line-2: #c4cec2;
+  --green: #236346;
+  --green-2: #194c35;
+  --green-soft: #e9f1e8;
+  --action-ink: #ffffff;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 8px 28px #203c2910;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141c18;
+    --paper-2: #1b2620;
+    --card: #202d25;
+    --ink: #f2f5ed;
+    --ink-2: #d1ddd1;
+    --muted: #b1beb2;
+    --line: #35463a;
+    --line-2: #516754;
+    --green: #99d3ac;
+    --green-2: #b9e6c6;
+    --green-soft: #2b4233;
+    --action-ink: #122b1d;
+    --shadow: 0 8px 28px #00000025;
+  }
+}
+body { background: var(--paper); }
+body::before, body::after { display: none; }
+h3, h4, .scard__title { font-family: var(--font); letter-spacing: -.025em; }
+.kicker { color: var(--green); letter-spacing: .1em; }
+.muted { color: var(--muted); }
+.topbar { border-bottom: 1px solid var(--line); box-shadow: none; }
+.btn { border-radius: 10px; min-height: 44px; font-weight: 650; box-shadow: none; }
+.btn--primary, .btn--add.is-added, .welcome-search button {
+  background: var(--green); border-color: var(--green); color: var(--action-ink);
+}
+.btn--primary:hover, .welcome-search button:hover { background: var(--green-2); border-color: var(--green-2); color: var(--action-ink); }
+button, input, select, textarea { font: inherit; }
+:where(a,button,input,select,textarea):focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+.field input, .field select, .field textarea { border-radius: 10px; min-height: 44px; }
+.scard, .mcard, .pick, .panel, .filters, .discovery-card { border-radius: 10px; border-color: var(--line); box-shadow: none; }
+.scard__body { padding: 18px; gap: 11px; }
+.scard__media { aspect-ratio: 3 / 2; }
+.scard__title { font-size: 1rem; line-height: 1.5; }
+.scard__actions { gap: 8px; }
+.scard__actions .btn { padding: 9px 10px; }
+.scard.is-selected { border-color: var(--green); box-shadow: 0 0 0 2px var(--green-soft); }
+.pricetag, .pricetag--lg, .pricetag--sm {
+  background: var(--green-soft); color: var(--ink); border-radius: 6px;
+  transform: none; box-shadow: none; padding: 5px 9px;
+  font-family: var(--font); font-variant-numeric: tabular-nums;
+}
+.pricetag::before { display: none; }
+.pricetag--ai { background: var(--persimmon-soft); color: var(--ink); }
+.badge--live { background: var(--paper-2); color: var(--ink-2); border: 1px solid var(--line-2); }
+.badge--live i, .alive .badge--live i, .alive .stamp--fresh .stamp__dot { animation: none; }
+.welcome-grid { gap: clamp(28px,4vw,64px); }
+.welcome-copy h1 { max-width: 14ch; line-height: 1.3; }
+.welcome-copy > p { max-width: 44ch; color: var(--ink-2); word-break: keep-all; }
+.welcome-photo { border-radius: 10px; }
+.welcome-photo-tag { transform: none; border-radius: 6px; background: #f0dfb2; }
+.welcome-search { border-radius: 8px; border-color: var(--line-2); box-shadow: var(--shadow); }
+.welcome-search button { border-radius: 8px; }
+.welcome-proof { font-size: .875rem; gap: 16px; }
+.discovery-category { border-radius: 8px; }
+.discovery-category > span:first-child { border-radius: 8px; width: 54px; height: 54px; background: var(--card); }
+.discovery-card-links a { min-height: 44px; display: inline-flex; align-items: center; }
+.viewer { border-radius: 8px; }
+.mapframe { border-radius: 10px; border-color: var(--line-2); }
+.maptools .btn { box-shadow: 0 2px 8px #00000016; }
+@media (max-width: 600px) {
+  .welcome-copy h1 { font-size: clamp(2rem,8vw,2.7rem); max-width: none; }
+  .welcome-proof { gap: 8px 14px; }
+  .scard__body { padding: 14px; }
+  .scard__actions { flex-wrap: wrap; }
+  .scard__actions .btn { flex-basis: 110px; }
+  .discovery-card-links { flex-wrap: wrap; }
+  .field input, .field select, .field textarea { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal > *, .rise { opacity: 1; transform: none; }
+}

@@ -1,37 +1,41 @@
-# RSI 2027 — Coding Portfolio
+# Ryan Jiyul Kim · RSI 2027
 
-A curated source snapshot of research prototypes, analysis projects, and coursework collected for application review. This is an organizational snapshot, not a claim that every file was independently authored or every prototype is complete. Existing source comments and attribution are retained. Confirm individual contributions before submission.
+How much information is worth collecting? At a market stall, a photograph can tell a shopper which fruit is on display. A price sign can change what they buy. A sales history can help the vendor plan for next week, but pooling it with other shops creates a privacy trade-off.
 
-## Projects
+These projects explore those decisions through forecasting, computer vision and embedded systems.
 
-| Folder | Description | Verification and limits |
-|---|---|---|
-| [Patent translation QA](projects/patent-translation-qa) | Document alignment and model-assisted translation review | Source only; no documents, data, reports or credentials; Python syntax checked |
-| [Produce detection](projects/produce-detection) | OWLv2 and vision-language recognition research pipeline | Python syntax checked; tests not run (pytest unavailable); raw data and third-party baseline downloads excluded |
-| [Fieldwork Laboratory](projects/fieldwork-laboratory) | Interactive browser-based physics and engineering models | 25 existing tests passed; educational simulations, not validated engineering tools |
-| [Box-office analysis](projects/box-office-analysis) | Movie-data preparation and visualization scripts | Python syntax checked; external CSV files are required |
-| [Arduino projects](projects/arduino-projects) | Fan control, keypad/display, RFID/servo and introductory sketches | Hardware not tested; example attribution retained |
-| [Social diffusion simulation](projects/social-diffusion-simulation) | Agent-based information-spread simulations using synthetic personas | Python syntax checked; external persona data required; not observed human behavior |
-| [PTAS edge/cloud prototype](projects/ptas-edge-cloud) | Browser/server inference and scheduling prototype | Python syntax checked; see README for model hooks and incomplete measurements |
-| [Data-science practice](projects/data-science-practice) | Coursework notebooks covering cleaning, visualization and prediction | Notebook structure validated; outputs cleared; not rerun |
-| [Practical data science](projects/practical-data-science) | Coursework notebooks covering scraping, visualization and ML | Notebook structure validated; outputs cleared; not rerun |
+## Research
 
-## Reproduction and attribution
+### [Privacy Priced in Participants · KSEF 2026](projects/ksef-2026)
 
-Each project retains its original filenames and existing documentation. The portfolio intentionally omits raw datasets, confidential documents, credentials, trained weights, caches, and notebook execution outputs. Some notebooks require external data or Colab paths. Refer to each project's imports and original README before running it. No new license is applied to coursework or third-party material.
+How large must a data cooperative be before its members benefit from a private forecast? Thirteen simulation experiments compare protecting a single week of sales with protecting a store’s full history.
 
-The owner authorized public release of these reviewed source snapshots. Coursework and examples are labeled separately from research prototypes. API-backed experiments may incur charges; they were not executed during preparation.
+[Simulation](projects/ksef-2026/simulation.py) · [Forecast error figure](projects/ksef-2026/figures/fig1_rmse_vs_eps.png) · [Experiment tables](projects/ksef-2026/tables.md)
 
-## Existing GitHub repositories
+### [Open-vocabulary produce detection](projects/produce-detection)
 
-- https://github.com/ryanjkimsfs/DataScience_Practice
-- https://github.com/ryanjkimsfs/Practical-Data-Science
-- https://github.com/ryanjkimsfs/PTAS
-- https://github.com/ryanjkimsfs/traditionalmarket
-- https://github.com/ryanjkimsfs/MarketMesh
-- https://github.com/ryanjkimsfs/Traditional-Market-Website
-- https://github.com/ryanjkimsfs/AI-project
-- https://github.com/ryanjkimsfs/upd-website
-- https://github.com/ryanjkimsfs/Dynamic-Edge-Based-YOLO-Object-Detection-with-IP-Camera-Networks-for-Real-Time-Produce-Quality-Asse
+A detector can locate a bundle of greens and still name it incorrectly. This experiment separates those errors by giving OWLv2 the localization task and a vision-language model the recognition task.
 
-Some existing repositories are private. Their visibility has not been changed.
+[Method](projects/produce-detection/OUR_METHOD.md) · [Evaluation on 467 annotated objects](projects/produce-detection/RESULTS.md)
+
+### [traditional market website beta testing (MarketMesh)](projects/marketmesh)
+
+Browse stalls, inspect Korean signs and trace a price back to the photograph where it appeared. The beta includes 65 photographs from 46 stalls and a gallery that opens offline.
+
+[Download the portfolio ZIP](https://github.com/ryanjkimsfs/rsi-code-portfolio/archive/refs/heads/main.zip) · [Gallery source](projects/marketmesh/photo-preview.html) · [How the annotations work](projects/marketmesh/docs/photo-analysis.md)
+
+## Engineering
+
+| Project | What to explore |
+| --- | --- |
+| [PTAS · Edge–cloud inference](projects/ptas-edge-cloud) | Compare browser and server detection on camera frames. The [scheduler](projects/ptas-edge-cloud/frontend/policy.mjs) uses measured latency, failure history and optional temperature readings. |
+| [Arduino and Raspberry Pi](projects/arduino-raspberry-pi) | Follow the temperature signal from a sensor to a two-fan controller, then see an RFID and keypad lock. [Fan video](projects/arduino-raspberry-pi/videos/fan-controller.mp4) · [Lock video](projects/arduino-raspberry-pi/videos/keypad-lock.mp4) |
+| [Patent translation QA](projects/patent-translation-qa) | Align Korean and English paragraphs and flag translation discrepancies for a reviewer. |
+| [Fieldwork Laboratory](projects/fieldwork-laboratory) | Adjust physical parameters and compare predictions with measurements in nine interactive simulations. |
+
+## Modeling and analysis
+
+- [Social diffusion](projects/social-diffusion-simulation) models how information travels through networks of synthetic personas.
+- [Box-office analysis](projects/box-office-analysis) explores movie revenue and genre data with Python.
+
+Each project has its own setup instructions. To explore the MarketMesh photographs without installing dependencies, download the repository, extract it and open `projects/marketmesh/photo-preview.html`.

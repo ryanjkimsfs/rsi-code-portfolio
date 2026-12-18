@@ -1,17 +1,11 @@
-# Patent translation QA — source only
+# Korean–English patent translation review
 
-Python tools for Korean/English paragraph alignment, translation review, back-translation checks, cross-provider review, and spreadsheet output. Multiple experimental versions are preserved in separate folders rather than claiming they form one validated release.
+These tools match source paragraphs to their translations, flag passages for review and export findings to a spreadsheet. The three directories support different review workflows.
 
-## Contents
+| Workflow | Starting point |
+| --- | --- |
+| Compare two documents | [Paragraph alignment and Streamlit interface](paragraph-comparison) |
+| Review a batch and export a workbook | [Batch QA](batch-qa/patent_qa.py) and [dependencies](batch-qa/requirements.txt) |
+| Compare model judgments or back-translations | [Experimental reviewers](qa-variants) |
 
-- `paragraph-comparison/`: document alignment with optional API review and Streamlit interface. Prefer the API Key Input version, which accepts runtime credentials.
-- `batch-qa/`: batch review and spreadsheet generation; dependency list retained.
-- `qa-variants/`: translation-QA, cross-checking and translation experiment variants. See each script's docstring and command-line parser.
-
-## Data and credentials
-
-No patent documents, client data, prompt documents, reports, spreadsheets, API credentials, or execution outputs are included. Any embedded API-key assignment in the published copies was cleared. Configure credentials through environment variables or the documented runtime input. Inputs referenced by scripts must be provided separately with permission. Review provider data-handling terms before sending any document to an external API.
-
-Model identifiers are preserved from the original experiments and may not be available in your account. Select an available model before running. Dependencies vary by script and can include python-docx, openpyxl, pandas, streamlit, openai, anthropic, google-genai, and requests. Imports/CLI help are the source of truth.
-
-Validation: Python syntax checked only. No client documents were processed and no paid API calls were made during packaging. This is software for review assistance, not a claim of legal validation or error-free translation.
+Use authorized inputs and supply credentials at runtime. Select a model available in your account before using a hosted provider. Keep confidential documents and generated reports outside this repository.

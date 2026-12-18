@@ -1,0 +1,859 @@
+{
+  "posts": [],
+  "links": [
+    {
+      "id": "web-national-sinpo",
+      "marketId": "kr-ed403cdd3569f0cd",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174438",
+      "title": "Sinpo Market's history and food",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2023-07-11",
+      "matchEvidence": "Names Sinpo International Market in Incheon and lists 11-5 Uhyeon-ro 49beon-gil, Jung-gu, matching canonical 신포시장 at 인천광역시 중구 우현로49번길 11-5.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English body explains port-era vegetable trading and describes chicken, bread and noodle dishes.",
+      "translations": {
+        "ko": {
+          "title": "신포시장의 역사와 먹거리",
+          "summary": "한국관광공사가 인천 개항 이후 시장의 형성과 닭강정·공갈빵·쫄면을 소개한 글이다."
+        },
+        "en": {
+          "title": "Sinpo Market's history and food",
+          "summary": "A tourism feature tracing the market's development after Incheon's port opened, with sweet crispy chicken, hollow sweet bread and spicy chewy noodles."
+        }
+      }
+    },
+    {
+      "id": "web-national-jagalchi",
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+      "title": "Seafood and merchant culture at Jagalchi",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "The guide names 부산 자갈치시장 and gives 부산광역시 중구 자갈치해안로 52, exactly matching the canonical market.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction describes the seafood trade and explains the term Jagalchi Ajumeoni.",
+      "translations": {
+        "ko": {
+          "title": "자갈치시장의 수산물과 상인 문화",
+          "summary": "부산 중구 해안가의 자갈치시장과 생선·건어물 거래, 여성 상인들의 역할을 소개하는 안내다."
+        },
+        "en": {
+          "title": "Seafood and merchant culture at Jagalchi",
+          "summary": "An introduction to Busan's waterfront seafood market, its fresh and dried fish trade, and the role of women merchants."
+        }
+      }
+    },
+    {
+      "id": "web-national-yangdong",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174454",
+      "title": "Yangdong Market's food and local history",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2023-07-11",
+      "matchEvidence": "Identifies Yangdong Traditional Market in Gwangju and 238 Cheonbyeonjwa-ro, Seo-gu, matching 광주양동시장 at 광주광역시 서구 천변좌로 238. No separate adjacent Yangdong market is substituted.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English article discusses the market's civic history, fermented skate and local snack dishes.",
+      "translations": {
+        "ko": {
+          "title": "양동시장의 음식과 광주 지역사",
+          "summary": "광주 양동시장의 역사와 홍어·통닭·상추튀김 등 지역 음식을 소개한다. 글에 실린 행사나 가격은 현재 정보로 옮기지 않았다."
+        },
+        "en": {
+          "title": "Yangdong Market's food and local history",
+          "summary": "A feature on Yangdong's local history and foods including fermented skate, fried chicken and squid fritters wrapped in lettuce. Historical prices and events are not treated as current."
+        }
+      }
+    },
+    {
+      "id": "web-national-sejong",
+      "marketId": "kr-1af727e2cccf2451",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+      "title": "Sejong Traditional Market in Jochiwon",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 세종전통시장 and gives 세종특별자치시 조치원읍 조치원8길 42, matching the canonical entry and distinguishing it from Seoul's Sejong Village.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body describes the market's origins, produce and snack foods.",
+      "translations": {
+        "ko": {
+          "title": "조치원 세종전통시장 안내",
+          "summary": "세종전통시장의 장터 문화와 농수산물, 만두·짜장면·견과류 호떡 등 먹거리를 소개한다."
+        },
+        "en": {
+          "title": "Sejong Traditional Market in Jochiwon",
+          "summary": "A guide to the market's periodic-market tradition, produce and seafood, with dumplings, black bean sauce noodles and nut-filled sweet pancakes."
+        }
+      }
+    },
+    {
+      "id": "web-national-motgol",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+      "title": "Ingredients and a drama setting at Suwon's Motgol Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Explicitly names 못골종합시장 in Suwon's Paldal-gu, Jidong. Source address 경기도 수원시 팔달구 수원천로258번길 10-12 differs from canonical 경기도 수원시 팔달구 수원천로 254; the named Suwon market is matched, not an identical entrance or Busan's 못골골목시장.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English body describes food ingredients and the Lovely Runner market scene.",
+      "translations": {
+        "ko": {
+          "title": "수원 못골시장의 식재료와 드라마 배경",
+          "summary": "반찬·떡·생선·채소를 다루는 못골종합시장과 드라마 「선재 업고 튀어」 속 장보기 장면을 소개한다."
+        },
+        "en": {
+          "title": "Ingredients and a drama setting at Suwon's Motgol Market",
+          "summary": "A guide to side dishes, rice cakes, fish and vegetables at Motgol, also identifying a grocery-shopping scene from Lovely Runner."
+        }
+      }
+    },
+    {
+      "id": "web-national-gongju",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+      "title": "Food and chestnut specialties at Gongju Sanseong Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 공주산성시장 and lists 충청남도 공주시 용당길 22, matching the canonical name and street address.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction discusses the market's sections, food alley and chestnut products.",
+      "translations": {
+        "ko": {
+          "title": "공주산성시장의 먹거리와 밤 특산품",
+          "summary": "공주산성시장의 지붕 있는 시장 골목과 먹거리, 지역 밤으로 만든 막걸리와 찹쌀떡을 소개한다."
+        },
+        "en": {
+          "title": "Food and chestnut specialties at Gongju Sanseong Market",
+          "summary": "An introduction to the covered market and its food alleys, including rice wine and glutinous rice cakes made with local chestnuts."
+        }
+      }
+    },
+    {
+      "id": "web-national-danyang",
+      "marketId": "kr-6678b712779b7ce3",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174445",
+      "title": "Garlic dishes at Danyang Gugyeong Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2023-07-11",
+      "matchEvidence": "Names Danyang Gugyeong Traditional Market and gives 31 Dojeon 5-gil, Danyang-gun, matching 단양구경시장(단양인정시장) at 충청북도 단양군 단양읍 도전5길 31.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body discusses garlic-based foods and identifies the market's address; its health claims are not reproduced.",
+      "translations": {
+        "ko": {
+          "title": "단양구경시장의 마늘 음식",
+          "summary": "단양의 마늘을 활용한 만두·닭강정·떡갈비·빵 등 시장 먹거리를 소개한 관광 기사다."
+        },
+        "en": {
+          "title": "Garlic dishes at Danyang Gugyeong Market",
+          "summary": "A tourism feature on local garlic used in dumplings, glazed fried chicken, grilled meat patties and bread."
+        }
+      }
+    },
+    {
+      "id": "web-national-jeonju-nambu",
+      "marketId": "kr-520f9403b2dba5a8",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+      "title": "Jeonju Nambu Market and its Youth Mall",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 전주 남부시장 and lists 전북특별자치도 전주시 완산구 풍남문1길 19-3, matching the canonical street address; the canonical dataset's province typo is not copied into the source evidence.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body discusses the market's history and the second-floor Youth Market.",
+      "translations": {
+        "ko": {
+          "title": "전주남부시장과 청년몰",
+          "summary": "전주남부시장의 형성과 식품·생활용품 거래, 청년 상인들이 들어선 공간을 소개하는 안내다."
+        },
+        "en": {
+          "title": "Jeonju Nambu Market and its Youth Mall",
+          "summary": "A guide to the market's development, everyday food and goods trade, and the space occupied by younger entrepreneurs."
+        }
+      }
+    },
+    {
+      "id": "web-national-jeongseon",
+      "marketId": "kr-cc05038851295748",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+      "title": "Market-day culture at Jeongseon Arirang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Explicitly equates Jeongseon 5-day Market with 정선아리랑시장 in Jeongseon-eup. Source Korean address 강원특별자치도 정선군 정선읍 5일장길 40 differs from canonical 봉양7길 39; match is the named market in the same town, not an identical entrance.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "English prose explains market-day activity, produce trading and the relationship with tourist trains and Arirang.",
+      "translations": {
+        "ko": {
+          "title": "정선아리랑시장의 장터 문화",
+          "summary": "정선의 오일장과 상설시장, 농산물 거래와 아리랑 문화의 연결을 소개한다. 장날이나 영업시간을 새로 보증하는 자료는 아니다."
+        },
+        "en": {
+          "title": "Market-day culture at Jeongseon Arirang Market",
+          "summary": "An introduction to Jeongseon's periodic and permanent market, agricultural trade and links with Arirang culture. It does not independently verify current trading dates or hours."
+        }
+      }
+    },
+    {
+      "id": "web-national-jeonju-all-day",
+      "marketId": "kr-520f9403b2dba5a8",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+      "title": "A 2026 overnight event at Jeonju Nambu Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2026-09-23",
+      "matchEvidence": "The report explicitly identifies Jeonju Nambu Market and lists 19-3 Pungnammun 1-gil, Wansan-gu, Jeonju, matching canonical 전주남부시장. Publication and event dates are separately stated.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English report describes the six event missions and breakfast, with a displayed publication date of 09/23/2026.",
+      "translations": {
+        "ko": {
+          "title": "전주남부시장의 2026년 밤샘 여행 행사 기록",
+          "summary": "2026년 9월 5일 열린 행사의 야시장·청년몰·영화 상영·새벽시장과 콩나물국밥을 돌아본 기사다. 일회성 행사를 상설 프로그램으로 안내하지 않는다."
+        },
+        "en": {
+          "title": "A 2026 overnight event at Jeonju Nambu Market",
+          "summary": "A report on the September 5, 2026 event, following the night market, Youth Mall, film screening, early market and bean sprout rice soup. The special program was a one-day event."
+        }
+      }
+    },
+    {
+      "id": "web-national-jeonju-jungang",
+      "marketId": "kr-be7b38dfbe14d3d5",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+      "title": "Rice cakes and everyday goods at Jeonju New Jungang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 전주 신중앙시장; Korean address 전북특별자치도 전주시 완산구 태평5길 33 matches the canonical market. The page's English address differs, so the Korean address is the identity evidence.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body discusses the rice-cake alley and lists textiles and household goods.",
+      "translations": {
+        "ko": {
+          "title": "전주신중앙시장의 떡 골목과 생활용품",
+          "summary": "떡 골목과 의류·한복·침구 등을 소개하는 전주신중앙시장 안내다."
+        },
+        "en": {
+          "title": "Rice cakes and everyday goods at Jeonju New Jungang Market",
+          "summary": "A guide highlighting the rice-cake alley and goods such as clothing, hanbok and bedding."
+        }
+      }
+    },
+    {
+      "id": "web-national-tongyeong",
+      "marketId": "kr-aa128e319666f236",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+      "title": "Tongyeong Jungang Market beside the harbor",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 통영 중앙시장 and gives 경상남도 통영시 중앙시장1길 14-16, matching 통영중앙전통시장.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English introduction describes the harbor setting, seafood and craft goods.",
+      "translations": {
+        "ko": {
+          "title": "통영중앙전통시장과 항구의 생활",
+          "summary": "동피랑과 강구안 사이 시장의 입지, 생선·건어물과 나전칠기 등 지역 상품을 소개한다."
+        },
+        "en": {
+          "title": "Tongyeong Jungang Market beside the harbor",
+          "summary": "A guide to the market beside Dongpirang and Gangguan Port, describing fish, dried seafood and mother-of-pearl crafts."
+        }
+      }
+    },
+    {
+      "id": "web-national-andong",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+      "title": "The braised-chicken alley at Andong Gu Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 안동구시장 in Andong's historic downtown and Seobu-dong. Source 경상북도 안동시 번영길 21 (서부동) differs from canonical 번영1길 55 / 서부동 181-1; both identify the old market, not Andong's other markets.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction describes Andong Gu Market and its braised-chicken alley.",
+      "translations": {
+        "ko": {
+          "title": "안동구시장의 찜닭 골목",
+          "summary": "안동 구도심의 구시장과 찜닭 골목, 간고등어·과일 등 시장 먹거리를 소개한다."
+        },
+        "en": {
+          "title": "The braised-chicken alley at Andong Gu Market",
+          "summary": "A guide to Andong's old downtown market and braised-chicken alley, with salted mackerel and fruit among the foods described."
+        }
+      }
+    },
+    {
+      "id": "web-national-seogwipo",
+      "marketId": "kr-18c50a564b9d8824",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+      "title": "An introduction to Seogwipo Maeil Olle Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Explicitly names 서귀포매일올레시장 and gives 18 Jungang-ro 62beon-gil, Seogwipo, matching canonical 제주특별자치도 서귀포시 중앙로 62번길 18. Korean lot address is 서귀동 340.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body describes the market's development and shopping layout.",
+      "translations": {
+        "ko": {
+          "title": "서귀포매일올레시장 안내",
+          "summary": "서귀포 시내 시장의 형성과 아케이드 구조, 농수산물과 생활용품 거래를 소개한다."
+        },
+        "en": {
+          "title": "An introduction to Seogwipo Maeil Olle Market",
+          "summary": "A guide to the central Seogwipo market's development, covered shopping area, agricultural products, seafood and household goods."
+        }
+      }
+    },
+    {
+      "id": "web-national-bangcheon",
+      "marketId": "kr-36f8bc5ce8bc6cd3",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6",
+      "title": "예술이 들어선 대구 방천시장",
+      "publisher": "한국관광공사 대한민국 구석구석 · 최갑수",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "The Korean article explicitly locates 방천시장 in 대구시 중구 대봉동 beside 수성교, matching the canonical market at 대구광역시 중구 달구벌대로450길16-3 / 대봉동 4-9.",
+      "language": "ko",
+      "languageBasis": "article-text",
+      "languageEvidence": "The Korean body describes the art project, market alley murals and the nearby memorial street. An update month is shown, but no exact original publication date was verified.",
+      "translations": {
+        "ko": {
+          "title": "예술이 들어선 대구 방천시장",
+          "summary": "방천시장에 예술가와 벽화가 들어온 과정, 김광석길과 시장 골목을 기록한 여행 기사다. 2018년 12월 갱신 표기가 있는 과거 자료다."
+        },
+        "en": {
+          "title": "Art and neighborhood life at Daegu's Bangcheon Market",
+          "summary": "A travel feature on artists, murals and the Kim Kwang-seok street around Bangcheon Market. The page marks a December 2018 update; its events are historical."
+        }
+      }
+    },
+    {
+      "id": "web-national-ulsan-sinjeong",
+      "marketId": "kr-10bb6aef802ab203",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+      "title": "A local writer's visit to Ulsan's Sinjeong Market",
+      "publisher": "Ulsan Online · Jason Teale",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2026-03-22",
+      "matchEvidence": "Names Sinjeong Market near Ulsan City Hall in Nam-gu and explicitly gives 울산 남구 월평로47번길 7, matching canonical (주)신정시장; not Busan's similarly named market.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The full English article is readable, with a named author and March 22, 2026 date; language is established from its body.",
+      "translations": {
+        "ko": {
+          "title": "울산 신정시장을 둘러본 생활 기사",
+          "summary": "울산 거주 필자가 신정시장의 칼국수·국밥·전·보리밥과 장보기 분위기를 소개한다. 개인 방문 경험을 담은 글이다."
+        },
+        "en": {
+          "title": "A local writer's visit to Ulsan's Sinjeong Market",
+          "summary": "A local writer describes knife-cut noodles, rice soup, Korean pancakes, barley-rice meals and everyday shopping during a market visit."
+        }
+      }
+    },
+    {
+      "id": "web-national-gukje",
+      "marketId": "kr-c2f5b886f880c963",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=399",
+      "title": "Shopping alleys at Busan's Gukje Market",
+      "publisher": "Visit Busan · Busan Tourism Organization",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Identifies Gukje Market in Busan Jung-gu beside the Bupyeong/Jagalchi area. Source gives 32 Junggu-ro, while canonical 국제시장 uses 부산광역시 중구 중구로 42, 3층; exact market and district match, but an identical entrance is not claimed.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English description explains the market's buildings, shopping alleys and food stalls.",
+      "translations": {
+        "ko": {
+          "title": "부산 국제시장의 골목과 물건들",
+          "summary": "국제시장의 상가 연결 다리와 골목, 한복·침구·잡화와 먹거리를 소개하는 부산 관광 안내다."
+        },
+        "en": {
+          "title": "Shopping alleys at Busan's Gukje Market",
+          "summary": "Busan's tourism guide describes the market's connecting bridges and alleys, with hanbok, bedding, miscellaneous goods and food."
+        }
+      }
+    },
+    {
+      "id": "web-national-hanmin",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://www.fnnews.com/news/201901231729180391",
+      "title": "한민시장의 막창 골목과 주민 행사 기록",
+      "publisher": "파이낸셜뉴스 · 김원준",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2019-01-23",
+      "matchEvidence": "The report names 한민시장 at 가장로 in 대전 서구 and describes the market beside the apartment complex. This matches canonical 한민시장 in 대전광역시 서구 괴정동, whose registered address is 도솔로308번길 27; no exact entrance match is asserted.",
+      "language": "ko",
+      "languageBasis": "article-text",
+      "languageEvidence": "The original Korean article is readable and displays the reporter and 2019.01.23 publication date.",
+      "translations": {
+        "ko": {
+          "title": "한민시장의 막창 골목과 주민 행사 기록",
+          "summary": "2019년 현장 기사로 대전 한민시장의 막창 골목과 시장 정비, 주민 김장 행사를 살펴본다. 당시 점포와 행사 기록이다."
+        },
+        "en": {
+          "title": "Hanmin Market's food alley and community events in 2019",
+          "summary": "A 2019 report on Daejeon's Hanmin Market, its grilled-intestine alley, market improvements and community kimchi-making events. It documents that period."
+        }
+      }
+    },
+    {
+      "id": "web-national-suncheon-araetjang",
+      "marketId": "kr-bf0061b3e6ac5ca6",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://www.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+      "title": "Araetjang in Suncheon City's English travel booklet",
+      "publisher": "순천시 · Suncheon City tourism",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "The municipal booklet's indexed page 31 explicitly names Araetjang and 60 Jangpyeong-ro, Suncheon-si (Pungdeok-dong), matching 순천시아랫장(순천아랫장) at 전라남도 순천시 장평로 60. The facing Utjang page is not assigned to this record.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The search index exposes English prose for the Araetjang section and its address. Original PDF retrieval returned an internal error, so direct page reading and its publication date remain unverified.",
+      "translations": {
+        "ko": {
+          "title": "순천시 영문 여행책자의 아랫장 소개",
+          "summary": "순천시 여행책자의 아랫장 소개 부분으로, 농수산물과 지역 상인들이 모이는 장터를 다룬다. 원문 PDF 열람 오류로 검색 색인에 노출된 해당 부분만 확인했다."
+        },
+        "en": {
+          "title": "Araetjang in Suncheon City's English travel booklet",
+          "summary": "The booklet's Araetjang section describes regional vendors and market produce. Only the indexed section was readable because opening the original PDF failed."
+        }
+      },
+      "sourceAccess": "search-index-only",
+      "coverageNote": "Only the municipal booklet's indexed Araetjang section (printed page 31) was readable; opening the original PDF returned an internal error. No restriction was bypassed. checkedAt is the evidence-check date, not confirmation of current market operation."
+    },
+    {
+      "id": "web-national-mangwon-campaign",
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1590057",
+      "title": "Mangwon Market in a 2026 tourism-market campaign",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2026-05-28",
+      "matchEvidence": "The announcement explicitly names Mangwon Market in Seoul and links its market guide; its Mangwon section describes Hangang-linked food visits. This matches canonical 서울 망원시장, not the separately registered 망원동월드컵시장. Scope is the Mangwon passage only.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English announcement names participating markets and explains the campaign's four service aims.",
+      "translations": {
+        "ko": {
+          "title": "망원시장이 참여한 2026년 관광시장 캠페인",
+          "summary": "가격 표시·카드 결제·위생·친절 서비스를 주제로 한 캠페인의 망원시장 관련 부분이다. 여러 지역 시장을 함께 다룬 정책 소개 기사다."
+        },
+        "en": {
+          "title": "Mangwon Market in a 2026 tourism-market campaign",
+          "summary": "The Mangwon section of a multi-market campaign announcement about price displays, card payments, hygiene and service. Participation is not a guarantee of every vendor's practices."
+        }
+      }
+    },
+    {
+      "id": "web-national-gyeongju",
+      "marketId": "kr-aad4539b8ba62059",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+      "title": "Everyday shopping at Gyeongju Jungang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 경주 중앙시장 and gives 경상북도 경주시 금성로 295, exactly matching canonical 경주중앙시장.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction and product list describe the market's merchandise and night-market activity.",
+      "translations": {
+        "ko": {
+          "title": "경주중앙시장의 생활용품과 먹거리",
+          "summary": "경주중앙시장에서 다루는 의류·떡·채소·고기 등과 야시장 문화를 소개한다. 현재 운영 일정은 별도로 확인해야 한다."
+        },
+        "en": {
+          "title": "Everyday shopping at Gyeongju Jungang Market",
+          "summary": "An introduction to clothing, rice cakes, vegetables, meat and night-market culture at Gyeongju Jungang Market. Current schedules require separate confirmation."
+        }
+      }
+    },
+    {
+      "id": "web-national-andong-festival",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+      "title": "Andong Gu Market's 2025 Eulsa Jinchan event",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2025-12-02",
+      "matchEvidence": "Identifies Andong Gu Market's Pungmul Jangteo and gives 서부동 185, 안동시, with nearby 번영1길 and 번영길 addresses. Canonical 안동구시장 is in the same Seobu-dong locality at 번영1길 55; the event venue is not treated as a replacement market address.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English event report states its December 2, 2025 publication date and describes the November 1 gathering.",
+      "translations": {
+        "ko": {
+          "title": "안동구시장의 2025년 을사진찬 행사",
+          "summary": "2025년 11월 1일 안동구시장에서 열린 행사에서 탈 꾸미기, 전통 공연과 지역 음식으로 차린 주안상을 소개한 기록이다."
+        },
+        "en": {
+          "title": "Andong Gu Market's 2025 Eulsa Jinchan event",
+          "summary": "A report on the November 1, 2025 market event, including mask decorating, traditional performances and small dining trays featuring regional foods."
+        }
+      }
+    },
+    {
+      "id": "web-national-jinju-jungang",
+      "marketId": "kr-aa73dee74279b234",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+      "title": "Textiles and food trading at Jinju Jungang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 진주중앙시장 and lists 경상남도 진주시 진양호로547번길 8-1, exactly matching its canonical entry and distinguishing it from neighboring 진주논개시장.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body describes the market's sections and distribution role.",
+      "translations": {
+        "ko": {
+          "title": "진주중앙시장의 직물과 식품 거래",
+          "summary": "진주중앙시장의 한복·직물 구역과 먹거리 골목, 농수산물 거래의 역할을 소개한다."
+        },
+        "en": {
+          "title": "Textiles and food trading at Jinju Jungang Market",
+          "summary": "A guide to hanbok and fabric sections, food alleys and the market's role in agricultural and seafood trading."
+        }
+      }
+    },
+    {
+      "id": "web-national-masan",
+      "marketId": "kr-37858ad88b75fce1",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+      "title": "Seafood culture at Masan Fish Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 마산어시장 in Changwon's Masanhappo-gu. Korean address 경상남도 창원시 마산합포구 복요리로 7 matches the canonical address; the page labels it as the market parking site and also shows a different English address.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction discusses seafood products and port-related market history. Promotional quality claims are not adopted.",
+      "translations": {
+        "ko": {
+          "title": "마산어시장의 해산물 문화",
+          "summary": "마산어시장의 생선·건어물·젓갈 거래와 항구를 중심으로 형성된 시장의 배경을 소개한다."
+        },
+        "en": {
+          "title": "Seafood culture at Masan Fish Market",
+          "summary": "A guide to fish, dried seafood and salted seafood, with background on the market's development around Masan's port."
+        }
+      }
+    },
+    {
+      "id": "web-national-jinju-nongae",
+      "marketId": "kr-46d724127ce7506e",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174451",
+      "title": "Noodle browsing at Jinju Nongae Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2023-07-11",
+      "matchEvidence": "The article separately names Nongae Market and gives 12 Jinyangho-ro 569beon-gil, Jinju, matching 진주논개시장(장대시장) at 경상남도 진주시 진양호로569번길 12. This record covers the Nongae section only.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English article distinguishes Jungang's food alley from Nongae's Noodle Road and lists separate addresses.",
+      "translations": {
+        "ko": {
+          "title": "진주논개시장의 국수 골목",
+          "summary": "인접한 두 시장을 다룬 기사 중 논개시장의 누들로드를 소개한 부분이다. 중앙시장 먹거리와 혼동하지 않도록 범위를 구분했다."
+        },
+        "en": {
+          "title": "Noodle browsing at Jinju Nongae Market",
+          "summary": "The Nongae section of a feature on two neighboring markets, describing its Noodle Road. Foods attributed to Jungang Market are kept separate."
+        }
+      }
+    },
+    {
+      "id": "web-national-haeundae",
+      "marketId": "kr-7e8d58ac7778189d",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+      "title": "Haeundae Market beside the beach",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 부산 해운대시장 and lists 22-1 Gunam-ro 41beon-gil, matching canonical 부산광역시 해운대구 구남로41번길 22-1. Its separate Korean address 중동1로 42-16 is noted as a source discrepancy, not used to move the market.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction describes the beach setting, produce and seafood, followed by a drama-location paragraph.",
+      "translations": {
+        "ko": {
+          "title": "해운대시장과 해변 주변 먹거리",
+          "summary": "해운대해수욕장 가까이 있는 시장의 식재료와 해산물, 드라마 「힘쎈여자 강남순」 속 방문 장면을 소개한다."
+        },
+        "en": {
+          "title": "Haeundae Market beside the beach",
+          "summary": "A guide to ingredients and seafood at the market near Haeundae Beach, also describing a scene from Strong Girl Nam-soon."
+        }
+      }
+    },
+    {
+      "id": "web-national-jeju-dongmun",
+      "marketId": "kr-f106398145bf73bb",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+      "title": "History and goods at Jeju Dongmun Traditional Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 동문재래시장 and lists 제주특별자치도 제주시 관덕로14길 20, exactly matching 제주시동문재래시장. The body distinguishes the adjacent fish market, which is not assigned this record.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body explains the market's history and distinguishes it from the neighboring fish market.",
+      "translations": {
+        "ko": {
+          "title": "제주시 동문재래시장의 역사와 상품",
+          "summary": "동문재래시장의 형성과 이전 역사, 채소·과일·곡물·해산물 등 시장 상품을 소개한다."
+        },
+        "en": {
+          "title": "History and goods at Jeju Dongmun Traditional Market",
+          "summary": "A guide to the market's formation and relocation, describing vegetables, fruit, grains and seafood."
+        }
+      }
+    },
+    {
+      "id": "web-national-gangneung",
+      "marketId": "kr-b34558a0f035869e",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+      "title": "Alleys and goods at Gangneung Jungang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 강릉 중앙시장 and gives 강원특별자치도 강릉시 금성로 21, matching canonical 중앙시장 in 강릉시. The separately registered 강릉성남시장 is not substituted.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English introduction describes expansion into nearby alleys and the product list names seafood and clothing.",
+      "translations": {
+        "ko": {
+          "title": "강릉 중앙시장의 골목과 상품",
+          "summary": "강릉 중앙시장의 건물과 주변 골목 장터, 생선·건어물·의류·한복 등을 소개한다."
+        },
+        "en": {
+          "title": "Alleys and goods at Gangneung Jungang Market",
+          "summary": "A guide to the market building and surrounding trading alleys, with fish, dried seafood, clothing and hanbok."
+        }
+      }
+    },
+    {
+      "id": "web-national-chuncheon",
+      "marketId": "kr-0d829a80acab476b",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+      "title": "Murals and shopping alleys at Chuncheon Jungang Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 춘천 중앙시장 and locates it beside Chuncheon Myeongdong. Source 강원특별자치도 춘천시 명동길 34 differs from canonical 중앙로77번길 4-4; match is the named Chuncheon market, not an exact entrance address.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The opened English body discusses covered walkways, murals, goods and food; the current opened heading uses Chuncheon Jungang Market.",
+      "translations": {
+        "ko": {
+          "title": "춘천중앙시장의 벽화와 장보기 골목",
+          "summary": "춘천 명동과 연결된 중앙시장의 아케이드, 벽화와 조각, 의류·식재료·음식점을 소개한다."
+        },
+        "en": {
+          "title": "Murals and shopping alleys at Chuncheon Jungang Market",
+          "summary": "A guide to the covered market connected to Chuncheon Myeongdong, its murals and sculptures, and clothing, ingredients and eateries."
+        }
+      }
+    },
+    {
+      "id": "web-national-gwangju-daein",
+      "marketId": "kr-59a08294c7c9b990",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+      "title": "Art activity at Gwangju Daein Market",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "The title explicitly names 광주 대인시장 (대인예술시장); source locality is Dong-gu, Daein-dong on 제봉로184번길. Canonical 대인시장 is 광주광역시 동구 제봉로194번길 10 / 대인동 309-3. Street numbers and the source's province label differ; identity uses the explicit market name and Gwangju locality, without changing canonical administrative data.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The English body discusses the 2008 Biennale and artists using vacant market shops.",
+      "translations": {
+        "ko": {
+          "title": "광주 대인시장과 예술 활동",
+          "summary": "대인시장의 빈 점포에 전시와 예술 활동이 들어오게 된 과정, 상인과 예술가가 함께하는 시장을 소개한다."
+        },
+        "en": {
+          "title": "Art activity at Gwangju Daein Market",
+          "summary": "A guide describing how exhibitions and art activity entered vacant shops and became part of the market's life."
+        }
+      }
+    },
+    {
+      "id": "web-national-cheongju-yukgeori",
+      "marketId": "kr-edfc0705b867538d",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=1591695",
+      "title": "Yukgeori Market on a Cheongju shopping route",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": "2026-07-09",
+      "matchEvidence": "Dedicated Cheongju Yukgeori Market section lists Seokgyo-dong, Sangdang-gu, Cheongju. Its lot 131 differs from canonical 육거리종합시장 at 충청북도 청주시 상당구 청남로2197번길 42 / 석교동 60-4; the exact named market and city match, not an individual entrance.",
+      "language": "en",
+      "languageBasis": "article-text",
+      "languageEvidence": "The readable English section describes the market and shopping atmosphere; the page displays 07/09/2026.",
+      "translations": {
+        "ko": {
+          "title": "청주 쇼핑 여행 중 들르는 육거리종합시장",
+          "summary": "청주공항에서 시작하는 쇼핑 여행 기사 중 육거리종합시장 부분이다. 다른 도시의 상점과 관광지는 이 시장의 점포로 옮기지 않았다."
+        },
+        "en": {
+          "title": "Yukgeori Market on a Cheongju shopping route",
+          "summary": "The Yukgeori section of a shopping itinerary starting at Cheongju Airport. Other shops and cities in the article are not presented as market vendors."
+        }
+      }
+    },
+    {
+      "id": "web-national-tongyeong-ja",
+      "marketId": "kr-aa128e319666f236",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+      "title": "Tongyeong Jungang Traditional Market in Japanese",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 통영중앙전통시장 and gives 경상남도 통영시 중앙시장1길 14-16, exactly matching the canonical market.",
+      "language": "ja",
+      "languageBasis": "article-text",
+      "languageEvidence": "The directly readable Japanese paragraphs discuss Gangguan Port, fish and dried goods, and mother-of-pearl crafts.",
+      "translations": {
+        "ko": {
+          "title": "일본어로 읽는 통영중앙전통시장",
+          "summary": "항구와 동피랑에 인접한 시장의 입지, 수산물·건어물과 공예품을 일본어로 소개한다."
+        },
+        "en": {
+          "title": "Tongyeong Jungang Traditional Market in Japanese",
+          "summary": "A Japanese guide to the market's harbor and Dongpirang setting, seafood, dried fish and traditional crafts."
+        }
+      }
+    },
+    {
+      "id": "web-national-seogwipo-zh",
+      "marketId": "kr-18c50a564b9d8824",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+      "title": "Seogwipo Maeil Olle Market in Traditional Chinese",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Names 서귀포매일올레시장; Chinese address specifies 18 Jungang-ro 62beon-gil, Seogwipo, matching canonical 제주특별자치도 서귀포시 중앙로 62번길 18. The Korean lot address shown is 서귀동 340.",
+      "language": "zh",
+      "languageBasis": "article-text",
+      "languageEvidence": "The original Traditional Chinese body is readable and describes the market's development, layout and product categories.",
+      "translations": {
+        "ko": {
+          "title": "번체 중국어로 읽는 서귀포매일올레시장",
+          "summary": "서귀포매일올레시장의 형성과 아케이드 구조, 농수축산물 거래를 번체 중국어로 소개한다. 편의 서비스의 현재 운영 여부는 확인하지 않았다."
+        },
+        "en": {
+          "title": "Seogwipo Maeil Olle Market in Traditional Chinese",
+          "summary": "A Traditional Chinese guide to the market's development, covered layout and agricultural, seafood and livestock products. Current service availability was not verified."
+        }
+      }
+    },
+    {
+      "id": "web-national-jagalchi-es",
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+      "title": "Jagalchi Market's shopping and dining floors in Spanish",
+      "publisher": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+      "checkedAt": "2026-10-06",
+      "publishedAt": null,
+      "matchEvidence": "Explicitly names 부산 자갈치시장 and gives 부산광역시 중구 자갈치해안로 52, exactly matching the canonical market.",
+      "language": "es",
+      "languageBasis": "article-text",
+      "languageEvidence": "The Spanish body describes seafood sellers on the first floor, restaurants on the second floor and a terrace by the water.",
+      "translations": {
+        "ko": {
+          "title": "스페인어로 소개하는 자갈치시장의 층별 구성",
+          "summary": "자갈치시장 건물의 수산물 판매 공간과 식당, 바다 쪽 테라스를 스페인어로 소개한다."
+        },
+        "en": {
+          "title": "Jagalchi Market's shopping and dining floors in Spanish",
+          "summary": "A Spanish guide describing the market building's seafood-selling floor, dining floor and waterfront terrace."
+        }
+      }
+    }
+  ],
+  "overrides": [],
+  "checkedAt": "2026-10-06"
+}

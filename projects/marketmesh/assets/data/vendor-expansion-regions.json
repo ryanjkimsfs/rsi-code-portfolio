@@ -1,0 +1,3492 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "regions-27598ab410f1dc21-wolpul-laundry",
+      "marketId": "kr-27598ab410f1dc21",
+      "name": "월풀빨래방",
+      "category": "services",
+      "products": [
+        "세탁소"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 광산로20번길 28",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정5일시장', 시군구 '광산구', 점포명 '월풀빨래방', 도로명주소 '광주광역시 광산구 광산로20번길 28', 주력상품 '세탁소'. 데이터기준일자 2021-09-30. 광주광역시 광산구의 송정5일시장(광주광역시 광산구 광산로30번길 65)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wolpul Laundry",
+          "products": [
+            "Laundry service"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-27598ab410f1dc21-ipkeun-agujjim",
+      "marketId": "kr-27598ab410f1dc21",
+      "name": "입큰아구찜",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "아구찜"
+      ],
+      "address": "광주광역시 광산구 광산로30번길 65",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정5일시장', 시군구 '광산구', 점포명 '입큰아구찜', 도로명주소 '광주광역시 광산구 광산로30번길 65', 주력상품 '아구찜'. 데이터기준일자 2021-09-30. 광주광역시 광산구의 송정5일시장(광주광역시 광산구 광산로30번길 65)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ipkeun Agujjim",
+          "products": [],
+          "menu": [
+            "Braised monkfish"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-27598ab410f1dc21-ttukbaegi-gukbap",
+      "marketId": "kr-27598ab410f1dc21",
+      "name": "뚝배기국밥",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "국밥"
+      ],
+      "address": "광주광역시 광산구 광산로30번길 65",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정5일시장', 시군구 '광산구', 점포명 '뚝배기국밥', 도로명주소 '광주광역시 광산구 광산로30번길 65', 주력상품 '국밥'. 데이터기준일자 2021-09-30. 광주광역시 광산구의 송정5일시장(광주광역시 광산구 광산로30번길 65)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ttukbaegi Gukbap",
+          "products": [],
+          "menu": [
+            "Rice soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-27598ab410f1dc21-urban-rural-direct-trade-cooperative-sales-center",
+      "marketId": "kr-27598ab410f1dc21",
+      "name": "도농직거래협동조합 판매센타",
+      "category": "grocery",
+      "products": [
+        "설탕"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 광산로30번길 65",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정5일시장', 시군구 '광산구', 점포명 '도농직거래협동조합 판매센타', 도로명주소 '광주광역시 광산구 광산로30번길 65', 주력상품 '설탕'. 데이터기준일자 2021-09-30. 광주광역시 광산구의 송정5일시장(광주광역시 광산구 광산로30번길 65)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Urban-Rural Direct Trade Cooperative Sales Center",
+          "products": [
+            "Sugar"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-27598ab410f1dc21-gamasot-gukbap",
+      "marketId": "kr-27598ab410f1dc21",
+      "name": "가마솥국밥",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "국밥"
+      ],
+      "address": "광주광역시 광산구 광산로30번길 65",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정5일시장', 시군구 '광산구', 점포명 '가마솥국밥', 도로명주소 '광주광역시 광산구 광산로30번길 65', 주력상품 '국밥'. 데이터기준일자 2021-09-30. 광주광역시 광산구의 송정5일시장(광주광역시 광산구 광산로30번길 65)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gamasot Gukbap",
+          "products": [],
+          "menu": [
+            "Rice soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-981829499bdb385f-norang-yangpan",
+      "marketId": "kr-981829499bdb385f",
+      "name": "노랑양판",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "팥죽, 칼국수"
+      ],
+      "address": "광주광역시 광산구 비아중앙로 26-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '비아5일시장', 시군구 '광산구', 점포명 '노랑양판', 도로명주소 '광주광역시 광산구 비아중앙로 26-1', 주력상품 '팥죽, 칼국수'. 데이터기준일자 2021-08-11. 광주광역시 광산구의 비아5일시장(광주광역시 광산구 비아중앙로 26-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Norang Yangpan",
+          "products": [],
+          "menu": [
+            "Red bean porridge; knife-cut noodle soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-981829499bdb385f-jigeum-mukgo-tto-mukgo",
+      "marketId": "kr-981829499bdb385f",
+      "name": "지금묵고또묵고",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "생태탕, 낙지회무침"
+      ],
+      "address": "광주광역시 광산구 비아중앙로 26-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '비아5일시장', 시군구 '광산구', 점포명 '지금묵고또묵고', 도로명주소 '광주광역시 광산구 비아중앙로 26-1', 주력상품 '생태탕, 낙지회무침'. 데이터기준일자 2021-08-11. 광주광역시 광산구의 비아5일시장(광주광역시 광산구 비아중앙로 26-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jigeum Mukgo Tto Mukgo",
+          "products": [],
+          "menu": [
+            "Fresh pollock soup; seasoned raw octopus"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-981829499bdb385f-jungang-gukbap",
+      "marketId": "kr-981829499bdb385f",
+      "name": "중앙국밥",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "국밥"
+      ],
+      "address": "광주광역시 광산구 비아중앙로 26-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '비아5일시장', 시군구 '광산구', 점포명 '중앙국밥', 도로명주소 '광주광역시 광산구 비아중앙로 26-1', 주력상품 '국밥'. 데이터기준일자 2021-08-11. 광주광역시 광산구의 비아5일시장(광주광역시 광산구 비아중앙로 26-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungang Gukbap",
+          "products": [],
+          "menu": [
+            "Rice soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-981829499bdb385f-seongjane-jeotgal",
+      "marketId": "kr-981829499bdb385f",
+      "name": "성자네젓갈",
+      "category": "grocery",
+      "products": [
+        "각종젓갈"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 비아중앙로 26-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '비아5일시장', 시군구 '광산구', 점포명 '성자네젓갈', 도로명주소 '광주광역시 광산구 비아중앙로 26-1', 주력상품 '각종젓갈'. 데이터기준일자 2021-08-11. 광주광역시 광산구의 비아5일시장(광주광역시 광산구 비아중앙로 26-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seongjane Jeotgal",
+          "products": [
+            "Assorted salted fermented seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-981829499bdb385f-daeseong-seafood",
+      "marketId": "kr-981829499bdb385f",
+      "name": "대성수산",
+      "category": "seafood",
+      "products": [
+        "생선"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 비아중앙로 26-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '비아5일시장', 시군구 '광산구', 점포명 '대성수산', 도로명주소 '광주광역시 광산구 비아중앙로 26-1', 주력상품 '생선'. 데이터기준일자 2021-08-11. 광주광역시 광산구의 비아5일시장(광주광역시 광산구 비아중앙로 26-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeseong Seafood",
+          "products": [
+            "Fish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-65c8c2fbbd346a27-gwangil-nakji",
+      "marketId": "kr-65c8c2fbbd346a27",
+      "name": "광일낙지",
+      "category": "seafood",
+      "products": [
+        "왕새우,문어,전복,해삼"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 사암로 300",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '우산월곡시장', 시군구 '광산구', 점포명 '광일낙지', 도로명주소 '광주광역시 광산구 사암로 300', 주력상품 '왕새우,문어,전복,해삼'. 데이터기준일자 2021-08-04. 광주광역시 광산구의 월곡시장(광주광역시 광산구 사암로 300)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gwangil Nakji",
+          "products": [
+            "Large shrimp; octopus; abalone; sea cucumber"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-65c8c2fbbd346a27-mokpo-seafood",
+      "marketId": "kr-65c8c2fbbd346a27",
+      "name": "목포수산",
+      "category": "seafood",
+      "products": [
+        "홍어,굴비"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 사암로 300",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '우산월곡시장', 시군구 '광산구', 점포명 '목포수산', 도로명주소 '광주광역시 광산구 사암로 300', 주력상품 '홍어,굴비'. 데이터기준일자 2021-08-04. 광주광역시 광산구의 월곡시장(광주광역시 광산구 사암로 300)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mokpo Seafood",
+          "products": [
+            "Skate; dried yellow croaker"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-65c8c2fbbd346a27-songjuk-foods",
+      "marketId": "kr-65c8c2fbbd346a27",
+      "name": "송죽식품",
+      "category": "grocery",
+      "products": [
+        "김치,장조림,멸치 등"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 사암로 300",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '우산월곡시장', 시군구 '광산구', 점포명 '송죽식품', 도로명주소 '광주광역시 광산구 사암로 300', 주력상품 '김치,장조림,멸치 등'. 데이터기준일자 2021-08-04. 광주광역시 광산구의 월곡시장(광주광역시 광산구 사암로 300)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Songjuk Foods",
+          "products": [
+            "Kimchi; soy-braised meat; anchovies"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-65c8c2fbbd346a27-singsing-seafood",
+      "marketId": "kr-65c8c2fbbd346a27",
+      "name": "싱싱수산",
+      "category": "seafood",
+      "products": [
+        "전복,낙지,꽃게,문어"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 사암로 300",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '우산월곡시장', 시군구 '광산구', 점포명 '싱싱수산', 도로명주소 '광주광역시 광산구 사암로 300', 주력상품 '전복,낙지,꽃게,문어'. 데이터기준일자 2021-08-04. 광주광역시 광산구의 월곡시장(광주광역시 광산구 사암로 300)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Singsing Seafood",
+          "products": [
+            "Abalone; small octopus; swimming crab; octopus"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-65c8c2fbbd346a27-hanam-seafood",
+      "marketId": "kr-65c8c2fbbd346a27",
+      "name": "하남수산",
+      "category": "seafood",
+      "products": [
+        "어류"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 사암로 300",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '우산월곡시장', 시군구 '광산구', 점포명 '하남수산', 도로명주소 '광주광역시 광산구 사암로 300', 주력상품 '어류'. 데이터기준일자 2021-08-04. 광주광역시 광산구의 월곡시장(광주광역시 광산구 사암로 300)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanam Seafood",
+          "products": [
+            "Fish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-950a1459533d7428-kkultarae",
+      "marketId": "kr-950a1459533d7428",
+      "name": "꿀타래",
+      "category": "food",
+      "products": [
+        "궁중다과"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로8번길 10-2",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '1913송정역시장', 시군구 '광산구', 점포명 '꿀타래', 도로명주소 '광주광역시 광산구 송정로8번길 10-2', 주력상품 '궁중다과'. 데이터기준일자 2021-08-05. 광주광역시 광산구의 1913송정역시장(송정역전매일시장)(광주광역시 광산구 송정로 8번길 33)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kkultarae",
+          "products": [
+            "Korean royal-court sweets"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-950a1459533d7428-dungji-red-ginseng",
+      "marketId": "kr-950a1459533d7428",
+      "name": "둥지홍삼",
+      "category": "grocery",
+      "products": [
+        "홍삼"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로8번길 10-2",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '1913송정역시장', 시군구 '광산구', 점포명 '둥지홍삼', 도로명주소 '광주광역시 광산구 송정로8번길 10-2', 주력상품 '홍삼'. 데이터기준일자 2021-08-05. 광주광역시 광산구의 1913송정역시장(송정역전매일시장)(광주광역시 광산구 송정로 8번길 33)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dungji Red Ginseng",
+          "products": [
+            "Red ginseng"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-950a1459533d7428-maeil-grain-mill",
+      "marketId": "kr-950a1459533d7428",
+      "name": "매일제분소",
+      "category": "grocery",
+      "products": [
+        "율무,녹두,미숫가루"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로8번길 10",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '1913송정역시장', 시군구 '광산구', 점포명 '매일제분소', 도로명주소 '광주광역시 광산구 송정로8번길 10', 주력상품 '율무,녹두,미숫가루'. 데이터기준일자 2021-08-05. 광주광역시 광산구의 1913송정역시장(송정역전매일시장)(광주광역시 광산구 송정로 8번길 33)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Maeil Grain Mill",
+          "products": [
+            "Job's tears; mung beans; roasted grain powder"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-950a1459533d7428-sinheung-sanghoe",
+      "marketId": "kr-950a1459533d7428",
+      "name": "신흥상회",
+      "category": "seafood",
+      "products": [
+        "홍어"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로8번길 6-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '1913송정역시장', 시군구 '광산구', 점포명 '신흥상회', 도로명주소 '광주광역시 광산구 송정로8번길 6-1', 주력상품 '홍어'. 데이터기준일자 2021-08-05. 광주광역시 광산구의 1913송정역시장(송정역전매일시장)(광주광역시 광산구 송정로 8번길 33)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinheung Sanghoe",
+          "products": [
+            "Skate"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-577b503188cdba21-noan-poultry",
+      "marketId": "kr-577b503188cdba21",
+      "name": "노안닭집",
+      "category": "meat",
+      "products": [
+        "닭.오리"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로29번길 48",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정매일시장', 시군구 '광산구', 점포명 '노안닭집', 도로명주소 '광주광역시 광산구 송정로29번길 48', 주력상품 '닭.오리'. 데이터기준일자 2021-08-18. 광주광역시 광산구의 송정매일시장(광주광역시 광산구 송정로 29번길 64)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Noan Poultry",
+          "products": [
+            "Chicken; duck"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-577b503188cdba21-noan-sanghoe",
+      "marketId": "kr-577b503188cdba21",
+      "name": "노안상회",
+      "category": "food",
+      "products": [
+        "피자빵.고로케"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로29번길 48",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정매일시장', 시군구 '광산구', 점포명 '노안상회', 도로명주소 '광주광역시 광산구 송정로29번길 48', 주력상품 '피자빵.고로케'. 데이터기준일자 2021-08-18. 광주광역시 광산구의 송정매일시장(광주광역시 광산구 송정로 29번길 64)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Noan Sanghoe",
+          "products": [
+            "Pizza bread; croquettes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-577b503188cdba21-daeseong-sanghoe",
+      "marketId": "kr-577b503188cdba21",
+      "name": "대성상회",
+      "category": "produce",
+      "products": [
+        "양파.배추.오이.대파"
+      ],
+      "menu": [],
+      "address": "광주광역시 광산구 송정로29번길 64",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '송정매일시장', 시군구 '광산구', 점포명 '대성상회', 도로명주소 '광주광역시 광산구 송정로29번길 64', 주력상품 '양파.배추.오이.대파'. 데이터기준일자 2021-08-18. 광주광역시 광산구의 송정매일시장(광주광역시 광산구 송정로 29번길 64)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeseong Sanghoe",
+          "products": [
+            "Onions; napa cabbage; cucumbers; green onions"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ffdf170165533546-yangji-meat-wholesale-center",
+      "marketId": "kr-ffdf170165533546",
+      "name": "양지축산물 도매센터",
+      "category": "meat",
+      "products": [
+        "돼지고기"
+      ],
+      "menu": [],
+      "address": "광주광역시 남구 군분로 27",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '무등시장', 시군구 '남구', 점포명 '양지축산물 도매센터', 도로명주소 '광주광역시 남구 군분로 27', 주력상품 '돼지고기'. 데이터기준일자 2021-08-10. 광주광역시 남구의 무등시장(광주광역시 남구 군분로27)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yangji Meat Wholesale Center",
+          "products": [
+            "Pork"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ffdf170165533546-dalseong-rice-cake-mill",
+      "marketId": "kr-ffdf170165533546",
+      "name": "달성떡방앗간",
+      "category": "grocery",
+      "products": [
+        "참기름.참깨.고춧가루"
+      ],
+      "menu": [],
+      "address": "광주광역시 남구 군분로 27",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '무등시장', 시군구 '남구', 점포명 '달성떡방앗간', 도로명주소 '광주광역시 남구 군분로 27', 주력상품 '참기름.참깨.고춧가루'. 데이터기준일자 2021-08-10. 광주광역시 남구의 무등시장(광주광역시 남구 군분로27)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dalseong Rice Cake Mill",
+          "products": [
+            "Sesame oil; sesame seeds; chili powder"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ffdf170165533546-eunjune-side-dishes",
+      "marketId": "kr-ffdf170165533546",
+      "name": "은주네 반찬가게",
+      "category": "grocery",
+      "products": [
+        "김치.홍어무침"
+      ],
+      "menu": [],
+      "address": "광주광역시 남구 군분로 27",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '무등시장', 시군구 '남구', 점포명 '은주네 반찬가게', 도로명주소 '광주광역시 남구 군분로 27', 주력상품 '김치.홍어무침'. 데이터기준일자 2021-08-10. 광주광역시 남구의 무등시장(광주광역시 남구 군분로27)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunjune Side Dishes",
+          "products": [
+            "Kimchi; seasoned skate"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ffdf170165533546-bubu-poultry",
+      "marketId": "kr-ffdf170165533546",
+      "name": "부부닭집",
+      "category": "meat",
+      "products": [
+        "생닭손질"
+      ],
+      "menu": [],
+      "address": "광주광역시 남구 군분로 27",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '무등시장', 시군구 '남구', 점포명 '부부닭집', 도로명주소 '광주광역시 남구 군분로 27', 주력상품 '생닭손질'. 데이터기준일자 2021-08-10. 광주광역시 남구의 무등시장(광주광역시 남구 군분로27)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bubu Poultry",
+          "products": [
+            "Dressed raw chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ffdf170165533546-seonhwane-meorigogi",
+      "marketId": "kr-ffdf170165533546",
+      "name": "선화네 머리고기",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "삶은고기.족발.순대"
+      ],
+      "address": "광주광역시 남구 군분로 27",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '무등시장', 시군구 '남구', 점포명 '선화네 머리고기', 도로명주소 '광주광역시 남구 군분로 27', 주력상품 '삶은고기.족발.순대'. 데이터기준일자 2021-08-10. 광주광역시 남구의 무등시장(광주광역시 남구 군분로27)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seonhwane Meorigogi",
+          "products": [],
+          "menu": [
+            "Boiled meat; braised pork trotters; blood sausage"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-43449f07e2052530-kimchi-and-vegetable-shop",
+      "marketId": "kr-43449f07e2052530",
+      "name": "김치야채전문점",
+      "category": "grocery",
+      "products": [
+        "김치"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 금녕길 23",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '두암시장', 시군구 '북구', 점포명 '김치야채전문점', 도로명주소 '광주광역시 북구 금녕길 23', 주력상품 '김치'. 데이터기준일자 2021-08-10. 광주광역시 북구의 두암시장(광주광역시 북구 금녕길 23)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kimchi and Vegetable Shop",
+          "products": [
+            "Kimchi"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-43449f07e2052530-daedo-egg-distribution",
+      "marketId": "kr-43449f07e2052530",
+      "name": "대도계란유통",
+      "category": "grocery",
+      "products": [
+        "계란"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 금녕길 23",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '두암시장', 시군구 '북구', 점포명 '대도계란유통', 도로명주소 '광주광역시 북구 금녕길 23', 주력상품 '계란'. 데이터기준일자 2021-08-10. 광주광역시 북구의 두암시장(광주광역시 북구 금녕길 23)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daedo Egg Distribution",
+          "products": [
+            "Eggs"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-43449f07e2052530-daeho-sanghoe",
+      "marketId": "kr-43449f07e2052530",
+      "name": "대호상회",
+      "category": "grocery",
+      "products": [
+        "김치/젓갈/야채"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 금녕길 23",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '두암시장', 시군구 '북구', 점포명 '대호상회', 도로명주소 '광주광역시 북구 금녕길 23', 주력상품 '김치/젓갈/야채'. 데이터기준일자 2021-08-10. 광주광역시 북구의 두암시장(광주광역시 북구 금녕길 23)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeho Sanghoe",
+          "products": [
+            "Kimchi; salted fermented seafood; vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-43449f07e2052530-yeosu-dried-seafood",
+      "marketId": "kr-43449f07e2052530",
+      "name": "여수건어물",
+      "category": "grocery",
+      "products": [
+        "조선된장/멸치/오징어/황태채/잣"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 금녕길 23",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '두암시장', 시군구 '북구', 점포명 '여수건어물', 도로명주소 '광주광역시 북구 금녕길 23', 주력상품 '조선된장/멸치/오징어/황태채/잣'. 데이터기준일자 2021-08-10. 광주광역시 북구의 두암시장(광주광역시 북구 금녕길 23)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeosu Dried Seafood",
+          "products": [
+            "Traditional soybean paste; anchovies; squid; dried pollock strips; pine nuts"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-43449f07e2052530-pungnyeon-butcher",
+      "marketId": "kr-43449f07e2052530",
+      "name": "풍년식육점",
+      "category": "meat",
+      "products": [
+        "소고기, 돼지고기"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 금녕길 23",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '두암시장', 시군구 '북구', 점포명 '풍년식육점', 도로명주소 '광주광역시 북구 금녕길 23', 주력상품 '소고기, 돼지고기'. 데이터기준일자 2021-08-10. 광주광역시 북구의 두암시장(광주광역시 북구 금녕길 23)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pungnyeon Butcher",
+          "products": [
+            "Beef; pork"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-8e765bc3f7a696a1-iut",
+      "marketId": "kr-8e765bc3f7a696a1",
+      "name": "이웃",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "커피,라떼,차"
+      ],
+      "address": "광주광역시 북구 중문로9번길 39",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '동부시장', 시군구 '북구', 점포명 '이웃', 도로명주소 '광주광역시 북구 중문로9번길 39', 주력상품 '커피,라떼,차'. 데이터기준일자 2021-08-10. 광주광역시 북구의 동부시장(광주광역시 북구 중문로9번길 39)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Iut",
+          "products": [],
+          "menu": [
+            "Coffee; latte; tea"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-8e765bc3f7a696a1-floriz",
+      "marketId": "kr-8e765bc3f7a696a1",
+      "name": "FLORIZ",
+      "category": "food",
+      "products": [
+        "쿠키, 플라워 케이크, 디저트"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중문로9번길 39",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '동부시장', 시군구 '북구', 점포명 'FLORIZ', 도로명주소 '광주광역시 북구 중문로9번길 39', 주력상품 '쿠키, 플라워 케이크, 디저트'. 데이터기준일자 2021-08-10. 광주광역시 북구의 동부시장(광주광역시 북구 중문로9번길 39)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "FLORIZ",
+          "products": [
+            "Cookies; flower cakes; desserts"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-8e765bc3f7a696a1-seyeong-laundry",
+      "marketId": "kr-8e765bc3f7a696a1",
+      "name": "세영세탁",
+      "category": "services",
+      "products": [
+        "대리 세탁"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중문로9번길 39",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '동부시장', 시군구 '북구', 점포명 '세영세탁', 도로명주소 '광주광역시 북구 중문로9번길 39', 주력상품 '대리 세탁'. 데이터기준일자 2021-08-10. 광주광역시 북구의 동부시장(광주광역시 북구 중문로9번길 39)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seyeong Laundry",
+          "products": [
+            "Laundry service"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-25ced0e83a253a89-jangheung-butcher",
+      "marketId": "kr-25ced0e83a253a89",
+      "name": "장흥식육점",
+      "category": "meat",
+      "products": [
+        "한우고기,수입고기"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 대자로 87",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '운암시장', 시군구 '북구', 점포명 '장흥식육점', 도로명주소 '광주광역시 북구 대자로 87', 주력상품 '한우고기,수입고기'. 데이터기준일자 2021-10-06. 광주광역시 북구의 운암시장(광주광역시 북구 대자로 87)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jangheung Butcher",
+          "products": [
+            "Korean beef; imported meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-25ced0e83a253a89-gwangju-poultry",
+      "marketId": "kr-25ced0e83a253a89",
+      "name": "광주닭집",
+      "category": "meat",
+      "products": [
+        "닭"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 대자로 87",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '운암시장', 시군구 '북구', 점포명 '광주닭집', 도로명주소 '광주광역시 북구 대자로 87', 주력상품 '닭'. 데이터기준일자 2021-10-06. 광주광역시 북구의 운암시장(광주광역시 북구 대자로 87)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gwangju Poultry",
+          "products": [
+            "Chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-25ced0e83a253a89-jeil-butcher-restaurant",
+      "marketId": "kr-25ced0e83a253a89",
+      "name": "제일식육식당",
+      "category": "meat",
+      "products": [
+        "한우,암소,돼지고기"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 대자로 87",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '운암시장', 시군구 '북구', 점포명 '제일식육식당', 도로명주소 '광주광역시 북구 대자로 87', 주력상품 '한우,암소,돼지고기'. 데이터기준일자 2021-10-06. 광주광역시 북구의 운암시장(광주광역시 북구 대자로 87)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jeil Butcher Restaurant",
+          "products": [
+            "Korean beef; cow beef; pork"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-749e1de0fc5e1c9d-baegun-sanghoe",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "name": "백운상회",
+      "category": "seafood",
+      "products": [
+        "홍어"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로 238",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동시장', 시군구 '서구', 점포명 '백운상회', 도로명주소 '광주광역시 서구 천변좌로 238', 주력상품 '홍어'. 데이터기준일자 2021-09-06. 광주광역시 서구의 광주양동시장(광주광역시 서구 천변좌로 238)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Baegun Sanghoe",
+          "products": [
+            "Skate"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-749e1de0fc5e1c9d-yangdong-sanghoe",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "name": "양동상회",
+      "category": "seafood",
+      "products": [
+        "홍어,빙어"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로 238",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동시장', 시군구 '서구', 점포명 '양동상회', 도로명주소 '광주광역시 서구 천변좌로 238', 주력상품 '홍어,빙어'. 데이터기준일자 2021-09-06. 광주광역시 서구의 광주양동시장(광주광역시 서구 천변좌로 238)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yangdong Sanghoe",
+          "products": [
+            "Skate; pond smelt"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-749e1de0fc5e1c9d-jonga-sanghoe",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "name": "종아상회",
+      "category": "seafood",
+      "products": [
+        "홍어,굴비,해산물"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로 238",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동시장', 시군구 '서구', 점포명 '종아상회', 도로명주소 '광주광역시 서구 천변좌로 238', 주력상품 '홍어,굴비,해산물'. 데이터기준일자 2021-09-06. 광주광역시 서구의 광주양동시장(광주광역시 서구 천변좌로 238)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jonga Sanghoe",
+          "products": [
+            "Skate; dried yellow croaker; seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-277b90ac81e843d2-taegwang-sewing-machines",
+      "marketId": "kr-277b90ac81e843d2",
+      "name": "태광미싱",
+      "category": "home",
+      "products": [
+        "각종미싱, 판매수리"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로 243 양동복개상가 1층",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동복개상가', 시군구 '서구', 점포명 '태광미싱', 도로명주소 '광주광역시 서구 천변좌로 243 양동복개상가 1층', 주력상품 '각종미싱, 판매수리'. 데이터기준일자 2021-08-02. 광주광역시 서구의 양동복개상가(광주광역시 서구 천변좌로 243)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Taegwang Sewing Machines",
+          "products": [
+            "Sewing machines; sales and repairs"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-277b90ac81e843d2-mudeung-vinyl-supplies",
+      "marketId": "kr-277b90ac81e843d2",
+      "name": "무등비니루",
+      "category": "home",
+      "products": [
+        "비닐, 포장용테이프"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로 243 양동복개상가 1층",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동복개상가', 시군구 '서구', 점포명 '무등비니루', 도로명주소 '광주광역시 서구 천변좌로 243 양동복개상가 1층', 주력상품 '비닐, 포장용테이프'. 데이터기준일자 2021-08-02. 광주광역시 서구의 양동복개상가(광주광역시 서구 천변좌로 243)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mudeung Vinyl Supplies",
+          "products": [
+            "Plastic film; packaging tape"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a3d83bdfe0002a52-stall-15-sanghoe",
+      "marketId": "kr-a3d83bdfe0002a52",
+      "name": "15호상회",
+      "category": "seafood",
+      "products": [
+        "갈치"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로246번길 16 에이동 1층 206 15호상회",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동수산시장', 시군구 '서구', 점포명 '15호상회', 도로명주소 '광주광역시 서구 천변좌로246번길 16 에이동 1층 206 15호상회', 주력상품 '갈치'. 데이터기준일자 2021-09-02. 광주광역시 서구의 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Stall 15 Sanghoe",
+          "products": [
+            "Cutlassfish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a3d83bdfe0002a52-stall-17-sanghoe",
+      "marketId": "kr-a3d83bdfe0002a52",
+      "name": "17호상회",
+      "category": "seafood",
+      "products": [
+        "갈치"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로246번길 16(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동수산시장', 시군구 '서구', 점포명 '17호상회', 도로명주소 '광주광역시 서구 천변좌로246번길 16(양동)', 주력상품 '갈치'. 데이터기준일자 2021-09-02. 광주광역시 서구의 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Stall 17 Sanghoe",
+          "products": [
+            "Cutlassfish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a3d83bdfe0002a52-stall-63-sanghoe",
+      "marketId": "kr-a3d83bdfe0002a52",
+      "name": "63호상회",
+      "category": "seafood",
+      "products": [
+        "갈치"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로246번길 16(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동수산시장', 시군구 '서구', 점포명 '63호상회', 도로명주소 '광주광역시 서구 천변좌로246번길 16(양동)', 주력상품 '갈치'. 데이터기준일자 2021-09-02. 광주광역시 서구의 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Stall 63 Sanghoe",
+          "products": [
+            "Cutlassfish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a3d83bdfe0002a52-stall-72-sanghoe",
+      "marketId": "kr-a3d83bdfe0002a52",
+      "name": "72호상회",
+      "category": "seafood",
+      "products": [
+        "갈치"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로246번길 16(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동수산시장', 시군구 '서구', 점포명 '72호상회', 도로명주소 '광주광역시 서구 천변좌로246번길 16(양동)', 주력상품 '갈치'. 데이터기준일자 2021-09-02. 광주광역시 서구의 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Stall 72 Sanghoe",
+          "products": [
+            "Cutlassfish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a3d83bdfe0002a52-stall-82-sanghoe",
+      "marketId": "kr-a3d83bdfe0002a52",
+      "name": "82호상회",
+      "category": "seafood",
+      "products": [
+        "갈치"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 천변좌로246번길 16(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동수산시장', 시군구 '서구', 점포명 '82호상회', 도로명주소 '광주광역시 서구 천변좌로246번길 16(양동)', 주력상품 '갈치'. 데이터기준일자 2021-09-02. 광주광역시 서구의 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Stall 82 Sanghoe",
+          "products": [
+            "Cutlassfish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-bf1939d3720ca0c2-sinbal-cheonguk",
+      "marketId": "kr-bf1939d3720ca0c2",
+      "name": "신발천국",
+      "category": "clothing",
+      "products": [
+        "신발"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 경열로 144",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동경열로시장', 시군구 '서구', 점포명 '신발천국', 도로명주소 '광주광역시 서구 경열로 144', 주력상품 '신발'. 데이터기준일자 2021-08-09. 광주광역시 서구의 양동경열로시장(광주광역시 서구 경열로 140-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinbal Cheonguk",
+          "products": [
+            "Shoes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-bf1939d3720ca0c2-yeongyang-jokbal",
+      "marketId": "kr-bf1939d3720ca0c2",
+      "name": "영양족발",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "족발"
+      ],
+      "address": "광주광역시 서구 경열로 138",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동경열로시장', 시군구 '서구', 점포명 '영양족발', 도로명주소 '광주광역시 서구 경열로 138', 주력상품 '족발'. 데이터기준일자 2021-08-09. 광주광역시 서구의 양동경열로시장(광주광역시 서구 경열로 140-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongyang Jokbal",
+          "products": [],
+          "menu": [
+            "Braised pork trotters"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-bf1939d3720ca0c2-hyeongje-foods",
+      "marketId": "kr-bf1939d3720ca0c2",
+      "name": "형제식품",
+      "category": "grocery",
+      "products": [
+        "두부"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 경열로 140-1",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동경열로시장', 시군구 '서구', 점포명 '형제식품', 도로명주소 '광주광역시 서구 경열로 140-1', 주력상품 '두부'. 데이터기준일자 2021-08-09. 광주광역시 서구의 양동경열로시장(광주광역시 서구 경열로 140-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hyeongje Foods",
+          "products": [
+            "Tofu"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-bf1939d3720ca0c2-ibul-mart",
+      "marketId": "kr-bf1939d3720ca0c2",
+      "name": "이불마트",
+      "category": "home",
+      "products": [
+        "이불"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 경열로 142",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동경열로시장', 시군구 '서구', 점포명 '이불마트', 도로명주소 '광주광역시 서구 경열로 142', 주력상품 '이불'. 데이터기준일자 2021-08-09. 광주광역시 서구의 양동경열로시장(광주광역시 서구 경열로 140-1)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ibul Mart",
+          "products": [
+            "Bedding"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a9acdb94d25565a1-seoul-center",
+      "marketId": "kr-a9acdb94d25565a1",
+      "name": "서울센터",
+      "category": "home",
+      "products": [
+        "각종 공구"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 독립로 205(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동산업용품시장', 시군구 '서구', 점포명 '서울센터', 도로명주소 '광주광역시 서구 독립로 205(양동)', 주력상품 '각종 공구'. 데이터기준일자 2021-09-09. 광주광역시 서구의 양동산업용품시장(광주광역시 서구 독립로 205)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seoul Center",
+          "products": [
+            "Assorted tools"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a9acdb94d25565a1-gugil-saw-and-engine",
+      "marketId": "kr-a9acdb94d25565a1",
+      "name": "국일톱엔진",
+      "category": "home",
+      "products": [
+        "예초기톱"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 독립로 205(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동산업용품시장', 시군구 '서구', 점포명 '국일톱엔진', 도로명주소 '광주광역시 서구 독립로 205(양동)', 주력상품 '예초기톱'. 데이터기준일자 2021-09-09. 광주광역시 서구의 양동산업용품시장(광주광역시 서구 독립로 205)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gugil Saw and Engine",
+          "products": [
+            "Brush-cutter saws"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a9acdb94d25565a1-hanil-general-supplies",
+      "marketId": "kr-a9acdb94d25565a1",
+      "name": "한일종합상사",
+      "category": "home",
+      "products": [
+        "각종 공구"
+      ],
+      "menu": [],
+      "address": "광주광역시 서구 독립로 205(양동)",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '양동산업용품시장', 시군구 '서구', 점포명 '한일종합상사', 도로명주소 '광주광역시 서구 독립로 205(양동)', 주력상품 '각종 공구'. 데이터기준일자 2021-09-09. 광주광역시 서구의 양동산업용품시장(광주광역시 서구 독립로 205)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanil General Supplies",
+          "products": [
+            "Assorted tools"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-be1771a923599811-namyang-poultry",
+      "marketId": "kr-be1771a923599811",
+      "name": "남양닭집",
+      "category": "meat",
+      "products": [
+        "닭"
+      ],
+      "menu": [],
+      "address": "광주광역시 동구 제봉로 17번길 13-6",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '남광주해뜨는시장', 시군구 '동구', 점포명 '남양닭집', 도로명주소 '광주광역시 동구 제봉로 17번길 13-6', 주력상품 '닭'. 데이터기준일자 2021-08-17. 광주광역시 동구의 남광주해뜨는시장(광주광역시 동구 제봉로17번길 13-6)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namyang Poultry",
+          "products": [
+            "Chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-be1771a923599811-eunju-poultry",
+      "marketId": "kr-be1771a923599811",
+      "name": "은주닭집",
+      "category": "meat",
+      "products": [
+        "닭"
+      ],
+      "menu": [],
+      "address": "광주광역시 동구 제봉로 17번길 13-6",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '남광주해뜨는시장', 시군구 '동구', 점포명 '은주닭집', 도로명주소 '광주광역시 동구 제봉로 17번길 13-6', 주력상품 '닭'. 데이터기준일자 2021-08-17. 광주광역시 동구의 남광주해뜨는시장(광주광역시 동구 제봉로17번길 13-6)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunju Poultry",
+          "products": [
+            "Chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-be1771a923599811-yuri-rice-cakes",
+      "marketId": "kr-be1771a923599811",
+      "name": "유리떡집",
+      "category": "food",
+      "products": [
+        "떡,한과,유과,강정,약과"
+      ],
+      "menu": [],
+      "address": "광주광역시 동구 제봉로 17번길 13-6",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '남광주해뜨는시장', 시군구 '동구', 점포명 '유리떡집', 도로명주소 '광주광역시 동구 제봉로 17번길 13-6', 주력상품 '떡,한과,유과,강정,약과'. 데이터기준일자 2021-08-17. 광주광역시 동구의 남광주해뜨는시장(광주광역시 동구 제봉로17번길 13-6)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yuri Rice Cakes",
+          "products": [
+            "Rice cakes; traditional sweets; puffed rice sweets; rice crisps; honey cookies"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-be1771a923599811-namgwangju-imported-meat-shop-stall-104",
+      "marketId": "kr-be1771a923599811",
+      "name": "남광주수입고기전문점 104호",
+      "category": "meat",
+      "products": [
+        "LA갈비,등심,부채살,삼겹살"
+      ],
+      "menu": [],
+      "address": "광주광역시 동구 제봉로 17번길 13-6",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '남광주해뜨는시장', 시군구 '동구', 점포명 '남광주수입고기전문점 104호', 도로명주소 '광주광역시 동구 제봉로 17번길 13-6', 주력상품 'LA갈비,등심,부채살,삼겹살'. 데이터기준일자 2021-08-17. 광주광역시 동구의 남광주해뜨는시장(광주광역시 동구 제봉로17번길 13-6)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Namgwangju Imported Meat Shop, Stall 104",
+          "products": [
+            "LA-style short ribs; sirloin; flat iron steak; pork belly"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a14443b42f35ad7a-boguk-automotive-tools",
+      "marketId": "kr-a14443b42f35ad7a",
+      "name": "보국자동차정비공구",
+      "category": "home",
+      "products": [
+        "각종 공구"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중흥로 154",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '중흥시장', 시군구 '북구', 점포명 '보국자동차정비공구', 도로명주소 '광주광역시 북구 중흥로 154', 주력상품 '각종 공구'. 데이터기준일자 2021-11-16. 광주광역시 북구의 중흥시장(광주광역시 북구 중흥로 154)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Boguk Automotive Tools",
+          "products": [
+            "Assorted tools"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a14443b42f35ad7a-jungheung-interior-decoration",
+      "marketId": "kr-a14443b42f35ad7a",
+      "name": "중흥실내장식",
+      "category": "home",
+      "products": [
+        "실내 벽지"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중흥로 154",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '중흥시장', 시군구 '북구', 점포명 '중흥실내장식', 도로명주소 '광주광역시 북구 중흥로 154', 주력상품 '실내 벽지'. 데이터기준일자 2021-11-16. 광주광역시 북구의 중흥시장(광주광역시 북구 중흥로 154)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungheung Interior Decoration",
+          "products": [
+            "Interior wallpaper"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a14443b42f35ad7a-jungheung-bicycles",
+      "marketId": "kr-a14443b42f35ad7a",
+      "name": "중흥자전거",
+      "category": "other",
+      "products": [
+        "자전거"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중흥로 154",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '중흥시장', 시군구 '북구', 점포명 '중흥자전거', 도로명주소 '광주광역시 북구 중흥로 154', 주력상품 '자전거'. 데이터기준일자 2021-11-16. 광주광역시 북구의 중흥시장(광주광역시 북구 중흥로 154)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungheung Bicycles",
+          "products": [
+            "Bicycles"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a14443b42f35ad7a-mudeung-sangsa",
+      "marketId": "kr-a14443b42f35ad7a",
+      "name": "무등상사",
+      "category": "services",
+      "products": [
+        "에어컨 자재 수리"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중흥로 154",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '중흥시장', 시군구 '북구', 점포명 '무등상사', 도로명주소 '광주광역시 북구 중흥로 154', 주력상품 '에어컨 자재 수리'. 데이터기준일자 2021-11-16. 광주광역시 북구의 중흥시장(광주광역시 북구 중흥로 154)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mudeung Sangsa",
+          "products": [
+            "Air-conditioner parts and repairs"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-a14443b42f35ad7a-manna-supermarket-and-snacks",
+      "marketId": "kr-a14443b42f35ad7a",
+      "name": "맛나수퍼분식",
+      "category": "grocery",
+      "products": [
+        "음료수,과자"
+      ],
+      "menu": [],
+      "address": "광주광역시 북구 중흥로 154",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2021",
+      "evidence": "공개 CSV의 시장명 '중흥시장', 시군구 '북구', 점포명 '맛나수퍼분식', 도로명주소 '광주광역시 북구 중흥로 154', 주력상품 '음료수,과자'. 데이터기준일자 2021-11-16. 광주광역시 북구의 중흥시장(광주광역시 북구 중흥로 154)와 대조한 시장 소속이며, 자료 조회일은 현재 영업 확인일이 아님.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Manna Supermarket and Snacks",
+          "products": [
+            "Beverages; snacks"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-seogwipo-dajeongine",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "다정이네 올레시장 본점",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "김밥",
+        "꼬마김밥",
+        "참치김밥",
+        "치즈김밥"
+      ],
+      "address": "제주특별자치도 서귀포시 동문로 59-1",
+      "phone": "070-8900-8070",
+      "source": {
+        "title": "제주관광공사 VISIT JEJU — 다정이네 올레시장 본점",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012717"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "제주관광공사 개별 소개에서 서귀포 매일올레시장 소속, 제주특별자치도 서귀포시 동문로 59-1, 메뉴 김밥·꼬마김밥·참치김밥·치즈김밥를 명시한다. 서귀포시 소재 서귀포매일올레시장(기준 주소 중앙로 62번길 18)과 대조했다. 게시·수정일을 확정하지 못해 연도와 현재 영업 여부는 추정하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dajeongine Olle Market Main Branch",
+          "products": [],
+          "menu": [
+            "Gimbap",
+            "Mini gimbap",
+            "Tuna gimbap",
+            "Cheese gimbap"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-seogwipo-swimeongga",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "쉬멍가",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "우도땅콩아이스크림",
+        "생과일주스",
+        "아포가토"
+      ],
+      "address": "제주특별자치도 서귀포시 중정로73번길 9",
+      "phone": "064-732-0277",
+      "source": {
+        "title": "제주관광공사 VISIT JEJU — 쉬멍가",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012727"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "제주관광공사 개별 소개에서 서귀포 매일올레시장 소속, 제주특별자치도 서귀포시 중정로73번길 9, 메뉴 우도땅콩아이스크림·생과일주스·아포가토를 명시한다. 서귀포시 소재 서귀포매일올레시장(기준 주소 중앙로 62번길 18)과 대조했다. 게시·수정일을 확정하지 못해 연도와 현재 영업 여부는 추정하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Swimeongga",
+          "products": [],
+          "menu": [
+            "Udo peanut ice cream",
+            "Fresh fruit juice",
+            "Affogato"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-seogwipo-vite-vite",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "비테비테",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "왕오징어 철판버터구이",
+        "흑돼지 철판구이",
+        "문어꼬치"
+      ],
+      "address": "제주특별자치도 서귀포시 중앙로54번길 38",
+      "phone": "0507-1383-8218",
+      "source": {
+        "title": "제주관광공사 VISIT JEJU — 비테비테",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000013058"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "제주관광공사 개별 소개에서 서귀포 매일올레시장 소속, 제주특별자치도 서귀포시 중앙로54번길 38, 메뉴 왕오징어 철판버터구이·흑돼지 철판구이·문어꼬치를 명시한다. 서귀포시 소재 서귀포매일올레시장(기준 주소 중앙로 62번길 18)과 대조했다. 게시·수정일을 확정하지 못해 연도와 현재 영업 여부는 추정하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Vite Vite",
+          "products": [],
+          "menu": [
+            "Butter-grilled giant squid",
+            "Griddle-grilled black pork",
+            "Octopus skewers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-seogwipo-gepan-five-minutes",
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "게판5분전",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "딱새우회",
+        "부채새우찜",
+        "모듬회",
+        "모듬해산물",
+        "모듬찜"
+      ],
+      "address": "제주특별자치도 서귀포시 중앙로54번길 35",
+      "phone": "064-762-8522",
+      "source": {
+        "title": "제주관광공사 VISIT JEJU — 게판5분전",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012728"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "제주관광공사 개별 소개에서 서귀포 매일올레시장 소속, 제주특별자치도 서귀포시 중앙로54번길 35, 메뉴 딱새우회·부채새우찜·모듬회·모듬해산물·모듬찜를 명시한다. 서귀포시 소재 서귀포매일올레시장(기준 주소 중앙로 62번길 18)과 대조했다. 게시·수정일을 확정하지 못해 연도와 현재 영업 여부는 추정하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gepan 5 Bun Jeon",
+          "products": [],
+          "menu": [
+            "Raw ttaksaeu shrimp",
+            "Steamed slipper lobster",
+            "Assorted raw fish",
+            "Assorted seafood",
+            "Assorted steamed seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-jeonju-nambu-jo-jeomrye",
+      "marketId": "kr-520f9403b2dba5a8",
+      "name": "조점례남문피순대",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "피순대",
+        "순대국밥"
+      ],
+      "address": "전주시 완산구 풍남문2길 39",
+      "source": {
+        "title": "전주시 문화관광 — 전주 순대 맛집 소개",
+        "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000038&dataSid=16133&paging=ok&startPage=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "전주시 문화관광 글이 남부시장 내 조점례남문피순대와 전주시 완산구 풍남문2길 39 및 피순대·순대국밥를 함께 소개한다. 전주시 완산구의 전주남부시장(풍남문1길19-3)으로 식별했으며 글의 시장 밖 식당은 제외했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jo Jeomrye Nammun Blood Sausage",
+          "products": [],
+          "menu": [
+            "Blood sausage",
+            "Blood sausage rice soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-jeonju-nambu-yetnal",
+      "marketId": "kr-520f9403b2dba5a8",
+      "name": "옛날피순대",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "순대국밥",
+        "머리국밥",
+        "암뽕국밥",
+        "피순대",
+        "모듬고기"
+      ],
+      "address": "전주시 완산구 풍남문2길 63",
+      "source": {
+        "title": "전주시 문화관광 — 전주 순대 맛집 소개",
+        "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000038&dataSid=16133&paging=ok&startPage=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "전주시 문화관광 글이 남부시장 내 옛날피순대와 전주시 완산구 풍남문2길 63 및 순대국밥·머리국밥·암뽕국밥·피순대·모듬고기를 함께 소개한다. 전주시 완산구의 전주남부시장(풍남문1길19-3)으로 식별했으며 글의 시장 밖 식당은 제외했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yetnal Blood Sausage",
+          "products": [],
+          "menu": [
+            "Blood sausage rice soup",
+            "Pork head rice soup",
+            "Pork womb rice soup",
+            "Blood sausage",
+            "Assorted meat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-geumjeong",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "금정청과",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 1호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 1호: 금정청과, 취급품목 채소. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumjeong Produce",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-geogeum",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "거금상회",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 2호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 2호: 거금상회, 취급품목 채소. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geogeum Sanghoe",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-goheung-vegetables",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "고흥야채",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 3호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 3호: 고흥야채, 취급품목 채소. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Goheung Vegetables",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-goheung-vegetables-2",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "고흥야채2",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 4호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 4호: 고흥야채2, 취급품목 채소. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Goheung Vegetables 2",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-seongnim",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "성림상회",
+      "category": "produce",
+      "products": [
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 5호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 5호: 성림상회, 취급품목 채소. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seongnim Sanghoe",
+          "products": [
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-goheung-balpo",
+      "marketId": "kr-3e45748208af5f42",
+      "name": "발포상회",
+      "category": "seafood",
+      "products": [
+        "반건조 생선",
+        "생선구이"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "어물전 7호",
+      "sourceYear": "2020",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "고흥군 고흥전통시장 점포정보의 어물전 7호: 발포상회, 취급품목 반건조 생선·생선구이. 고흥군 고흥읍 소재 시장으로 대조했고 기준 시장주소 시장길 1을 개별 점포주소로 전용하지 않았다. 페이지 최종수정 2020-11-26이며 현재 영업 확인 자료가 아니다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Balpo Sanghoe",
+          "products": [
+            "Semi-dried fish",
+            "Grilled fish"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-changwon-myeongseo-dubu-nara",
+      "marketId": "kr-2914234273979e8a",
+      "name": "두부나라",
+      "category": "grocery",
+      "products": [
+        "손두부"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "2-08-02",
+      "phone": "055-288-0752",
+      "source": {
+        "title": "명서전통시장 상인회 — 두부나라 점포안내",
+        "url": "https://msmarket.kr/board/view.php?id=s21&uniq=125"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "명서전통시장 상인회 점포안내: 두부나라, 위치 2-08-02, 취급품목 손두부. 사이트 시장주소는 경상남도 창원시 의창구 원이대로 189번길 37-3이며, 같은 창원시 의창구 원이대로189번길의 기준 명서시장(42)과 대조했다. 개별 점포주소와 게시연도는 미확인.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dubu Nara",
+          "products": [
+            "Handmade tofu"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-changwon-myeongseo-duck-wings",
+      "marketId": "kr-2914234273979e8a",
+      "name": "명서오리날개튀김",
+      "category": "food",
+      "products": [
+        "오리"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "2-11-01",
+      "phone": "055-277-5289",
+      "source": {
+        "title": "명서전통시장 상인회 — 명서오리날개튀김 점포안내",
+        "url": "https://msmarket.kr/board/view.php?id=s21&uniq=273"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "명서전통시장 상인회 점포안내: 명서오리날개튀김, 위치 2-11-01, 취급품목 오리. 사이트 시장주소는 경상남도 창원시 의창구 원이대로 189번길 37-3이며, 같은 창원시 의창구 원이대로189번길의 기준 명서시장(42)과 대조했다. 개별 점포주소와 게시연도는 미확인.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Myeongseo Duck Wing Fries",
+          "products": [
+            "Duck"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-changwon-myeongseo-geumsan-ginseng",
+      "marketId": "kr-2914234273979e8a",
+      "name": "금산인삼",
+      "category": "produce",
+      "products": [
+        "인삼류",
+        "채소"
+      ],
+      "menu": [],
+      "address": null,
+      "stall": "1-3-05",
+      "source": {
+        "title": "명서전통시장 상인회 — 금산인삼 점포안내",
+        "url": "https://msmarket.kr/board/view.php?id=s21&uniq=68"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "명서전통시장 상인회 점포안내: 금산인삼, 위치 1-3-05, 취급품목 인삼류·채소. 금산인삼의 채소는 점포 인사말에 명시된다. 사이트 시장주소는 경상남도 창원시 의창구 원이대로 189번길 37-3이며, 같은 창원시 의창구 원이대로189번길의 기준 명서시장(42)과 대조했다. 개별 점포주소와 게시연도는 미확인.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumsan Ginseng",
+          "products": [
+            "Ginseng",
+            "Vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-andong-gu-wonjo",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "name": "원조안동찜닭 본점",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "안동찜닭"
+      ],
+      "address": "경상북도 안동시 번영1길 47",
+      "phone": "054-855-8903",
+      "source": {
+        "title": "한국관광공사 — K-로컬 미식여행 33선: 안동찜닭",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=38787114-54e2-4271-8a4f-6d877e527b16"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "한국관광공사 해당 점포 항목이 안동구시장 내 위치, 경상북도 안동시 번영1길 47, 메뉴 안동찜닭를 명시한다. 경상북도 안동시 안동구시장(번영1길 55)과 대조했다. 같은 글의 효자통닭은 시장 내부 표기가 없어 제외했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Original Andong Jjimdak Main Branch",
+          "products": [],
+          "menu": [
+            "Andong-style soy-braised chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-andong-gu-sinsegye",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "name": "안동신세계찜닭",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "안동찜닭",
+        "조림닭",
+        "통닭류"
+      ],
+      "address": "경상북도 안동시 번영길 10",
+      "phone": "054-859-5484",
+      "source": {
+        "title": "한국관광공사 — K-로컬 미식여행 33선: 안동찜닭",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=38787114-54e2-4271-8a4f-6d877e527b16"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "한국관광공사 해당 점포 항목이 안동구시장 내 위치, 경상북도 안동시 번영길 10, 메뉴 안동찜닭·조림닭·통닭류를 명시한다. 경상북도 안동시 안동구시장(번영1길 55)과 대조했다. 같은 글의 효자통닭은 시장 내부 표기가 없어 제외했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Andong Sinsegye Jjimdak",
+          "products": [],
+          "menu": [
+            "Andong-style soy-braised chicken",
+            "Reduced-sauce braised chicken",
+            "Whole chicken dishes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-daejeon-munchang-gamja-bawigol",
+      "marketId": "kr-bc3f1820750120f4",
+      "name": "감자바위골",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "칼국수",
+        "수제비",
+        "감자전",
+        "수육"
+      ],
+      "address": null,
+      "sourceYear": "2026",
+      "source": {
+        "title": "대전관광 — 동네 구석구석: 중구 문창동·부사동 (2026-09-01)",
+        "url": "https://daejeontour.co.kr/find_djt/11"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "대전관광 2026-09-01 기사에서 대전 중구 문창전통시장 내 감자바위골이라고 명시하고 주 메뉴 칼국수·수제비·감자전·수육을 열거한다. 중구 문창동 소재 기준 문창전통시장과 대조했다. 주변 부사홈런시장 및 시장 사이 식당은 자동 귀속하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gamja Bawigol",
+          "products": [],
+          "menu": [
+            "Knife-cut noodle soup",
+            "Hand-torn dough soup",
+            "Potato pancake",
+            "Boiled pork"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-sejong-sijang-gamjatang",
+      "marketId": "kr-1af727e2cccf2451",
+      "name": "시장감자탕",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "감자탕",
+        "뼈다귀해장국",
+        "오징어볶음",
+        "전"
+      ],
+      "address": "세종 조치원읍 조치원로 30-8(세종전통시장 내)",
+      "phone": "044-862-6513",
+      "sourceYear": "2023",
+      "sourceAccess": "search-index-only",
+      "source": {
+        "title": "세종시 시정소식지 — 세종사람들: 시장감자탕 이야기 (2023-09-25)",
+        "url": "https://news.sejong.go.kr/news/articleViewAmp.html?idxno=3654"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "세종시 시정소식지 2023-09-25 기사 검색 색인이 시장감자탕의 조치원읍 주소와 세종전통시장 내 소속, 감자탕·뼈다귀해장국·오징어볶음·전 및 공개 업소 전화번호를 명시한다. 조치원읍 기준 세종전통시장과 대조했다. 원문 열람은 HTTP 403으로 차단되어 우회하지 않았으며 검색 색인만 확인했다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sijang Gamjatang",
+          "products": [],
+          "menu": [
+            "Pork bone stew",
+            "Pork bone soup",
+            "Stir-fried squid",
+            "Savory pancakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-eunha-jeotgal",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "은하젓갈",
+      "category": "grocery",
+      "products": [
+        "젓갈"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '은하젓갈', 주요품목 '젓갈'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Eunha Jeotgal",
+          "products": [
+            "Salted fermented seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-jihyene-bunsik",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "지혜네분식",
+      "category": "food",
+      "products": [],
+      "menu": [
+        "팥죽, 국수"
+      ],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '지혜네분식', 주요품목 '팥죽, 국수'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jihyene Bunsik",
+          "products": [],
+          "menu": [
+            "Red bean porridge; noodles"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-so-it-so",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "소잇소",
+      "category": "meat",
+      "products": [
+        "식육"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '소잇소', 주요품목 '식육'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "So It So",
+          "products": [
+            "Meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-seonghyeon-poultry",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "성현닭집",
+      "category": "meat",
+      "products": [
+        "생닭"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '성현닭집', 주요품목 '생닭'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seonghyeon Poultry",
+          "products": [
+            "Raw chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-pyeonghwa-sanghoe",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "평화상회",
+      "category": "grocery",
+      "products": [
+        "새우젓, 젓갈류"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '평화상회', 주요품목 '새우젓, 젓갈류'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Pyeonghwa Sanghoe",
+          "products": [
+            "Salted fermented shrimp; salted fermented seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-sae-bangatgan",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "새방앗간",
+      "category": "food",
+      "products": [
+        "떡"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '새방앗간', 주요품목 '떡'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sae Mill",
+          "products": [
+            "Rice cakes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-kkokko-poultry",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "꼬꼬닭집",
+      "category": "meat",
+      "products": [
+        "닭고기"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '꼬꼬닭집', 주요품목 '닭고기'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kkokko Poultry",
+          "products": [
+            "Chicken"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-tokkine-foods",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "토끼네식품",
+      "category": "produce",
+      "products": [
+        "농산물"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '토끼네식품', 주요품목 '농산물'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Tokkine Foods",
+          "products": [
+            "Agricultural produce"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-gochang-sanghoe",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "고창상회",
+      "category": "produce",
+      "products": [
+        "과일,채소"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '고창상회', 주요품목 '과일,채소'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gochang Sanghoe",
+          "products": [
+            "Fruit; vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-nangsan-sanghoe",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "낭산상회",
+      "category": "produce",
+      "products": [
+        "과일,채소"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '낭산상회', 주요품목 '과일,채소'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nangsan Sanghoe",
+          "products": [
+            "Fruit; vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-hwaji-fruit",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "화지청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '화지청과', 주요품목 '과일'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hwaji Fruit",
+          "products": [
+            "Fruit"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-noksaek-fruit",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "녹색청과",
+      "category": "produce",
+      "products": [
+        "과실및채소"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '녹색청과', 주요품목 '과실및채소'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Noksaek Fruit",
+          "products": [
+            "Fruit and vegetables"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-geumseong-butcher",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "금성정육점",
+      "category": "meat",
+      "products": [
+        "식육"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '금성정육점', 주요품목 '식육'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumseong Butcher",
+          "products": [
+            "Meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-daeheung-meat",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "대흥축산",
+      "category": "meat",
+      "products": [
+        "식육"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '대흥축산', 주요품목 '식육'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeheung Meat",
+          "products": [
+            "Meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-hanu-butcher",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "한우정육점",
+      "category": "meat",
+      "products": [
+        "식육"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '한우정육점', 주요품목 '식육'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanu Butcher",
+          "products": [
+            "Meat"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-hanseong-produce",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "한성농산",
+      "category": "grocery",
+      "products": [
+        "고추가루,마늘,깨"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '한성농산', 주요품목 '고추가루,마늘,깨'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanseong Produce",
+          "products": [
+            "Chili powder; garlic; sesame seeds"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-somang-sanghoe",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "소망상회",
+      "category": "produce",
+      "products": [
+        "채소,인삼"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '소망상회', 주요품목 '채소,인삼'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Somang Sanghoe",
+          "products": [
+            "Vegetables; ginseng"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-geumgang-jeotgal",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "금강젓갈집",
+      "category": "grocery",
+      "products": [
+        "젓갈류"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '금강젓갈집', 주요품목 '젓갈류'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumgang Jeotgal",
+          "products": [
+            "Salted fermented seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-donghun-jeotgal",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "동훈젓갈마을",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '동훈젓갈마을', 주요품목 '건어물'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Donghun Jeotgal Maeul",
+          "products": [
+            "Dried seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-myeongjin-kitchenware",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "명진기물",
+      "category": "home",
+      "products": [
+        "그릇"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '명진기물', 주요품목 '그릇'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Myeongjin Kitchenware",
+          "products": [
+            "Dishes"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-ganggyeong-daeheung-haedong-sanghoe",
+      "marketId": "kr-c966b04e1b47c485",
+      "name": "해동상회",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "menu": [],
+      "address": null,
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "sourceYear": "2024",
+      "evidence": "충청남도 2024-07-31 점포 CSV의 시장명 '강경대흥시장', 점포명 '해동상회', 주요품목 '건어물'. 논산시 관광안내가 강경대흥시장을 논산시 강경읍으로 명시하여 기준 시장(충청남도 논산시 강경읍 대흥로 23-1)과 시장명·도시를 대조했다. CSV에 개별 점포주소가 없어 미입력했으며 자료 기준일 이후 영업은 확인하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Haedong Sanghoe",
+          "products": [
+            "Dried seafood"
+          ],
+          "menu": []
+        }
+      }
+    },
+    {
+      "id": "regions-danyang-gugyeongdang",
+      "marketId": "kr-6678b712779b7ce3",
+      "name": "구경당",
+      "category": "food",
+      "products": [
+        "마늘빵",
+        "구움과자",
+        "초콜릿바",
+        "초콜릿세트"
+      ],
+      "menu": [],
+      "address": "충북 단양군 단양읍 도전5길 28",
+      "source": {
+        "title": "한국관광공사 디지털 관광주민증 — 구경당",
+        "url": "https://korean.visitkorea.or.kr/dgtourcard/biz/mbrb/mbrbPtcl.do?mbrbId=54c6905f-ed46-11ed-8f10-0242ac130002"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "한국관광공사 디지털 관광주민증의 구경당 항목: 관리 단양구경시장협동조합, 충북 단양군 단양읍 도전5길 28. 공식 상품 이미지 대체텍스트에 구경당 마늘빵·구움과자·초콜릿바·초콜릿세트가 명시된다. 기준 단양구경시장(단양인정시장)의 단양읍 도전5길 31과 시장명·군·도로를 대조했다. 이미지 자체는 복제하지 않았다.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gugyeongdang",
+          "products": [
+            "Garlic bread",
+            "Baked sweets",
+            "Chocolate bars",
+            "Chocolate gift sets"
+          ],
+          "menu": []
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-27598ab410f1dc21",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '송정5일시장'와 광산구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 송정5일시장(광주광역시 광산구 광산로30번길 65). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 광산구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-981829499bdb385f",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '비아5일시장'와 광산구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 비아5일시장(광주광역시 광산구 비아중앙로 26-1). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 광산구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-65c8c2fbbd346a27",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '우산월곡시장'와 광산구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 월곡시장(광주광역시 광산구 사암로 300). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 광산구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-950a1459533d7428",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '1913송정역시장'와 광산구 소재 주소가 확인되는 4개 점포만 수록. 기준 시장은 1913송정역시장(송정역전매일시장)(광주광역시 광산구 송정로 8번길 33). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 4 selected shops in the 2021 Gwangju survey, matched using the source market name and its 광산구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-577b503188cdba21",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '송정매일시장'와 광산구 소재 주소가 확인되는 3개 점포만 수록. 기준 시장은 송정매일시장(광주광역시 광산구 송정로 29번길 64). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 3 selected shops in the 2021 Gwangju survey, matched using the source market name and its 광산구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-ffdf170165533546",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '무등시장'와 남구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 무등시장(광주광역시 남구 군분로27). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 남구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-43449f07e2052530",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '두암시장'와 북구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 두암시장(광주광역시 북구 금녕길 23). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 북구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-8e765bc3f7a696a1",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '동부시장'와 북구 소재 주소가 확인되는 3개 점포만 수록. 기준 시장은 동부시장(광주광역시 북구 중문로9번길 39). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 3 selected shops in the 2021 Gwangju survey, matched using the source market name and its 북구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-25ced0e83a253a89",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '운암시장'와 북구 소재 주소가 확인되는 3개 점포만 수록. 기준 시장은 운암시장(광주광역시 북구 대자로 87). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 3 selected shops in the 2021 Gwangju survey, matched using the source market name and its 북구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '양동시장'와 서구 소재 주소가 확인되는 3개 점포만 수록. 기준 시장은 광주양동시장(광주광역시 서구 천변좌로 238). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 3 selected shops in the 2021 Gwangju survey, matched using the source market name and its 서구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-277b90ac81e843d2",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '양동복개상가'와 서구 소재 주소가 확인되는 2개 점포만 수록. 기준 시장은 양동복개상가(광주광역시 서구 천변좌로 243). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 2 selected shops in the 2021 Gwangju survey, matched using the source market name and its 서구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-a3d83bdfe0002a52",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '양동수산시장'와 서구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 양동수산전통시장(광주광역시 서구 천변좌로 246번길 16). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 서구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-bf1939d3720ca0c2",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '양동경열로시장'와 서구 소재 주소가 확인되는 4개 점포만 수록. 기준 시장은 양동경열로시장(광주광역시 서구 경열로 140-1). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 4 selected shops in the 2021 Gwangju survey, matched using the source market name and its 서구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-a9acdb94d25565a1",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '양동산업용품시장'와 서구 소재 주소가 확인되는 3개 점포만 수록. 기준 시장은 양동산업용품시장(광주광역시 서구 독립로 205). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 3 selected shops in the 2021 Gwangju survey, matched using the source market name and its 서구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-be1771a923599811",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '남광주해뜨는시장'와 동구 소재 주소가 확인되는 4개 점포만 수록. 기준 시장은 남광주해뜨는시장(광주광역시 동구 제봉로17번길 13-6). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 4 selected shops in the 2021 Gwangju survey, matched using the source market name and its 동구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-a14443b42f35ad7a",
+      "status": "partial",
+      "source": {
+        "title": "광주광역시 — 전통시장 점포현황 공개 CSV (2021년 조사, 공공데이터포털)",
+        "url": "https://www.data.go.kr/data/15095853/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "광주광역시 2021년 점포조사 중 시장명 '중흥시장'와 북구 소재 주소가 확인되는 5개 점포만 수록. 기준 시장은 중흥시장(광주광역시 북구 중흥로 154). 폐업 표기와 정체·주소·품목 충돌 항목은 제외했으며 전체 점포 목록이 아니다. CSV의 주소를 그대로 사용하며 공유 시장주소는 개별 출입구를 뜻하지 않는다. 2026-10-06은 원문 조회일일 뿐 현재 영업·재고·가격·상품권 사용 가능 여부를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Limited to 5 selected shops in the 2021 Gwangju survey, matched using the source market name and its 북구 location. Entries flagged as closed or with unresolved identity, address or goods conflicts were excluded; this is not a complete directory. Source addresses may be shared market addresses, not individual entrances. Checked on 2026-10-06; current operation, stock, prices and voucher acceptance are unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-18c50a564b9d8824",
+      "status": "partial",
+      "source": {
+        "title": "제주관광공사 VISIT JEJU — 다정이네 올레시장 본점",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012717"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "제주관광공사 개별 소개에서 서귀포시 매일올레시장 소속과 메뉴가 확인되는 4개 점포만 추가했다. 기존 한라통닭은 중복 제외했다. 소개 페이지의 게시·수정일은 확정되지 않았고 2026-10-06은 조회일이다. 현재 영업·메뉴 제공·가격·재고는 미확인이다. 제주 동문시장 세부 시장 구분은 확정하지 못해 추가하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "Four selected shops with explicit Seogwipo Maeil Olle Market membership and menus in Jeju Tourism Organization profiles. Existing Hanla Tongdak was excluded as a duplicate. Publication/update dates were not established; 2026-10-06 is the access date, not confirmation of operation, availability, prices or stock. Jeju Dongmun submarkets were not added because their identities were unresolved."
+        }
+      }
+    },
+    {
+      "marketId": "kr-520f9403b2dba5a8",
+      "status": "partial",
+      "source": {
+        "title": "전주시 문화관광 — 전주 순대 맛집 소개",
+        "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000038&dataSid=16133&paging=ok&startPage=1"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "전주시 문화관광 글에서 남부시장 내부라고 명시한 피순대 점포 2곳만 수록했다. 전주시 완산구 주소로 전주남부시장과 대조했고 시장 밖 식당은 제외했다. 글의 확정 게시연도는 미기입했다. 2026-10-06은 조회일이며 현재 영업·메뉴·가격을 확인한 날짜가 아니다.",
+      "translations": {
+        "en": {
+          "note": "Only two blood-sausage restaurants explicitly located inside Nambu Market in Jeonju's municipal tourism article are included. Wansan-gu addresses match Jeonju Nambu Market; restaurants outside the market were excluded. No unverified publication year is supplied. The 2026-10-06 access date does not confirm current operation, menus or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-3e45748208af5f42",
+      "status": "partial",
+      "source": {
+        "title": "고흥군 — 고흥전통시장 점포정보 (어물전)",
+        "url": "https://www.goheung.go.kr/market/pg/hmMarketList.do?ctgry=1&pageId=economy56"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "고흥군 고흥읍 고흥전통시장 공식 점포정보의 어물전 6곳만 수록했다. A·B동이나 나머지 점포는 조사하지 않았다. 페이지 최종수정일은 2020-11-26이며 sourceYear는 그 표시에 근거한다. 2026-10-06 조회로 현 영업·취급품목·재고가 확인된 것은 아니다. 개별 도로명주소와 좌표는 확인하지 않아 비워 두었다.",
+      "translations": {
+        "en": {
+          "note": "Six stalls from the official Goheung Traditional Market fish-section directory only; buildings A/B and other stalls are not covered. sourceYear follows the page's 2020-11-26 modification date. Access on 2026-10-06 does not establish present operation, goods or stock. Individual street addresses and coordinates were not verified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-2914234273979e8a",
+      "status": "partial",
+      "source": {
+        "title": "명서전통시장 상인회 — 업종별 점포안내",
+        "url": "https://msmarket.kr/board/?id=s21"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "상인회 개별 소개에서 위치번호와 취급품목을 읽을 수 있는 3개 점포만 수록했다. 사이트의 명서전통시장(창원시 의창구 원이대로189번길 37-3)과 기준 명서시장(같은 길 42)을 시장명·시군구·도로로 대조했으며 대표주소를 점포주소로 사용하지 않았다. 페이지 게시·갱신연도는 미확인이다. 2026-10-06은 조회일로 현재 영업·재고·메뉴를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "Three shops with readable stall numbers and goods in the merchant association's profiles. The site's Myeongseo Traditional Market (37-3 Woni-daero 189beon-gil, Uichang-gu, Changwon) is matched to canonical Myeongseo Market (42 on the same road) using name, municipality and road; neither market address is assigned to an individual shop. Publication/update dates are unknown. Access on 2026-10-06 does not confirm current operation, stock or menus."
+        }
+      }
+    },
+    {
+      "marketId": "kr-acf1822c9a9e00b8",
+      "status": "partial",
+      "source": {
+        "title": "한국관광공사 — K-로컬 미식여행 33선: 안동찜닭",
+        "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=38787114-54e2-4271-8a4f-6d877e527b16"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "한국관광공사 글에서 안동시 안동구시장 내부라고 직접 명시한 2개 찜닭점만 수록했다. 시장 외부 효자통닭은 제외했다. 본문에 확정 게시연도가 없어 sourceYear는 생략했다. 2026-10-06은 자료 조회일이며 현재 영업·메뉴·가격은 별도 확인이 필요하다.",
+      "translations": {
+        "en": {
+          "note": "Two chicken restaurants explicitly identified by Korea Tourism Organization as inside Andong Gu Market. Hyoja Tongdak was excluded because market membership was not stated. No verified publication year was available. Checked on 2026-10-06; current operation, menus and prices remain unverified."
+        }
+      }
+    },
+    {
+      "marketId": "kr-bc3f1820750120f4",
+      "status": "partial",
+      "source": {
+        "title": "대전관광 — 동네 구석구석: 중구 문창동·부사동 (2026-09-01)",
+        "url": "https://daejeontour.co.kr/find_djt/11"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2026-09-01 대전관광 기사에서 문창전통시장 내부라고 명시한 감자바위골 1곳만 추가했다. 기존 점포와 중복하지 않으며 인접 부사홈런시장·주변 상권은 제외했다. 점포별 도로명주소는 미확인으로 비웠다. 2026-10-06은 조회일이며 당일 영업·메뉴 제공·재고·가격은 확인하지 않았다.",
+      "translations": {
+        "en": {
+          "note": "One addition, Gamja Bawigol, explicitly placed inside Munchang Traditional Market in Daejeon Tourism's 2026-09-01 article. Existing vendors and nearby Busa Home Run Market or surrounding businesses were excluded. The shop's street address was not verified. The 2026-10-06 access date does not establish present operation, menu availability, stock or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-1af727e2cccf2451",
+      "status": "partial",
+      "source": {
+        "title": "세종시 시정소식지 — 세종사람들: 시장감자탕 이야기 (2023-09-25)",
+        "url": "https://news.sejong.go.kr/news/articleViewAmp.html?idxno=3654"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "2023-09-25 세종시 시정소식지의 시장감자탕 1곳만 수록했다. 공식 원문 요청이 HTTP 403으로 차단되어 접근을 우회하지 않았고 검색 색인에 노출된 시장 내부 표기·주소·메뉴·공개 업소번호만 사용했다(sourceAccess: search-index-only). 2026-10-06은 검색 색인 확인일이며 현재 영업·가격·메뉴를 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "One restaurant from Sejong City's 2023-09-25 newsletter. The official article returned HTTP 403; no restriction was bypassed. Only its search-indexed market-membership statement, address, menu and public business phone were used (sourceAccess: search-index-only). 2026-10-06 is the index check date, not confirmation of current operation, prices or menus."
+        }
+      }
+    },
+    {
+      "marketId": "kr-c966b04e1b47c485",
+      "status": "partial",
+      "source": {
+        "title": "충청남도 — 전통시장 점포 정보 (2024-07-31 공개 CSV)",
+        "url": "https://www.data.go.kr/data/15040771/fileData.do"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "충청남도 2024-07-31 점포 CSV의 강경대흥시장 중 주요품목이 구체적인 21개 점포만 수록했다. 논산시 관광안내(https://support.nonsan.go.kr/nsvisit/html/sub03/030502.html)가 논산시 강경읍 강경대흥시장으로 확인해 기준 시장과 이름·도시를 대조했다. 관광 대표주소 계백로105번길 8-4와 기준주소 대흥로 23-1은 다르므로 어느 쪽도 점포주소로 사용하지 않았다. 이 CSV는 개별 주소를 제공하지 않는다. 2026-10-06은 조회일이며 2024년 이후 영업·재고·가격·상품권 수납을 재확인한 것이 아니다. 다른 충남 시장은 이번 추가분에서 제외했다.",
+      "translations": {
+        "en": {
+          "note": "A bounded selection of 21 shops with specific goods in Chungnam's 2024-07-31 CSV. Nonsan's official tourism directory (https://support.nonsan.go.kr/nsvisit/html/sub03/030502.html) confirms Ganggyeong Daeheung Market in Ganggyeong-eup, Nonsan, matching the canonical name and municipality. Its visitor address (8-4 Gyebaek-ro 105beon-gil) differs from the canonical address (23-1 Daeheung-ro); neither is used as a shop address. The CSV provides no individual addresses. Checked on 2026-10-06, not reverified for operation, stock, prices or voucher acceptance after 2024. Other Chungnam markets are not included in this addition."
+        }
+      }
+    },
+    {
+      "marketId": "kr-6678b712779b7ce3",
+      "status": "partial",
+      "source": {
+        "title": "한국관광공사 디지털 관광주민증 — 구경당",
+        "url": "https://korean.visitkorea.or.kr/dgtourcard/biz/mbrb/mbrbPtcl.do?mbrbId=54c6905f-ed46-11ed-8f10-0242ac130002"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "한국관광공사 디지털 관광주민증에서 단양구경시장협동조합 운영·단양읍 도전5길 주소·상품명이 확인되는 구경당 1곳만 추가했다. 상품명은 공식 이미지 대체텍스트에서 확인했으며 이미지나 할인·가격 정보는 복제하지 않았다. 상세 페이지의 확정 갱신일은 미확인이다. 2026-10-06은 조회일이며 현재 영업·재고·혜택은 보장하지 않는다.",
+      "translations": {
+        "en": {
+          "note": "One shop, Gugyeongdang, whose Korea Tourism Organization listing identifies Danyang Gugyeong Market Cooperative, a Dojeon 5-gil address in Danyang-eup, and product names. Product names come from official image alt text; images, discounts and prices were not copied. The page's update date is unknown. Access on 2026-10-06 does not confirm current operation, stock or benefits."
+        }
+      }
+    }
+  ]
+}

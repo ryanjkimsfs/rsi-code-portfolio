@@ -1,0 +1,17 @@
+.place-photos { margin: 16px 0 24px; min-width: 0; }
+.place-photo-frame { overflow: hidden; border: 1px solid var(--line, #ddd); border-radius: 6px; background: #f1f0eb; }
+.place-photo-original { display: block; }
+.place-photo-original img { display: block; width: 100%; height: auto; max-height: 320px; aspect-ratio: 8 / 5; object-fit: contain; }
+.place-photo-caption { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding-top: 12px; }
+.place-photo-credit { display: grid; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
+.place-photo-kind { color: var(--muted, #667064); font-size: .875rem; }
+.place-photo-label { font-size: 1rem; line-height: 1.5; }
+.place-photo-source { font-size: .875rem; line-height: 1.6; text-decoration: underline; text-underline-offset: 3px; }
+.place-photo-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.place-photo-controls button { width: 44px; height: 44px; border: 1px solid var(--line, #ddd); border-radius: 5px; background: #fff; color: var(--ink, #263429); font: inherit; cursor: pointer; }
+.place-photo-controls button:disabled { opacity: .35; cursor: default; }
+.place-photo-controls output { min-width: 40px; text-align: center; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.place-photos :focus-visible { outline: 2px solid #285c3d; outline-offset: 3px; }
+.place-photos [hidden] { display: none !important; }
+.place-photo-error { margin: 0; padding: 16px; font-size: .9375rem; line-height: 1.6; }
+@media (max-width: 480px) { .place-photo-caption { flex-wrap: wrap; gap: 12px; } .place-photo-controls { margin-left: auto; } }

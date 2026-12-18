@@ -1,7 +1,7 @@
 [project]
 name = "ptas"
 version = "0.1.0"
-description = "Edge / Server Scheduler Boilerplate – switch between edge (ONNX Runtime Web) and server-side (FastAPI + PyTorch) inference."
+description = "Temperature-aware scheduling for browser and server DETR inference"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -11,8 +11,17 @@ dependencies = [
     "python-multipart==0.0.9",
     "pillow",
     "transformers>=4.40.0",
-    "rfdetr",
-    "supervision",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "timm>=1.0.26",
+    "psutil",
+    "onnxscript>=0.7.0",
+    "onnx>=1.21.0",
+]
+
+[dependency-groups]
+dev = [
+    "onnxruntime>=1.24.3",
 ]
 
 # Install torch separately for your hardware (CPU/GPU/Metal). Example:

@@ -1,0 +1,28 @@
+/* Official sites occupy the existing map preview for reviewed markets. */
+.market-site-inline { margin: 0; min-width: 0; }
+.preview-content:has(> .market-site-inline) { padding: 0; max-height: none; overflow: visible; }
+.market-site-viewer :is(button, a):focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+.market-site-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 1rem 1.5rem; background: var(--card); border-bottom: 1px solid var(--line); }
+.market-site-toolbar > div:first-child { min-width: 0; }
+.market-site-heading { flex: 1 1 100%; }
+.market-site-source { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; margin-top: .5rem; }
+.market-site-source-copy { flex: 1 1 15rem; min-width: 0; }
+.market-site-description { margin: .25rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.market-site-visit { flex-shrink: 0; min-height: 44px; font-size: .875rem; }
+.market-site-toolbar :is(h1, h2) { margin: 0; font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; }
+.market-site-toolbar span { display: block; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere; margin-top: .25rem; }
+.market-site-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.market-site-actions .btn { min-height: 44px; font-size: .875rem; }
+.market-site-body { overflow: hidden; background: var(--card); }
+.market-site-body iframe { display: block; width: 100%; height: 640px; border: 0; background: var(--card); }
+.market-site-status { margin: 0; padding: .75rem 1.5rem; color: var(--ink-2); background: var(--green-soft); line-height: 1.5; }
+.market-site-status:empty { display: none; }
+.market-site-note { color: var(--muted); font-size: .875rem; line-height: 1.6; margin: 0; padding: .75rem 1.5rem; border-top: 1px solid var(--line); }
+@media (max-width: 800px) {
+  .market-site-body iframe { height: 560px; }
+  .market-site-toolbar, .market-site-note { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .market-site-viewer * { scroll-behavior: auto; } }
+.market-site-toolbar .market-site-address { margin: 0; color: var(--ink-2); font-size: .875rem; line-height: 1.6; }
+.market-site-toolbar .market-phone { margin: 2px 0; }
+.market-site-scope { margin: 0; padding: .75rem 1.5rem; color: var(--ink-2); background: var(--green-soft); font-size: .875rem; line-height: 1.6; }

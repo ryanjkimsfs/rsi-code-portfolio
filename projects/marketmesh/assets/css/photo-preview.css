@@ -1,0 +1,7 @@
+@font-face{font-family:Pretendard;src:url(../fonts/PretendardVariable.woff2) format('woff2')}
+:root{--ink:#162e27;--ink-2:#365148;--green:#09624b;--muted:#50655e;--line:#dbe3dd;--surface:#f0f2ec;font:16px Pretendard,system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}header,nav,main{width:min(1120px,92%);margin:auto}header,nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:20px 0}
+header img{width:160px;max-height:55px;object-fit:contain}header span,nav label{color:var(--muted);font-size:.9rem}nav{width:100%;border:0}select{font:inherit;color:var(--ink);padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:white;max-width:100%}
+#detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}h1{font-size:clamp(1.7rem,4vw,2.8rem);letter-spacing:-.04em;margin:0 0 16px;overflow-wrap:anywhere}
+.stall-photo-gallery{margin:0}.stall-photo-full>img{max-height:520px}.observed-prices{margin:0;padding:20px 0;border-bottom:0}.observed-prices-heading h2{font-size:1.1rem}
+@media(max-width:800px){#detail{display:flex;flex-direction:column;gap:16px}nav{gap:8px}select{width:100%}header img{width:128px}header span{font-size:.78rem}}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MarketMesh · 사장님 화면</title>
+<meta name="description" content="점포 사장님용 화면. 오늘 매대 사진 올리기, 주문 접수, 가격과 재고 관리.">
+<meta name="theme-color" content="#faf9f6">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
+<link rel="stylesheet" href="assets/css/main.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/cinema.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/merchant.css">
+<link rel="stylesheet" href="assets/css/refinement.css">
+<link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/vendor-experience.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/vendor-calendar.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
+</head>
+<body class="mbody">
+<a class="skiplink" href="#main" data-i18n="skip"></a>
+
+<header class="mtop">
+  <div class="mtop__in">
+    <a class="mtop__brand" href="index.html" aria-label="MarketMesh">
+      <img src="assets/img/brand/marketmesh-wordmark.png" alt="MarketMesh">
+    </a>
+    <select id="stallPicker" class="mtop__picker" aria-label="점포 선택"></select>
+  </div>
+</header>
+
+<main id="main" tabindex="-1" class="mwrap">
+  <section class="mcard" id="vendorCalendar" data-editable aria-label="점포 휴무 관리 / Manage rest days"></section>
+  <section class="mcard" id="profileEditor"></section>
+
+  <!-- the one number that matters -->
+  <section class="mstatus" id="statusCard" aria-live="polite"></section>
+
+  <!-- the hero action: today's photo -->
+  <section class="mcard" id="photoCard">
+    <div class="mcard__head">
+      <h2>오늘 매대 사진</h2>
+      <span class="mcard__hint">손님이 가장 먼저 보는 화면입니다</span>
+    </div>
+    <div id="photoPreview" class="mphoto"></div>
+    <div class="mactions">
+      <label class="btn btn--primary btn--xl" for="photoInput">
+        사진 새로 올리기
+        <input type="file" id="photoInput" accept="image/*" capture="environment" hidden>
+      </label>
+      <label class="btn btn--xl" for="videoInput">
+        영상에서 대표 사진 선택
+        <input type="file" id="videoInput" accept="video/*" capture="environment" hidden>
+      </label>
+    </div>
+    <p class="mnote" id="photoNote"></p>
+  </section>
+
+  <!-- orders -->
+  <section class="mcard" id="ordersCard">
+    <div class="mcard__head">
+      <h2>들어온 주문 <span class="mbadge" id="orderCount">0</span></h2>
+      <span class="mcard__hint">이 기기의 예시 주문입니다. 실제 알림·결제는 없습니다.</span>
+    </div>
+    <div id="orderList"></div>
+  </section>
+
+  <!-- products -->
+  <section class="mcard" id="productCard">
+    <div class="mcard__head">
+      <h2>가격과 재고</h2>
+      <span class="mcard__hint">바꾸면 손님 화면에 바로 반영됩니다</span>
+    </div>
+    <div id="productList"></div>
+  </section>
+
+  <!-- detections -->
+  <section class="mcard" id="detectCard">
+    <div class="mcard__head">
+      <h2>AI가 찾은 상품</h2>
+      <span class="mcard__hint">맞으면 그대로, 틀리면 빼주세요</span>
+    </div>
+    <div id="detectList"></div>
+  </section>
+
+  <!-- camera -->
+  <section class="mcard" id="cameraCard">
+    <div class="mcard__head"><h2>카메라</h2></div>
+    <div id="cameraBody"></div>
+  </section>
+
+</main>
+
+<div id="mm-footer"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script>
+<script src="assets/js/owner.js"></script>
+<script src="assets/js/viewer.js"></script>
+<script src="assets/js/merchant.js"></script>
+<script src="assets/js/vendor-experience.js"></script>
+<script src="assets/js/kr-holidays.js"></script>
+<script src="assets/js/schedule.js"></script>
+<script src="assets/js/vendor-calendar.js"></script>
+</body>
+</html>

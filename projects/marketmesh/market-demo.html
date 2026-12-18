@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketMesh · 시장 점포 보기</title>
+<meta name="description" content="시장에 등록된 점포를 업종·실시간 여부·사진 최신순으로 살펴보고, 매대를 미리 확대해 볼 수 있습니다.">
+<link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
+<meta name="theme-color" content="#faf9f6">
+<link rel="stylesheet" href="assets/css/main.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/cinema.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/market-discovery.css">
+<link rel="stylesheet" href="assets/css/refinement.css">
+<link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
+</head>
+<body class="market-page">
+<a class="skiplink" href="#main" data-i18n="skip"></a>
+<div id="mm-header"></div>
+<main id="main" tabindex="-1">
+
+<div class="wrap">
+  <nav class="crumbs" id="crumbs"></nav>
+</div>
+
+<!-- ====================================================== market header == -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="panel" id="marketHead"></div>
+  </div>
+</section>
+
+<!-- ============================================================ filters == -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="filters">
+      <div class="field"><label for="fCountry" data-i18n="filter.country"></label><select id="fCountry"></select></div>
+      <div class="field"><label for="fState" data-i18n="filter.state"></label><select id="fState"></select></div>
+      <div class="field"><label for="fCity" data-i18n="filter.city"></label><select id="fCity"></select></div>
+      <div class="field"><label for="fMarket" data-i18n="filter.market"></label><select id="fMarket"></select></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ preview + store grid == -->
+<section class="section section--tight" id="shops">
+  <div class="wrap storelayout storelayout--preview">
+    <!-- left: the preview panel from the spec, with its own zoom controls -->
+    <aside class="panel sticky" id="previewPanel">
+      <div class="panel__head"><h3 data-i18n="market.preview"></h3></div>
+      <div id="previewHost"></div>
+      <div id="previewMeta"></div>
+    </aside>
+
+    <div>
+      <div class="shead">
+        <div><h2 data-i18n="market.stores"></h2>
+          <p class="muted small" id="storeCount" role="status" aria-live="polite"></p></div>
+        <span class="spacer"></span>
+        <div class="field" style="min-width:170px">
+          <label for="fSort" data-i18n="filter.sort"></label>
+          <select id="fSort"></select>
+        </div>
+      </div>
+
+      <div class="market-shop-search field">
+        <label for="shopQuery" id="shopQueryLabel"></label>
+        <input id="shopQuery" type="search" autocomplete="off" aria-controls="storeGrid">
+      </div>
+      <div class="chiprow" id="catChips" style="margin-bottom:16px"></div>
+      <div class="grid-stores" id="storeGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================== stall layout == -->
+<dialog class="layout-dialog" id="layout" aria-labelledby="layoutTitle">
+  <button class="btn layout-dialog__close" id="closeLayout" type="button">닫기 / Close</button>
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <span class="kicker" data-i18n="map.floor"></span>
+        <h2 id="layoutTitle"></h2>
+        <p class="muted" id="layoutSub"></p>
+      </div>
+      <span class="spacer"></span>
+      <a class="btn btn--sm btn--ghost" id="layoutMapLink" href="map.html"><img class="ui-icon" src="assets/vendor/lucide/map.svg" width="18" height="18" alt="" aria-hidden="true"> <span data-i18n="map.region"></span></a>
+    </div>
+    <div id="floorHost"></div>
+  </div>
+</dialog>
+
+<!-- =========================================================== ai picks == -->
+<section class="section">
+  <div class="wrap">
+    <div class="picks" id="picksHost"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="mm-footer"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/cinema.js"></script>
+<script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script>
+<script src="assets/js/owner.js"></script>
+<script src="assets/js/viewer.js"></script>
+<script src="assets/js/floor.js?v=2"></script>
+<script src="assets/js/recommend.js"></script>
+<script src="assets/js/vendors.js"></script>
+<script src="assets/js/market.js"></script>
+</body>
+</html>

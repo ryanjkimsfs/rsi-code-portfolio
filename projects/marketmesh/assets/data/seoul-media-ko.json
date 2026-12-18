@@ -1,0 +1,608 @@
+{
+  "checkedAt": "2026-10-05",
+  "posts": [
+    {
+      "id": "youtube-ATmemv_xdCs",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "youtube",
+      "videoId": "ATmemv_xdCs",
+      "title": "[다큐3일★풀버전] 젊은이들이 찾는 핫플레이스, 망원 전통시장! | “망원시장 난리났네, 서울 망원시장 72시간” (KBS 160403 방송)",
+      "author": "KBS 다큐",
+      "source": "https://www.youtube.com/watch?v=ATmemv_xdCs",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2021-05-21",
+      "matchEvidence": "Original KBS title and description identify 서울 망원시장; the opened transcript identifies 서울 마포구 망원1동 at 01:05. This matches 망원시장, not the separately listed 망원동월드컵시장. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:15 introduces a neighborhood market, and 01:05 identifies Seoul, Mapo-gu, Mangwon 1-dong. The narration and merchant exchanges appear in Korean; recognition errors were not used as shop facts.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "망원시장 상인들의 72시간",
+          "summary": "2016년 방송된 KBS 다큐멘터리로, 망원시장의 일상과 상인들의 시장 활성화 노력을 담았습니다."
+        },
+        "en": {
+          "title": "72 hours with Mangwon Market’s merchants",
+          "summary": "A KBS documentary broadcast in 2016 follows daily market life and merchants’ efforts to attract customers."
+        }
+      }
+    },
+    {
+      "id": "youtube-PVQxjcAKLA8",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "PVQxjcAKLA8",
+      "title": "[다큐3일📸] 3대가 운영하는 빈대떡 집! 꼬마김밥의 발상지! 먹자골목 1번지 서울 종로 광장시장 72시간 | KBS 2021.03.07 방송",
+      "author": "KBS 다큐",
+      "source": "https://www.youtube.com/watch?v=PVQxjcAKLA8",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-08-20",
+      "matchEvidence": "Original KBS title identifies 서울 종로 광장시장 and the description names its 먹자골목. This matches canonical 광장시장 in 종로구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:15 describes the bustle of the alley and 00:52 describes entering the market. These are Korean narration sentences, independently of any translated video title.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹자골목의 사람들",
+          "summary": "2021년 방송을 바탕으로 빈대떡과 꼬마김밥 등 먹거리, 오랫동안 자리를 지킨 상인들의 이야기를 전합니다."
+        },
+        "en": {
+          "title": "People of Gwangjang’s food alleys",
+          "summary": "This 2021 KBS broadcast follows food-alley merchants and the everyday stories around mung-bean pancakes and small gimbap."
+        }
+      }
+    },
+    {
+      "id": "youtube-HmeZZIr_8Qo",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "HmeZZIr_8Qo",
+      "title": "[다큐3일📸] 1만 2천개의 점포에서 즐기는 다채로운 먹거리와 볼거리! 600년의 역사를 지닌 남대문시장 72시간 | KBS 2018.12.16 방송",
+      "author": "KBS 다큐",
+      "source": "https://www.youtube.com/watch?v=HmeZZIr_8Qo",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-11-05",
+      "matchEvidence": "Original KBS title and description name 남대문시장, its 갈치골목 and 칼국수골목; the opened transcript identifies the Seoul market at 01:21. Matches canonical 남대문시장 in 중구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:03 introduces the market beside Namdaemun and 01:21 identifies it as a Seoul traditional market. Korean narration and merchant conversation are present.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "남대문시장 먹거리와 삶의 풍경",
+          "summary": "2018년 방송된 시장 기록입니다. 칼국수골목과 갈치골목, 상인들의 하루를 따라갑니다."
+        },
+        "en": {
+          "title": "Food and daily life at Namdaemun Market",
+          "summary": "A 2018 market documentary follows merchants and the noodle and hairtail food alleys."
+        }
+      }
+    },
+    {
+      "id": "youtube-QwgtyBgX_Xw",
+      "marketId": "kr-af6138e980db1c11",
+      "platform": "youtube",
+      "videoId": "QwgtyBgX_Xw",
+      "title": "[해 볼만한 아침M&W] 새로운 바람이 분다! 명소로 떠오르는 '경동시장' KBS 230411 방송",
+      "author": "KBS 교양",
+      "source": "https://www.youtube.com/watch?v=QwgtyBgX_Xw",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-04-11",
+      "matchEvidence": "Original KBS description explicitly identifies 서울 경동시장; its food shopping and new visitor spaces are the subject. Matches 경동시장, not adjacent 청량리 markets or the separate 서울약령시장 record. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:03 introduces Gyeongdong Market and 00:41 discusses shopping for ingredients. Korean interview answers follow at 00:49.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "경동시장에 찾아온 새로운 방문객들",
+          "summary": "2023년 KBS 취재 영상으로, 식재료 장보기와 젊은 방문객을 끌어들인 시장 안 공간을 소개합니다."
+        },
+        "en": {
+          "title": "New visitors at Gyeongdong Market",
+          "summary": "A 2023 KBS report explores ingredient shopping and market spaces attracting younger visitors."
+        }
+      }
+    },
+    {
+      "id": "youtube-GIpcuBNHKfg",
+      "marketId": "kr-4d145abe58806c4c",
+      "platform": "youtube",
+      "videoId": "GIpcuBNHKfg",
+      "title": "[6시 내고향] [딩동! 전통시장이 왔습니다] 영롱하고 고운 빛깔의 인절미! 서울 남성사계시장 | KBS 210618 방송",
+      "author": "에헤라 티비 : KBS LIFE",
+      "source": "https://www.youtube.com/watch?v=GIpcuBNHKfg",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2021-06-21",
+      "matchEvidence": "Original KBS title and description explicitly identify 서울 남성사계시장. This matches the 동작구 record, not the separately listed 남성역골목시장. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:18 introduces a market for families and 00:26 describes its food and merchants in Korean. The public watch page also lists a Korean automatic-caption track; recognition errors are not treated as factual shop details.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "남성사계시장 먹거리 방문기",
+          "summary": "2021년 방송에서 족발, 홍어무침, 초밥, 인절미 등을 소개하며 상인들을 만납니다."
+        },
+        "en": {
+          "title": "Food and merchants at Namsung Sagye Market",
+          "summary": "This 2021 broadcast visits merchants selling foods including jokbal, seasoned skate, sushi and injeolmi."
+        }
+      }
+    },
+    {
+      "id": "youtube-FeHdxain3CA",
+      "marketId": "kr-443b2db1ed15aed6",
+      "platform": "youtube",
+      "videoId": "FeHdxain3CA",
+      "title": "[6시 내고향] 영양떡~ 성공이야..! 방학동 도깨비시장 KBS 20201218 방송",
+      "author": "에헤라 티비 : KBS LIFE",
+      "source": "https://www.youtube.com/watch?v=FeHdxain3CA",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2020-12-18",
+      "matchEvidence": "Original KBS title and description identify 방학동 도깨비시장, matching 방학동도깨비시장 in 서울 도봉구. It is not 공릉동도깨비시장 or a similarly named market elsewhere. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:44 discusses filming in snow and 00:54 explicitly mentions Banghak-dong Dokkaebi Market in Korean. The automatic transcript contains recognition errors and was used only for language evidence.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "눈 오는 날의 방학동도깨비시장",
+          "summary": "2020년 방송된 먹거리 방문 영상으로, 눈 내리는 시장 풍경과 떡 등 다양한 음식을 소개합니다."
+        },
+        "en": {
+          "title": "A snowy visit to Banghak-dong Dokkaebi Market",
+          "summary": "This 2020 broadcast visits the market in snowy weather and introduces foods including rice cakes."
+        }
+      }
+    },
+    {
+      "id": "youtube-gwvWrVphtEI",
+      "marketId": "kr-7ac0f36e5c62c45c",
+      "platform": "youtube",
+      "videoId": "gwvWrVphtEI",
+      "title": "[60초를 잡아라] 남구로시장 [6시 내고향] | KBS 220107 방송",
+      "author": "6시 내고향",
+      "source": "https://www.youtube.com/watch?v=gwvWrVphtEI",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2022-01-12",
+      "matchEvidence": "Original KBS 6시 내고향 upload and description both explicitly name 남구로시장. Matches the canonical 남구로시장 record in 서울 구로구, not the separate 구로시장. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: the opening includes music, followed by Korean presenter speech at 00:36 about the traditional market. Korean automatic-caption metadata corroborates the inspected text; garbled recognition is not used for factual claims.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "남구로시장 상인들을 만나다",
+          "summary": "2022년 방송된 ‘60초를 잡아라’의 남구로시장 편입니다. 시장 현장에서 상인들을 소개합니다."
+        },
+        "en": {
+          "title": "Meeting Namguro Market’s merchants",
+          "summary": "A 2022 episode of KBS’s market segment introduces merchants on location at Namguro Market."
+        }
+      }
+    },
+    {
+      "id": "youtube-nFtT7n-i8XM",
+      "marketId": "kr-41fef4cd1033fd2b",
+      "platform": "youtube",
+      "videoId": "nFtT7n-i8XM",
+      "title": "저렴하고 품질 좋은 추석 상품으로 꽉 찬 암사종합시장!! [6시 내고향]20190906",
+      "author": "KBS 교양",
+      "source": "https://www.youtube.com/watch?v=nFtT7n-i8XM",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2019-09-06",
+      "matchEvidence": "Original KBS title and description explicitly identify 암사종합시장. This exact market name matches the canonical 서울 강동구 record. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:18 discusses fried food ingredients and 00:42 asks a merchant about starting the business. Korean dialogue is present; the automatic transcription is imperfect.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "추석을 앞둔 암사종합시장",
+          "summary": "2019년 추석 무렵 방송된 시장 방문기입니다. 먹거리와 명절 상품을 소개한 당시 기록입니다."
+        },
+        "en": {
+          "title": "Amsa Market before Chuseok",
+          "summary": "A market visit broadcast around Chuseok in 2019 records foods and holiday shopping at the time."
+        }
+      }
+    },
+    {
+      "id": "youtube-hTCNDfVSuFY",
+      "marketId": "kr-3a907ac02a7656bf",
+      "platform": "youtube",
+      "videoId": "hTCNDfVSuFY",
+      "title": "서울 전통시장! 관악구 신원시장을 소개합니다! [관악구 SNS 서포터스]",
+      "author": "관악구청",
+      "source": "https://www.youtube.com/watch?v=hTCNDfVSuFY",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2023-06-21",
+      "matchEvidence": "관악구청's original title and description name 서울 관악구 신원시장 and locate it near 신림역 4번 출구. Matches canonical 신원시장 in 관악구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:01 introduces the visit in Gwanak-gu and 00:09 states that the presenter is at Sinwon Market and will introduce it. The sentences are Korean.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "관악구 신원시장 장보기 풍경",
+          "summary": "관악구 SNS 서포터스가 신원시장을 찾아 농수산물과 다양한 먹거리를 소개한 2023년 영상입니다."
+        },
+        "en": {
+          "title": "Shopping at Gwanak’s Sinwon Market",
+          "summary": "A 2023 district supporter video visits Sinwon Market and introduces its produce, seafood and food options."
+        }
+      }
+    },
+    {
+      "id": "youtube-a6BNMSvNDDo",
+      "marketId": "kr-9ac3a6aea2f4542f",
+      "platform": "youtube",
+      "videoId": "a6BNMSvNDDo",
+      "title": "[지혜로운양천] 목동깨비시장이 확~~! 바뀌었다😏 대체 무슨 일이?!",
+      "author": "양천TV",
+      "source": "https://www.youtube.com/watch?v=a6BNMSvNDDo",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2022-05-05",
+      "matchEvidence": "양천TV's original title and description name 목동깨비시장 and the opening of its customer parking and shared center. This matches 목동깨비시장 (목3동시장), not 목2동시장 or 목사랑시장. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: presenter dialogue appears in Korean at 00:31 and 00:37 after the musical introduction. A Korean automatic-caption track is also exposed by the original watch page; its recognition errors are not used as facility facts.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "목동깨비시장 고객시설 소개",
+          "summary": "2022년 고객주차장과 공유센터 개관을 소개한 양천TV 영상입니다. 당시 무료 시범운영 안내는 현재 운영 조건이 아닙니다."
+        },
+        "en": {
+          "title": "Mokdong Kkaebi Market’s customer facilities",
+          "summary": "Yangcheon TV introduces the parking and shared center opened in 2022. The historical free trial is not a statement of current parking terms."
+        }
+      }
+    },
+    {
+      "id": "youtube-1n4TznecNEk",
+      "marketId": "kr-7d0c8b50fb81e81b",
+      "platform": "youtube",
+      "videoId": "1n4TznecNEk",
+      "title": "영상으로 기록하는 '길동복조리시장 아카이빙'",
+      "author": "서울특별시교육청강동도서관",
+      "source": "https://www.youtube.com/watch?v=1n4TznecNEk",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2025-11-07",
+      "matchEvidence": "서울특별시교육청강동도서관's original description records 길동복조리시장 and merchants' lives. The opened transcript locates the market in Gildong, Gangdong-gu at 00:04. Matches canonical 길동복조리시장. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:10 describes a butcher and shoppers; 00:21 discusses the market as a place of livelihood and memory; 01:02 begins discussion of the library's local archive project. Korean narration and interview text are present.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "길동복조리시장과 상인들의 기억",
+          "summary": "강동도서관의 기록 영상으로, 시장의 변화와 상인들의 삶을 지역 아카이빙 관점에서 살펴봅니다."
+        },
+        "en": {
+          "title": "Documenting Gildong Bokjori Market",
+          "summary": "Gangdong Library’s archive film explores changes in the market and the lives and memories of its merchants."
+        }
+      }
+    },
+    {
+      "id": "youtube-Bgr5UREOdtg",
+      "marketId": "kr-c3650ab71633b636",
+      "platform": "youtube",
+      "videoId": "Bgr5UREOdtg",
+      "title": "EP 01.통인시장(feat. 서촌)의 잃어버린 활기를 되찾아라!!ㅣ홍보가 기가막혀 스튜디오",
+      "author": "딜라이브 다큐",
+      "source": "https://www.youtube.com/watch?v=Bgr5UREOdtg",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2022-03-08",
+      "matchEvidence": "Original 딜라이브 다큐 title identifies 통인시장 and 서촌; the description explicitly calls it a Seoul traditional market. Matches canonical 통인시장 in 종로구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:11–00:19 contains Korean broadcast narration in the opening sequence. The original watch page exposes a Korean automatic-caption track. No inference is made from the translated title.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "통인시장의 활기를 되찾는 홍보 도전",
+          "summary": "2022년 딜라이브 프로그램에서 출연진이 통인시장을 알리기 위한 홍보 제작에 나섭니다."
+        },
+        "en": {
+          "title": "A publicity challenge for Tongin Market",
+          "summary": "A 2022 D’LIVE program follows its cast developing publicity for Tongin Market during a difficult period for visitor traffic."
+        }
+      }
+    },
+    {
+      "id": "youtube-_PHVHFueA8k",
+      "marketId": "kr-f48ef1c9613d2d9d",
+      "platform": "youtube",
+      "videoId": "_PHVHFueA8k",
+      "title": "봄나물. 얼마나 아시나요? 인헌시장에서 봄나물을 만나보시죠! - 관악구 시장하실래요 3화 인헌시장편",
+      "author": "관악구청",
+      "source": "https://www.youtube.com/watch?v=_PHVHFueA8k",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2021-04-23",
+      "matchEvidence": "관악구청's original description identifies 관악구 인헌시장 and a visit with a presenter to learn about spring greens from market merchants. Matches canonical 인헌시장, not 인현시장 in 중구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Korean closed-caption sentences were visible in the original YouTube player during browser inspection. Its public watch-page captionTracks lists ko / 한국어 (자동 생성됨). The separate transcript panel did not finish loading, so no transcript excerpt is claimed; Korean subtitles, not the English localized title, support this label.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "인헌시장에서 배우는 봄나물 장보기",
+          "summary": "관악구청 진행자가 상인에게 봄나물 종류와 무치는 방법을 배우는 2021년 시장 방문기입니다."
+        },
+        "en": {
+          "title": "Learning about spring greens at Inheon Market",
+          "summary": "A 2021 Gwanak district visit asks market merchants about spring greens and how to season them."
+        }
+      }
+    },
+    {
+      "id": "youtube-6byJIs6B1dI",
+      "marketId": "kr-3865d8430ec2e835",
+      "platform": "youtube",
+      "videoId": "6byJIs6B1dI",
+      "title": "서해-한강 뱃길 따라 ‘뚝도 시장’ 부활",
+      "author": "KBS News",
+      "source": "https://www.youtube.com/watch?v=6byJIs6B1dI",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2016-05-20",
+      "matchEvidence": "Original KBS News description includes the reporter's script: fish arrive at 뚝섬 나루터 and are sold at adjacent 뚝도시장; interviews identify 서울시 성동구 and 성동구청. Matches canonical 뚝도시장 in 성동구. Watch page was readable; oEmbed returned HTTP 401, so embedded playback is not certified. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "The original YouTube description publishes a Korean broadcast script explicitly divided into anchor introduction, report and interviews, ending with the KBS reporter's sign-off. This is actual Korean script text, not merely a Korean title or inferred creator nationality.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "한강 뱃길과 뚝도시장 활어장터",
+          "summary": "2016년 KBS 보도로, 서해에서 한강을 거쳐 들어온 생선을 판매하던 뚝도시장 현장을 전합니다. 당시 장터 계획을 현재 일정으로 보지 않습니다."
+        },
+        "en": {
+          "title": "Ttukdo Market’s riverside fish trade",
+          "summary": "A 2016 KBS report covers fish arriving from the West Sea via the Han River for sale at Ttukdo Market. Its market plans are historical."
+        }
+      }
+    },
+    {
+      "id": "youtube-9W15ShFFVEk",
+      "marketId": "kr-cde9053921fa9717",
+      "platform": "youtube",
+      "videoId": "9W15ShFFVEk",
+      "title": "핫 플레이스 Now: 등산객들의 성지, 연신내 연서시장 [2TV 생생정보] | KBS 251111 방송",
+      "author": "에헤라 티비 : KBS LIFE",
+      "source": "https://www.youtube.com/watch?v=9W15ShFFVEk",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2025-11-11",
+      "matchEvidence": "Original KBS title and description identify 연신내 연서시장. The opened transcript places the visit by Yeonsinnae at 00:00. Matches canonical 연서시장 in 서울 은평구. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:00 introduces Yeonseo Market by Yeonsinnae; 00:11 discusses the destination with Korean conversation; 00:43 introduces Korean food. This supports Korean independently of localized metadata.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "연신내 연서시장 먹거리 산책",
+          "summary": "2025년 KBS 방문 영상으로, 등산객과 방문객이 찾는 연서시장 먹거리 풍경을 소개합니다."
+        },
+        "en": {
+          "title": "A food walk through Yeonseo Market",
+          "summary": "A 2025 KBS visit explores Yeonseo Market’s food scene and its appeal to hikers and other visitors."
+        }
+      }
+    },
+    {
+      "id": "youtube-iMvPEEWfvOY",
+      "marketId": "kr-d31ae99564c9363b",
+      "platform": "youtube",
+      "videoId": "iMvPEEWfvOY",
+      "title": "[힘내라! 전통시장] 자양전통시장 [6시 내고향] | KBS 221110 방송",
+      "author": "6시 내고향",
+      "source": "https://www.youtube.com/watch?v=iMvPEEWfvOY",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2022-11-11",
+      "matchEvidence": "Original KBS description explicitly tags 서울, 광진구 and 자양전통시장. The opened transcript identifies 서울특별시 광진구 자양전통시장 at 00:01. Matches the exact canonical market. Publication date is the original watch-page publishDate converted to Asia/Seoul; a broadcast date in the title is not the upload date.",
+      "language": "ko",
+      "languageBasis": "transcript",
+      "languageEvidence": "Original YouTube Korean automatic transcript read publicly: 00:01 names the market and district; 00:09–00:16 contains Korean dialogue about shopping with a budget; 00:54 introduces a merchant visit.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "자양전통시장 장보기와 먹거리",
+          "summary": "2022년 방송에서 자양전통시장을 찾아 꽈배기, 생선, 떡, 과일 등 장보기 품목을 소개합니다. 당시 가격은 현재 가격이 아닙니다."
+        },
+        "en": {
+          "title": "Food shopping at Jayang Traditional Market",
+          "summary": "This 2022 broadcast visits the market for doughnuts, fish, rice cakes and fruit. Historical prices are not current price guidance."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "seoul-mediahub-2009989",
+      "marketId": "kr-4d145abe58806c4c",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2009989",
+      "title": "일 년 내내 재밌는 맛, 신선한 재료 가득 '남성사계시장'",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2024-01-10",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean article names 남성사계시장 in the 이수/총신대입구 area and describes its seasonal shopping streets. Matches canonical 남성사계시장 in 동작구, not 남성역골목시장.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "남성사계시장의 제철 장보기와 음식",
+          "summary": "박찬일의 2024년 방문 기사입니다. 제철 식재료와 어묵, 떡갈비, 떡 등 시장 먹거리를 살펴봅니다."
+        },
+        "en": {
+          "title": "Seasonal shopping and food at Namsung Sagye Market",
+          "summary": "Park Chan-il’s 2024 visit explores seasonal ingredients and market foods including fish cakes, tteokgalbi and rice cakes."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009227",
+      "marketId": "kr-fa4ab6587bb611cc",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2009227",
+      "title": "가을 날씨를 장바구니 삼아…'돈암시장' 제대로 즐기는 방법",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-10-20",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean body explicitly equates 돈암시장 with 돈암제일시장 and places it in 성북구. Matches canonical 돈암시장, whose address record also names 돈암제일시장 고객편의센터.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "돈암시장의 오래된 맛과 이웃",
+          "summary": "2023년 취재로, 시장의 변천과 이북식 떡, 빈대떡, 감자탕을 파는 오래된 가게들의 이야기를 담았습니다."
+        },
+        "en": {
+          "title": "Donam Market’s long-established food traditions",
+          "summary": "This 2023 feature explores the market’s changing neighborhood and longstanding shops serving northern-style rice cakes, pancakes and gamjatang."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008229",
+      "marketId": "kr-af6138e980db1c11",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2008229",
+      "title": "레트로 감성 맛집 가득! 신흥 핫플로 떠오른 '경동시장'",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-06-30",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean article identifies 경동시장 in 동대문구 by 제기동역 and explicitly distinguishes neighboring markets using 청량리 in their names. Mentions of nearby 서울약령시 restaurants are not treated as shops inside 경동시장.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "경동시장의 역사와 새로운 방문 공간",
+          "summary": "2023년 기사로, 도소매시장으로 성장한 배경과 먹거리, 스타벅스 경동1960 등 새로운 방문 공간을 소개합니다."
+        },
+        "en": {
+          "title": "Gyeongdong Market’s history and changing visitor spaces",
+          "summary": "A 2023 feature traces the market’s wholesale and retail role, food culture and newer visitor spaces including Starbucks Gyeongdong 1960."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009791",
+      "marketId": "kr-9ac3a6aea2f4542f",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2009791",
+      "title": "삼삼오오~ 맛집 찾으러 왔단다! '목동깨비시장' 방문기",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-12-14",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean body places 목동깨비시장 in 목3동 near 등촌역, matching canonical 목동깨비시장 (목3동시장). It is distinct from the separately listed 목2동시장 and 목사랑시장.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "목동깨비시장 골목과 음식 이야기",
+          "summary": "상인회장 인터뷰를 통해 시장이 골목으로 형성된 과정을 소개하고, 탕수육과 닭강정 등 2023년 취재 당시 음식을 살펴봅니다."
+        },
+        "en": {
+          "title": "Food and alleys at Mokdong Kkaebi Market",
+          "summary": "An interview with the merchants’ association accompanies this 2023 account of the market’s alley layout and foods such as tangsuyuk and dakgangjeong."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009077",
+      "marketId": "kr-ef87142191886310",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2009077",
+      "title": "맛과 추억을 지켜낸 전통시장 만세! 독립문영천시장",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-10-06",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean article explicitly calls 독립문영천시장 영천시장 and locates it among 독립문, 천연동 and 현저동. Matches canonical 영천시장 in 서울 서대문구, not a market in 경북 영천.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "독립문영천시장의 맛과 기억",
+          "summary": "2023년 방문기로, 시장의 변화와 장보기 풍경, 떡볶이 등 오래 이어진 먹거리 문화를 소개합니다."
+        },
+        "en": {
+          "title": "Food and memories at Dongnimmun Yeongcheon Market",
+          "summary": "A 2023 visit reflects on the market’s changing neighborhood, everyday shopping and enduring snack-food culture."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008703",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2008703",
+      "title": "'나혼산' 지효도 반했다! 화제의 맛 가득한 '금남시장'",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-08-22",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean article explicitly places 금남시장 in 성동구 금호동. Matches canonical 금남시장. Restaurants described as being around the market are not asserted to be market tenants.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "금남시장의 동네 역사와 음식",
+          "summary": "2023년 기사로, 금호동 주민들의 생활시장으로 이어진 역사와 냉면 등 시장 주변 음식 문화를 다룹니다."
+        },
+        "en": {
+          "title": "Geumnam Market’s neighborhood and food history",
+          "summary": "This 2023 feature follows Geumnam’s role in Geumho-dong daily life and the food culture in and around the market, including cold noodles."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008037",
+      "marketId": "kr-c3650ab71633b636",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2008037",
+      "title": "기름떡볶이·엽전도시락…맛있게 소통하는 '통인시장'",
+      "publisher": "서울시 서울사랑 · 박찬일",
+      "publishedAt": "2023-05-25",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean article places 통인시장 in 서촌 beside 경복궁 and distinguishes it from 금천교시장. Matches canonical 통인시장 in 종로구.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "통인시장 엽전도시락과 골목의 일상",
+          "summary": "2023년 방문 기사로, 기름떡볶이와 엽전도시락을 통해 상인과 손님이 만나는 시장의 모습을 전합니다."
+        },
+        "en": {
+          "title": "Tongin’s coin lunchboxes and everyday encounters",
+          "summary": "A 2023 visit explores stir-fried tteokbokki, the coin lunchbox experience and everyday exchanges between merchants and shoppers."
+        }
+      }
+    },
+    {
+      "id": "seoul-mediahub-2016983",
+      "marketId": "kr-9a24bfb3ce7c8966",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://mediahub.seoul.go.kr/archives/2016983",
+      "title": "커피 마니아의 성지 예고! 전통시장에 들어선 커피 그라인더 전시관",
+      "publisher": "서울시 내 손안에 서울 · 시민기자 강사랑",
+      "publishedAt": "2026-02-03",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Korean report repeatedly identifies 서울 노원구 공릉동도깨비시장 and locates the 말베르크 exhibition within its market building. Matches canonical 공릉동도깨비시장, not 방학동도깨비시장.",
+      "language": "ko",
+      "translations": {
+        "ko": {
+          "title": "공릉동도깨비시장의 커피 그라인더 전시관",
+          "summary": "2026년 2월 취재 기사로, 시장 건물에 조성된 말베르크의 수동 커피 그라인더 전시와 카페 공간을 소개합니다. 현재 운영시간은 별도 확인이 필요합니다."
+        },
+        "en": {
+          "title": "A coffee-grinder exhibition at Gongneung Dokkaebi Market",
+          "summary": "A February 2026 report introduces Malwerk’s manual coffee-grinder collection and café within a market building. Current opening hours are not verified."
+        }
+      }
+    }
+  ],
+  "overrides": []
+}

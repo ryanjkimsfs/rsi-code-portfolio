@@ -1,0 +1,512 @@
+{
+  "checkedAt": "2026-10-05",
+  "posts": [
+    {
+      "id": "youtube-b_sfyjMGMSA",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "b_sfyjMGMSA",
+      "title": "ЕДА В СЕУЛЕ 🇰🇷 ГДЕ ПОЕСТЬ вкусно недорого и колоритно в Сеуле 🍲 РЫНОК Кванчжан / Gwangjang Market",
+      "author": "CookingTime 🍽️",
+      "source": "https://www.youtube.com/watch?v=b_sfyjMGMSA",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2014-05-15",
+      "matchEvidence": "The original watch page names Gwangjang Market and Seoul in its title and description. The visible transcript introduces the outing beside Cheonggyecheon and then describes the market and its food; this is Seoul 광장시장, not a nationwide market compilation.",
+      "language": "ru",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube watch page's Show transcript panel. Russian narration at 0:07 introduces the outing by Cheonggyecheon; the Russian passage around 0:58–1:15 describes market food, including pancakes and gimbap. The transcript contains imperfect proper-name transcription. Language is supported by the transcript, not a translated title.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "러시아어로 소개하는 광장시장 먹거리",
+          "summary": "2014년 방문 영상으로 광장시장의 음식 좌판과 시장 분위기를 소개한다. 현재 가격이나 영업 정보 안내가 아닌 당시의 방문 기록이다."
+        },
+        "en": {
+          "title": "A Russian-language food visit to Gwangjang Market",
+          "summary": "A 2014 visit exploring food stalls and the market atmosphere. This is a historical visit, not a source of current prices or opening information."
+        }
+      }
+    },
+    {
+      "id": "youtube-Nsin9PSeVUg",
+      "marketId": "kr-1ce08e352957eaf6",
+      "platform": "youtube",
+      "videoId": "Nsin9PSeVUg",
+      "title": "Ep2🇰🇷Mangwon Marketตลาดมังวอน ตลาดเก่าย่านฮงแดของอร่อยเพียบ |โซล-เกาหลีใต้ |Day1 @PARNSRInBIGSAK",
+      "author": "PARNSRI n BIGSAK",
+      "source": "https://www.youtube.com/watch?v=Nsin9PSeVUg",
+      "checkedAt": "2026-10-05",
+      "publishedAt": "2024-02-20",
+      "matchEvidence": "The creator's original description explicitly names ตลาดมังวอน (Mangwon Market) in Seoul and identifies the trip as October 2023. It describes market browsing and food tasting, matching 서울 망원시장.",
+      "language": "th",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Thai subtitle text was visible in the original YouTube player, discussing appetizing stalls and a bread shop. The creator description is also in Thai and names Mangwon Market in Seoul. Thai subtitles were observed directly; the spoken audio was not independently transcribed or classified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "태국어 자막과 함께 둘러보는 망원시장",
+          "summary": "2023년 10월 여행 중 망원시장의 먹거리와 식품 좌판을 둘러보는 방문 영상이다. 원본 플레이어에서 태국어 자막을 확인했다."
+        },
+        "en": {
+          "title": "Mangwon Market food browsing with Thai subtitles",
+          "summary": "A market visit from an October 2023 Seoul trip, browsing food stalls and trying market snacks. Thai subtitles were visible in the original player."
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "web-moranbong-10249-gongdeok-ja",
+      "marketId": "kr-b3ec32dbea41083c",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://www.moranbong.co.jp/hanshoku/gourmet/detail/10249.html",
+      "title": "「ソウルで美味しいチヂミを食べるなら？」の問いにプロが答える",
+      "publisher": "モランボン おうち韓食 · 八田靖史",
+      "publishedAt": "2024-07-15",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The Japanese article's market section explicitly identifies 孔徳市場 (공덕시장) beside Gongdeok Station in Seoul and describes its jeon street. This record refers to that section; the article also discusses other Seoul markets and restaurants.",
+      "language": "ja",
+      "translations": {
+        "ko": {
+          "title": "일본어 칼럼으로 살펴보는 공덕시장 전 골목",
+          "summary": "한국 음식 칼럼니스트가 공덕시장의 전 골목과 여러 전을 고르는 즐거움을 소개한다. 글에는 다른 서울 시장과 식당도 함께 등장한다."
+        },
+        "en": {
+          "title": "Gongdeok Market's jeon street through a Japanese food column",
+          "summary": "A Korean-food columnist describes browsing assorted jeon at Gongdeok Market. The wider article also covers other Seoul markets and restaurants."
+        }
+      }
+    },
+    {
+      "id": "web-konest-27854-ja",
+      "marketId": "kr-3a907ac02a7656bf",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://www.konest.com/contents/shop_mise_detail.html?id=27854",
+      "title": "新院市場",
+      "publisher": "コネスト",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Japanese guide gives the Korean name 신원시장 and places it in Seoul's Gwanak-gu, Sillim-dong. Its listed address is on 신원로3길, the same street as the canonical market; the street number differs, so an identical entrance address is not asserted. The page includes a Japanese visitor account.",
+      "language": "ja",
+      "translations": {
+        "ko": {
+          "title": "일본어로 읽는 신림동 신원시장 안내",
+          "summary": "신원시장의 위치와 기본 안내, 일본어 방문 후기를 모은 페이지다. 채소·육류·생선·생활용품을 파는 동네 시장의 모습을 소개한다."
+        },
+        "en": {
+          "title": "A Japanese guide to Sinwon Market in Sillim",
+          "summary": "A location guide with a Japanese visitor account of this neighborhood market, describing produce, meat, fish and everyday goods."
+        }
+      }
+    },
+    {
+      "id": "web-visitkorea-88363-zh",
+      "marketId": "kr-07b1bcca3eeef45c",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+      "title": "首爾中部市場 (서울 중부시장)",
+      "publisher": "韓國觀光公社 · VISITKOREA",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The Traditional Chinese official guide explicitly names 서울 중부시장 and gives 서울특별시 중구 을지로36길 35, matching the canonical Jungbu Market address. It is not a record for the separate 신중부시장.",
+      "language": "zh",
+      "translations": {
+        "ko": {
+          "title": "번체 중국어로 소개하는 중부시장 건어물",
+          "summary": "한국관광공사의 안내로 김·멸치·오징어 등 건어물을 취급하는 중부시장의 특징을 살펴본다. 도매와 소매가 함께 이루어지는 시장을 소개한다."
+        },
+        "en": {
+          "title": "Jungbu Market's dried seafood in Traditional Chinese",
+          "summary": "The official tourism guide introduces a market known for dried seafood, including seaweed, anchovies and squid, with both wholesale and retail trade."
+        }
+      }
+    },
+    {
+      "id": "web-pixnet-eraser2407-16143249485",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+      "title": "【韓國首爾｜城東食記】想吃便宜點的韓牛，歡迎來趟馬場洞韓牛一條街「마장축산물시장」",
+      "publisher": "珍妮花的食飲隨筆 · 珍妮花",
+      "publishedAt": "2024-03-11",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Traditional Chinese travel diary explicitly names 마장축산물시장 in Seoul's Seongdong area and locates the visit around Majang and Yongdu stations. The author describes buying beef at 자연축산 and taking it to a nearby restaurant for grilling.",
+      "language": "zh",
+      "translations": {
+        "ko": {
+          "title": "마장축산물시장에서 한우를 고른 여행자의 기록",
+          "summary": "2024년 여행자가 시장에서 한우를 구입하고 인근 식당에서 구워 먹은 과정을 기록했다. 당시의 개인 방문기로 현재 가격이나 점포 운영을 보장하지 않는다."
+        },
+        "en": {
+          "title": "A traveler's beef-shopping visit to Majang Meat Market",
+          "summary": "A 2024 personal account of choosing beef at the market and taking it to a nearby restaurant to grill. Prices and shop operations may have changed."
+        }
+      }
+    },
+    {
+      "id": "web-koreanet-144985-zh",
+      "marketId": "kr-b167282909dab7a1",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://chinese.korea.net/NewsFocus/Society/view?articleId=144985",
+      "title": "‘首尔里的中国’，大林洞",
+      "publisher": "Korea.net · 徐爱英",
+      "publishedAt": "2017-03-29",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The Simplified Chinese original repeatedly identifies 大林中央市场 in Seoul's Daerim-dong and quotes Yeongdeungpo-gu officials. This matches 대림중앙시장, not the similarly named 대림시장 elsewhere in Seoul.",
+      "language": "zh",
+      "translations": {
+        "ko": {
+          "title": "대림중앙시장에 자리 잡은 중국 음식과 식료품",
+          "summary": "2017년 현장 기사로 대림중앙시장의 중국 식료품과 먹거리, 동네의 이주 역사를 살펴본다. 현재의 점포 구성보다는 당시 시장 문화를 읽는 자료다."
+        },
+        "en": {
+          "title": "Chinese food and groceries at Daerim Central Market",
+          "summary": "A 2017 report on Chinese groceries, snacks and migration history around Daerim Central Market. It documents the neighborhood at that time rather than today's shop lineup."
+        }
+      }
+    },
+    {
+      "id": "web-elpais-1435673952-207826-es",
+      "marketId": "kr-c3650ab71633b636",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://elpais.com/elviajero/2015/06/30/actualidad/1435673952_207826.html",
+      "title": "El mercado más auténtico de Seúl",
+      "publisher": "EL PAÍS · El Viajero · Ana Fernández",
+      "publishedAt": "2015-07-01",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The Spanish report explicitly identifies Tongin Market in Jongno, Seoul, and describes its coin-based lunchbox experience. The displayed publication date is 1 July 2015, not the date in the URL.",
+      "language": "es",
+      "translations": {
+        "ko": {
+          "title": "스페인어 기사로 읽는 통인시장 도시락 체험",
+          "summary": "2015년 통인시장에서 엽전으로 음식을 골라 도시락을 만드는 경험을 소개한다."
+        },
+        "en": {
+          "title": "Tongin Market's lunchbox experience in Spanish",
+          "summary": "A 2015 account of choosing dishes with market coins to assemble a lunchbox."
+        }
+      }
+    },
+    {
+      "id": "web-visitkorea-71465-es",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+      "title": "Mercado Namdaemun (남대문시장)",
+      "publisher": "Organización de Turismo de Corea · VISITKOREA",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The official Spanish-language page names 남대문시장 and gives 21 Namdaemunsijang 4-gil, Jung-gu, Seoul, matching the canonical market address. Its readable Spanish body describes the market's range of goods.",
+      "language": "es",
+      "translations": {
+        "ko": {
+          "title": "스페인어로 읽는 남대문시장 쇼핑 안내",
+          "summary": "의류와 생활용품 등 다양한 물건을 다루는 남대문시장을 한국관광공사가 소개한다. 시장의 도매·소매 성격을 이해하기 위한 기본 안내다."
+        },
+        "en": {
+          "title": "A Spanish shopping guide to Namdaemun Market",
+          "summary": "The official tourism guide introduces Namdaemun's clothing, household goods and other merchandise, explaining its wholesale and retail character."
+        }
+      }
+    },
+    {
+      "id": "web-koreana-121173-mangwon-fr",
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=121173",
+      "title": "Des lieux aux nombreuses et amusantes découvertes",
+      "publisher": "Koreana · Korea Foundation",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The readable French feature explicitly discusses Mangwon Market in Seoul; a photo caption identifies Mangwon-dong. This record covers the Mangwon section, not every market in the feature. The issue is marked Autumn 2023, but no exact publication day was verified.",
+      "language": "fr",
+      "translations": {
+        "ko": {
+          "title": "프랑스어 특집으로 만나는 망원시장의 간식",
+          "summary": "2023년 가을호 특집에서 망원시장의 전통 먹거리와 새로운 간식이 함께 인기를 얻는 모습을 소개한다. 광장시장과 경동시장 등도 비교해 다룬다."
+        },
+        "en": {
+          "title": "Mangwon Market's snacks in a French-language feature",
+          "summary": "An Autumn 2023 feature explores how traditional foods and newer snacks draw visitors to Mangwon Market, alongside discussion of other Seoul markets."
+        }
+      }
+    },
+    {
+      "id": "web-dantri-20241111155910816-vi",
+      "marketId": "kr-af6138e980db1c11",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://dantri.com.vn/cong-nghe/kham-pha-khong-gian-chua-lanh-doc-dao-cua-lg-tai-seoul-20241111155910816.htm",
+      "title": "Khám phá không gian \"chữa lành\" độc đáo của LG tại Seoul",
+      "publisher": "Báo Dân trí · Phúc Hưng",
+      "publishedAt": "2024-11-11",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Vietnamese report explicitly locates the former Kyungdong theater and its reused spaces at Gyeongdong Market in Dongdaemun, Seoul. It describes LG's Goldstar Refresh Center and the theater café; this is 경동시장 rather than a merged record for adjacent 서울약령시장.",
+      "language": "vi",
+      "translations": {
+        "ko": {
+          "title": "베트남어 기사로 살펴보는 경동시장 옛 극장의 변화",
+          "summary": "경동시장의 옛 극장 공간이 카페와 문화 체험 공간으로 재활용된 모습을 소개하는 2024년 기사다. 시장 속 오래된 건물의 새로운 쓰임에 초점을 맞춘다."
+        },
+        "en": {
+          "title": "The reused theater at Gyeongdong Market",
+          "summary": "A 2024 Vietnamese report on the former theater's reuse for a café and cultural experiences, focusing on a new role for an old building within the market."
+        }
+      }
+    },
+    {
+      "id": "web-creatrip-4786-vi",
+      "marketId": "kr-fccb4ffe42904596",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://creatrip.com/vi/blog/4786",
+      "title": "Yangnyeong Market Review",
+      "publisher": "Creatrip · Jeongyeong Yeo",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "Despite its English heading, the original /vi/ page has readable Vietnamese body text. Its Seoul section names Yangnyeong Market by Jegidong Station exit 2, describes the market gate and herbal stalls, and treats nearby Gyeongdong separately. The separate Geumsan section is not included in this market match.",
+      "language": "vi",
+      "translations": {
+        "ko": {
+          "title": "베트남어로 둘러보는 서울약령시장",
+          "summary": "제기동역 인근 서울약령시장의 입구와 한약재·인삼 좌판을 둘러보는 안내다. 같은 글의 다른 지역 시장과 구분해 서울 방문 부분을 소개한다."
+        },
+        "en": {
+          "title": "A Vietnamese walk through Seoul Yangnyeong Market",
+          "summary": "The Seoul section follows the market entrance and herb and ginseng stalls near Jegidong Station. Other markets covered by the same article are separate destinations."
+        }
+      }
+    },
+    {
+      "id": "web-visitseoul-RUP038195-ru",
+      "marketId": "kr-4d47482ed3095ca5",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://russian.visitseoul.net/shopping/%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA-%D0%A7%D1%83%D0%BD%D0%B0%D0%BD/RUP038195",
+      "title": "Рынок Чунан (Seoul Central Market)",
+      "publisher": "Сеульская туристическая организация · Visit Seoul",
+      "publishedAt": "2021-07-30",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The official Russian page explicitly names 서울중앙시장 (Seoul Central Market) and gives 36 Toegye-ro 85-gil, Jung-gu, matching the canonical address. The explicit Korean name distinguishes this record from neighboring Hwanghak market records. The page labels 30 July 2021 as publication and 6 July 2026 as modification.",
+      "language": "ru",
+      "translations": {
+        "ko": {
+          "title": "러시아어로 읽는 서울중앙시장의 역사와 먹거리",
+          "summary": "서울관광재단의 안내로 중앙시장의 역사와 골목 분위기, 꽈배기와 어묵 같은 먹거리를 살펴본다."
+        },
+        "en": {
+          "title": "Seoul Central Market's history and food in Russian",
+          "summary": "The official Seoul tourism guide introduces the market's history, alleys and familiar snacks such as twisted doughnuts and fish cakes."
+        }
+      }
+    },
+    {
+      "id": "web-jointtravel-27149-th",
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "kind": "guide",
+      "platform": "web",
+      "url": "https://www.jointtravel.com/south-korea-travel-information/bangsan-wholesale-market.html",
+      "title": "ตลาดขายส่งพังซัน (Bangsan Wholesale Market)",
+      "publisher": "จ๊อยท์ (Joint Travel) · Smile Monkey",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original Thai guide names 방산 종합시장 and lists 20 Dongho-ro 37-gil, Jung-gu, Seoul, matching the canonical Bangsan market address. It describes packaging and baking supplies and separately mentions walking across Cheonggyecheon toward Gwangjang Market.",
+      "language": "th",
+      "translations": {
+        "ko": {
+          "title": "태국어로 살펴보는 방산종합시장 재료 쇼핑",
+          "summary": "포장재와 종이 제품, 제과 재료를 둘러보는 방산종합시장 안내다. 청계천을 건너 광장시장으로 이어지는 주변 동선도 소개한다."
+        },
+        "en": {
+          "title": "A Thai guide to Bangsan Market's supplies",
+          "summary": "A guide to browsing packaging, paper products and baking supplies at Bangsan Market, with a separate walking connection across Cheonggyecheon to Gwangjang."
+        }
+      }
+    },
+    {
+      "id": "web-travelloop-9902-de",
+      "marketId": "kr-3847640c11652321",
+      "kind": "article",
+      "platform": "web",
+      "url": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+      "title": "Märkte und Essen in Seoul - Unsere Highlights (2026)",
+      "publisher": "travelloop · Tanja",
+      "publishedAt": "2026-09-07",
+      "checkedAt": "2026-10-05",
+      "matchEvidence": "The original German article has a dedicated Gwangjang Market section locating it in Jongno, central Seoul, and recounting food tasting at stalls. Other sections cover Mangwon and Namdaemun; this record refers specifically to 광장시장. The displayed publication date is 7 September 2026.",
+      "language": "de",
+      "translations": {
+        "ko": {
+          "title": "독일어 여행기로 만나는 광장시장 음식 좌판",
+          "summary": "여행자가 광장시장에서 맛본 분식과 면 요리, 음식을 만드는 좌판의 모습을 기록했다. 서울의 다른 시장과 비교한 인상도 함께 읽을 수 있다."
+        },
+        "en": {
+          "title": "Gwangjang Market's food stalls in a German travel diary",
+          "summary": "A first-person account of market snacks, noodle dishes and watching food prepared at Gwangjang stalls, with comparisons to other Seoul markets."
+        }
+      }
+    }
+  ],
+  "overrides": [
+    {
+      "id": "instagram-mangwon-kto-india",
+      "marketId": "kr-1ce08e352957eaf6",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DFCUgtCvTpK/. Its English prose invites a food visit to Mangwon Market in Seoul and mentions twisted doughnuts, fried chicken and dumplings. Only the written caption was verified; spoken audio, on-screen language and absence of speech were not established.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "한국관광공사 인도지사가 소개하는 망원시장 먹거리",
+          "summary": "영어 게시문에서 망원시장의 꽈배기·치킨·만두를 소개한다. 영상 음성의 언어가 아닌 공개 게시문을 바탕으로 한 요약이다."
+        },
+        "en": {
+          "title": "Mangwon Market snacks from Korea Tourism Organization India",
+          "summary": "The English caption highlights twisted doughnuts, fried chicken and dumplings at Mangwon Market. This summary is based on the written caption, not verified speech."
+        }
+      }
+    },
+    {
+      "id": "instagram-gwangjang-baetrip",
+      "marketId": "kr-3847640c11652321",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DdJDV6RP91U/. It has the English heading Gwangjang Market Must-Eats and recommends three foods without naming them in the readable caption. A soundtrack label is not proof of a silent video. Spoken and on-screen language were not verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹거리를 소개하는 영어 게시문",
+          "summary": "광장시장에서 먹어 볼 음식 세 가지를 소개하는 게시물이다. 읽을 수 있는 게시문에는 음식 이름이 없어 구체적인 메뉴는 단정하지 않는다."
+        },
+        "en": {
+          "title": "An English-captioned Gwangjang Market food post",
+          "summary": "A post recommending three market foods. The readable caption does not name them, so this summary does not infer dishes from unverified footage."
+        }
+      }
+    },
+    {
+      "id": "instagram-mangwon-tteokgalbi-foodies",
+      "marketId": "kr-1ce08e352957eaf6",
+      "checkedAt": "2026-10-05",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/CxHokcLNx64/. Korean prose explicitly names 망원시장 and 망원떡갈비, discusses mild and spicy takeaway options, and lists 마포구 포은로8길 25. This verifies written Korean only, not the language of speech or text inside the video.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "망원시장 떡갈비를 소개하는 한국어 게시문",
+          "summary": "게시문에서 망원떡갈비의 순한맛·매운맛 포장 메뉴를 소개한다. 현재 메뉴나 영업 여부가 아닌 해당 게시물의 설명을 요약했다."
+        },
+        "en": {
+          "title": "A Korean-captioned tteokgalbi post at Mangwon Market",
+          "summary": "The caption describes mild and spicy takeaway tteokgalbi from Mangwon Tteokgalbi. It is a summary of the post, not confirmation of today's menu or opening status."
+        }
+      }
+    },
+    {
+      "id": "instagram-gyeongdong-kto-DG2v6v1hJGY",
+      "marketId": "kr-af6138e980db1c11",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DG2v6v1hJGY/. English prose explicitly names Kyungdong (Gyeongdong) Market, food stalls and the Starbucks 1960 theater café, with a Dongdaemun-gu address. Yangnyeong is mentioned separately. Only caption language is verified; neither spoken nor on-screen language is established.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "경동시장 먹거리와 극장 카페를 소개하는 영어 게시문",
+          "summary": "경동시장의 음식 좌판과 옛 극장에 자리한 카페를 소개한다. 인근 약령시장에 관한 언급은 경동시장 점포로 합치지 않았다."
+        },
+        "en": {
+          "title": "Gyeongdong Market food and its theater café",
+          "summary": "The English caption introduces food stalls and the café in the former theater. Its separate mention of nearby Yangnyeong Market is not treated as the same market."
+        }
+      }
+    },
+    {
+      "id": "instagram-mangwon-kto-Cy0NsjbonXs",
+      "marketId": "kr-1ce08e352957eaf6",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/Cy0NsjbonXs/. The main prose is English and proposes a Mangwon–Hongdae day course including Mangwon Market, a Hangang park and a photo booth. Korean and Japanese hashtags do not establish spoken language. Only the caption was language-classified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "망원시장부터 홍대까지 이어지는 하루 코스",
+          "summary": "영어 게시문이 제안하는 망원시장·한강공원·사진 부스 방문 코스다. 시장 밖의 방문지를 시장 내부 점포로 표시하지 않는다."
+        },
+        "en": {
+          "title": "A day course from Mangwon Market toward Hongdae",
+          "summary": "The English caption suggests combining the market, a Hangang park and a photo booth. The other stops are separate places, not stalls inside the market."
+        }
+      }
+    },
+    {
+      "id": "instagram-tongin-intaco-DMwb3tSPp3L",
+      "marketId": "kr-c3650ab71633b636",
+      "checkedAt": "2026-10-05",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DMwb3tSPp3L/. It consists of Korean hashtags: #통인시장, #통인시장맛집, #인타코, #인타코컵빙수, #서촌맛집, #서울가볼만한곳 and #빙수맛집. These verify written Korean tags only. No descriptive sentence, spoken-language evidence or verified on-screen language was available.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "통인시장·인타코 컵빙수를 태그한 게시물",
+          "summary": "통인시장과 인타코 컵빙수를 언급한 한국어 해시태그 게시물이다. 태그 밖의 메뉴 구성이나 현재 판매 여부는 확인하지 않았다."
+        },
+        "en": {
+          "title": "A post tagged Tongin Market and Intaco cup bingsu",
+          "summary": "The Korean hashtags refer to Tongin Market and Intaco cup bingsu. Menu details and current availability are not inferred beyond those tags."
+        }
+      }
+    },
+    {
+      "id": "instagram-namdaemun-baetrip-DLcuxk9S5y5",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DLcuxk9S5y5/. English prose lists five Namdaemun street-food suggestions: vegetable hotteok, sikhye, egg bread, Korean hotdog, and barley rice with noodles. It does not name specific stalls. This establishes English caption text only, not spoken or on-screen language.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "남대문시장 음식 다섯 가지를 소개하는 영어 게시문",
+          "summary": "채소호떡·식혜·계란빵·핫도그·보리밥과 국수를 소개하는 게시문이다. 특정 점포명이나 현재 가격은 제시하지 않는다."
+        },
+        "en": {
+          "title": "Five Namdaemun Market food ideas from an English caption",
+          "summary": "The caption lists vegetable hotteok, sikhye, egg bread, Korean hotdog, and barley rice with noodles, without identifying individual stalls or current prices."
+        }
+      }
+    },
+    {
+      "id": "instagram-gwangjang-sessionrod-DUYUmIcj0bp",
+      "marketId": "kr-3847640c11652321",
+      "checkedAt": "2026-10-05",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Read the public caption on https://www.instagram.com/reel/DUYUmIcj0bp/. English prose describes eating at Gwangjang Market and then walking by Cheonggyecheon and the Hangang. Those walks are separate itinerary stops, not market facilities. No spoken-language or on-screen-language evidence was verified.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "광장시장 식사와 물가 산책을 묶은 영어 게시문",
+          "summary": "광장시장에서 먹은 뒤 청계천과 한강 주변을 걷는 일정을 소개한다. 특정 점포나 영상 속 음성 언어는 단정하지 않는다."
+        },
+        "en": {
+          "title": "Gwangjang Market food followed by waterside walks",
+          "summary": "The English caption combines market food with separate walks by Cheonggyecheon and the Hangang. It does not establish named stalls or the video's spoken language."
+        }
+      }
+    }
+  ]
+}

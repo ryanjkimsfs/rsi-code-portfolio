@@ -1,0 +1,34 @@
+.mm-map-summary {
+  position: fixed;
+  z-index: 2100;
+  display: grid;
+  gap: 8px;
+  width: 290px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid #d5dcd3;
+  border-radius: 8px;
+  background: #fffefa;
+  color: #242820;
+  box-shadow: 0 6px 24px #20312226;
+  font-family: var(--font, sans-serif);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.mm-map-summary[hidden] { display: none; }
+.mm-map-summary:hover { border-color: #354d38; }
+.mm-map-summary:focus-visible { outline: 3px solid #354d38; outline-offset: 2px; }
+.mm-map-summary-name { font-size: 16px; font-weight: 700; line-height: 1.4; }
+.mm-map-summary .public-summary { margin: 0; gap: 6px 12px; font-size: 14px; }
+.mm-map-summary .public-summary strong { font-size: 14px; }
+.mm-map-summary .market-phone { margin: 0; font-size: 14px; }
+.mm-map-summary-address, .mm-map-summary-goods { color: #484e43; }
+.mm-map-summary-goods { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mm-map-summary-action { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; margin-top: 2px; border-top: 1px solid #e4e8e0; color: #354d38; font-weight: 650; }

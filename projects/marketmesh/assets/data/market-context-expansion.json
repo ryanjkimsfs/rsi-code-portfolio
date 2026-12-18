@@ -1,0 +1,1341 @@
+{
+  "profiles": [
+    {
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "name": "자갈치시장",
+      "address": "부산광역시 중구 자갈치해안로 52",
+      "summary": "부산 중구 해안가의 활어·건어물 중심 수산시장.",
+      "history": "한국전쟁 이후 수산시장으로 자리 잡았으며 여성 생선 상인들은 ‘자갈치 아지매’로 알려졌다.",
+      "highlights": [
+        "활어·건어물",
+        "회 식당",
+        "해안가 수산 상권"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Jagalchi Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names 부산 자갈치시장 and gives 부산광역시 중구 자갈치해안로 52, matching the canonical record.",
+      "translations": {
+        "en": {
+          "name": "Jagalchi Market",
+          "summary": "A waterfront seafood market in Busan’s Jung-gu, associated with live fish and dried seafood.",
+          "history": "It became established as a fish market after the Korean War. Its women fish traders became known as Jagalchi ajimae.",
+          "highlights": [
+            "Live fish and dried seafood",
+            "Raw-fish restaurants",
+            "Waterfront seafood trading"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-c2f5b886f880c963",
+      "name": "국제시장",
+      "address": "부산광역시 중구 중구로 42, 3층",
+      "summary": "부산 신창동의 의류·잡화·생활용품 도소매 시장.",
+      "history": "1945년 해방 뒤 물자 거래가 모이며 형성되었고, 한국전쟁 때 부산으로 온 피란민들의 장사가 시장의 성장에 더해졌다.",
+      "highlights": [
+        "의류·가방",
+        "생활용품",
+        "빈티지 의류 골목"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gukje Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=96189"
+        },
+        {
+          "title": "한국관광공사 VISITKOREA — [Busan] Busan Gukje Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=249917"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source identifies 국제시장 in 부산 중구 신창동4가; canonical land address is 부산광역시 중구 신창동4가 40-5. The tourism address describes the market area rather than its office at 중구로 42.",
+      "translations": {
+        "en": {
+          "name": "Gukje Market",
+          "summary": "A market in Busan’s Sinchang-dong for clothing, accessories and household goods.",
+          "history": "Trading gathered here after liberation in 1945; refugees arriving during the Korean War contributed to its subsequent growth.",
+          "highlights": [
+            "Clothing and bags",
+            "Household goods",
+            "Vintage clothing alleys"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-829b3c4f9a396a90",
+      "name": "부평깡통시장",
+      "address": "부산광역시 중구 부평1길 39",
+      "summary": "부산 중구의 수입 잡화와 먹거리로 알려진 시장.",
+      "history": "한국전쟁 무렵 미군 관련 수입 통조림이 거래되면서 ‘깡통시장’이라는 이름이 붙었다.",
+      "highlights": [
+        "수입 잡화",
+        "의류·액세서리",
+        "야시장 음식 문화"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Bupyeong (Kkangtong) Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=78106"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Exact market name and 부산 중구 부평1길 match; source gives 48 and canonical record gives 39. This is the Busan market, not an Incheon Bupyeong market.",
+      "coverageNote": "Street numbers differ between the tourism and canonical records; no exact entrance or address replacement is asserted. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Bupyeong Kkangtong Market",
+          "summary": "A Busan Jung-gu market associated with imported goods and street food.",
+          "history": "Its Kkangtong, or tin-can, nickname came from imported canned goods associated with US forces during the Korean War.",
+          "highlights": [
+            "Imported general goods",
+            "Clothing and accessories",
+            "Night-market food culture"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-ed403cdd3569f0cd",
+      "name": "신포시장",
+      "address": "인천광역시 중구 우현로49번길 11-5",
+      "summary": "인천 신포동의 식재료 장터와 닭강정 먹거리 상권.",
+      "history": "19세기 말 외국인 거주민을 상대로 채소를 팔던 장터에서 출발했고 1970년에 시장으로 정식 등록되었다.",
+      "highlights": [
+        "닭강정",
+        "쫄면·만두",
+        "농수산물·생활용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Sinpo International Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88101"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 신포국제시장 matches canonical 신포시장 by Incheon, Sinpo-dong and 우현로49번길 11-5. Source district label differs; canonical address is preserved.",
+      "translations": {
+        "en": {
+          "name": "Sinpo International Market",
+          "summary": "A Sinpo-dong market in Incheon combining groceries with food alleys known for glazed fried chicken.",
+          "history": "It began with vegetable sellers serving foreign residents in the late nineteenth century and was formally registered as a market in 1970.",
+          "highlights": [
+            "Sweet-and-spicy fried chicken",
+            "Spicy chewy noodles and dumplings",
+            "Produce, seafood and everyday goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-950a1459533d7428",
+      "name": "1913송정역시장(송정역전매일시장)",
+      "address": "광주광역시 광산구 송정로 8번길 33",
+      "summary": "광주송정역 맞은편에서 점포의 옛 이야기를 간판과 공간에 담은 시장.",
+      "history": "1913년 역 개통과 함께 문을 열었다. 이후 시장 재정비에서는 시간과 개별 점포의 역사를 주제로 삼았다.",
+      "highlights": [
+        "역 맞은편 시장 골목",
+        "점포 역사를 담은 간판",
+        "호떡·어묵"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — 1913 Songjeong Station Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=66186"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source name 1913송정역시장 and 광주 광산구 송정로8번길 match the canonical alias 송정역전매일시장; source street number 13 differs from canonical 33.",
+      "coverageNote": "Matched by exact distinctive name, Gwangsan-gu and street; street-number discrepancy retained. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "1913 Songjeong Station Market",
+          "summary": "A market opposite Gwangju-Songjeong Station whose signs and streetscape present the stories of its shops.",
+          "history": "It opened alongside the station in 1913. A later redesign used time and individual shop histories as its theme.",
+          "highlights": [
+            "Market street opposite the station",
+            "Shop-history signs",
+            "Sweet filled pancakes and fish cakes"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-59a08294c7c9b990",
+      "name": "대인시장",
+      "address": "광주광역시 동구 제봉로194번길 10",
+      "summary": "광주 동구에서 농수산물 장터와 예술 활동이 만나는 시장.",
+      "history": "2008년 광주비엔날레 때 빈 점포가 전시 공간으로 활용되면서 예술시장으로의 변화가 시작되었다.",
+      "highlights": [
+        "농산물·생선·건어물",
+        "빈 점포를 활용한 예술 공간",
+        "상인과 예술가의 활동"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gwangju Daein Market & Daein Art Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names 대인시장 in 광주 동구 대인동, matching canonical land address 대인동 309-3. Tourism lists 제봉로184번길, while canonical record lists 제봉로194번길.",
+      "coverageNote": "Locality and exact market identity match, but the differing street addresses are not treated as equivalent entrances. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Daein Market",
+          "summary": "A market in Gwangju’s Dong-gu combining produce and seafood trading with art spaces.",
+          "history": "Vacant shops were used for exhibitions during the 2008 Gwangju Biennale, beginning its development as an art market.",
+          "highlights": [
+            "Produce, fish and dried seafood",
+            "Art spaces in former shops",
+            "Merchant and artist activity"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "name": "광주양동시장",
+      "address": "광주광역시 서구 천변좌로 238",
+      "summary": "광주 서구의 농산물·혼수용품과 홍어·닭고기 상권을 갖춘 시장.",
+      "history": "1910년대 광주교 아래 백사장에서 열리던 정기장이 기원이다. 5·18민주화운동 때 상인들이 시민들에게 음식과 물품을 제공했다.",
+      "highlights": [
+        "홍어·닭고기",
+        "과일·채소",
+        "제수·혼수용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gwangju Yangdong Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66129"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Market name, Seo-gu and 천변좌로 238 match. The source uses a different province-level label; canonical address is retained.",
+      "translations": {
+        "en": {
+          "name": "Gwangju Yangdong Market",
+          "summary": "A market in Gwangju’s Seo-gu for produce, ceremonial goods, skate and chicken.",
+          "history": "It originated in periodic markets on the sand below Gwangjugyo Bridge in the 1910s. Merchants supplied food and goods to citizens during the May 18 Democratization Movement.",
+          "highlights": [
+            "Skate and chicken",
+            "Fruit and vegetables",
+            "Ceremonial and wedding goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-f106398145bf73bb",
+      "name": "제주시동문재래시장",
+      "address": "제주특별자치도 제주시 관덕로14길 20",
+      "summary": "제주시 관덕로의 농수산물·곡물·의류를 취급하는 동문재래시장.",
+      "history": "동문시장 일대는 1945년 해방 직후 형성되었고 1954년 3월 화재 뒤 현 위치로 옮겼다.",
+      "highlights": [
+        "제주 농수산물",
+        "곡물·약초",
+        "의류"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Dongmun Traditional Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91650"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 동문재래시장 at 제주시 관덕로14길 20 matches 제주시동문재래시장 exactly by address, not the separate 동문시장(주), 동문공설시장 or 동문수산시장.",
+      "coverageNote": "Historical account concerns the wider Dongmun market area; no history is attributed exclusively to a separately registered component. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Jeju Dongmun Traditional Market",
+          "summary": "Jeju City’s Dongmun Traditional Market on Gwandeok-ro, associated with produce, seafood, grains and clothing.",
+          "history": "The Dongmun market area formed just after liberation in 1945 and moved to its present site following a fire in March 1954.",
+          "highlights": [
+            "Jeju produce and seafood",
+            "Grains and herbs",
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-18c50a564b9d8824",
+      "name": "서귀포매일올레시장",
+      "address": "제주특별자치도 서귀포시 중앙로 62번길 18",
+      "summary": "서귀포 도심의 농산물·수산물·생활용품 시장.",
+      "history": "1960년대 초 형성되었으며 2001년부터 상가 확장과 정비가 진행되었다.",
+      "highlights": [
+        "농산물",
+        "수산물",
+        "생활용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Seogwipo Maeil Olle Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90960"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source name and English street address 18 Jungang-ro 62beon-gil, Seogwipo match canonical 서귀포시 중앙로 62번길 18.",
+      "translations": {
+        "en": {
+          "name": "Seogwipo Maeil Olle Market",
+          "summary": "A central Seogwipo market associated with agricultural products, seafood and household goods.",
+          "history": "It formed in the early 1960s, with shopping-area expansion and improvements beginning in 2001.",
+          "highlights": [
+            "Agricultural products",
+            "Seafood",
+            "Household goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-520f9403b2dba5a8",
+      "name": "전주남부시장",
+      "address": "전북특별차치도 전주시 완산구 풍남문1길 19-3",
+      "summary": "전주 풍남문 밖의 식재료·직물·가구 상권을 갖춘 시장.",
+      "history": "조선시대 남문밖장 터에서 1905년 공설시장으로 문을 열었다. 이후 비어 있던 2층 점포를 활용한 청년몰이 조성되었다.",
+      "highlights": [
+        "채소·건어물",
+        "직물·가구",
+        "2층 청년몰"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Jeonju Nambu Traditional Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names Jeonju Nambu and gives 전주시 완산구 풍남문1길 19-3, matching canonical 전주남부시장.",
+      "translations": {
+        "en": {
+          "name": "Jeonju Nambu Market",
+          "summary": "A market outside Jeonju’s southern gate, with food ingredients, textiles and furniture.",
+          "history": "It opened as a public market in 1905 on the site of the Joseon-era Nammunbakk market. A youth mall later reused vacant upstairs shops.",
+          "highlights": [
+            "Vegetables and dried seafood",
+            "Textiles and furniture",
+            "Upstairs youth mall"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-bf167523e8e3de89",
+      "name": "군산공설시장",
+      "address": "전북특별차치도 군산시 신금길 18",
+      "summary": "군산 신금길의 실내 시장으로 청년몰과 주변 순대국밥 거리가 소개되어 있다.",
+      "history": "역 주변 상인들이 모여 1918년 시장을 세웠다. 2012년 현대식 건물로 정비되었고 2017년 청년몰이 개장했다.",
+      "highlights": [
+        "실내형 시장",
+        "청년몰",
+        "주변 순대국밥 거리"
+      ],
+      "sources": [
+        {
+          "title": "군산시 문화관광 — 군산공설시장",
+          "url": "https://www.gunsan.go.kr/tour/m2160/view/574903"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Municipal page names 군산공설시장 at 군산시 신금길 18, matching the canonical record.",
+      "translations": {
+        "en": {
+          "name": "Gunsan Public Market",
+          "summary": "An indoor market on Gunsan’s Singeum-gil, documented alongside its youth mall and nearby sausage-and-rice-soup alley.",
+          "history": "Traders near the railway station established the market in 1918. It was modernized in 2012, and its youth mall opened in 2017.",
+          "highlights": [
+            "Indoor market",
+            "Youth mall",
+            "Nearby sausage-and-rice-soup alley"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-acf1822c9a9e00b8",
+      "name": "안동구시장",
+      "address": "경상북도 안동시 번영1길 55",
+      "summary": "안동 원도심에서 찜닭 골목과 지역 식재료로 알려진 시장.",
+      "history": "",
+      "highlights": [
+        "안동찜닭 골목",
+        "간고등어",
+        "제철 과일"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Andong Gu Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=174391"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source identifies 안동구시장 in 안동시 서부동; canonical land address is 서부동 181-1. Source 번영길 21 differs from canonical 번영1길 55.",
+      "coverageNote": "History omitted: the opened page did not establish a dated historical account. The older search excerpt differed from the opened content and was not used. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Andong Gu Market",
+          "summary": "A market in Andong’s historic center, known for its braised-chicken alley and regional foods.",
+          "history": "",
+          "highlights": [
+            "Andong braised-chicken alley",
+            "Salted mackerel",
+            "Seasonal fruit"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-adbc28bac43cec17",
+      "name": "죽도시장",
+      "address": "경상북도 포항시 북구 죽도시장13길 13",
+      "summary": "포항 내항 인근에서 수산물과 회 식당이 모인 시장.",
+      "history": "내항 주변의 노점 장터에서 성장하여 1969년 정식 시장으로 개설되었다.",
+      "highlights": [
+        "수산물 상권",
+        "회 식당",
+        "내항 주변 장터"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Jukdo Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87881"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source explicitly identifies 죽도시장 in Pohang and its inner-harbor location, matching canonical 포항시 북구 죽도시장13길 13; no other city's same-name market is used.",
+      "translations": {
+        "en": {
+          "name": "Pohang Jukdo Market",
+          "summary": "A market near Pohang’s inner harbor, associated with seafood trading and raw-fish restaurants.",
+          "history": "It grew from street stalls near the inner harbor and was formally established in 1969.",
+          "highlights": [
+            "Seafood trading",
+            "Raw-fish restaurants",
+            "Inner-harbor setting"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-aa73dee74279b234",
+      "name": "진주중앙시장",
+      "address": "경상남도 진주시 진양호로547번길 8-1",
+      "summary": "진주 도심의 한복·포목, 농수산물과 먹거리 골목이 모인 시장.",
+      "history": "한국관광공사는 시장의 기원을 1884년 진주상무사 설립과 연결해 설명한다. 2015년 진주중앙유등시장에서 진주중앙시장으로 이름을 바꾸었다.",
+      "highlights": [
+        "한복·포목",
+        "지리산권 농산물·남해안 수산물",
+        "진주비빔밥"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Jinju Jungang Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source name and 진주시 진양호로547번길 8-1 exactly match; neighboring Nongae Market is not merged.",
+      "translations": {
+        "en": {
+          "name": "Jinju Jungang Market",
+          "summary": "A central Jinju market with hanbok and fabric shops, regional produce, seafood and food alleys.",
+          "history": "The Korea Tourism Organization traces its origins to the establishment of Jinju Sangmusa in 1884. It was renamed from Jinju Jungang Yudeung Market to Jinju Jungang Market in 2015.",
+          "highlights": [
+            "Hanbok and fabrics",
+            "Jirisan-area produce and southern-coast seafood",
+            "Jinju mixed rice"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "name": "공주산성시장",
+      "address": "충청남도 공주시 용당길 22",
+      "summary": "공주 산성동의 아케이드 시장으로 지역 밤을 활용한 먹거리가 소개된다.",
+      "history": "1937년에 문을 연 시장이다.",
+      "highlights": [
+        "밤막걸리·밤찰떡",
+        "농축산물",
+        "지붕을 갖춘 시장 통로"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gongju Sanseong Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Exact name and 공주시 용당길 22 match; not the separately registered 산성시장활성화구역.",
+      "translations": {
+        "en": {
+          "name": "Gongju Sanseong Market",
+          "summary": "An arcade market in Gongju’s Sanseong-dong, associated with foods made from local chestnuts.",
+          "history": "The market opened in 1937.",
+          "highlights": [
+            "Chestnut rice wine and sticky rice cakes",
+            "Agricultural and livestock products",
+            "Covered market walkways"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-6678b712779b7ce3",
+      "name": "단양구경시장(단양인정시장)",
+      "address": "충청북도 단양군 단양읍 도전5길 31",
+      "summary": "단양의 농수산물 장터로 소백산 산나물과 마늘만두가 소개된다.",
+      "history": "",
+      "highlights": [
+        "소백산 산나물",
+        "마늘만두",
+        "농산물·생활용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Danyang Gugyeong Traditional Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=216109"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 단양구경시장 and 단양군 단양읍 도전5길 31 match canonical 단양구경시장(단양인정시장).",
+      "coverageNote": "History omitted: no dated founding or development history was established by the cited page. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Danyang Gugyeong Market",
+          "summary": "A Danyang market associated with farm produce, Sobaeksan wild greens and garlic dumplings.",
+          "history": "",
+          "highlights": [
+            "Sobaeksan wild greens",
+            "Garlic dumplings",
+            "Produce and household goods"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-edfc0705b867538d",
+      "name": "육거리종합시장",
+      "address": "충청북도 청주시 상당구 청남로2197번길 42",
+      "summary": "청주 석교동에서 농산물 직거래와 건어물·식료품 거래가 이루어지는 시장.",
+      "history": "조선시대 무심천 둑의 청주장에서 이어졌으며 1973년부터 육거리시장으로 불렸다.",
+      "highlights": [
+        "농산물 직거래",
+        "건어물·식료품",
+        "새벽 장터 문화"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Cheongju Yukgeori Market",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=112682"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names 청주 육거리종합시장 in 상당구 석교동 and lists 청남로2197번길 46; canonical record lists the same street at 42.",
+      "coverageNote": "Exact market name, city, district, neighborhood and street match; differing street numbers are preserved. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Cheongju Yukgeori Market",
+          "summary": "A market in Cheongju’s Seokgyo-dong associated with farmer-direct produce, dried seafood and groceries.",
+          "history": "It developed from the Joseon-era Cheongju market beside the Musimcheon embankment and has used the Yukgeori name since 1973.",
+          "highlights": [
+            "Farmer-direct produce",
+            "Dried seafood and groceries",
+            "Early-morning trading tradition"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-b34558a0f035869e",
+      "name": "중앙시장",
+      "address": "강원특별자치도 강릉시 금성로21",
+      "summary": "강릉 금성로의 생선·건어물·의류 중심 시장.",
+      "history": "1980년에 상설시장으로 등록되었다.",
+      "highlights": [
+        "생선·건어물",
+        "의류·한복",
+        "시장 건물과 주변 골목"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gangneung Jungang Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=66096"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 강릉 중앙시장 at 강릉시 금성로 21 matches canonical 중앙시장 in Gangneung; not nearby 강릉성남시장.",
+      "translations": {
+        "en": {
+          "name": "Gangneung Jungang Market",
+          "summary": "A market on Gangneung’s Geumseong-ro associated with fish, dried seafood and clothing.",
+          "history": "It was registered as a permanent market in 1980.",
+          "highlights": [
+            "Fish and dried seafood",
+            "Clothing and hanbok",
+            "Market building and surrounding alleys"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-a728adb017db4641",
+      "name": "속초관광수산시장(구 속초중앙전통시장)",
+      "address": "강원특별자치도 속초시 중앙시장로 6길 4",
+      "summary": "속초의 수산물·건어물·닭강정 등 품목별 먹거리 골목이 모인 시장.",
+      "history": "",
+      "highlights": [
+        "수산물·건어물",
+        "닭강정 골목",
+        "젓갈·순대 골목"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Sokcho Tourist & Fishery Market (Formerly, Jungang Market)",
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=75204"
+        },
+        {
+          "title": "한국관광공사 VISITKOREA — Sokcho Tourism and Fisheries Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174444"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "The KTO article names 속초관광수산시장 and gives 4 Jungangsijang-ro 6-gil, Sokcho, matching canonical 속초시 중앙시장로 6길 4. The destination page lists 중앙로147번길 12. Not mapped to the separate 속초종합중앙시장.",
+      "coverageNote": "History omitted because the cited pages do not establish a dated historical account. The article supplies the canonical address match; the other tourism address is not substituted. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Sokcho Tourism and Fisheries Market",
+          "summary": "A Sokcho market with specialized alleys for seafood, dried fish, glazed fried chicken and other foods.",
+          "history": "",
+          "highlights": [
+            "Seafood and dried fish",
+            "Glazed fried-chicken alley",
+            "Salted-seafood and blood-sausage alleys"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-cc05038851295748",
+      "name": "정선아리랑시장",
+      "address": "강원특별자치도 정선군 정선읍 봉양7길 39",
+      "summary": "정선읍의 정기장 전통과 아리랑 공연 문화가 연결된 시장.",
+      "history": "탄광 산업 쇠퇴로 장세가 줄었으나 1999년 서울에서 시장을 찾는 관광열차가 운행되면서 관광객 방문이 늘었다.",
+      "highlights": [
+        "농산물·생활용품",
+        "정기장 문화",
+        "정선아리랑 공연과의 연계"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Jeongseon 5-day Market / Jeongseon Arirang Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names 정선 아리랑시장 in 정선군 정선읍; canonical record is 정선아리랑시장 at 봉양7길 39. Source lists 5일장길 40.",
+      "coverageNote": "Matched by distinctive market name and Jeongseon-eup locality; differing source and canonical street addresses are retained. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Jeongseon Arirang Market",
+          "summary": "A market in Jeongseon-eup combining periodic-market traditions with Arirang performance culture.",
+          "history": "Trade declined as coal mining receded; tourist trains from Seoul began serving market visitors in 1999.",
+          "highlights": [
+            "Produce and everyday goods",
+            "Periodic-market tradition",
+            "Connection with Jeongseon Arirang performances"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-bf0061b3e6ac5ca6",
+      "name": "순천시아랫장(순천아랫장)",
+      "address": "전라남도 순천시 장평로 60",
+      "summary": "순천 장평로의 정기장으로 주변 지역 농수산물과 생활용품을 취급한다.",
+      "history": "",
+      "highlights": [
+        "지역 농수산물",
+        "생활용품",
+        "정기장·야시장 문화"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Suncheon Aretjang Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=186387"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 순천 아랫장 at 순천시 장평로 60 matches 순천시아랫장(순천아랫장), not 웃장. Canonical province label is retained.",
+      "coverageNote": "History omitted: no dated founding or development account was established. Night-market mention describes the source, not a verified current schedule. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Suncheon Araetjang Market",
+          "summary": "A periodic market on Suncheon’s Jangpyeong-ro associated with regional farm products, seafood and everyday goods.",
+          "history": "",
+          "highlights": [
+            "Regional produce and seafood",
+            "Everyday goods",
+            "Periodic- and night-market traditions"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "name": "마포농수산물시장",
+      "address": "서울특별시 마포구 월드컵로 235",
+      "summary": "서울월드컵경기장 인근의 2층 건물형 농수산물시장.",
+      "history": "1998년에 문을 열었다.",
+      "highlights": [
+        "수산물·과일·채소",
+        "2층 회센터·식당가",
+        "서울월드컵경기장 인근"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 마포농수산물시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=ebdc50b3-1205-4126-bdb8-7e5e9b24c020"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source market name and 서울특별시 마포구 월드컵로 235 exactly match.",
+      "translations": {
+        "en": {
+          "name": "Mapo Agricultural and Fisheries Market",
+          "summary": "A two-story agricultural and seafood market near Seoul World Cup Stadium.",
+          "history": "It opened in 1998.",
+          "highlights": [
+            "Seafood, fruit and vegetables",
+            "Upstairs raw-fish restaurants and dining area",
+            "Near Seoul World Cup Stadium"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-yeongdeungpo-traditional",
+      "name": "영등포전통시장",
+      "address": "서울 영등포구 영등포동2가 30-1",
+      "summary": "영등포동의 소매 통로와 주변 공구·문구 도매 상권이 이어지는 시장.",
+      "history": "1956년 개장했다. 한국관광공사는 2018년 중앙통로와 순대골목에서 야시장이 시작되었다고 소개한다.",
+      "highlights": [
+        "소매시장 통로",
+        "주변 공구·문구 도매 상권",
+        "순대골목"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 영등포전통시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=15351285-5cda-4443-afa3-a1b7042dec82"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 영등포전통시장 and 서울특별시 영등포구 영등포동2가 30-1 match the supplemental canonical record in market-extras.json.",
+      "translations": {
+        "en": {
+          "name": "Yeongdeungpo Traditional Market",
+          "summary": "A Yeongdeungpo-dong market with retail lanes and surrounding tool and stationery wholesalers.",
+          "history": "It opened in 1956. The Korea Tourism Organization records the introduction of a night market in the central passage and blood-sausage alley in 2018.",
+          "highlights": [
+            "Retail market lanes",
+            "Surrounding tool and stationery wholesalers",
+            "Blood-sausage alley"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-bc3f1820750120f4",
+      "name": "문창전통시장",
+      "address": "대전광역시 중구 보문로 20번길 22",
+      "summary": "대전 문창동의 아케이드 시장으로 여러 떡집과 식재료 점포가 소개된다.",
+      "history": "1967년에 개설되었다.",
+      "highlights": [
+        "떡집",
+        "채소·생선·육류",
+        "아케이드 통로"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 문창전통시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=e78989f4-03e9-4e87-a5f2-1179c9af930b"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source name and 대전광역시 중구 보문로20번길 22 match the canonical record.",
+      "translations": {
+        "en": {
+          "name": "Munchang Traditional Market",
+          "summary": "An arcade market in Daejeon’s Munchang-dong associated with rice-cake shops and grocery traders.",
+          "history": "It was established in 1967.",
+          "highlights": [
+            "Rice-cake shops",
+            "Vegetables, fish and meat",
+            "Covered arcade"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-6e9bb0d140e5ca86",
+      "name": "태평전통시장",
+      "address": "대전광역시 중구 수침로 55번길 56",
+      "summary": "대전 태평1동의 주거지역과 가까운 전통시장.",
+      "history": "중구 문화관광 안내에 개설연도가 1980년으로 기재되어 있다.",
+      "highlights": [
+        "태평동 생활상권",
+        "주거지역 인접"
+      ],
+      "sources": [
+        {
+          "title": "대전 중구 문화관광 — 전통시장",
+          "url": "https://www.djjunggu.go.kr/tour/sub04_04_01.do"
+        },
+        {
+          "title": "대전광역시 중구 — 태평1동 소개",
+          "url": "https://djjunggu.go.kr/kr/sub05_04_11_01.do"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "District tourism listing names 태평전통시장 at 대전 중구 수침로55번길 56, matching canonical name and address.",
+      "translations": {
+        "en": {
+          "name": "Taepyeong Traditional Market",
+          "summary": "A traditional market serving the residential area around Taepyeong 1-dong in Daejeon.",
+          "history": "Jung-gu’s tourism listing records 1980 as its establishment year.",
+          "highlights": [
+            "Taepyeong-dong neighborhood commerce",
+            "Residential setting"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-e90b7aa81d51dea0",
+      "name": "부사전통시장",
+      "address": "대전광역시 중구 대종로316번길 16",
+      "summary": "대전 중구 부사동 대종로316번길에 있는 전통시장.",
+      "history": "중구 문화관광 안내는 개설연도를 1990년으로 기록한다.",
+      "highlights": [
+        "부사동 소재",
+        "1990년 개설"
+      ],
+      "sources": [
+        {
+          "title": "대전 중구 문화관광 — 전통시장",
+          "url": "https://www.djjunggu.go.kr/tour/sub04_04_01.do"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Municipal listing names 부사전통시장 at 대전 중구 대종로316번길 16, exactly matching the canonical market.",
+      "coverageNote": "The municipal source supports location and establishment year; no unsupported product specialty has been added. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Busa Traditional Market",
+          "summary": "A traditional market on Daejong-ro 316beon-gil in Daejeon’s Busa-dong.",
+          "history": "Jung-gu’s tourism listing records its establishment in 1990.",
+          "highlights": [
+            "Busa-dong location",
+            "Established in 1990"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-07152e4fd91a853f",
+      "name": "도마큰시장",
+      "address": "대전광역시 서구 도마4길 69 (도마큰시장 고객센터)",
+      "summary": "대전 도마동에서 식재료와 생활용품, 즉석 먹거리를 함께 취급하는 시장.",
+      "history": "",
+      "highlights": [
+        "채소·생선·육류",
+        "떡볶이·족발·샌드위치",
+        "의류·생활용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 도마큰시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=c9b6cded-f7ba-4b38-a5c1-efa9da5f22df"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source names 도마큰시장 at 대전광역시 서구 도마4길 69, matching canonical record including its customer-center address.",
+      "coverageNote": "History omitted because the cited page supplies no dated historical account. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Doma Big Market",
+          "summary": "A market in Daejeon’s Doma-dong associated with groceries, everyday goods and ready-to-eat foods.",
+          "history": "",
+          "highlights": [
+            "Vegetables, fish and meat",
+            "Spicy rice cakes, braised pork trotters and sandwiches",
+            "Clothing and household goods"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-ff5533e144d3ffd3",
+      "name": "한민시장",
+      "address": "대전광역시 서구 도솔로308번길 27",
+      "summary": "대전 괴정동의 생활시장으로 막창 골목이 알려져 있다.",
+      "history": "1981년에 문을 열었다.",
+      "highlights": [
+        "막창 골목",
+        "채소·생선·육류",
+        "의류·생활용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 한민시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=72bba786-e15a-478a-bc99-c9d15ff27727"
+        },
+        {
+          "title": "대전관광 — 한민시장",
+          "url": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Daejeon municipal tourism gives 서구 도솔로 308번길 27, matching canonical 한민시장. KTO's narrative names 괴정동 but its address field instead gives 가장로 106.",
+      "coverageNote": "The conflicting KTO address is not imported; municipal tourism supplies the exact canonical address match. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Hanmin Market",
+          "summary": "A neighborhood market in Daejeon’s Goejeong-dong, known for its grilled-intestine alley.",
+          "history": "It opened in 1981.",
+          "highlights": [
+            "Grilled-intestine alley",
+            "Vegetables, fish and meat",
+            "Clothing and household goods"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "name": "못골종합시장",
+      "address": "경기도 수원시 팔달구 수원천로 254",
+      "summary": "수원 지동에서 반찬과 식재료를 중심으로 구성된 시장.",
+      "history": "",
+      "highlights": [
+        "반찬·떡",
+        "생선·채소·정육",
+        "건어물"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 못골종합시장 (못골시장)",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 못골종합시장 in 경기도 수원시 팔달구 지동 matches canonical 못골종합시장, not Busan 못골골목시장. Source 수원천로258번길 10-12 differs from canonical 수원천로 254.",
+      "coverageNote": "History omitted: cited source provides no dated history. Locality matches; source and canonical street numbers are preserved separately. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Suwon Motgol Market",
+          "summary": "A grocery-focused market in Suwon’s Ji-dong, associated with prepared side dishes and food ingredients.",
+          "history": "",
+          "highlights": [
+            "Side dishes and rice cakes",
+            "Fish, vegetables and meat",
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "미로예술원주중앙시장(원주중앙시장)",
+      "address": "강원특별자치도 원주시 중앙시장길 6",
+      "summary": "원주 도심에서 한우숯불구이·메밀전과 한복·잡화를 취급하는 시장.",
+      "history": "원주시 안내는 개설일을 1965년 3월 3일, 건축일을 1970년 9월 8일로 구분해 기록한다.",
+      "highlights": [
+        "한우숯불구이",
+        "메밀전·전병",
+        "한복·잡화"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 중앙시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6064"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Wonju municipal page names 중앙시장 at 원주시 중앙시장길 6, matching 미로예술원주중앙시장(원주중앙시장).",
+      "translations": {
+        "en": {
+          "name": "Wonju Jungang Market",
+          "summary": "A central Wonju market associated with charcoal-grilled Korean beef, buckwheat pancakes, hanbok and general goods.",
+          "history": "Wonju’s listing distinguishes its establishment on March 3, 1965 from the building date of September 8, 1970.",
+          "highlights": [
+            "Charcoal-grilled Korean beef",
+            "Buckwheat pancakes and filled crepes",
+            "Hanbok and general goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "자유시장",
+      "address": "강원특별자치도 원주시 중앙시장길 11",
+      "summary": "원주 중앙동의 의류·잡화 상가와 분식 먹거리가 함께하는 시장.",
+      "history": "원주시 안내의 개설일은 1965년 3월 3일이며, 주상복합상가 건축일은 1987년 3월 16일이다.",
+      "highlights": [
+        "의류·액세서리",
+        "돈가스·만두·떡볶이",
+        "주방용품·침구"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 자유시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6072"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 자유시장 at 원주시 중앙시장길 11 matches the Wonju canonical 자유시장, not same-name markets in other cities.",
+      "translations": {
+        "en": {
+          "name": "Wonju Jayu Market",
+          "summary": "A market in central Wonju combining clothing and accessories with casual food shops.",
+          "history": "Wonju’s listing records establishment on March 3, 1965 and the mixed-use building’s construction date as March 16, 1987.",
+          "highlights": [
+            "Clothing and accessories",
+            "Pork cutlets, dumplings and spicy rice cakes",
+            "Kitchenware and bedding"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "name": "도래미시장",
+      "address": "강원특별자치도 원주시 자유시장길 26",
+      "summary": "원주 중앙시장·자유시장 인근의 청과·농수산물 도소매 시장.",
+      "history": "1983년 1월 24일 개설되었다. 2000년까지 청과물 도매시장이었으며 2006년 2월 인정시장으로 등록되었다.",
+      "highlights": [
+        "청과·농수산물",
+        "떡·음식점",
+        "도소매 거래"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 도래미시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6078"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 도래미시장 at 원주시 자유시장길 26 exactly matches.",
+      "translations": {
+        "en": {
+          "name": "Wonju Doraemi Market",
+          "summary": "A produce, agricultural and seafood wholesale-and-retail market near Wonju’s Jungang and Jayu markets.",
+          "history": "It was established on January 24, 1983. It functioned as a produce wholesale market until 2000 and was registered as a recognized market in February 2006.",
+          "highlights": [
+            "Fruit, produce and seafood",
+            "Rice cakes and eateries",
+            "Wholesale and retail trading"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "민속풍물시장",
+      "address": "강원특별자치도 원주시 풍물시장길 30",
+      "summary": "원주천 인근에서 농민의 농산물과 음식·잡화를 만나는 민속풍물시장.",
+      "history": "원주시는 노점 상인들의 생계와 도심 교통 문제를 함께 고려해 1989년 12월 현 위치에 시장을 조성했다.",
+      "highlights": [
+        "농민 생산 농산물",
+        "어물·약초",
+        "음식·잡화"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 민속풍물시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6085"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 민속풍물시장 at 원주시 풍물시장길 30(평원동) exactly matches.",
+      "translations": {
+        "en": {
+          "name": "Wonju Folk Market",
+          "summary": "Wonju’s Minsok Pungmul Market near Wonjucheon, associated with farmers’ produce, food and general goods.",
+          "history": "The city created the market at its present location in December 1989 to accommodate street traders and address congestion.",
+          "highlights": [
+            "Farmer-grown produce",
+            "Fish products and herbs",
+            "Food and general goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "원주남부시장",
+      "address": "강원특별자치도 원주시 치악로 1803",
+      "summary": "원주 명륜동의 식재료·생활용품 상가와 메밀전·손만두 먹거리 시장.",
+      "history": "원주시 안내는 개설일을 1965년 3월 3일, 건축일을 1983년 1월 24일로 기록한다.",
+      "highlights": [
+        "메밀전·손만두·손칼국수",
+        "채소·정육",
+        "의류·신발·생활용품"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 남부시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6091"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 남부시장 at 원주시 치악로 1803(명륜동) matches 원주남부시장; not another city's Nambu Market.",
+      "translations": {
+        "en": {
+          "name": "Wonju Nambu Market",
+          "summary": "A market in Wonju’s Myeongnyun-dong with groceries, household goods, buckwheat pancakes and handmade dumplings.",
+          "history": "Wonju’s listing records establishment on March 3, 1965 and the building date as January 24, 1983.",
+          "highlights": [
+            "Buckwheat pancakes, handmade dumplings and knife-cut noodles",
+            "Vegetables and meat",
+            "Clothing, shoes and household goods"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "북원상가시장",
+      "address": "강원특별자치도 원주시 북원상가길 13",
+      "summary": "원주 태장동의 주상복합상가 안에 자리한 의류·신발·잡화 시장.",
+      "history": "원주시 안내에 개설일은 1991년 4월 17일로 기재되어 있다. 1993년 주상복합상가가 들어서며 기존 점포들이 건물 안으로 정비되었다.",
+      "highlights": [
+        "의류·신발",
+        "침구·잡화",
+        "주상복합상가"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 북원상가시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6097"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 북원상가시장 at 원주시 북원상가길 13(태장동) exactly matches.",
+      "translations": {
+        "en": {
+          "name": "Wonju Bukwon Shopping Market",
+          "summary": "A clothing, shoe and general-goods market within a mixed-use building in Wonju’s Taejang-dong.",
+          "history": "The municipal listing records establishment on April 17, 1991. Shops were reorganized inside a mixed-use building constructed in 1993.",
+          "highlights": [
+            "Clothing and shoes",
+            "Bedding and general goods",
+            "Mixed-use market building"
+          ]
+        }
+      },
+      "coverageNote": "checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules."
+    },
+    {
+      "marketId": "kr-b6b587024939a58e",
+      "name": "문막시장",
+      "address": "강원특별자치도 원주시 문막읍 문막시장1길 52-10",
+      "summary": "원주 문막읍의 농특산물·과일·잡화 시장.",
+      "history": "우시장과 함께 성장한 장터로, 원주시 안내에 따르면 우시장은 1970년경 사라졌다.",
+      "highlights": [
+        "농특산물",
+        "과일·잡화",
+        "우시장과 연결된 장터 역사"
+      ],
+      "sources": [
+        {
+          "title": "원주시 전통시장 — 문막시장 소개",
+          "url": "https://www.wonju.go.kr/tdmarket/contents.do?key=6102"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 문막시장 at 원주시 문막읍 문막시장1길 52-10 exactly matches.",
+      "coverageNote": "No founding year is inferred from the source's relative description of the market's age. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Munmak Market",
+          "summary": "A market in Wonju’s Munmak-eup associated with farm specialties, fruit and general goods.",
+          "history": "It developed alongside a cattle market, which the municipal account says disappeared around 1970.",
+          "highlights": [
+            "Farm specialties",
+            "Fruit and general goods",
+            "Historical connection with cattle trading"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-7e879795d1960b0a",
+      "name": "태화종합시장",
+      "address": "울산광역시 중구 화진길 20-4",
+      "summary": "울산 태화동의 농수산물·반찬·생활잡화 시장.",
+      "history": "울산 중구 관광 안내는 1982년 개설·등록된 시장으로 설명한다.",
+      "highlights": [
+        "농수산물·과일",
+        "반찬·생활잡화",
+        "태화동 정기장 전통"
+      ],
+      "sources": [
+        {
+          "title": "울산 중구 문화관광 — 태화종합시장",
+          "url": "https://www.junggu.ulsan.kr/tour/board/view.ulsan?boardId=SHOP&categoryCode1=S001&dataSid=711594&menuCd=DOM_000002208006004000&paging=ok&startPage=1"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source narrative gives 화진길 20-4 in 울산 태화동, exactly matching canonical 태화종합시장. Its basic-info address field instead gives 화진4길 20.",
+      "coverageNote": "Malformed area/date fields on the source page were not used; the dated history comes from the prose description. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Taehwa General Market",
+          "summary": "A market in Ulsan’s Taehwa-dong associated with produce, seafood, side dishes and household goods.",
+          "history": "Ulsan Jung-gu’s tourism account dates its establishment or registration to 1982.",
+          "highlights": [
+            "Produce, seafood and fruit",
+            "Side dishes and household goods",
+            "Taehwa-dong periodic-market tradition"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-aad4539b8ba62059",
+      "name": "경주중앙시장",
+      "address": "경상북도 경주시 금성로 295",
+      "summary": "경주 금성로에서 의류·직물과 식재료·먹거리를 취급하는 시장.",
+      "history": "한국관광공사는 1983년 개장으로 안내한다.",
+      "highlights": [
+        "의류·직물",
+        "떡·채소·육류",
+        "야시장 먹거리 문화"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Gyeongju Jungang Market",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Exact market name and 경주시 금성로 295 match.",
+      "coverageNote": "The cited KTO opening date is reported with attribution; relative century-old promotional claims from another page were not converted into a founding year. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Gyeongju Jungang Market",
+          "summary": "A market on Gyeongju’s Geumseong-ro associated with clothing, fabrics, food ingredients and prepared foods.",
+          "history": "The Korea Tourism Organization lists its opening year as 1983.",
+          "highlights": [
+            "Clothing and fabrics",
+            "Rice cakes, vegetables and meat",
+            "Night-market food culture"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-7c2582257286b117",
+      "name": "삼척중앙시장",
+      "address": "강원특별자치도 삼척시 진주로 12-21",
+      "summary": "삼척 남양동의 상설시장으로 주민들의 생활 장보기 공간이다.",
+      "history": "삼척시는 2018년 문어거리와 중앙통로에서 야시장 행사를 공지했다.",
+      "highlights": [
+        "남양동 생활시장",
+        "문어거리",
+        "상설시장"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 삼척 중앙시장 (2, 7일)",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=fa0974f8-cf67-40d9-a7c3-648a1e239e44"
+        },
+        {
+          "title": "삼척시 — 삼척중앙시장 야시장 cool하게 쏜다! (2018)",
+          "url": "https://www.samcheok.go.kr/media/00083/00089.web?amode=view&cpage=679&gcode=1002&idx=95839"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "KTO names 삼척 중앙시장 at 삼척시 진주로 12-21(남양동), exactly matching 삼척중앙시장.",
+      "coverageNote": "The 2018 announcement establishes a past event only; no current night-market operation or opening schedule is asserted. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Samcheok Jungang Market",
+          "summary": "A permanent market in Samcheok’s Namyang-dong serving local everyday shopping.",
+          "history": "In 2018, Samcheok City announced a night-market event in its octopus street and central passage.",
+          "highlights": [
+            "Namyang-dong neighborhood market",
+            "Octopus street",
+            "Permanent marketplace"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-bb3719c9fa46ab06",
+      "name": "삼천포중앙시장",
+      "address": "경상남도 사천시 중앙시장2길 37",
+      "summary": "사천 삼천포의 바다와 가까운 수산물·건어물 도매 상권.",
+      "history": "",
+      "highlights": [
+        "수산물",
+        "건어물 도매",
+        "삼천포 시장 상권"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 삼천포 중앙시장 (4, 9일)",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=8572c4a1-4c76-43f1-a59a-87e814e3b554"
+        }
+      ],
+      "checkedAt": "2026-10-06",
+      "matchEvidence": "Source 삼천포 중앙시장 at 사천시 중앙시장2길 37(선구동) exactly matches 삼천포중앙시장.",
+      "coverageNote": "History omitted because the cited page supplies no dated historical account. checkedAt is the source-review date; descriptions do not verify current trading, stock, prices or event schedules.",
+      "translations": {
+        "en": {
+          "name": "Samcheonpo Jungang Market",
+          "summary": "A market in the Samcheonpo area of Sacheon, associated with seafood and dried-fish wholesalers.",
+          "history": "",
+          "highlights": [
+            "Seafood",
+            "Dried-seafood wholesale",
+            "Samcheonpo market district"
+          ]
+        }
+      }
+    }
+  ],
+  "checkedAt": "2026-10-06"
+}

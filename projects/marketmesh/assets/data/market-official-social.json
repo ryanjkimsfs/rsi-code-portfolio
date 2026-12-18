@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-11-18",
+  "policy": "Only market association/operator profiles linked by the exact market's official website. No creator accounts, individual posts, inferred handles, or unverified affiliations. Profile URLs omit tracking parameters; evidence preserves the inspected outgoing URL.",
+  "links": [
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "kind": "social-channel",
+      "official": true,
+      "platform": "instagram",
+      "account": "@mapofreshmarket",
+      "url": "https://www.instagram.com/mapofreshmarket/",
+      "checkedAt": "2026-11-18",
+      "source": {
+        "url": "https://manongmarket.qshop.ai/",
+        "outgoingUrl": "https://www.instagram.com/mapofreshmarket?igsh=MXVzaTF3a282ZGc2cw%3D%3D",
+        "evidence": "The market homepage identifies 마포농수산물시장 at 월드컵로 235 and links this profile with the label 인스타그램. The profile itself was throttled; affiliation is verified through the official site's outgoing link."
+      }
+    },
+    {
+      "marketId": "kr-1be3f72b4800c7b9",
+      "kind": "social-channel",
+      "official": true,
+      "platform": "kakao",
+      "account": "마포농수산물시장 상인회",
+      "url": "https://pf.kakao.com/_ytxaWG",
+      "checkedAt": "2026-11-18",
+      "source": {
+        "url": "https://manongmarket.qshop.ai/",
+        "outgoingUrl": "https://pf.kakao.com/_ytxaWG",
+        "evidence": "The market homepage's 카카오톡 채널 link opens this channel. Its page title identifies 마포농수산물시장 상인회."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "social-channel",
+      "official": true,
+      "platform": "instagram",
+      "account": "@namdaemunglobalmarket",
+      "url": "https://www.instagram.com/namdaemunglobalmarket/",
+      "checkedAt": "2026-11-18",
+      "source": {
+        "url": "https://www.namdaemunmarket.co.kr/",
+        "outgoingUrl": "https://www.instagram.com/namdaemunglobalmarket/",
+        "evidence": "The current official market footer links this Instagram profile, reconfirming the existing market-archive.json official SNS record. The profile itself was throttled."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "social-channel",
+      "official": true,
+      "platform": "facebook",
+      "account": "namdaemunglobalmarket",
+      "url": "https://www.facebook.com/namdaemunglobalmarket",
+      "checkedAt": "2026-11-18",
+      "source": {
+        "url": "https://www.namdaemunmarket.co.kr/",
+        "outgoingUrl": "https://www.facebook.com/namdaemunglobalmarket",
+        "evidence": "The official market footer's 페이스북 link points to this profile. The profile itself was throttled."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "kind": "social-channel",
+      "official": true,
+      "platform": "naver-blog",
+      "account": "namdaemunmarket",
+      "url": "https://blog.naver.com/namdaemunmarket",
+      "checkedAt": "2026-11-18",
+      "source": {
+        "url": "https://www.namdaemunmarket.co.kr/",
+        "outgoingUrl": "https://blog.naver.com/namdaemunmarket",
+        "evidence": "The current official market footer's 블로그 link reconfirms the existing market-archive.json official blog record. Direct blog access was restricted."
+      }
+    }
+  ]
+}

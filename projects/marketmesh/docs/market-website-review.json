@@ -1,0 +1,3262 @@
+{
+  "checkedAt": "2026-11-03",
+  "markets": [
+    {
+      "id": "kr-ca2a05771a48a74d",
+      "name": "강진읍시장",
+      "url": "http://www.gangjinbiz.kr/myboard/myboard2",
+      "accepted": true,
+      "reason": "Cooperative-operated directory names shops inside the market, with shop addresses and contacts. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "강진읍 자율상권 협동조합; office inside 강진읍시장 종합동, 시장길 19, 061-432-6860.",
+      "content": "Cooperative-operated directory names shops inside the market, with shop addresses and contacts.",
+      "bodyEvidence": "호돌이옷수선 - 강진읍 시장길 19 종합동 25호 자세히보기 호돌이수산 - 강진읍 시장길 15 수산동 2호 자세히보기 형제한우식육점 061-434-8042",
+      "evidence": [
+        "http://www.gangjinbiz.kr/myboard/myboard2"
+      ],
+      "limitations": [
+        "Covers a wider commercial district as well as the market; only market-address examples establish this identity.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.gangjinbiz.kr/myboard/myboard2",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3d594c7d354cfd08",
+      "name": "무안전통시장",
+      "url": "https://www.muanmarket.kr/index.php?cate=004002",
+      "accepted": true,
+      "reason": "Merchant-association directory gives vendor names, products and exact stall locations. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "무안전통시장상인회; 승달로 11, 무안전통시장 4동 2층; 061-453-5714.",
+      "content": "Merchant-association directory gives vendor names, products and exact stall locations.",
+      "bodyEvidence": "강기봉 주요품목 가방 업체주소 무안전통시장 노점11-20 전화번호 강재선 주요품목 소금,액젓 업체주소 무안전통시장 노점1-2 전화번호 강학송 주요품목 의류 업체주소",
+      "evidence": [
+        "https://www.muanmarket.kr/index.php?cate=004002"
+      ],
+      "limitations": [],
+      "frame": {
+        "success": true,
+        "url": "https://www.muanmarket.kr/index.php?cate=004002",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-c9dff326cacab95a",
+      "name": "고창전통시장",
+      "url": "http://www.gochangmarket.com/bbs/board.php?bo_table=sub2_4",
+      "accepted": true,
+      "reason": "66-entry shop directory renders with sector, shop name, owner and contact columns. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "사단법인 고창전통시장상인회; 고창읍 동리로 62-11; 063-564-3097.",
+      "content": "66-entry shop directory renders with sector, shop name, owner and contact columns.",
+      "bodyEvidence": "Total 66건 1 페이지 업종별 목록 번호 구역 업종 점포명 대표명 대표번호 66 신동 수산 해리미주냉동 김정호 063-563-6370",
+      "evidence": [
+        "http://www.gochangmarket.com/bbs/board.php?bo_table=sub2_4"
+      ],
+      "limitations": [
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.gochangmarket.com/bbs/board.php?bo_table=sub2_4",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-c444094a706cd774",
+      "name": "무주시장(반딧불장터)",
+      "url": "http://www.bandimarket.co.kr/myboard/st_myboard",
+      "accepted": true,
+      "reason": "37-shop directory includes 오미농산물, 반디의류, 한우식육식당 and detail links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "무주반딧불시장상인협동조합; 무주읍 장터로 2 무주반딧불장터 1호; 063-324-0901.",
+      "content": "37-shop directory includes 오미농산물, 반디의류, 한우식육식당 and detail links.",
+      "bodyEvidence": "총 37건, 1/4 페이지 오미농산물 자세히보기 풍년슈퍼 자세히보기 반디의류 자세히보기 반딧불마트 자세히보기 한우식육식당 자세히보기 웰빙쉼터 자세히보기 미소나라 자세히보기",
+      "evidence": [
+        "http://www.bandimarket.co.kr/myboard/st_myboard"
+      ],
+      "limitations": [
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.bandimarket.co.kr/myboard/st_myboard",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-d0499faedb9de936",
+      "name": "경산공설시장",
+      "url": "https://gyeongsan.wizweb.kr/48",
+      "accepted": true,
+      "reason": "A-zone directory includes stall codes, merchant names, products and contacts, with links to other zones. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "(사)경산공설시장상인회; 경산시 중앙로14길24; directory headed 경산공설시장.",
+      "content": "A-zone directory includes stall codes, merchant names, products and contacts, with links to other zones.",
+      "bodyEvidence": "덕성통닭 A1 - 1 연락처 : 010-3523-5016 주요품목 : 간장닭,생닭 한고수손칼국수 A1 - 02 연락처 : 053-814-0035 /",
+      "evidence": [
+        "https://gyeongsan.wizweb.kr/48"
+      ],
+      "limitations": [
+        "Selected page is A지구; other zones remain accessible in site navigation."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://gyeongsan.wizweb.kr/48",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-aad4539b8ba62059",
+      "name": "경주중앙시장",
+      "url": "http://www.gjcentermarket.com/?r=home&m=bbs&bid=store",
+      "accepted": true,
+      "reason": "The actual shop directory lists named fishmongers, textile shops and restaurants, with contacts and category filters. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "경주중앙시장; 경주시 금성로295; 054-743-3696.",
+      "content": "The actual shop directory lists named fishmongers, textile shops and restaurants, with contacts and category filters.",
+      "bodyEvidence": "부산두치 010-8852-8978 동해생물 010-9443-5522 칠칠생선 054-743-7373 구룡포생선 010-5532-7157 용두치 054-742-7905 중앙생선 010-6777-6324 가연수산(중앙두치) 010-3591-4467 남매상회 010-4532-8224 현동상회 054-741-1127",
+      "evidence": [
+        "http://www.gjcentermarket.com/?r=home&m=bbs&bid=store"
+      ],
+      "limitations": [
+        "The original ?c=2/15 route redirects within the site to the store board.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.gjcentermarket.com/?r=home&m=bbs&bid=store",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-08da4b125d8fe186",
+      "name": "황남상가시장",
+      "url": "http://www.hnsijang.com/product/product_list.htm?product_category=01000000",
+      "accepted": true,
+      "reason": "Shop directory contains merchant descriptions and products, including chicken, cafes, desserts and crafts. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "황남상가시장; 경주시 황남동308-8; market association and president identified in site footer.",
+      "content": "Shop directory contains merchant descriptions and products, including chicken, cafes, desserts and crafts.",
+      "bodyEvidence": "친절 상점안내 친절 상점안내 All 음식·주점 인테리어·소품샵 농·축·수산물 카페·디저트·베이커리 기타서비스 총 20건, 1/1 페이지 죠니스 마켓 경주 우리쌀",
+      "evidence": [
+        "http://www.hnsijang.com/product/product_list.htm?product_category=01000000"
+      ],
+      "limitations": [
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.hnsijang.com/product/product_list.htm?product_category=01000000",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-6f94e48576b5e3d4",
+      "name": "고령대가야시장",
+      "url": "https://xn--299a68sori91e.com/index.do?menuId=00000003",
+      "accepted": true,
+      "reason": "67-shop table gives shop names, merchandise categories, telephone numbers and building locations. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "㈜고령대가야시장; 대가야읍 시장3길29; 054-954-5445.",
+      "content": "67-shop table gives shop names, merchandise categories, telephone numbers and building locations.",
+      "bodyEvidence": "전체 67개 번호 점포명 품목 전화번호 위치 비고 67 가는날이 장날 식당 010-5135-3015 장옥3 66 갈돈 식당 010-6570-1421",
+      "evidence": [
+        "https://xn--299a68sori91e.com/index.do?menuId=00000003"
+      ],
+      "limitations": [
+        "Directory explicitly says November 2019 baseline; this verifies published directory access, not current trading status."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://xn--299a68sori91e.com/index.do?menuId=00000003",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-b721110aa70a19fd",
+      "name": "구미산업유통단지",
+      "url": "http://www.kumitool.co.kr/status/store_list.php?searchkey=title&val=",
+      "accepted": true,
+      "reason": "385-business directory displays merchant names, phone numbers, building/room positions and catalogue links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "구미산업유통단지 운영위원회; directory and site branding match this industrial commercial complex.",
+      "content": "385-business directory displays merchant names, phone numbers, building/room positions and catalogue links.",
+      "bodyEvidence": "총 385개 업체가 검색되었습니다. 상호명 대표자 전화 팩스 위치 e카다로그 보기 휴테크 석호국 472-1634 9동 321호 휴먼포인트(주) 이영선",
+      "evidence": [
+        "http://www.kumitool.co.kr/status/store_list.php?searchkey=title&val="
+      ],
+      "limitations": [
+        "Industrial tools/commercial tenants, not a food-only market.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.kumitool.co.kr/status/store_list.php?searchkey=title&val=",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e7249ec60f306a53",
+      "name": "상주중앙시장",
+      "url": "https://sjsijang.co.kr/sub02/shop_info.asp?snm=14",
+      "accepted": true,
+      "reason": "130-shop catalogue includes products, building codes, hours, telephone numbers and detail links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "중앙시장 상인회; 상주시 중앙시장길7-24; 054-535-7788.",
+      "content": "130-shop catalogue includes products, building codes, hours, telephone numbers and detail links.",
+      "bodyEvidence": "총 130개의 상점이 있습니다. 검색어입력 검색 포목 이은한복 J동 전화번호 : 054-535-3455 영업시간 : 10:00~21:00 판매상품 : 전통한복,",
+      "evidence": [
+        "https://sjsijang.co.kr/sub02/shop_info.asp?snm=14"
+      ],
+      "limitations": [],
+      "frame": {
+        "success": true,
+        "url": "https://sjsijang.co.kr/sub02/shop_info.asp?snm=14",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-10df2711f5df56de",
+      "name": "영천공설시장",
+      "url": "https://www.xn--ob0bu69azhb69edsc14l.kr/bbs/board.php?bo_table=store",
+      "accepted": true,
+      "reason": "Directory gives each shop name, address, telephone and merchandise such as dried fish, rice cake and fruit. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "영천공설시장; representative 김용학; 영천시 시장4길52; 054-331-1772.",
+      "content": "Directory gives each shop name, address, telephone and merchandise such as dried fish, rice cake and fruit.",
+      "bodyEvidence": "0/1000종합건어물 경북 영천시 시장4길 52 054-337-8228 건어물 상세정보 88떡집 경북 영천시 시장4길 51 054-336-8924 떡 상세정보 갑산방앗간 경북",
+      "evidence": [
+        "https://www.xn--ob0bu69azhb69edsc14l.kr/bbs/board.php?bo_table=store"
+      ],
+      "limitations": [],
+      "frame": {
+        "success": true,
+        "url": "https://www.xn--ob0bu69azhb69edsc14l.kr/bbs/board.php?bo_table=store",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-af6138e980db1c11",
+      "name": "경동시장",
+      "url": "https://www.kyungdongmarket.co.kr/goods/event_sale.php?sno=20",
+      "accepted": true,
+      "reason": "Market-operated shopping catalogue renders actual products, pack quantities and prices. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "케이디마켓주식회사; 고산자로36길3 (경동시장); market-branded store. Company and public council evidence connect operator to the market.",
+      "content": "Market-operated shopping catalogue renders actual products, pack quantities and prices.",
+      "bodyEvidence": "국산 산마 대용량 1kg 경동시장 19,000원 국산 우엉 특품 1kg 경동시장 11,000원 34% 국산 연근 특품 1kg 9,900원",
+      "evidence": [
+        "https://www.kyungdongmarket.co.kr/goods/event_sale.php?sno=20",
+        "https://www.kyungdongmarket.co.kr/service/company.php",
+        "https://council.ddm.go.kr/viewer/minutes.do?uid=13291"
+      ],
+      "limitations": [
+        "Online catalogue, not an exhaustive tenant directory. Prices and stock are source-site snapshots."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.kyungdongmarket.co.kr/goods/event_sale.php?sno=20",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-fccb4ffe42904596",
+      "name": "서울약령시장",
+      "url": "https://seoulyak.com/member/merchant",
+      "accepted": true,
+      "reason": "Association member directory lists herbal wholesalers with exact addresses and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "서울약령시협회; 약령중앙로26 1층; 02-969-4793~4.",
+      "content": "Association member directory lists herbal wholesalers with exact addresses and telephone numbers.",
+      "bodyEvidence": "강원물산 (02570) 서울 동대문구 왕산로 123 02-966-9839 상세보기 강원약초 (02570) 서울 동대문구 고산자로 455 02-966-0410 상세보기 강화고려인삼 (02569)",
+      "evidence": [
+        "https://seoulyak.com/member/merchant"
+      ],
+      "limitations": [
+        "Public read-only source API GETs are required for the merchant list; local engagement API routes were blocked."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://seoulyak.com/member/merchant",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-f3117801a354d970",
+      "name": "청량리농수산물시장",
+      "url": "https://cheongnyangninongsusanmulmarket.com/bbs/board.php?bo_table=market",
+      "accepted": true,
+      "reason": "Named shops have products, hours, addresses, phone numbers and payment methods. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "청량리농수산물시장상인회; 경동시장로22; 02-963-3214; registration 129-82-86362.",
+      "content": "Named shops have products, hours, addresses, phone numbers and payment methods.",
+      "bodyEvidence": "(주) 진성팜 02-965-5289 05:00부터 17:00까지 '서울시 동대문구 제기동 경동시장로 25'로 오세요. 농산물, 공산품를(을) 판매합니다. 온누리상품권, 카드결제, 현금로 결제",
+      "evidence": [
+        "https://cheongnyangninongsusanmulmarket.com/bbs/board.php?bo_table=market"
+      ],
+      "limitations": [
+        "Do not attach this to 청량리수산시장 or 청량리종합시장: this site explicitly identifies the 농수산물 association."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://cheongnyangninongsusanmulmarket.com/bbs/board.php?bo_table=market",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-7c6ae216e907df35",
+      "name": "청량리종합시장",
+      "url": "https://xn--vk2bo0bt46aiic.com/",
+      "accepted": true,
+      "reason": "Association shopping site displays merchant-branded produce, nuts and prepared-food products with quantities and prices. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "청량리종합시장상인회; 홍릉로1길68-3; 02-962-7100.",
+      "content": "Association shopping site displays merchant-branded produce, nuts and prepared-food products with quantities and prices.",
+      "bodyEvidence": "광성유통 견과류 선물세트 판매가 : ￦44,000 0 19% 상품명 : 광성유통 아몬드 1kg 소비자가 : ￦16,000 판매가 :",
+      "evidence": [
+        "https://xn--vk2bo0bt46aiic.com/"
+      ],
+      "limitations": [
+        "Canonical URL stored in browser-normalized punycode. Homepage is already a broad product catalogue."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://xn--vk2bo0bt46aiic.com/",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-7ed1bdea5a8df47b",
+      "name": "마장축산물시장",
+      "url": "http://www.mjmm.co.kr/new/pdm_fifth_2.html",
+      "accepted": true,
+      "reason": "The products page visibly renders an image table of named meat merchants, meat categories and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "마장축산물시장/마장축산도매시장 조합 branding; customer centre 02-2281-4446~7.",
+      "content": "The products page visibly renders an image table of named meat merchants, meat categories and telephone numbers.",
+      "bodyEvidence": "취급품목 고기익는마을 협력업체 | 취급품목 취급품목 홈> 주요연락처및약도 > 취급품목",
+      "evidence": [
+        "http://www.mjmm.co.kr/new/pdm_fifth_2.html",
+        "http://www.mjmm.co.kr/new/images/pd_fifth_2.jpg"
+      ],
+      "limitations": [
+        "Important directory content is an image, not DOM text; screenshot inspected. Wide legacy layout requires horizontal scrolling in narrow panels.",
+        "Body bounding box has height 0 because of legacy positioning, but the actual iframe screenshot visibly renders navigation and the merchant table image; not classified from body height alone.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.mjmm.co.kr/new/pdm_fifth_2.html",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3847640c11652321",
+      "name": "광장시장",
+      "url": "http://www.kwangjangmarket.co.kr/?page_id=1198",
+      "accepted": true,
+      "reason": "Story-market index shows named shops in food, hanbok, fabric and crafts with shop-detail links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "광장시장; 종로구 창경궁로88; 02-2267-0291.",
+      "content": "Story-market index shows named shops in food, hanbok, fabric and crafts with shop-detail links.",
+      "bodyEvidence": "금호주단 2017년 1월 31일 68 View Larger More Details 멧돼지 2017년 1월 30일 69 View Larger More Details",
+      "evidence": [
+        "http://www.kwangjangmarket.co.kr/?page_id=1198"
+      ],
+      "limitations": [
+        "Preserve HTTP localhost viability. HTTPS was separately tested and failed ERR_CERT_AUTHORITY_INVALID. Shop stories largely date to 2017; no claim of current opening status.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.kwangjangmarket.co.kr/?page_id=1198",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-967a1c446ff452ca",
+      "name": "동대문종합시장",
+      "url": "https://www.ddm-mall.com/store/store.php",
+      "accepted": true,
+      "reason": "Actual named shop directory displays category, building-floor-unit codes, contacts and location/detail controls. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "동승/DONGSUNG GROUP; 종로266; 02-2262-0114; official store directory.",
+      "content": "Actual named shop directory displays category, building-floor-unit codes, contacts and location/detail controls.",
+      "bodyEvidence": "패턴코드 010-5918-1807 위치확인상세보기 프로덕션 쇼룸 B-4F-069 BFM 010-7356-6319 위치확인상세보기 프로덕션 쇼룸 B-4F-068 라벨핸즈 위치확인상세보기 프로덕션 쇼룸 B-4F-067 K′sox",
+      "evidence": [
+        "https://www.ddm-mall.com/store/store.php"
+      ],
+      "limitations": [
+        "Some units say 입점 준비중; named occupied entries are also present. Initial short-wait frame was blank; a longer unmodified Chrome load rendered the directory."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.ddm-mall.com/store/store.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-a8b9fd2cc97bfbfe",
+      "name": "동대문종합시장 신관(동대문쇼핑타운)",
+      "url": "https://www.ddm-mall.com/store/store_floor.php?s_floor=1#contents",
+      "accepted": true,
+      "reason": "Official floor directory/layout explicitly includes N-building tenants, with building-floor-unit codes. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "Same official operator. Live history explicitly records 동대문쇼핑타운 opening and 신관(N동) expansion.",
+      "content": "Official floor directory/layout explicitly includes N-building tenants, with building-floor-unit codes.",
+      "bodyEvidence": "N-1F-053 루케테 2274-0511 위치확인상세보기 부자재의류부자재 N-1F-052 다온 2275-0614 위치확인상세보기 부자재의류부자재 N-1F-051 다온 2275-0614 위치확인상세보기 기타 N-1F-050 입점준비중 위치확인상세보기",
+      "evidence": [
+        "https://www.ddm-mall.com/store/store_floor.php?s_floor=1#contents",
+        "https://www.ddm-mall.com/company/history.php"
+      ],
+      "limitations": [
+        "Shared complex directory, not a separate market operator; do not silently imply every listed A/B/C tenant is in the N building."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.ddm-mall.com/store/store_floor.php?s_floor=1#contents",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-d4a9c4d378d954c7",
+      "name": "광희패션몰",
+      "url": "http://www.kwangheesijang.com/bbs/board.php?bo_table=shopping_guide",
+      "accepted": true,
+      "reason": "Floor-based directory names fashion sellers, unit numbers and product specialties including leather and womenswear. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "(주)광희패션몰; 중구 마장로1길21; 02-2232-2882.",
+      "content": "Floor-based directory names fashion sellers, unit numbers and product specialties including leather and womenswear.",
+      "bodyEvidence": "6층64호 DDMHAN 호연지기 37년전통 고품질 가죽자켓 무스탕자켓 페이크자켓 전문 문의 010 6234 … 47 H 인기글 조회 5570",
+      "evidence": [
+        "http://www.kwangheesijang.com/bbs/board.php?bo_table=shopping_guide"
+      ],
+      "limitations": [
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.kwangheesijang.com/bbs/board.php?bo_table=shopping_guide",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-4fbcea9988d9c27c",
+      "name": "남대문시장",
+      "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0101",
+      "accepted": true,
+      "reason": "Product-category directory gives actual shop names, phone numbers, exact locations and merchandise. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "남대문관광특구 남대문시장; 남대문시장4길21.",
+      "content": "Product-category directory gives actual shop names, phone numbers, exact locations and merchandise.",
+      "bodyEvidence": "경아패션 02-757-7628 서울시 중구 남대문시장 8길 21 대도아케이드 G동 1F 201-A호 면 티 상하 원피스 상세보기 고루방 02-318-1811",
+      "evidence": [
+        "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0101"
+      ],
+      "limitations": [
+        "Selected first category is womenswear; source navigation provides other categories."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/list.php?cate=0101",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-f307b5b8ffb40216",
+      "name": "남평화시장",
+      "url": "http://www.namph.co.kr/bbs/board.php?bo_table=gallery02&wr_id=5",
+      "accepted": true,
+      "reason": "Named tenant page identifies 그레이지 at 1F unit 82 and visibly presents bag product photos. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "남평화상가(주); 장충단로282-10; 02-2237-0620.",
+      "content": "Named tenant page identifies 그레이지 at 1F unit 82 and visibly presents bag product photos.",
+      "bodyEvidence": "그레이지-1층 82호 최고관리자 0 2,894 2023.05.19 15:49 매장 상품 프린트 Comments 로그인한 회원만 댓글 등록이 가능합니다. 이전 다음",
+      "evidence": [
+        "http://www.namph.co.kr/bbs/board.php?bo_table=gallery02&wr_id=5"
+      ],
+      "limitations": [
+        "Limited 2023 shop feature, not a full current tenant list. Gallery index includes test posts, so selected the actual named shop detail.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.namph.co.kr/bbs/board.php?bo_table=gallery02&wr_id=5",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-c6dba02eeb7d5205",
+      "name": "벨포스트",
+      "url": "http://www.belpost.co.kr/pages/1f.php",
+      "accepted": true,
+      "reason": "First-floor directory lists unit numbers, names, merchandise and contacts, with navigation to remaining floors. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "동대문 도매상가 벨포스트; 중구 마장로19; 02-2231-4678.",
+      "content": "First-floor directory lists unit numbers, names, merchandise and contacts, with navigation to remaining floors.",
+      "bodyEvidence": "1호 파고 이지웨어(홈패션) 010-4543-1547 2호 더 코너샵 여성 의류 2234-2863 3호 더 코너샵 여성의류 2234-2863 4호 돌체비타 여성의류",
+      "evidence": [
+        "http://www.belpost.co.kr/pages/1f.php"
+      ],
+      "limitations": [
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.belpost.co.kr/pages/1f.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-2bb4b38c63f48570",
+      "name": "신중부시장",
+      "url": "https://www.jungbumarket.co.kr/store_info",
+      "accepted": true,
+      "reason": "Association directory lists real merchants including 효성식품, 태영유통 and 전주상회 with detail links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "Footer explicitly identifies 신중부시장 상인연합회, 204-82-88190, 02-2273-0006.",
+      "content": "Association directory lists real merchants including 효성식품, 태영유통 and 전주상회 with detail links.",
+      "bodyEvidence": "효성식품 N 조회 5 태영유통/태영상회 조회 43 전주상회 조회 41 부일상회 조회 31 전북상회 조회 28 신흥유통 조회",
+      "evidence": [
+        "https://www.jungbumarket.co.kr/store_info"
+      ],
+      "limitations": [
+        "Despite its 서울 중부건어물시장 display brand, the operator specifically names 신중부시장. Do not substitute the unrelated jungbusijang.co.kr retailer."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.jungbumarket.co.kr/store_info",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-ef9842dbeecdcc6c",
+      "name": "제일평화시장",
+      "url": "http://jeilpyunghwa.com/sub3.php",
+      "accepted": true,
+      "reason": "Official floor guide gives product types for B1 through 5F and operating/contact information. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "제일평화(주); 중구 마장로13; 02-2252-6744~5.",
+      "content": "Official floor guide gives product types for B1 through 5F and operating/contact information.",
+      "bodyEvidence": "FLOOR GUIDE층별 안내 5F 의류 / 잡화 Leather & Fur / Shoes 4F 여성 & 식당Woman & snak",
+      "evidence": [
+        "http://jeilpyunghwa.com/sub3.php"
+      ],
+      "limitations": [
+        "Floor merchandise guide, not a named-shop directory.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://jeilpyunghwa.com/sub3.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-07b1bcca3eeef45c",
+      "name": "중부시장",
+      "url": "https://www.jungbusijang.co.kr/",
+      "accepted": false,
+      "reason": "The page renders inside the sandbox and contains actual products, but its operator is an individual retailer, (주)서해체인스토아. It is unsuitable as this market’s official market-wide website.",
+      "identity": "Site footer and company history identify (주)서해체인스토아, originating as 예령수산, not the market association/operator.",
+      "content": "Browser framing and product content work, but this is an individual market retailer using the market name.",
+      "bodyEvidence": "상호명 (주)서해체인스토아 대표자명 황종한 사업장 주소 04547 서울특별시 중구 을지로30길 29 (오장동) 중부빌딩 대표 전화 02-2268-1855 사업자 등록번호",
+      "evidence": [
+        "https://www.jungbusijang.co.kr/",
+        "https://www.jungbusijang.co.kr/shopinfo/company.html"
+      ],
+      "limitations": [
+        "Reject as an official market-wide website; useful retailer catalogue could be considered only under a separately labelled vendor feature."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.jungbusijang.co.kr/",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-950be44b757264e5",
+      "name": "청평화시장",
+      "url": "https://www.cph.co.kr/store/1f.php",
+      "accepted": true,
+      "reason": "First-floor shop directory renders named tenants, row/unit codes and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "청평화시장; 청계천로334; 02-2252-8036.",
+      "content": "First-floor shop directory renders named tenants, row/unit codes and telephone numbers.",
+      "bodyEvidence": "동원니트 2233-8002 2233-8082 특가 14 드림부동산 2232-8777 2231-0080 특가 15 팝진(pop jeans) 2238-9886 특가 16 아미 2231-7424 특가",
+      "evidence": [
+        "https://www.cph.co.kr/store/1f.php"
+      ],
+      "limitations": [
+        "Some vacancies and property offices are included; actual fashion tenants also appear."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.cph.co.kr/store/1f.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-4bab748d33d4003c",
+      "name": "테크노상가",
+      "url": "http://itechno.willstay.kr/?doc=sub_02",
+      "accepted": true,
+      "reason": "Basement directory gives 56 unit rows with shop names and telephone numbers, plus floor-plan image and other floors. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "테크노상가; 마장로1가길17; 02-2232-4821; own hosted market site.",
+      "content": "Basement directory gives 56 unit rows with shop names and telephone numbers, plus floor-plan image and other floors.",
+      "bodyEvidence": "01 땡큐 2231-7640 02 땡큐 2231-7640 03 롤린 010-4769-1589 04 롤린 010-4769-1589 05 시나몬 010-3365-9555 06 시나몬 010-3365-9555",
+      "evidence": [
+        "http://itechno.willstay.kr/?doc=sub_02"
+      ],
+      "limitations": [
+        "Initial short iframe load was incomplete; longer load rendered actual directory without changing policies.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://itechno.willstay.kr/?doc=sub_02",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-0d717bdc1e75aea5",
+      "name": "통일상가",
+      "url": "http://tongil55.com/bbs/board.php?bo_table=a&mm=2&sm=1",
+      "accepted": true,
+      "reason": "A-building directory gives named tenants, unit codes and phone numbers, with B/C-building navigation. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "(사)통일상가관리운영회; 청계천로260-14; 02-2269-1969.",
+      "content": "A-building directory gives named tenants, unit codes and phone numbers, with B/C-building navigation.",
+      "bodyEvidence": "서이식당 - 품 목 : - 연락처 : 02-2279-4030 - no image - 호 수 : A특201호 -",
+      "evidence": [
+        "http://tongil55.com/bbs/board.php?bo_table=a&mm=2&sm=1"
+      ],
+      "limitations": [
+        "Many product fields are blank; named shops and exact locations are available.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://tongil55.com/bbs/board.php?bo_table=a&mm=2&sm=1",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-a0ff591b27695731",
+      "name": "우림골목시장",
+      "url": "http://urimsijang.co.kr/sub/sub4_02.php",
+      "accepted": true,
+      "reason": "Merchant directory supplies shop names, business categories and contacts. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "상점가진흥사업협동조합; 망우2동463-4; 02-436-3598.",
+      "content": "Merchant directory supplies shop names, business categories and contacts.",
+      "bodyEvidence": "영순이네 업종구분 : 식당/음식점/반찬 가게전화 : 010-6265-3364 대표자명 : 신영순 상점설명 : 순찹살행복한도넛 업종구분 : 식당/음식점/반찬 가게전화 :",
+      "evidence": [
+        "http://urimsijang.co.kr/sub/sub4_02.php"
+      ],
+      "limitations": [
+        "This is the 중랑구/망우 market, not 관악구 우림시장. Live footer business number differs from the earlier report; live location and telephone still match.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://urimsijang.co.kr/sub/sub4_02.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-fef2d7e4c250ceae",
+      "name": "백년시장(강북종합시장과별개의시장) 구 강북종합전통시장",
+      "url": "https://www.100night.com/food",
+      "accepted": true,
+      "reason": "Market event page renders an illustrated vendor/menu board and food prices, alongside a detailed event layout. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "백년나이트 site identifies 강북구 백년시장; district notice links the official event site.",
+      "content": "Market event page renders an illustrated vendor/menu board and food prices, alongside a detailed event layout.",
+      "bodyEvidence": "야시장 메뉴 코인 시스템 출연진 백년주막 영상 보기 백년시장 점포 지난회차 야시장 메뉴 하단 메뉴판 눌러서 확대 2026",
+      "evidence": [
+        "https://www.100night.com/food",
+        "https://child.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200142&nttId=185067",
+        "https://www.100night.com/map"
+      ],
+      "limitations": [
+        "Seasonal night-market menu, not a permanent daily tenant list. Store landing page mostly links to Naver; chosen on-site menu/layout offers visible content within the frame.",
+        "Food images are explicitly labelled illustrative/AI-generated. Menu prices and seasonal event listings are published snapshots, not a live daily inventory."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.100night.com/food",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-f91d75bc2bdcbc85",
+      "name": "수유시장",
+      "url": "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+      "accepted": true,
+      "reason": "Shared association directory lists named shops with category filters and individual shop links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "수유전통시장 상점가진흥사업협동조합; 도봉로67길18; 02-989-4730. Gangbuk district explicitly lists both 수유시장 and 수유전통(골목)시장 with this website.",
+      "content": "Shared association directory lists named shops with category filters and individual shop links.",
+      "bodyEvidence": "대성건어물 양일기 2019-06-27 [집중인기가게] 나오연기학원 윤의석 2012-08-14 [수유시장명물가게] 만복사 이상근 2011-11-17 [수유시장명물가게] 고려인삼 이영순 2011-11-17 [수유시장명물가게] 떡보이 정회윤",
+      "evidence": [
+        "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+        "https://child.gangbuk.go.kr/portal/bbs/B0000180/view.do?menuNo=200243&nttId=82922"
+      ],
+      "limitations": [
+        "Directory entries are dated 2011–2019; current operation not independently confirmed. Shared site also legitimately covers the adjacent alley market.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-610c25fcec6f9af2",
+      "name": "수유전통시장(수유골목시장)",
+      "url": "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+      "accepted": true,
+      "reason": "Shared association directory lists named shops with category filters and individual shop links. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "Same cooperative and address. The live Gangbuk district source explicitly covers 수유시장ㆍ수유전통(골목)시장 together.",
+      "content": "Shared association directory lists named shops with category filters and individual shop links.",
+      "bodyEvidence": "대성건어물 양일기 2019-06-27 [집중인기가게] 나오연기학원 윤의석 2012-08-14 [수유시장명물가게] 만복사 이상근 2011-11-17 [수유시장명물가게] 고려인삼 이영순 2011-11-17 [수유시장명물가게] 떡보이 정회윤",
+      "evidence": [
+        "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+        "https://child.gangbuk.go.kr/portal/bbs/B0000180/view.do?menuNo=200243&nttId=82922"
+      ],
+      "limitations": [
+        "Shared directory; do not extend this mapping to separately named 수유재래시장. Published shop records are dated.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://www.suyumarket.com/insiter.php?design_file=40985.php",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-9a24bfb3ce7c8966",
+      "name": "공릉동도깨비시장",
+      "url": "https://dokkaebimarket.wixsite.com/my-site/map",
+      "accepted": true,
+      "reason": "Market-map image visibly labels individual shops, their product categories, numbered gates and facilities. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "공릉동도깨비시장 상인회; 노원구 동일로180길53; 02-976-4143.",
+      "content": "Market-map image visibly labels individual shops, their product categories, numbered gates and facilities.",
+      "bodyEvidence": "공릉동도깨비시장 지도 공릉동도깨비시장은 경춘선 숲길공원과 이어진 시장이며, 각각의 이름을 가진 다섯개의 마을로 구성 된 시장입니다. ​ 마을 이름으로는",
+      "evidence": [
+        "https://dokkaebimarket.wixsite.com/my-site/map",
+        "https://static.wixstatic.com/media/bef93c_95157a9cabdb47999692adbe7248c160~mv2.jpg/v1/fill/w_937,h_1622,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%EA%B3%B5%EB%A6%89%EB%8F%99%EB%8F%84%EA%B9%A8%EB%B9%84%EC%8B%9C%EC%9E%A5_map_ver_2.jpg"
+      ],
+      "limitations": [
+        "Map is below the introductory text and was inspected after scrolling within the iframe. Wix free-plan banner remains."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://dokkaebimarket.wixsite.com/my-site/map",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-f49454633ecd05bf",
+      "name": "상계중앙시장",
+      "url": "https://www.xn--989a129aiqb11db1dlwc.com/product/list.html?cate_no=42",
+      "accepted": false,
+      "reason": "The sandboxed page renders and uses the correct market name/address, but market-wide operator authority remains unresolved and sampled catalogue entries contain uniform pricing, missing specifications and explicit template placeholders. Hold pending stronger evidence.",
+      "identity": "Company fields identify 상계중앙시장, 임상기 and 상계로27길25/팔도건강원; same-name market affiliation is plausible, but a collective official operator mandate is not established.",
+      "content": "Framing works, but sampled products use uniform prices and missing specifications; product detail contains explicit design-template text.",
+      "bodyEvidence": "상계중앙시장 석류 10,000원 상계중앙시장 샤인머스캣 10,000원 상계중앙시장 사과 10,000원 상계중앙시장 배 10,000원 상계중앙시장 딸기 10,000원 상계중앙시장 단감 10,000원",
+      "evidence": [
+        "https://www.xn--989a129aiqb11db1dlwc.com/product/list.html?cate_no=42",
+        "https://www.xn--989a129aiqb11db1dlwc.com/product/%EC%83%81%EA%B3%84%EC%A4%91%EC%95%99%EC%8B%9C%EC%9E%A5-%EC%84%9D%EB%A5%98/80/category/42/display/1/"
+      ],
+      "limitations": [
+        "Do not label as fake. Hold as unknown content quality/market-wide authority until the operator and actual catalogue are confirmed."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.xn--989a129aiqb11db1dlwc.com/product/list.html?cate_no=42",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-1be3f72b4800c7b9",
+      "name": "마포농수산물시장",
+      "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market",
+      "accepted": true,
+      "reason": "Operator-run tenant table shows shop numbers, named merchants, products and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "마포구시설관리공단 explicitly states it manages the market; 월드컵로235.",
+      "content": "Operator-run tenant table shows shop numbers, named merchants, products and telephone numbers.",
+      "bodyEvidence": "마포마루농산 채소류 02-305-8102 채소 1103 장터면옥 칼국수 02-376-9802 채소 1104 싱싱마을 식자재 02-372-8169 채소 1105 (주)에브리푸드서비스 당근,나물류 02-336-9232",
+      "evidence": [
+        "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market",
+        "https://www.mfmc.or.kr/view/market/menu1.php"
+      ],
+      "limitations": [
+        "This is the actual market operator service, not a generic municipal tourism description."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.mfmc.or.kr/view/bbs/board.php?tbname=market",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      },
+      "followUp": {
+        "checkedAt": "2026-11-18",
+        "url": "https://manongmarket.qshop.ai",
+        "reason": "User requested the new market homepage. Page identifies 마포농수산물시장 at 월드컵로 235 and links to 매장소개. Original operator tenant and layout citations are retained.",
+        "evidence": [
+          "https://manongmarket.qshop.ai",
+          "https://manongmarket.qshop.ai/zbOAJ"
+        ],
+        "frame": {
+          "success": true,
+          "parentOrigin": "http://127.0.0.1:8000",
+          "sandbox": "allow-scripts allow-same-origin allow-forms",
+          "browser": "Google Chrome"
+        }
+      }
+    },
+    {
+      "id": "kr-1ce08e352957eaf6",
+      "name": "망원시장",
+      "url": "https://mangwonkmarket-en.imweb.me/stores-en",
+      "accepted": true,
+      "reason": "Official store directory gives named merchants grouped into restaurant, agriculture, livestock, seafood and other categories. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "Mangwon Market Merchants’ Office; 2F, 27 Poeun-ro6-gil; 02-335-3591. Original official domain redirects to this language site.",
+      "content": "Official store directory gives named merchants grouped into restaurant, agriculture, livestock, seafood and other categories.",
+      "bodyEvidence": "Isaac Toast Restaurant Muchim Project Restaurant Mangwon Dakgangjeong Restaurant Uirak Restaurant Hooni’s Bindaetteok Restaurant Beomgol Coffee Restaurant Mangwon",
+      "evidence": [
+        "https://mangwonkmarket-en.imweb.me/stores-en"
+      ],
+      "limitations": [
+        "English directory was the actual destination under Chrome locale. Preserve the Korean canonical market name; merchant translations are the source site’s, not invented."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://mangwonkmarket-en.imweb.me/stores-en",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e4ee60e9d0c6bbe0",
+      "name": "연희사러가",
+      "url": "https://www.saruga.com/goods/goods_list.php?cateCd=032",
+      "accepted": true,
+      "reason": "Operator catalogue provides specific packaged products, quantities and prices. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "(주)사러가연희슈퍼마켓; 서대문구 연희맛로23 사러가쇼핑센터.",
+      "content": "Operator catalogue provides specific packaged products, quantities and prices.",
+      "bodyEvidence": "청오 국산 유기농 발아 보리차 500g 5,980원 백설 유기농 갈색설탕 400g 5,120원 청정원 유기농 황설탕 1kg 6,480원 청정원",
+      "evidence": [
+        "https://www.saruga.com/goods/goods_list.php?cateCd=032"
+      ],
+      "limitations": [
+        "Shopping-centre operator store; catalogue is not a list of every tenant."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.saruga.com/goods/goods_list.php?cateCd=032",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-cde9053921fa9717",
+      "name": "연서시장",
+      "url": "https://yeonseomarket.com/",
+      "accepted": true,
+      "reason": "94-shop directory exposes merchant names, menu/product quantities, prices and an explicit price date. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "연서시장 상인회; 은평구 통일로850; 02-355-1272.",
+      "content": "94-shop directory exposes merchant names, menu/product quantities, prices and an explicit price date.",
+      "bodyEvidence": "가격 기준일 2026-10-14 94개 점포 1 대해동태탕 동태탕(알·곤이) · 1인분 · 식당 10,000원 2 떡산 떡산 떡볶이 ·",
+      "evidence": [
+        "https://yeonseomarket.com/"
+      ],
+      "limitations": [
+        "Source price baseline is 2026-10-14; directory homepage itself is the useful deep destination."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://yeonseomarket.com/",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-0ede819841eb685c",
+      "name": "까치산시장",
+      "url": "http://kkachisan.co.kr/bbs/board.php?bo_table=market",
+      "accepted": true,
+      "reason": "125-shop directory shows named merchants with category filtering and detail pages. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "까치산시장 조합사무실; 강서구 화곡8동342-16/강서로12길14; 02-2606-4500.",
+      "content": "125-shop directory shows named merchants with category filtering and detail pages.",
+      "bodyEvidence": "TOTAL : 125 125 강화쌀집 작성일 2024-12-03 124 금, 시계 작성일 2024-12-03 123 냥이와 멍이 작성일 2024-12-03 122",
+      "evidence": [
+        "http://kkachisan.co.kr/bbs/board.php?bo_table=market"
+      ],
+      "limitations": [
+        "Published records shown dated 2024-12-03.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://kkachisan.co.kr/bbs/board.php?bo_table=market",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-892052a41e22dad6",
+      "name": "관악신사시장",
+      "url": "http://kwanaksinsa.alltheway.kr/?doc=sub_02",
+      "accepted": true,
+      "reason": "Large directory provides exact unit codes, named shops and merchandise across A–E blocks. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "관악신사시장; 관악구 신사동494-34; same market name and A–E-block shop directory.",
+      "content": "Large directory provides exact unit codes, named shops and merchandise across A–E blocks.",
+      "bodyEvidence": "A101호 중앙건어물 건어물 A103호 BYC신림마트 메리야스,잡화 A104호 남부순대국밥 순대국 A105호 우리수산 수산물 A106호 신림과일 과일 A107호 신송분식 분식",
+      "evidence": [
+        "http://kwanaksinsa.alltheway.kr/?doc=sub_02"
+      ],
+      "limitations": [
+        "Site footer has a malformed telephone prefix; directory and location identity remain clear. Do not treat old listings as independently verified current trading status.",
+        "Accepted for the tested HTTP localhost parent only. Do not automatically upgrade this URL to HTTPS or assume it embeds under an HTTPS deployment."
+      ],
+      "frame": {
+        "success": true,
+        "url": "http://kwanaksinsa.alltheway.kr/?doc=sub_02",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-6e0dd14697af30de",
+      "name": "봉일시장",
+      "url": "https://www.bongilspa.co.kr/bbs/shop/list.html",
+      "accepted": true,
+      "reason": "Plaza shop search gives named shops, goods/services and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "Live company history explicitly connects 봉일프라자 운영사 (주)승연 to the 1971 봉일시장; 은천로28 matches.",
+      "content": "Plaza shop search gives named shops, goods/services and telephone numbers.",
+      "bodyEvidence": "봉일식당, 단체 환영, 1시간 무료주차, 신선식품 판매 · 식사, 안주, 음료, 우럭 · 02-887-2398 · 서울시 관악구 은천로",
+      "evidence": [
+        "https://www.bongilspa.co.kr/bbs/shop/list.html",
+        "https://www.bongilspa.co.kr/sub05e_01.html"
+      ],
+      "limitations": [
+        "Directory also includes nearby businesses outside the plaza; scoped as operator directory with surrounding listings, not guaranteed all-market tenants."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://www.bongilspa.co.kr/bbs/shop/list.html",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-b167282909dab7a1",
+      "name": "대림중앙시장",
+      "url": "https://daerimmarket.co.kr/shops",
+      "accepted": true,
+      "reason": "Category directory renders named shops, stall numbers, product descriptions and telephone numbers. Market/operator identity and the sandboxed iframe body were verified live.",
+      "identity": "대림중앙시장; 영등포구 디지털로37나길21; 02-833-8113.",
+      "content": "Category directory renders named shops, stall numbers, product descriptions and telephone numbers.",
+      "bodyEvidence": "임씨면집ㆍ6호 면가공식품 / 일반전화 02-845-5888 📞 010-8033-5668 의류·잡화·침구 명지신발,가방ㆍ7호 신발, 가방, 잡화 📞 010-8370-1408 식당 웬보보ㆍ8호/9호 간식 빵",
+      "evidence": [
+        "https://daerimmarket.co.kr/shops"
+      ],
+      "limitations": [
+        "Do not confuse with 동작구 대림시장. Source uses the current digital-road address, differing from the older input street address."
+      ],
+      "frame": {
+        "success": true,
+        "url": "https://daerimmarket.co.kr/shops",
+        "parentOrigin": "http://127.0.0.1:8000",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome",
+        "ignoreHTTPSErrors": false,
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-15b57f09fa40fa4f",
+      "name": "대전도매시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 대전도매시장, its representative and 대전광역시 동구 중동 76번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "대전도매시장 … 대전광역시 동구 중동 76번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt00.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-c7ee1c6ab93cb7f4",
+      "name": "신중앙시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 신중앙시장, its representative and 대전광역시 동구 원동 40-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "신중앙시장 … 대전광역시 동구 원동 40-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt03.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-9d6a56108a822a73",
+      "name": "자유도매시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 자유도매시장, its representative and 대전광역시 동구 원동 64-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "자유도매시장 … 대전광역시 동구 원동 64-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt07.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-6e1bee0a3182a90a",
+      "name": "정원시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 정원시장, its representative and 대전광역시 동구 원동 55-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "정원시장 … 대전광역시 동구 원동 55-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt08.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-67130e8c8e4aef8f",
+      "name": "중앙도매시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 중앙도매시장, its representative and 대전광역시 동구 원동 38-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "중앙도매시장 … 대전광역시 동구 원동 38-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt10.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-4a7869ea7ac1e934",
+      "name": "중앙메가프라자",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 메가프라자, its representative and 대전광역시 동구 원동 42-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "메가프라자 … 대전광역시 동구 원동 42-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt01.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-2c0cea9c04ed03ec",
+      "name": "중앙상가시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 중앙상가시장, its representative and 대전광역시 동구 중동 28-1번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "중앙상가시장 … 대전광역시 동구 중동 28-1번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt12.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e0b41a9c4b642ab4",
+      "name": "중앙종합시장",
+      "url": "http://www.djone.kr/buy/buy.do",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live dedicated constituent page names 중앙종합시장, its representative and 대전광역시 동구 원동 65번지, within the 대전중앙시장 association website.",
+      "content": "The association-wide shop/product directory renders names, products and addresses. It is not filtered to this constituent market; individual listed shops are not claimed to belong to this constituent.",
+      "bodyEvidence": "중앙종합시장 … 대전광역시 동구 원동 65번지",
+      "evidence": [
+        "http://www.djone.kr/mbt/mbt13.do",
+        "http://www.djone.kr/buy/buy.do"
+      ],
+      "limitations": [
+        "Shared association catalogue; do not describe this as a constituent-only shop list."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.djone.kr/buy/buy.do",
+        "finalUrl": "http://www.djone.kr/buy/buy.do",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.671Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-bc3f1820750120f4",
+      "name": "문창전통시장",
+      "url": "https://munmall.com/73",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Nine shopping categories link to market-stall products; the original page also exposed named stall/product links. The requested sandboxed iframe renders the selected page.",
+      "identity": "The market shopping portal identifies 문창시장상인회 as its delivery location at 대전 중구 보문로20번길22; the commercial operator is separately disclosed.",
+      "content": "Nine shopping categories link to market-stall products; the original page also exposed named stall/product links.",
+      "bodyEvidence": "문창챔피온몰 … 먹거리 … 반찬&전 … 문창시장상인회",
+      "evidence": [
+        "https://munmall.com/",
+        "https://munmall.com/73"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://munmall.com/73",
+        "finalUrl": "https://munmall.com/73",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.679Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-8d55cbc8d3b53175",
+      "name": "금산수삼센타",
+      "url": "http://www.susamcenter.co.kr/subpage.php?p=m32",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The rendered store-plan image distinguishes wholesale, retail and ginseng-liquid stalls and numbered sections. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer names 금산수삼센터 상인회 at 금산읍 인삼약초로24.",
+      "content": "The rendered store-plan image distinguishes wholesale, retail and ginseng-liquid stalls and numbered sections.",
+      "bodyEvidence": "매장안내 … 금산수삼센터 상인회 … 인삼약초로 24",
+      "evidence": [
+        "http://www.susamcenter.co.kr/",
+        "http://www.susamcenter.co.kr/subpage.php?p=m32"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.susamcenter.co.kr/subpage.php?p=m32",
+        "finalUrl": "http://www.susamcenter.co.kr/subpage.php?p=m32",
+        "parentOrigin": "http://localhost:59958",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:15:43.128Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-1fd4fddda2ed94ad",
+      "name": "대천항수산시장",
+      "url": "http://www.dcharbor.com/bbs/board.php?bo_table=sinhang",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The new-harbor directory lists named seafood/dried-fish shops including 갈매기수산, 고래수산 and 부일수산. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated market website gives 보령시 신흑동2240-7 and market contact 041-931-7087.",
+      "content": "The new-harbor directory lists named seafood/dried-fish shops including 갈매기수산, 고래수산 and 부일수산.",
+      "bodyEvidence": "신항수산물센터 … 갈매기수산 … 고래수산 … 부일수산",
+      "evidence": [
+        "http://www.dcharbor.com/",
+        "http://www.dcharbor.com/bbs/board.php?bo_table=sinhang"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.dcharbor.com/bbs/board.php?bo_table=sinhang",
+        "finalUrl": "http://www.dcharbor.com/bbs/board.php?bo_table=sinhang",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:15.680Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-c98556213be66cfd",
+      "name": "예산시장",
+      "url": "https://yesan.theborn.co.kr/market/tour",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Market map and stall menus include 고덕불고기, 고려떡집 and 덕산만두, with products and prices. The requested sandboxed iframe renders the selected page.",
+      "identity": "The THEBORN market-specific operator site identifies 예산장터광장/예산시장; the map contains its named participating stalls.",
+      "content": "Market map and stall menus include 고덕불고기, 고려떡집 and 덕산만두, with products and prices.",
+      "bodyEvidence": "예산장터광장 … 고덕불고기 … 고려떡집 … 덕산만두",
+      "evidence": [
+        "https://yesan.theborn.co.kr/",
+        "https://yesan.theborn.co.kr/market/tour"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://yesan.theborn.co.kr/market/tour",
+        "finalUrl": "https://yesan.theborn.co.kr/market/tour",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:27.666Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-4c2b25e26468a6ac",
+      "name": "안면도수산시장(안면도장터)",
+      "url": "http://www.amdmarket.co.kr/bbs/board.php?bo_table=store_new",
+      "accepted": true,
+      "reason": "Verified market identity, real named shop/product directory and rendered sandbox frame. Initial report default text corrected after direct page review.",
+      "identity": "Live footer identifies 안면도수산시장 at 충청남도 태안군 안면읍 장터로 104, matching the canonical market location.",
+      "content": "The directory lists 30 records, with named shops, floors/units, products and contact numbers. Examples: 마시따 (38, 잔치국수/냉면), 미담 (15, 백반/김치찌게), 수산365 (1층19, 활어/해물탕).",
+      "bodyEvidence": "점포소개 Total 30건; 마시따 38 잔치국수,냉면,녹두빈대떡; 미담 15 백반,김치찌게,된장찌게; 수산365 1층 19",
+      "evidence": [
+        "http://www.amdmarket.co.kr/",
+        "http://www.amdmarket.co.kr/bbs/board.php?bo_table=store_new"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.amdmarket.co.kr/bbs/board.php?bo_table=store_new",
+        "finalUrl": "http://www.amdmarket.co.kr/bbs/board.php?bo_table=store_new",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:27.667Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-b39b65d7d30412e8",
+      "name": "결초보은시장(구 보은종합시장)",
+      "url": "https://www.boeunmarket.com/",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Clicking 시장점포 inside the sandbox opens 45 named shops and product categories; the URL stays at the homepage. The requested sandboxed iframe renders the selected page.",
+      "identity": "The page explicitly identifies 보은종합시장 and 결초보은, with 삼산로3길12 and market-association phone 043-543-1211.",
+      "content": "Clicking 시장점포 inside the sandbox opens 45 named shops and product categories; the URL stays at the homepage.",
+      "bodyEvidence": "시장점포 (45) … 유일상회 … 명동의류",
+      "evidence": [
+        "https://www.boeunmarket.com/"
+      ],
+      "limitations": [
+        "No separate directory URL: open the homepage and click 시장점포. This interaction was verified inside the required sandbox."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.boeunmarket.com/",
+        "finalUrl": "https://www.boeunmarket.com/",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:09.363Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-b7d41554664067e1",
+      "name": "내토전통시장",
+      "url": "http://ntmk.kr/bbs/board.php?bo_table=w2_1&gubun=%EB%86%8D%EC%82%B0%EB%AC%BC&sca=%EB%86%8D%EC%82%B0%EB%AC%BC",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The agriculture directory and its other category links provide named shops; homepage also lists 우리농산물 and market restaurants. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated 내토전통시장 site identifies the Jecheon market and its association at 용두천로11길5.",
+      "content": "The agriculture directory and its other category links provide named shops; homepage also lists 우리농산물 and market restaurants.",
+      "bodyEvidence": "내토전통시장 … 농산물 … 우리농산물",
+      "evidence": [
+        "http://ntmk.kr/",
+        "http://ntmk.kr/bbs/board.php?bo_table=w2_1&gubun=%EB%86%8D%EC%82%B0%EB%AC%BC&sca=%EB%86%8D%EC%82%B0%EB%AC%BC"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://ntmk.kr/bbs/board.php?bo_table=w2_1&gubun=%EB%86%8D%EC%82%B0%EB%AC%BC&sca=%EB%86%8D%EC%82%B0%EB%AC%BC",
+        "finalUrl": "http://ntmk.kr/bbs/board.php?bo_table=w2_1&gubun=%EB%86%8D%EC%82%B0%EB%AC%BC&sca=%EB%86%8D%EC%82%B0%EB%AC%BC",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:13:57.219Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-9176af3997baccec",
+      "name": "운수대통 생거진천전통시장",
+      "url": "http://jincheonmarket.com/bbs/board.php?bo_table=meat",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Restaurant/meat directory names 소머리국밥, 생거상회, 장터순대 and other stalls. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 생거진천 전통시장 at 진천군 진천읍 원덕로390.",
+      "content": "Restaurant/meat directory names 소머리국밥, 생거상회, 장터순대 and other stalls.",
+      "bodyEvidence": "식당 · 정육 … 소머리국밥 … 생거상회 … 장터순대",
+      "evidence": [
+        "http://jincheonmarket.com/",
+        "http://jincheonmarket.com/bbs/board.php?bo_table=meat"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://jincheonmarket.com/bbs/board.php?bo_table=meat",
+        "finalUrl": "http://jincheonmarket.com/bbs/board.php?bo_table=meat",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:36.140Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-dec9a5bbc3eca968",
+      "name": "충주자유시장",
+      "url": "http://www.jycj.co.kr/bbs/board.php?bo_table=w2_2",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Market shop/location directory provides shops and farm-products, food, clothing and household categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The website names 충주자유시장상인회 and 충주시 충인6길16.",
+      "content": "Market shop/location directory provides shops and farm-products, food, clothing and household categories.",
+      "bodyEvidence": "충주 자유시장 … 점포위치 안내도",
+      "evidence": [
+        "http://www.jycj.co.kr/",
+        "http://www.jycj.co.kr/bbs/board.php?bo_table=w2_2"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.jycj.co.kr/bbs/board.php?bo_table=w2_2",
+        "finalUrl": "http://www.jycj.co.kr/bbs/board.php?bo_table=w2_2",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:37.512Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-ff1019b139232117",
+      "name": "거창시장",
+      "url": "http://www.kgcm.kr/Shop/Index.asp?category=1",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Vegetable/fruit category lists 11번상회, 21번상회, 남산상회 and their products. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live page title names 거창시장; the same site has a market-association section and local 055-94x shop contacts.",
+      "content": "Vegetable/fruit category lists 11번상회, 21번상회, 남산상회 and their products.",
+      "bodyEvidence": "11번상회 … 21번상회 … 남산상회 … 배추",
+      "evidence": [
+        "http://www.kgcm.kr/",
+        "http://www.kgcm.kr/Shop/Index.asp?category=1",
+        "http://www.kgcm.kr/About/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.kgcm.kr/Shop/Index.asp?category=1",
+        "finalUrl": "http://www.kgcm.kr/Shop/Index.asp?category=1",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:37.850Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-2c907b6e1d9ff17f",
+      "name": "내일전통시장",
+      "url": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The combined market directory provides named shops, zones, categories and products. The requested sandboxed iframe renders the selected page.",
+      "identity": "The original dedicated 내일상인회 page identifies 상설시장3길18-6; the live introduction explicitly states that 내일전통시장 and 밀양아리랑시장 adopted the shared name on 2017-09-01.",
+      "content": "The combined market directory provides named shops, zones, categories and products.",
+      "bodyEvidence": "점포안내 … 나빌레라(07구역) … 건양건어물(12구역)",
+      "evidence": [
+        "https://www.miryang.go.kr/market/Sub/sb1030100.php",
+        "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "https://www.miryang.go.kr/market/Sub/sb1010000.php"
+      ],
+      "limitations": [
+        "Shared combined-market directory; preserve both original market IDs."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "finalUrl": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:39.935Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3677ec2fa3d874b2",
+      "name": "밀양아리랑시장",
+      "url": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The combined directory provides named shops, zone numbers and products, including coffee, clothing and dried seafood. The requested sandboxed iframe renders the selected page.",
+      "identity": "This is the city-hosted dedicated market operating site, with both merchant-association sections; the live history confirms the combined market name.",
+      "content": "The combined directory provides named shops, zone numbers and products, including coffee, clothing and dried seafood.",
+      "bodyEvidence": "점포안내 … GN의료기기(07구역) … JCB아동복(10구역)",
+      "evidence": [
+        "https://www.miryang.go.kr/market/web/",
+        "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "https://www.miryang.go.kr/market/Sub/sb1030100.php",
+        "https://www.miryang.go.kr/market/Sub/sb1010000.php"
+      ],
+      "limitations": [
+        "Shared combined-market directory; preserve both original market IDs."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "finalUrl": "https://www.miryang.go.kr/market/nmprogram/store/default.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:39.935Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-bc29fb888114bad9",
+      "name": "삼천포용궁수산시장",
+      "url": "https://yonggung88.kr/v2/43.html",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Numbered stall map and fish/shellfish/dried-fish categories; named snack stalls include 부부호떡 and 삼천포호떡. The requested sandboxed iframe renders the selected page.",
+      "identity": "The rendered logo and map say 삼천포용궁수산시장; the dedicated site identifies its association in 사천시 어시장길64. A stale image alt string says 속초종합중앙시장, but the actual logo/map and market identity are Samcheonpo.",
+      "content": "Numbered stall map and fish/shellfish/dried-fish categories; named snack stalls include 부부호떡 and 삼천포호떡.",
+      "bodyEvidence": "Samcheonpo Younggung Fish Market … 선어 … 활어 … 부부호떡",
+      "evidence": [
+        "https://yonggung88.kr/v2/index.html",
+        "https://yonggung88.kr/v2/43.html"
+      ],
+      "limitations": [
+        "Incorrect legacy alt text 속초종합중앙시장 appears; actual rendered logo/map, stall layout and market site identify Samcheonpo."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://yonggung88.kr/v2/43.html",
+        "finalUrl": "https://yonggung88.kr/v2/43.html",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:19.465Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-42a8f085a1a0bac5",
+      "name": "양산북부시장",
+      "url": "http://ysbukbu.itrocks.kr/?doc=sub_02",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Building/floor tables list stall numbers, names and products, including 해강산업 and 동상푸드. The requested sandboxed iframe renders the selected page.",
+      "identity": "The directory footer identifies 양산북부시장, 대표 손수득, 경남 양산시 중앙로232 and 055-387-5520.",
+      "content": "Building/floor tables list stall numbers, names and products, including 해강산업 and 동상푸드.",
+      "bodyEvidence": "점포소개 … 해강산업 … 동상푸드 … 기계공구",
+      "evidence": [
+        "http://ysbukbu.itrocks.kr/?doc=index",
+        "http://ysbukbu.itrocks.kr/?doc=sub_02"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://ysbukbu.itrocks.kr/?doc=sub_02",
+        "finalUrl": "http://ysbukbu.itrocks.kr/?doc=sub_02",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:13:57.218Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-37858ad88b75fce1",
+      "name": "마산어시장",
+      "url": "https://www.xn--hz2bi0kxybg9db5c.org/bbs/board.php?bo_table=merchant_group",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The directory reports 759 entries and renders named stalls with products, districts and contact details. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 마산어시장상인회 at 창원시 마산합포구 복요리로7.",
+      "content": "The directory reports 759 entries and renders named stalls with products, districts and contact details.",
+      "bodyEvidence": "입점 점포 안내 … 경호민물 … 남해상회 … 대운상회",
+      "evidence": [
+        "https://www.xn--hz2bi0kxybg9db5c.org/ko/",
+        "https://www.xn--hz2bi0kxybg9db5c.org/bbs/board.php?bo_table=merchant_group"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.xn--hz2bi0kxybg9db5c.org/bbs/board.php?bo_table=merchant_group",
+        "finalUrl": "https://www.xn--hz2bi0kxybg9db5c.org/bbs/board.php?bo_table=merchant_group",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:44.700Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-2914234273979e8a",
+      "name": "명서시장",
+      "url": "https://msmarket.kr/main.php",
+      "accepted": false,
+      "reason": "The original URL and reported shop-directory URL both return HTTP 404. No live market content could be verified.",
+      "identity": "Current live market affiliation could not be independently established from readable candidate content; the recorded failure is sufficient to exclude the preview.",
+      "content": "The original URL and reported shop-directory URL both return HTTP 404. No live market content could be verified.",
+      "bodyEvidence": "This msmarket.kr page can’t be found No webpage was found for the web address: https://msmarket.kr/main.php HTTP ERROR 404 Reload",
+      "evidence": [
+        "https://msmarket.kr/main.php",
+        "https://msmarket.kr/board/?id=s23&c1=%EB%96%A1%EC%A7%91"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "http_404_blank_frame",
+        "testedUrl": "https://msmarket.kr/board/?id=s23&c1=%EB%96%A1%EC%A7%91",
+        "finalUrl": "https://msmarket.kr/board/?id=s23&c1=%EB%96%A1%EC%A7%91",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:48.167Z",
+        "httpStatus": 404,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-a5b26b635acb21db",
+      "name": "상남시장",
+      "url": "http://www.daekkiri.com/sub.html?menu=9",
+      "accepted": true,
+      "reason": "Live market affiliation verified. A readable illustrated first-floor stall map renders in the iframe, with second/third-floor tabs. The requested sandboxed iframe renders the selected page.",
+      "identity": "The rendered logo says 창원 상남시장 and the footer identifies the management association at 성산구 마디미로28.",
+      "content": "A readable illustrated first-floor stall map renders in the iframe, with second/third-floor tabs.",
+      "bodyEvidence": "층별안내 … 2F … 3F … 마디미로 28",
+      "evidence": [
+        "http://www.daekkiri.com/",
+        "http://www.daekkiri.com/sub.html?menu=9"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.daekkiri.com/sub.html?menu=9",
+        "finalUrl": "http://www.daekkiri.com/sub.html?menu=9",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:13:57.219Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-bf540e705ee2b639",
+      "name": "성원그랜드쇼핑상가",
+      "url": "http://grandsale.co.kr/shop-guide/store-info/?cat=0",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Extensive tenant directory includes floor, unit, category and shop names such as 한결꼬마김밥 and 한샘부엌가구. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 성원그랜드쇼핑 at 창원시 성산구 동산로124, representative 김보경.",
+      "content": "Extensive tenant directory includes floor, unit, category and shop names such as 한결꼬마김밥 and 한샘부엌가구.",
+      "bodyEvidence": "상점소개 … 한결꼬마김밥 … 한샘부엌가구",
+      "evidence": [
+        "http://grandsale.co.kr/",
+        "http://grandsale.co.kr/shop-guide/store-info/?cat=0"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://grandsale.co.kr/shop-guide/store-info/?cat=0",
+        "finalUrl": "http://grandsale.co.kr/shop-guide/store-info/?cat=0",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:50.546Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.googleapis.com https://*.google-analytics.com http://*.google-analytics.com https://*.kakao.com https://*.jquery.com http://*.jquery.com https://*.nicepay.co.kr http://*.nicepay.co.kr https://*.naver.com http://*.naver.com http://*.naver.net https://*.daum.net http://*.daum.net https://*.daumcdn.net http://*.daumcdn.net https://*.google.com http://*.google.com https://*.gstatic.com http://*.gstatic.com https://*.pstatic.net http://*.pstatic.net http://*.googleapis.com http://*.pibs-app.net https://*.pibs-app.net http://t1.kakaocdn.net https://t1.kakaocdn.net"
+      }
+    },
+    {
+      "id": "kr-6db942c1a2ce8bc7",
+      "name": "북신전통시장",
+      "url": "http://xn--pr3b01hla999b.kr/market/list.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Named stalls and actual products include 용남고추참기름집, 북신찌짐 and 북신수산. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 통영북신전통시장상인회 at 북신시장1길66.",
+      "content": "Named stalls and actual products include 용남고추참기름집, 북신찌짐 and 북신수산.",
+      "bodyEvidence": "점포안내 … 용남고추참기름집 … 북신찌짐 … 북신수산",
+      "evidence": [
+        "http://xn--pr3b01hla999b.kr/main/",
+        "http://xn--pr3b01hla999b.kr/market/list.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--pr3b01hla999b.kr/market/list.php",
+        "finalUrl": "http://xn--pr3b01hla999b.kr/market/list.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:53.161Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3d529cf1dc47c7df",
+      "name": "현풍백년도깨비시장",
+      "url": "http://www.hyunpungmarket.com/content/shopSearch.html",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Shop search reports 81 entries, with names, opening times and categories including 영남장어횟집 and 도깨비아울렛. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live header identifies 현풍백년도깨비시장 at 달성군 현풍읍 현풍로6길5.",
+      "content": "Shop search reports 81 entries, with names, opening times and categories including 영남장어횟집 and 도깨비아울렛.",
+      "bodyEvidence": "점포검색 … 영남장어횟집 … 도깨비아울렛",
+      "evidence": [
+        "http://www.hyunpungmarket.com/",
+        "http://www.hyunpungmarket.com/content/shopSearch.html"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.hyunpungmarket.com/content/shopSearch.html",
+        "finalUrl": "http://www.hyunpungmarket.com/content/shopSearch.html",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:57.905Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-aa35cd5dc0fc8e22",
+      "name": "평화시장",
+      "url": "https://www.ddongzip.co.kr/sub03/sub01.asp",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Named restaurants include 합천통닭 and 똥집나이트, with dish descriptions and menus. Coverage is the food alley within 평화시장. The requested sandboxed iframe renders the selected page.",
+      "identity": "The site specifically covers 대구 동구 평화시장 닭똥집골목; stall addresses are in 아양로/아양로7길.",
+      "content": "Named restaurants include 합천통닭 and 똥집나이트, with dish descriptions and menus. Coverage is the food alley within 평화시장.",
+      "bodyEvidence": "대구평화시장닭똥집골목 … 합천통닭 … 똥집나이트",
+      "evidence": [
+        "https://www.ddongzip.co.kr/",
+        "https://www.ddongzip.co.kr/sub03/sub01.asp"
+      ],
+      "limitations": [
+        "Coverage is the 닭똥집 food alley, not all of 평화시장."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.ddongzip.co.kr/sub03/sub01.asp",
+        "finalUrl": "https://www.ddongzip.co.kr/sub03/sub01.asp",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:10:59.831Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e468a04e5c75b206",
+      "name": "산업용재관",
+      "url": "http://www.dgtool.com/content/01store/03_01.jsp",
+      "accepted": true,
+      "reason": "Live market affiliation verified. A rendered site plan shows numbered buildings and entrances; this is useful even though the first company-list probe captured only navigation. The requested sandboxed iframe renders the selected page.",
+      "identity": "The logo/title identify 산업용재관 and 대구기계공구상협동조합; footer address is 북구 유통단지로16.",
+      "content": "A rendered site plan shows numbered buildings and entrances; this is useful even though the first company-list probe captured only navigation.",
+      "bodyEvidence": "상가배치도 … 산업용재관 배치도입니다",
+      "evidence": [
+        "http://www.dgtool.com/",
+        "http://www.dgtool.com/content/01store/03_01.jsp",
+        "https://www.dtmsa.or.kr/tradition/154"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.dgtool.com/content/01store/03_01.jsp",
+        "finalUrl": "http://www.dgtool.com/content/01store/03_01.jsp",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:04.807Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-09b51a596b847ec2",
+      "name": "섬유제품관",
+      "url": "https://www.texvill.com/01_sub/01_sub.html",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Floor guide lists brands and products, including 인까사, 소낭구 and 두비비에침대. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer explicitly names 대구종합유통단지 섬유제품관사업협동조합 at 유통단지로60, operating as 텍스빌OK혼수백화점. The municipal market-foundation record matches that address.",
+      "content": "Floor guide lists brands and products, including 인까사, 소낭구 and 두비비에침대.",
+      "bodyEvidence": "대구종합유통단지 섬유제품관사업협동조합 … 인까사 … 소낭구",
+      "evidence": [
+        "https://www.texvill.com/main/index.html",
+        "https://www.texvill.com/01_sub/01_sub.html",
+        "https://www.dtmsa.or.kr/tradition/152"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.texvill.com/01_sub/01_sub.html",
+        "finalUrl": "https://www.texvill.com/01_sub/01_sub.html",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:03.945Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-82fa7d78b556bf3a",
+      "name": "전기재료관",
+      "url": "https://www.dgemc.com/divide/item.php?img01=_o&img_m04=_o&view=4",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Product directory links distinguish automation, wiring, lighting, electrical materials and electronic parts. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live title and rendered logo identify 대구종합유통단지 전기재료관; the homepage displays the cooperative office number and named complex.",
+      "content": "Product directory links distinguish automation, wiring, lighting, electrical materials and electronic parts.",
+      "bodyEvidence": "명판 / 키판 … 자동제어 / FA … 전선 / 배선기구 … 전기재료",
+      "evidence": [
+        "https://www.dgemc.com/",
+        "https://www.dgemc.com/divide/item.php?img01=_o&img_m04=_o&view=4"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.dgemc.com/divide/item.php?img01=_o&img_m04=_o&view=4",
+        "finalUrl": "https://www.dgemc.com/divide/item.php?img01=_o&img_m04=_o&view=4",
+        "parentOrigin": "http://localhost:60082",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:17:25.803Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-37657a6df0ab3cf2",
+      "name": "전기조명관",
+      "url": "http://dgelc.com/content/03company/01company.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Named tenant rows include 공간조명랜드 and 금강전기조명, with unit numbers and lighting/electrical products. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated complex website and company list identify the Daegu lighting/electrical complex; current stores have 053-604 contacts.",
+      "content": "Named tenant rows include 공간조명랜드 and 금강전기조명, with unit numbers and lighting/electrical products.",
+      "bodyEvidence": "품목별분류 … 공간조명랜드 … 금강전기조명",
+      "evidence": [
+        "http://dgelc.com/",
+        "http://dgelc.com/content/03company/01company.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://dgelc.com/content/03company/01company.php",
+        "finalUrl": "http://dgelc.com/content/03company/01company.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:16.756Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e3fd7eed0cc49220",
+      "name": "전자관",
+      "url": "https://www.ezone.or.kr/store.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Store directory separates appliances, computers, telecommunications and furniture by floor and lists tenant entries. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies the Daegu electronics complex at 북구 유통단지로45, distinct from nearby 전자상가 and 전기재료관.",
+      "content": "Store directory separates appliances, computers, telecommunications and furniture by floor and lists tenant entries.",
+      "bodyEvidence": "대구종합유통단지 전자관 … 전체상가통합검색 … 1층 가전제품",
+      "evidence": [
+        "https://www.ezone.or.kr/",
+        "https://www.ezone.or.kr/store.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.ezone.or.kr/store.php",
+        "finalUrl": "https://www.ezone.or.kr/store.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:16.762Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-743d0f452921b02d",
+      "name": "전자상가",
+      "url": "http://xn--o39ao70bn3eina.com/?page_id=1572",
+      "accepted": true,
+      "reason": "Live market affiliation verified. After allowing the table to render, named tenant rows include 대호밸브산업, 세안상사 and 에스제이테크 with units and categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The header/footer explicitly identify 대구종합유통단지 전자상가 at 북구 유통단지로25.",
+      "content": "After allowing the table to render, named tenant rows include 대호밸브산업, 세안상사 and 에스제이테크 with units and categories.",
+      "bodyEvidence": "입점기업소개 … 대호밸브산업 … 세안상사",
+      "evidence": [
+        "http://xn--o39ao70bn3eina.com/",
+        "http://xn--o39ao70bn3eina.com/?page_id=1572"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--o39ao70bn3eina.com/?page_id=1572",
+        "finalUrl": "http://xn--o39ao70bn3eina.com/?page_id=1572",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:05.234Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-fdbd8b94a66fb84f",
+      "name": "동산상가",
+      "url": "https://www.dongsansangga.com/",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The homepage contains floor/shop names such as 해바라기 and 황금옥봉; the floor guide uses same-page navigation. Some unit numbers are placeholders (000호). The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 동산상가 at 대구 중구 큰장로26길65 with its business identity.",
+      "content": "The homepage contains floor/shop names such as 해바라기 and 황금옥봉; the floor guide uses same-page navigation. Some unit numbers are placeholders (000호).",
+      "bodyEvidence": "동산상가 … 해바라기 … 황금옥봉 … 스타",
+      "evidence": [
+        "https://www.dongsansangga.com/"
+      ],
+      "limitations": [
+        "Homepage contains shop names; floor navigation stays on the same URL. Some unit numbers are placeholders (000호)."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.dongsansangga.com/",
+        "finalUrl": "https://www.dongsansangga.com/",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:27.705Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-8bceb762d60e70bd",
+      "name": "부산남문시장",
+      "url": "https://nm.busanweb.co.kr/m/",
+      "accepted": false,
+      "reason": "Both the reported homepage and /m/p2.php directory return HTTP 404; no live market body or shop list is available.",
+      "identity": "Current live market affiliation could not be independently established from readable candidate content; the recorded failure is sufficient to exclude the preview.",
+      "content": "Both the reported homepage and /m/p2.php directory return HTTP 404; no live market body or shop list is available.",
+      "bodyEvidence": "This nm.busanweb.co.kr page can’t be found No webpage was found for the web address: https://nm.busanweb.co.kr/m/ HTTP ERROR 404 Reload",
+      "evidence": [
+        "https://nm.busanweb.co.kr/m/",
+        "https://nm.busanweb.co.kr/m/p2.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "http_404_blank_frame",
+        "testedUrl": "https://nm.busanweb.co.kr/m/p2.php",
+        "finalUrl": "https://nm.busanweb.co.kr/m/p2.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:28.649Z",
+        "httpStatus": 404,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-596873588bd6846b",
+      "name": "부산자유시장",
+      "url": "http://busanjayu.com/shop-guide/store-info/",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The official shop guide displays tenant names and floor/category navigation. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 자유시장번영회 at 부산 동구 조방로48.",
+      "content": "The official shop guide displays tenant names and floor/category navigation.",
+      "bodyEvidence": "상점소개 … 협립양산 … 형제토기 … 훈이사",
+      "evidence": [
+        "http://busanjayu.com/",
+        "http://busanjayu.com/shop-guide/store-info/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://busanjayu.com/shop-guide/store-info/",
+        "finalUrl": "http://busanjayu.com/shop-guide/store-info/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:29.890Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.googleapis.com https://*.google-analytics.com http://*.google-analytics.com https://*.kakao.com https://*.jquery.com http://*.jquery.com https://*.nicepay.co.kr http://*.nicepay.co.kr https://*.naver.com http://*.naver.com http://*.naver.net https://*.daum.net http://*.daum.net https://*.daumcdn.net http://*.daumcdn.net https://*.google.com http://*.google.com https://*.gstatic.com http://*.gstatic.com https://*.pstatic.net http://*.pstatic.net http://*.googleapis.com http://*.pibs-app.net https://*.pibs-app.net http://t1.kakaocdn.net https://t1.kakaocdn.net"
+      }
+    },
+    {
+      "id": "kr-cf9d0f7face3d6e6",
+      "name": "부산진시장",
+      "url": "http://www.busanjinmart.co.kr/sub.php?m=U1",
+      "accepted": true,
+      "reason": "Live market affiliation verified. First-floor guide reports 328 tenants and displays shop/product/contact/unit rows, including 가나다커텐. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies (사)부산진시장번영회 at 부산 동구 진시장로24.",
+      "content": "First-floor guide reports 328 tenants and displays shop/product/contact/unit rows, including 가나다커텐.",
+      "bodyEvidence": "지상1층 안내 … 가나다커텐 … 화섬지",
+      "evidence": [
+        "http://www.busanjinmart.co.kr/",
+        "http://www.busanjinmart.co.kr/sub.php?m=U1"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.busanjinmart.co.kr/sub.php?m=U1",
+        "finalUrl": "http://www.busanjinmart.co.kr/sub.php?m=U1",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:31.620Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-cd5d4fa6c0b6ecb5",
+      "name": "초량전통시장",
+      "url": "http://www.choryangmarket.com/shopinfo/",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Named shop directory offers category filters and numbered stall layout links. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated site identifies 초량전통시장 and its association; the directory remains within the market site.",
+      "content": "Named shop directory offers category filters and numbered stall layout links.",
+      "bodyEvidence": "초량전통시장 … 점포 안내도 … 청과/채소 … 축산물",
+      "evidence": [
+        "http://www.choryangmarket.com/",
+        "http://www.choryangmarket.com/shopinfo/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.choryangmarket.com/shopinfo/",
+        "finalUrl": "http://www.choryangmarket.com/shopinfo/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:37.173Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-6bed560dca2977de",
+      "name": "르네시떼시장",
+      "url": "http://www.renecite21.com/guide/shop-intro-rene.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Shop guide renders unit, name and product rows including 미르, 원희 and 세리. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated Renecite site provides the 부산 사상구 shopping complex identity and its 르네관/시떼관 guides.",
+      "content": "Shop guide renders unit, name and product rows including 미르, 원희 and 세리.",
+      "bodyEvidence": "르네관 … 미르 … 원희 … 세리 … 여성복",
+      "evidence": [
+        "http://www.renecite21.com/",
+        "http://www.renecite21.com/guide/shop-intro-rene.php"
+      ],
+      "limitations": [
+        "Homepage has a blocked third-party frame/popup, but the selected shop guide itself renders without that frame error."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.renecite21.com/guide/shop-intro-rene.php",
+        "finalUrl": "http://www.renecite21.com/guide/shop-intro-rene.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:38.273Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-94df9154c10f5cde",
+      "name": "부산산업용품상협동조합",
+      "url": "http://xn--o39a4rfl644cuxd8c.kr/custom/byshop.php?co_id=byshop",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The company directory lists products and block/unit numbers, including 가나기전/바이슨메카텍. The requested sandboxed iframe renders the selected page.",
+      "identity": "The directory footer identifies 부산산업용품상협동조합 at 부산 사상구 괘감로37 with cooperative business details.",
+      "content": "The company directory lists products and block/unit numbers, including 가나기전/바이슨메카텍.",
+      "bodyEvidence": "상호안내 … 가나기전/바이슨메카텍 … 차단기",
+      "evidence": [
+        "http://xn--o39a4rfl644cuxd8c.kr/",
+        "http://xn--o39a4rfl644cuxd8c.kr/custom/byshop.php?co_id=byshop"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--o39a4rfl644cuxd8c.kr/custom/byshop.php?co_id=byshop",
+        "finalUrl": "http://xn--o39a4rfl644cuxd8c.kr/custom/byshop.php?co_id=byshop",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:40.965Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-7610912162288139",
+      "name": "망미중앙시장",
+      "url": "http://xn--2z2bo2bh8j1ucb1dlwc.com/bbs/board.php?bo_table=store",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Store board renders numbered shops, contacts and actual products, including vegetables/cabbage. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 망미중앙시장 at 부산 수영구 과정로61번길7-2 and its association business identity.",
+      "content": "Store board renders numbered shops, contacts and actual products, including vegetables/cabbage.",
+      "bodyEvidence": "망미중앙시장 … 상가안내 … 취급품목",
+      "evidence": [
+        "http://xn--2z2bo2bh8j1ucb1dlwc.com/",
+        "http://xn--2z2bo2bh8j1ucb1dlwc.com/bbs/board.php?bo_table=store"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--2z2bo2bh8j1ucb1dlwc.com/bbs/board.php?bo_table=store",
+        "finalUrl": "http://xn--2z2bo2bh8j1ucb1dlwc.com/bbs/board.php?bo_table=store",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:43.409Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3f7dd7f6aabc22ed",
+      "name": "자갈치시장",
+      "url": "https://www.bisco.or.kr/jagalchimarket/",
+      "accepted": false,
+      "reason": "The official operator site and shop guide send X-Frame-Options: SAMEORIGIN. Chrome refuses the cross-origin localhost iframe.",
+      "identity": "The direct page identifies the 부산시설공단-operated 자갈치시장 site; browser framing is explicitly denied.",
+      "content": "The official operator site and shop guide send X-Frame-Options: SAMEORIGIN. Chrome refuses the cross-origin localhost iframe.",
+      "bodyEvidence": "www.bisco.or.kr refused to connect.",
+      "evidence": [
+        "https://www.bisco.or.kr/jagalchimarket/",
+        "https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "blocked_by_x_frame_options",
+        "testedUrl": "https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/",
+        "finalUrl": "chrome-error://chromewebdata/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:44.024Z",
+        "httpStatus": 200,
+        "xFrameOptions": "SAMEORIGIN",
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-99292580dd69d950",
+      "name": "강릉서부시장",
+      "url": "https://www.gnsbmarket.com/",
+      "accepted": false,
+      "reason": "The candidate sends X-Frame-Options: SAMEORIGIN and Chrome refuses the localhost iframe. No frame-policy bypass was attempted.",
+      "identity": "Current live market affiliation could not be independently established from readable candidate content; the recorded failure is sufficient to exclude the preview.",
+      "content": "The candidate sends X-Frame-Options: SAMEORIGIN and Chrome refuses the localhost iframe. No frame-policy bypass was attempted.",
+      "bodyEvidence": "www.gnsbmarket.com refused to connect.",
+      "evidence": [
+        "https://www.gnsbmarket.com/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "blocked_by_x_frame_options",
+        "testedUrl": "https://www.gnsbmarket.com/",
+        "finalUrl": "chrome-error://chromewebdata/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:44.864Z",
+        "httpStatus": 200,
+        "xFrameOptions": "SAMEORIGIN",
+        "contentSecurityPolicy": "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'"
+      }
+    },
+    {
+      "id": "kr-3923b972f617018c",
+      "name": "주문진좌판풍물시장",
+      "url": "http://xn--z92bia079c99e66aftz7bby4b87c.com/?act=info.page&pcode=info_3",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Numbered directory includes 갈매기집, 고래수산 and 공주수산 with trade categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer explicitly identifies 주문진좌판풍물시장 at 강릉시 주문진읍 해안로1758-10 and market-association chairman.",
+      "content": "Numbered directory includes 갈매기집, 고래수산 and 공주수산 with trade categories.",
+      "bodyEvidence": "주문진좌판풍물시장 … 갈매기집 … 고래수산",
+      "evidence": [
+        "http://주문진좌판풍물시장.com/",
+        "http://xn--z92bia079c99e66aftz7bby4b87c.com/?act=info.page&pcode=info_3"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--z92bia079c99e66aftz7bby4b87c.com/?act=info.page&pcode=info_3",
+        "finalUrl": "http://xn--z92bia079c99e66aftz7bby4b87c.com/?act=info.page&pcode=info_3",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:46.432Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-b34558a0f035869e",
+      "name": "중앙시장",
+      "url": "http://gnmarket.or.kr/html/about/infor.html",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Rendered guide-map image marks entrances and market zones. The requested sandboxed iframe renders the selected page.",
+      "identity": "The page explicitly identifies 강릉중앙시장 at 강릉시 금성로21 and 중앙시장상인회 phone 033-648-4447. This is the Gangneung record, not another same-name market.",
+      "content": "Rendered guide-map image marks entrances and market zones.",
+      "bodyEvidence": "강릉중앙시장 … 시장 안내도 … 금성로 21",
+      "evidence": [
+        "http://gnmarket.or.kr/",
+        "http://gnmarket.or.kr/html/about/infor.html"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://gnmarket.or.kr/html/about/infor.html",
+        "finalUrl": "http://gnmarket.or.kr/html/about/infor.html",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:16.855Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-5c30180fb4c096a6",
+      "name": "홍천중앙시장",
+      "url": "http://hc5959.com/bbs/board.php?bo_table=shop_guide",
+      "accepted": true,
+      "reason": "Live market affiliation verified. 39-entry directory includes 은이네부침, 홍천중앙시장 이삭커피 and 성수상회메밀부침. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated market domain/header and directory identify 홍천중앙시장; listed shops are explicitly described as inside this market.",
+      "content": "39-entry directory includes 은이네부침, 홍천중앙시장 이삭커피 and 성수상회메밀부침.",
+      "bodyEvidence": "홍천중앙시장 이삭커피 … 은이네부침 … 성수상회메밀부침",
+      "evidence": [
+        "http://hc5959.com/",
+        "http://hc5959.com/bbs/board.php?bo_table=shop_guide"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://hc5959.com/bbs/board.php?bo_table=shop_guide",
+        "finalUrl": "http://hc5959.com/bbs/board.php?bo_table=shop_guide",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:49.976Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-84ae2485ec419383",
+      "name": "제일쇼핑시장",
+      "url": "http://jeilshopping.co.kr/",
+      "accepted": false,
+      "reason": "The browser receives a security-block/WAF page rather than market content. It says the request cannot be processed and was blocked.",
+      "identity": "Current live market affiliation could not be independently established from readable candidate content; the recorded failure is sufficient to exclude the preview.",
+      "content": "The browser receives a security-block/WAF page rather than market content. It says the request cannot be processed and was blocked.",
+      "bodyEvidence": "Sorry 1.224.106.47, your request cannot be processed. For security reasons, it was blocked and logged. If you believe this was an error",
+      "evidence": [
+        "http://jeilshopping.co.kr/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "access_denied_page",
+        "testedUrl": "http://jeilshopping.co.kr/",
+        "finalUrl": "http://jeilshopping.co.kr/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:50.365Z",
+        "httpStatus": 403,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-0c17d4e326cf7fb9",
+      "name": "광명전통시장",
+      "url": "https://www.gmmarket.kr/portal/shop",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Public shop guide includes numbered entries, food/product categories, 찹쌀호떡 and 뷰티마트앞 계란빵. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 광명전통시장 at 광명시 광명3동158-64 and 02-2614-0006; this is its dedicated market portal.",
+      "content": "Public shop guide includes numbered entries, food/product categories, 찹쌀호떡 and 뷰티마트앞 계란빵.",
+      "bodyEvidence": "광명전통시장 안내도 … 찹쌀호떡 … 뷰티마트앞 계란빵",
+      "evidence": [
+        "https://www.gmmarket.kr/",
+        "https://www.gmmarket.kr/portal/shop"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.gmmarket.kr/portal/shop",
+        "finalUrl": "https://www.gmmarket.kr/portal/shop",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:51.072Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": "upgrade-insecure-requests"
+      }
+    },
+    {
+      "id": "kr-6881ac6ecea99e83",
+      "name": "남양주장현 전통시장",
+      "url": "http://xn--vv4bn1gba828l.kr/shop/store.php?ca_id=10",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Directory provides named tenants, products and food/fashion/household categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 남양주장현전통시장 at 남양주시 진접읍 장현로77.",
+      "content": "Directory provides named tenants, products and food/fashion/household categories.",
+      "bodyEvidence": "남양주장현전통시장 … 업종별 찾아보기 … 품목",
+      "evidence": [
+        "http://장현시장.kr/",
+        "http://xn--vv4bn1gba828l.kr/shop/store.php?ca_id=10"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--vv4bn1gba828l.kr/shop/store.php?ca_id=10",
+        "finalUrl": "http://xn--vv4bn1gba828l.kr/shop/store.php?ca_id=10",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:54.162Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-3da4e0edfd167d5c",
+      "name": "역곡상상시장",
+      "url": "https://yeokgok2.cafe24.com/bbs/board.php?bo_table=store",
+      "accepted": true,
+      "reason": "Live market affiliation verified. 104-entry directory lists 영창건어물, 호떡명가, 할머니떡볶이 and category filters. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies the market at 부천시 원미구 부일로749번길31 with 032-343-8562.",
+      "content": "104-entry directory lists 영창건어물, 호떡명가, 할머니떡볶이 and category filters.",
+      "bodyEvidence": "전체점포 … 영창건어물 … 호떡명가 … 할머니떡볶이",
+      "evidence": [
+        "https://yeokgok2.cafe24.com/",
+        "https://yeokgok2.cafe24.com/bbs/board.php?bo_table=store"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://yeokgok2.cafe24.com/",
+        "finalUrl": "https://yeokgok2.cafe24.com/bbs/board.php?bo_table=store",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:09.364Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-5fab3ce2dc7f5ad8",
+      "name": "못골종합시장",
+      "url": "https://www.motgol.com/",
+      "accepted": false,
+      "reason": "Repeated direct/iframe requests fail with net::ERR_EMPTY_RESPONSE; no usable live market preview was verified.",
+      "identity": "Current live market affiliation could not be independently established from readable candidate content; the recorded failure is sufficient to exclude the preview.",
+      "content": "Repeated direct/iframe requests fail with net::ERR_EMPTY_RESPONSE; no usable live market preview was verified.",
+      "bodyEvidence": "www.motgol.com didn’t send any data.",
+      "evidence": [
+        "https://www.motgol.com/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "network_error",
+        "testedUrl": "https://www.motgol.com/",
+        "finalUrl": "chrome-error://chromewebdata/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:54.872Z",
+        "httpStatus": null,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-9821fc1535072e02",
+      "name": "영동시장",
+      "url": "http://suwonyd.com/H-ydtm/floor/floor-1st.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. First-floor directory provides shops and textile/clothing/curtain product groups. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 영동시장(주) at 수원시 팔달구 수원천로255번길6.",
+      "content": "First-floor directory provides shops and textile/clothing/curtain product groups.",
+      "bodyEvidence": "1층 안내 … 주단 … 포목 … 커튼",
+      "evidence": [
+        "http://suwonyd.com",
+        "http://suwonyd.com/H-ydtm/floor/floor-1st.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://suwonyd.com/H-ydtm/floor/floor-1st.php",
+        "finalUrl": "http://suwonyd.com/H-ydtm/floor/floor-1st.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:55.342Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-adc693f83c786529",
+      "name": "장안문거북시장",
+      "url": "http://www.gobuk.co.kr/",
+      "accepted": false,
+      "reason": "The shop page renders stalls but also exposes a SQL/database error: ns_login table is marked as crashed. Rejected as an error website.",
+      "identity": "The page identifies 거북시장 / 수원 장안문 느림보타운; displayed database failure disqualifies it.",
+      "content": "The shop page renders stalls but also exposes a SQL/database error: ns_login table is marked as crashed. Rejected as an error website.",
+      "bodyEvidence": "시장안내도 오시는길 아이디찾기 로그인 거북시장 - 수원 장안문 느림보타운 시장소개 점포안내 행사정보 소통마당 KT야구 하는날 축구응원하는 날 업종별 점포 / 정과 웃음이",
+      "evidence": [
+        "http://www.gobuk.co.kr/",
+        "http://www.gobuk.co.kr/stores/stores.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered_database_error",
+        "testedUrl": "http://www.gobuk.co.kr/stores/stores.php",
+        "finalUrl": "http://www.gobuk.co.kr/stores/stores.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:57.785Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-8e21a78ac8ef0d84",
+      "name": "지동시장",
+      "url": "http://jidongmarket.co.kr/",
+      "accepted": false,
+      "reason": "Only old notices and a search shell were verified. Flash plugins are blocked/unsupported in the required sandbox; no usable shop/product/layout page was established.",
+      "identity": "The legacy page names 지동시장 and contains Suwon-related historical notices, but usable current shop content was not established.",
+      "content": "Only old notices and a search shell were verified. Flash plugins are blocked/unsupported in the required sandbox; no usable shop/product/layout page was established.",
+      "bodyEvidence": "상가명 취급품목 제2회 수원천복원기념 전통시장 미술축제 수상자 ... 2013.10.14 제2회 수원천 복원기념 전통시장 미술대회 2013.10.04 제 1회 수원천복원기념 전통시장 미술축제 수상 ...",
+      "evidence": [
+        "http://jidongmarket.co.kr/"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered_legacy_shell",
+        "testedUrl": "http://jidongmarket.co.kr/",
+        "finalUrl": "http://jidongmarket.co.kr/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:58.086Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-92c7ebf6b1195b4b",
+      "name": "시화공구상가",
+      "url": "http://sh0989.co.kr/02_sub/sub02_02.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Industry-based tenant directory exposes named companies and industrial product categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 시화공구상가사업협동조합 at 시흥시 공단1대로204.",
+      "content": "Industry-based tenant directory exposes named companies and industrial product categories.",
+      "bodyEvidence": "입점상가 안내 … 업종별현황 … 공구",
+      "evidence": [
+        "http://sh0989.co.kr/",
+        "http://sh0989.co.kr/02_sub/sub02_02.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://sh0989.co.kr/02_sub/sub02_02.php",
+        "finalUrl": "http://sh0989.co.kr/02_sub/sub02_02.php",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:04.530Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-43864e9379663291",
+      "name": "오이도전통수산시장",
+      "url": "https://oidosusan.com/home/add_list.php?unsingcode1=1567998869&unsingcode2=1753674475&code=store4",
+      "accepted": true,
+      "reason": "Live market affiliation verified. After scrolling reveals the animated section, 54 shops render with names, units and products, including 백령수산 and 당진갈매기. The requested sandboxed iframe renders the selected page.",
+      "identity": "The rendered site and facade identify 오이도전통수산시장; the directory lists its A/B building stalls.",
+      "content": "After scrolling reveals the animated section, 54 shops render with names, units and products, including 백령수산 and 당진갈매기.",
+      "bodyEvidence": "전체 점포 소개 … 백령수산 … 당진갈매기 … 멍게, 활어",
+      "evidence": [
+        "https://oidosusan.com/home/",
+        "https://oidosusan.com/home/add_list.php?unsingcode1=1567998869&unsingcode2=1753674475&code=store4"
+      ],
+      "limitations": [
+        "Scroll reveals animated directory content; the post-scroll rendered table was verified."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://oidosusan.com/home/add_list.php?unsingcode1=1567998869&unsingcode2=1753674475&code=store4",
+        "finalUrl": "https://oidosusan.com/home/add_list.php?unsingcode1=1567998869&unsingcode2=1753674475&code=store4",
+        "parentOrigin": "http://localhost:60041",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:16:40.207Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-199d6a6c3299c701",
+      "name": "용문천년시장",
+      "url": "https://ymsijang.com/ym01_shop",
+      "accepted": true,
+      "reason": "Live market affiliation verified. 59-entry market directory includes 황금떡볶이, 시장정육점 and 용문두부공장. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer names 용문천년시장협동조합 at 양평군 용문면 용문시장2길11.",
+      "content": "59-entry market directory includes 황금떡볶이, 시장정육점 and 용문두부공장.",
+      "bodyEvidence": "주요점포 … 황금떡볶이 … 시장정육점 … 용문두부공장",
+      "evidence": [
+        "https://ymsijang.com/",
+        "https://ymsijang.com/ym01_shop"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://ymsijang.com/ym01_shop",
+        "finalUrl": "https://ymsijang.com/ym01_shop",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:01.684Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-80c696d07eb9a9c2",
+      "name": "장호원전통시장",
+      "url": "http://www.jmarket.org/?module=Html&action=SiteComp&sSubNo=3",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The guide page renders a Korean market/stall map dated 2024.05 and multilingual guide links. The requested sandboxed iframe renders the selected page.",
+      "identity": "The rendered logo and footer identify 장호원전통시장 and 장호원신시장번영회 at 이천시 장호원읍.",
+      "content": "The guide page renders a Korean market/stall map dated 2024.05 and multilingual guide links.",
+      "bodyEvidence": "안내 지도 … 국문판 (제작일 2024.05)",
+      "evidence": [
+        "http://www.jmarket.org/",
+        "http://www.jmarket.org/?module=Html&action=SiteComp&sSubNo=3"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.jmarket.org/?module=Html&action=SiteComp&sSubNo=3",
+        "finalUrl": "http://www.jmarket.org/?module=Html&action=SiteComp&sSubNo=3",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:13:57.219Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-cf048a66dcdac8bb",
+      "name": "궁평항해오름수산시장",
+      "url": "http://xn--of0bz93e99a.com/html/business/08.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The A-building plan renders numbered seafood stalls, exits and condiment counters. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer explicitly names 궁평항해오름수산시장 at 화성시 서신면 궁평항로1049-24.",
+      "content": "The A-building plan renders numbered seafood stalls, exits and condiment counters.",
+      "bodyEvidence": "궁평항 A동센터 … 궁평항해오름수산시장",
+      "evidence": [
+        "http://궁평항.com/",
+        "http://xn--of0bz93e99a.com/html/business/08.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://xn--of0bz93e99a.com/html/business/08.php",
+        "finalUrl": "http://xn--of0bz93e99a.com/html/business/08.php",
+        "parentOrigin": "http://localhost:60041",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:16:40.208Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-1092c8e2d29c462a",
+      "name": "남동산업용품상가",
+      "url": "http://ndtools.co.kr/c01.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Directory reports 526 companies and shows units and products, including 가온화학, 에이피켐 and 영툴. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated cooperative website identifies 남동산업용품상가 and provides market management notices and its company directory.",
+      "content": "Directory reports 526 companies and shows units and products, including 가온화학, 에이피켐 and 영툴.",
+      "bodyEvidence": "등록업체수 … 가온화학 … 에이피켐 … 영툴",
+      "evidence": [
+        "http://ndtools.co.kr/index.php",
+        "http://ndtools.co.kr/c01.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://ndtools.co.kr/c01.php",
+        "finalUrl": "http://ndtools.co.kr/c01.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:04.126Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-50c9fb46b8a8f23f",
+      "name": "소래포구전통어시장",
+      "url": "https://www.soraesijang.com/store",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Shop directory groups stalls by A/B/C/D sections and second floor; examples include 목포무안횟집 and 병철수산. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 소래포구전통어시장 at 인천 남동구 장도로86-17 with representative and market contact.",
+      "content": "Shop directory groups stalls by A/B/C/D sections and second floor; examples include 목포무안횟집 and 병철수산.",
+      "bodyEvidence": "인천소래포구전통어시장 … 목포무안횟집 … 병철수산",
+      "evidence": [
+        "https://www.soraesijang.com/",
+        "https://www.soraesijang.com/store"
+      ],
+      "limitations": [
+        "Named market and building sections verified; not the separate 소래포구종합어시장."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://www.soraesijang.com/store",
+        "finalUrl": "https://www.soraesijang.com/store",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:05.502Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-429d56e6c04afaec",
+      "name": "인천모래내전통시장",
+      "url": "http://moraenaemarket.com/",
+      "accepted": false,
+      "reason": "The market site and its shop-location page send X-Frame-Options: SAMEORIGIN and are refused in the iframe.",
+      "identity": "The direct page identifies 모래내시장 with its market navigation and location; iframe framing is explicitly denied.",
+      "content": "The market site and its shop-location page send X-Frame-Options: SAMEORIGIN and are refused in the iframe.",
+      "bodyEvidence": "moraenaemarket.com refused to connect.",
+      "evidence": [
+        "http://moraenaemarket.com/",
+        "http://moraenaemarket.com/location"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "blocked_by_x_frame_options",
+        "testedUrl": "http://moraenaemarket.com/location",
+        "finalUrl": "chrome-error://chromewebdata/",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:06.103Z",
+        "httpStatus": 200,
+        "xFrameOptions": "SAMEORIGIN",
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-9de8af277368e178",
+      "name": "송림공구상가",
+      "url": "http://www.inchontools.co.kr/move/apart/index.jsp",
+      "accepted": true,
+      "reason": "Live market affiliation verified. A-building tenant list includes 코리아지엘에스, 동암화공약품 and 신기종합상사. The requested sandboxed iframe renders the selected page.",
+      "identity": "The site identifies 인천송림공구상가 at 인천 동구 봉수대로98 and management contacts. The footer representative name appears to be placeholder 홍길동, so it is not used as identity proof.",
+      "content": "A-building tenant list includes 코리아지엘에스, 동암화공약품 and 신기종합상사.",
+      "bodyEvidence": "입주업체 … 코리아지엘에스 … 동암화공약품",
+      "evidence": [
+        "http://www.inchontools.co.kr/",
+        "http://www.inchontools.co.kr/move/apart/index.jsp"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.inchontools.co.kr/move/apart/index.jsp",
+        "finalUrl": "http://www.inchontools.co.kr/move/apart/index.jsp",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:06.431Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-544b8d1d47c701aa",
+      "name": "인천산업용품유통센터",
+      "url": "https://toolsmarket.co.kr/kbiz/kr/member/memberList.lime",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Industry directory reports 4709 entries and displays block/unit/product rows. Some tenant names are blank, but unit and product information is populated. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 인천산업유통사업협동조합 at 인천 동구 송림동294 and 032-589-0909.",
+      "content": "Industry directory reports 4709 entries and displays block/unit/product rows. Some tenant names are blank, but unit and product information is populated.",
+      "bodyEvidence": "조합업종정보 … 전체 4709 … 취급품목",
+      "evidence": [
+        "https://toolsmarket.co.kr/kbiz/kr/index/index.lime",
+        "https://toolsmarket.co.kr/kbiz/kr/member/memberList.lime"
+      ],
+      "limitations": [
+        "Some directory entries lack a tenant name; block/unit and product information still renders."
+      ],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "https://toolsmarket.co.kr/kbiz/kr/member/memberList.lime",
+        "finalUrl": "https://toolsmarket.co.kr/kbiz/kr/member/memberList.lime",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:39.085Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-e4e71614bd7f32ac",
+      "name": "부평깡시장",
+      "url": "http://www.bpmarket.kr/product/list.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Named stalls include 강화식품, 훈이상회 and 문경상회 with products and addresses. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 부평깡시장협동조합 at 인천 부평구 주부토로32번길25.",
+      "content": "Named stalls include 강화식품, 훈이상회 and 문경상회 with products and addresses.",
+      "bodyEvidence": "강화식품 … 훈이상회 … 문경상회",
+      "evidence": [
+        "http://www.bpmarket.kr/main/index.php",
+        "http://www.bpmarket.kr/product/list.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.bpmarket.kr/product/list.php",
+        "finalUrl": "http://www.bpmarket.kr/product/list.php",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:45.137Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-2721fe79904a6d9a",
+      "name": "부평종합시장",
+      "url": "http://www.bptm.co.kr/store_list",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Public directory reports 379 shops with names, products and zones, including 제일만물사, 웰빙DC마트 and 앵거스박. The requested sandboxed iframe renders the selected page.",
+      "identity": "The dedicated site identifies 부평종합시장 at 부평동360-1 and 032-516-0655.",
+      "content": "Public directory reports 379 shops with names, products and zones, including 제일만물사, 웰빙DC마트 and 앵거스박.",
+      "bodyEvidence": "시장 점포 … 제일만물사 … 웰빙DC마트 … 앵거스박",
+      "evidence": [
+        "http://www.bptm.co.kr/",
+        "http://www.bptm.co.kr/store_list"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.bptm.co.kr/store_list",
+        "finalUrl": "http://www.bptm.co.kr/store_list",
+        "parentOrigin": "http://localhost:59958",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:15:43.126Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-43ace9d1146056c7",
+      "name": "가좌시장",
+      "url": "http://gjmarket.co.kr/bbs/board.php?bo_table=market",
+      "accepted": true,
+      "reason": "Live market affiliation verified. The public full-store board exposes named shops and category filters. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 가좌시장 and its customer center at 인천 서구 장고개로337번길18-19.",
+      "content": "The public full-store board exposes named shops and category filters.",
+      "bodyEvidence": "전체점포 … 가좌시장",
+      "evidence": [
+        "http://gjmarket.co.kr/",
+        "http://gjmarket.co.kr/bbs/board.php?bo_table=market"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://gjmarket.co.kr/bbs/board.php?bo_table=market",
+        "finalUrl": "http://gjmarket.co.kr/bbs/board.php?bo_table=market",
+        "parentOrigin": "http://localhost:58791",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:14:04.408Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-0a000c6521b81303",
+      "name": "인천축산물시장",
+      "url": "http://www.icnmeat.co.kr/bbs/board.php?bo_table=table40",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Meat-store directory includes 서산식품, 경북축산 and 대광축산, with other by-product/imported-meat categories. The requested sandboxed iframe renders the selected page.",
+      "identity": "The footer identifies 인천축산물시장 at 서구 가좌로96번길35 and representative 차창덕.",
+      "content": "Meat-store directory includes 서산식품, 경북축산 and 대광축산, with other by-product/imported-meat categories.",
+      "bodyEvidence": "정육 … 서산식품 … 경북축산 … 대광축산",
+      "evidence": [
+        "http://www.icnmeat.co.kr/",
+        "http://www.icnmeat.co.kr/bbs/board.php?bo_table=table40"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.icnmeat.co.kr/bbs/board.php?bo_table=table40",
+        "finalUrl": "http://www.icnmeat.co.kr/bbs/board.php?bo_table=table40",
+        "parentOrigin": "http://localhost:57348",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:11:48.805Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-cd06aadfc8f0ba72",
+      "name": "정서진중앙시장",
+      "url": "http://jeong.aforce.co.kr/04_store/store01.php",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Store page lists 홍두깨칼국수, 원조소문난순대 and 부산어묵 with contacts. The requested sandboxed iframe renders the selected page.",
+      "identity": "The live introduction explicitly identifies 정서진중앙시장 상인회, 대표 김해영, at 인천 서구 원창로239번길10.",
+      "content": "Store page lists 홍두깨칼국수, 원조소문난순대 and 부산어묵 with contacts.",
+      "bodyEvidence": "점포둘러보기 … 홍두깨칼국수 … 원조소문난순대 … 부산어묵",
+      "evidence": [
+        "http://jeong.aforce.co.kr/00_main/main.php",
+        "http://jeong.aforce.co.kr/04_store/store01.php",
+        "http://jeong.aforce.co.kr/01_about/about01.php"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://jeong.aforce.co.kr/04_store/store01.php",
+        "finalUrl": "http://jeong.aforce.co.kr/04_store/store01.php",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:12.444Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-aa9adb039cb276ba",
+      "name": "인천종합어시장",
+      "url": "http://www.asijang.com/Front/Business/fishretail.asp",
+      "accepted": true,
+      "reason": "Live market affiliation verified. Fresh-fish retail division describes actual seafood types including 조기, 갈치, 홍어, 아귀 and 광어. The requested sandboxed iframe renders the selected page.",
+      "identity": "The site identifies 인천종합어시장 and its cooperative/operator sections; the seafood guide is on that same market domain.",
+      "content": "Fresh-fish retail division describes actual seafood types including 조기, 갈치, 홍어, 아귀 and 광어.",
+      "bodyEvidence": "선어소매부 … 상어, 조기, 갈치, 홍어, 아귀",
+      "evidence": [
+        "http://www.asijang.com/Front/index.asp",
+        "http://www.asijang.com/Front/Business/fishretail.asp"
+      ],
+      "limitations": [],
+      "frame": {
+        "result": "rendered",
+        "testedUrl": "http://www.asijang.com/Front/Business/fishretail.asp",
+        "finalUrl": "http://www.asijang.com/Front/Business/fishretail.asp",
+        "parentOrigin": "http://localhost:56318",
+        "sandbox": "allow-scripts allow-same-origin allow-forms",
+        "browser": "Google Chrome 156.0.8078.80",
+        "checkedAt": "2026-11-03T12:12:12.949Z",
+        "httpStatus": 200,
+        "xFrameOptions": null,
+        "contentSecurityPolicy": null
+      }
+    },
+    {
+      "id": "kr-840430e12cb1c895",
+      "name": "도래미시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-b6b587024939a58e",
+      "name": "문막시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-edd62056884eb1c2",
+      "name": "미로예술원주중앙시장(원주중앙시장)",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-a01b0b2c9eb24867",
+      "name": "민속풍물시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-025d45bea9d0c2ef",
+      "name": "북원상가시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-aa94bb9c6c986937",
+      "name": "원주남부시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      ],
+      "xfo": "SAMEORIGIN"
+    },
+    {
+      "id": "kr-6e3f1f08e90e95ce",
+      "name": "자유시장",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+      "accepted": false,
+      "reason": "Official market-specific shop directory, but X-Frame-Options SAMEORIGIN blocks embedding. Keep existing native shop information.",
+      "evidence": [
+        "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      ],
+      "xfo": "SAMEORIGIN"
+    }
+  ]
+}

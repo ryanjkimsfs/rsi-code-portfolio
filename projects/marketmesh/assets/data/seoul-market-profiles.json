@@ -1,0 +1,537 @@
+{
+  "checkedAt": "2026-10-05",
+  "profiles": [
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "summary": "조선시대 상업의 역사를 잇는 의류·생활용품 도소매 시장.",
+      "history": "남대문 일대에 정부가 상인에게 점포를 빌려주던 조선시대 시전을 뿌리로 삼는다. 선혜청 주변의 특산물 거래와 함께 성장했고, 전쟁 이후에는 피난민과 상인들의 생활 터전이 되었다. 의류와 주방용품 등 다양한 상품의 도소매 상권에 갈치조림·칼국수 골목이 더해져 있다.",
+      "highlights": [
+        "의류·주방용품",
+        "도소매 상권",
+        "갈치조림·칼국수 골목"
+      ],
+      "sources": [
+        {
+          "title": "서울특별시 서울미래유산 — 남대문시장",
+          "url": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=471"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Namdaemun Market",
+          "summary": "A wholesale and retail market for clothing and everyday goods, with roots in Joseon-era commerce.",
+          "history": "Its origins lie in government-leased shops around Namdaemun during the Joseon period. Trade in regional goods around Seonhyecheong helped it grow; after the war, it became a livelihood for refugees and merchants. Clothing and kitchenware wholesalers now sit alongside alleys known for braised cutlassfish and knife-cut noodles.",
+          "highlights": [
+            "Clothing and kitchenware",
+            "Wholesale and retail",
+            "Cutlassfish and noodle alleys"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-3847640c11652321",
+      "summary": "직물·한복 상권과 빈대떡 먹거리가 함께하는 종로의 오래된 시장.",
+      "history": "1905년에 문을 연 광장시장은 서울의 오랜 상설시장이다. 직물 도매와 맞춤 한복 점포가 자리하고, 빈대떡·김밥·육회 등 먹거리로도 알려져 있다.",
+      "highlights": [
+        "직물·맞춤 한복",
+        "녹두빈대떡",
+        "김밥·육회"
+      ],
+      "sources": [
+        {
+          "title": "서울특별시 — Gwangjang Market",
+          "url": "https://english.seoul.go.kr/gwangjang-market/"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Gwangjang Market",
+          "summary": "A long-established Jongno market combining textiles, hanbok and mung-bean pancakes.",
+          "history": "Opened in 1905, Gwangjang is one of Seoul’s long-running permanent markets. Textile wholesalers and custom hanbok shops share the market with food stalls known for mung-bean pancakes, gimbap and yukhoe.",
+          "highlights": [
+            "Textiles and custom hanbok",
+            "Mung-bean pancakes",
+            "Gimbap and yukhoe"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-1ce08e352957eaf6",
+      "summary": "주민의 장보기와 다양한 간식 문화가 만나는 망원동 골목시장.",
+      "history": "망원시장은 수십 년 동안 주민들이 농산물과 반찬, 간식을 사는 생활 장터로 자리해 왔다. 닭강정·고추튀김·호떡 등 다양한 먹거리로 젊은 방문객에게도 알려졌으며, 인근 망원한강공원과 함께 찾는 시장이다.",
+      "highlights": [
+        "농산물·반찬",
+        "닭강정·고추튀김",
+        "망원한강공원 인근"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 VISITKOREA — Seoul’s Best-kept Secret Neighborhood, Mangwon-dong",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229713"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Mangwon Market",
+          "summary": "A neighborhood market where everyday groceries meet a lively snack culture.",
+          "history": "For decades, Mangwon has served residents shopping for produce, side dishes and snacks. Sweet fried chicken, stuffed fried peppers and hotteok also draw visitors, often combining their trip with nearby Mangwon Hangang Park.",
+          "highlights": [
+            "Produce and side dishes",
+            "Fried chicken and stuffed peppers",
+            "Near Mangwon Hangang Park"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-c3650ab71633b636",
+      "summary": "서촌의 생활 장터에서 엽전 도시락 체험으로 이어진 전통시장.",
+      "history": "통인시장은 1941년 효자동 인근 일본인 주민을 위해 설치한 공설시장을 모태로 한다. 한국전쟁 이후 서촌 인구가 늘면서 주변 노점과 상점이 모여 시장을 이루었다. 엽전으로 여러 점포의 음식을 골라 담는 도시락 체험과 기름떡볶이로 알려져 있다.",
+      "highlights": [
+        "서촌 생활시장",
+        "엽전 도시락",
+        "기름떡볶이"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 통인시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=78bb4a8e-36ff-4fe5-b237-87be2916d53e"
+        },
+        {
+          "title": "한국관광공사 VISITKOREA — Explore the Surroundings of Gyeongbokgung Palace in Hanbok",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=194514"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Tongin Market",
+          "summary": "A Seochon neighborhood market known for its coin-based lunchbox experience.",
+          "history": "Tongin originated as a public market established in 1941 for Japanese residents near Hyoja-dong. After the Korean War, Seochon’s growing population brought together nearby stalls and shops. It is now known for lunchboxes assembled from participating shops using tokens, and for oil-fried tteokbokki.",
+          "highlights": [
+            "Seochon neighborhood market",
+            "Coin lunchbox experience",
+            "Oil-fried tteokbokki"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-af6138e980db1c11",
+      "summary": "농산물과 산지 특산물, 인삼·약재를 취급하는 제기동 시장.",
+      "history": "경동시장은 1960년 6월 농산물 전문시장으로 개설되었다. 산에서 채취한 특산물과 농산물을 중심으로 성장했으며, 인삼·약재와 수산물 등으로 취급 품목을 넓혔다.",
+      "highlights": [
+        "농산물·산지 특산물",
+        "인삼·약재",
+        "수산물"
+      ],
+      "sources": [
+        {
+          "title": "서울관광재단 Visit Seoul — 경동시장",
+          "url": "https://korean.visitseoul.net/dongdaemun-around/kyungdong-market/KOP3rjtd6"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Gyeongdong Market",
+          "summary": "A Jegi-dong market for produce, regional specialties, ginseng and medicinal herbs.",
+          "history": "Gyeongdong opened in June 1960 as a market specializing in agricultural products. It grew around regional produce and mountain-gathered specialties, later broadening its range to ginseng, medicinal herbs and seafood.",
+          "highlights": [
+            "Produce and regional specialties",
+            "Ginseng and medicinal herbs",
+            "Seafood"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-b3ec32dbea41083c",
+      "summary": "족발과 순댓국, 전 골목으로 알려진 공덕역 인근 시장.",
+      "history": "공덕시장 족발골목은 시장 한쪽의 작은 식당에서 족발과 순댓국을 팔던 데서 시작되었다. 손님이 늘면서 족발집들이 모였고, 전과 고기를 취급하는 점포들도 시장의 먹거리 문화를 이룬다.",
+      "highlights": [
+        "족발골목",
+        "순댓국",
+        "전 골목"
+      ],
+      "sources": [
+        {
+          "title": "서울관광재단 Visit Seoul — Gongdeok Market",
+          "url": "https://english.visitseoul.net/area/Gongdeok-Market/ENP028335"
+        },
+        {
+          "title": "서울관광재단 Visit Seoul — 족발골목",
+          "url": "https://korean.visitseoul.net/restaurants/%EC%A1%B1%EB%B0%9C%EA%B3%A8%EB%AA%A9/KOP028336"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Gongdeok Market",
+          "summary": "A market near Gongdeok Station known for jokbal, sundae soup and savory pancakes.",
+          "history": "The jokbal alley began with small market eateries selling braised pig’s trotters and sundae soup. As customers increased, more jokbal restaurants gathered, alongside shops selling savory pancakes and meat.",
+          "highlights": [
+            "Jokbal alley",
+            "Sundae soup",
+            "Savory pancake alley"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-ef87142191886310",
+      "summary": "떡 도매와 주민 장보기의 역사를 지닌 독립문 인근 골목시장.",
+      "history": "영천시장은 1960년대에 자연스럽게 형성된 시장으로, 서울의 떡 도매시장 가운데 하나로 알려져 있다. 2011년 전통시장으로 등록되었으며 식료품·농축산물·생활용품을 거래하는 동네 장터 역할을 이어 왔다.",
+      "highlights": [
+        "떡 도매",
+        "떡볶이·꽈배기",
+        "주민 생활용품"
+      ],
+      "sources": [
+        {
+          "title": "서울특별시 서울미래유산 — 영천시장",
+          "url": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=186"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Yeongcheon Market",
+          "summary": "A neighborhood market near Dongnimmun with a history of rice-cake wholesaling.",
+          "history": "Yeongcheon took shape organically in the 1960s and became known as one of Seoul’s rice-cake wholesale markets. Registered as a traditional market in 2011, it continues to serve residents buying groceries, agricultural products, meat and household goods.",
+          "highlights": [
+            "Wholesale rice cakes",
+            "Tteokbokki and twisted doughnuts",
+            "Household goods"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "summary": "우시장과 도축장의 역사를 이어온 축산물 전문시장.",
+      "history": "마장동 축산물 상권은 숭인동의 우시장과 도축장이 옮겨 오면서 성장했다. 도축장이 사라진 뒤에도 육류 유통의 터전으로 이어졌으며, 국내 축산물과 수입육을 함께 취급하는 전문시장이다.",
+      "highlights": [
+        "축산물 전문시장",
+        "국내산·수입육",
+        "우시장·도축장 역사"
+      ],
+      "sources": [
+        {
+          "title": "서울역사박물관 서울역사아카이브 — 마장동",
+          "url": "https://museum.seoul.go.kr/archive/archiveNew/NR_archiveList.do?ctgryId=CTGRY629&subCtgryId=CTGRY630&type=A"
+        },
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 마장 축산물시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=48ce604d-4239-44ae-923a-ed6cd3086398"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Majang Livestock Market",
+          "summary": "A specialist meat market shaped by the history of cattle trading and slaughterhouses.",
+          "history": "Majang’s meat-trading district grew after the cattle market and slaughterhouse moved from Sungin-dong. Meat distribution continued after the slaughterhouse closed, and the market now handles both domestic and imported meat.",
+          "highlights": [
+            "Specialist meat market",
+            "Domestic and imported meat",
+            "Cattle-market heritage"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "summary": "포장·제본·공예 재료를 찾는 도심 산업 자재 전문시장.",
+      "history": "방산종합시장은 포장·제본·공예 관련 자재와 문구류를 취급하는 전통시장이다. 작은 점포들이 모여 소상공인과 디자이너, 창작자에게 제작에 필요한 재료를 공급하는 역할을 한다.",
+      "highlights": [
+        "포장·제본 자재",
+        "공예 재료",
+        "문구·팬시용품"
+      ],
+      "sources": [
+        {
+          "title": "한국관광공사 열린관광 모두의 여행 — 방산 종합시장",
+          "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=fd821f8c-24f6-4732-ad5a-a6d85df1070e"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Bangsan Market",
+          "summary": "A central Seoul supply market for packaging, bookbinding and craft materials.",
+          "history": "Bangsan is a traditional market selling packaging, bookbinding and craft materials alongside stationery. Its small shops supply materials to small businesses, designers and other makers.",
+          "highlights": [
+            "Packaging and bookbinding",
+            "Craft materials",
+            "Stationery"
+          ]
+        }
+      }
+    },
+    {
+      "marketId": "kr-fccb4ffe42904596",
+      "summary": "한약재 유통과 한의약 문화가 모인 제기동 전문시장.",
+      "history": "제기동 일대에 약재상과 한의원이 모여들며 성장한 한약 유통 상권이다. 1995년 서울약령시라는 정식 명칭을 얻었고, 2005년 한방산업특구로 지정되었다.",
+      "highlights": [
+        "한약재 유통",
+        "약재상·한의원",
+        "한방산업특구"
+      ],
+      "sources": [
+        {
+          "title": "서울특별시 서울미래유산 — 서울약령시",
+          "url": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=455"
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Seoul Yangnyeong Market",
+          "summary": "A Jegi-dong district centered on medicinal-herb trading and traditional Korean medicine.",
+          "history": "The district grew as herb merchants and Korean-medicine clinics gathered around Jegi-dong. It formally took the name Seoul Yangnyeong Market in 1995 and was designated a special district for the traditional medicine industry in 2005.",
+          "highlights": [
+            "Medicinal-herb trade",
+            "Herb shops and clinics",
+            "Traditional medicine district"
+          ]
+        }
+      }
+    }
+  ],
+  "vendors": [
+    {
+      "id": "namdaemun-honam-sikdang",
+      "category": "food",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "호남식당",
+      "address": "서울특별시 중구 남대문시장길 18-6",
+      "products": [
+        "갈치조림",
+        "고등어조림",
+        "청국장"
+      ],
+      "source": {
+        "title": "한국관광공사 VISITKOREA — Honam Sikdang (호남식당)",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=56275"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Honam Sikdang",
+          "products": [
+            "Braised cutlassfish",
+            "Braised mackerel",
+            "Fermented soybean stew"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-gamegol-son-wangmandu",
+      "category": "food",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "가메골손왕만두",
+      "address": "서울특별시 중구 남대문시장4길 42",
+      "products": [
+        "왕만두",
+        "칼국수"
+      ],
+      "source": {
+        "title": "남대문시장 공식 안내 — 가메골손왕만두",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=5"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gamegol Son Wangmandu",
+          "products": [
+            "Large handmade dumplings",
+            "Knife-cut noodles"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-jinjujip",
+      "category": "food",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "진주집",
+      "address": "서울특별시 중구 남대문시장길 22-2 본동상가 A동",
+      "products": [
+        "꼬리곰탕",
+        "도가니탕",
+        "설렁탕"
+      ],
+      "source": {
+        "title": "남대문시장 공식 안내 — 진주집",
+        "url": "https://www.namdaemunmarket.co.kr/03_eat/view.php?sid=1"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jinjujip",
+          "products": [
+            "Oxtail soup",
+            "Beef knee-bone soup",
+            "Ox-bone soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-jsb",
+      "category": "home",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "J.S.B(제이에스비)",
+      "address": "서울특별시 중구 남대문시장4길 9 대도종합상가 D동 2층 143호",
+      "products": [
+        "올리브도마",
+        "보온보냉병",
+        "수입주방용품"
+      ],
+      "source": {
+        "title": "남대문시장 공식 안내 — J.S.B(제이에스비)",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/view.php?cate=0401&sid=440"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "J.S.B",
+          "products": [
+            "Olive-wood chopping boards",
+            "Insulated bottles",
+            "Imported kitchenware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "namdaemun-gagye-geureut",
+      "category": "home",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "name": "가계그릇",
+      "address": "서울특별시 중구 남대문시장4길 3 그릇도매상가 C동 3층",
+      "products": [
+        "업소용그릇",
+        "스테인리스 식기",
+        "커피용품"
+      ],
+      "source": {
+        "title": "남대문시장 공식 안내 — 가계그릇",
+        "url": "https://www.namdaemunmarket.co.kr/02_buy/view.php?cate=0401&sid=411"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gagye Geureut",
+          "products": [
+            "Restaurant tableware",
+            "Stainless-steel tableware",
+            "Coffee supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gwangjang-soonheenae-bindaetteok",
+      "category": "food",
+      "marketId": "kr-3847640c11652321",
+      "name": "순희네빈대떡",
+      "address": "서울특별시 종로구 종로32길 5 (종로5가)",
+      "products": [
+        "녹두빈대떡",
+        "고기완자",
+        "육회탕탕이"
+      ],
+      "source": {
+        "title": "한국관광공사 VISITKOREA — Soonheenae Bindaetteok (순희네빈대떡)",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=194106"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Soonheenae Bindaetteok",
+          "products": [
+            "Mung-bean pancakes",
+            "Meat patties",
+            "Raw beef and chopped octopus"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gyeongdong-andongjip-sonkalguksi",
+      "category": "food",
+      "marketId": "kr-af6138e980db1c11",
+      "name": "안동집 손칼국시",
+      "address": "서울특별시 동대문구 고산자로36길 3 경동시장 신관 지하1층",
+      "products": [
+        "손칼국시",
+        "수육",
+        "배추전"
+      ],
+      "source": {
+        "title": "서울관광재단 Visit Seoul — 안동집 손칼국시",
+        "url": "https://korean.visitseoul.net/restaurants/andongjip-sonkalguksi/KOP32dncy"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Andongjip Sonkalguksi",
+          "products": [
+            "Handmade knife-cut noodles",
+            "Boiled pork",
+            "Cabbage pancakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mangwon-basakmacha",
+      "category": "food",
+      "marketId": "kr-1ce08e352957eaf6",
+      "name": "바삭마차",
+      "address": "서울특별시 마포구 월드컵로13길 64 1층",
+      "products": [
+        "수제등심돈까스",
+        "통모짜렐라치즈롤까스",
+        "가자미생선까스"
+      ],
+      "source": {
+        "title": "바삭마차 공식 카카오톡 채널 — 매장 안내 및 메뉴",
+        "url": "https://pf.kakao.com/_klYxoG"
+      },
+      "checkedAt": "2026-10-05",
+      "asOf": null,
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Basakmacha",
+          "products": [
+            "Handmade pork-loin cutlet",
+            "Mozzarella cheese-roll cutlet",
+            "Flounder cutlet"
+          ]
+        }
+      }
+    }
+  ]
+}

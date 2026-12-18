@@ -1,0 +1,2736 @@
+{
+  "checkedAt": "2026-10-26",
+  "posts": [],
+  "links": [
+    {
+      "id": "tiktok-7188464280075881729",
+      "marketId": "kr-3847640c11652321",
+      "kind": "social-post",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+      "sourceURL": "https://www.tiktok.com/@futaritrip1224/video/7188464280075881729",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2023-01-14",
+      "title": "A food visit to Gwangjang Market",
+      "titleBasis": "Editorial summary of the public caption",
+      "publisher": "旅する2人 · @futaritrip1224",
+      "mediaType": "video",
+      "discoveryURL": "https://hamoni.jp/en/shop/2GEbBTY2W8gRLe55b6Ua",
+      "matchEvidence": "Caption names 広蔵市場 and Seoul food; this is canonical 광장시장 at 서울특별시 종로구 창경궁로 88, corroborated by the discovery page address.",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese written caption read in the original public TikTok itemStruct.desc. Spoken, on-screen and subtitle language were not verified. Translated subtitle metadata alone was not used to establish playback language.",
+      "languageNeutral": false,
+      "tags": [
+        "韓国グルメ",
+        "ソウルグルメ",
+        "広蔵市場"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 먹거리 방문 기록",
+          "summary": "2023년 게시글이 광장시장을 포함한 서울 먹거리 방문을 소개합니다. 음성 언어는 확인하지 못했습니다."
+        },
+        "en": {
+          "title": "A food visit to Gwangjang Market",
+          "summary": "A 2023 post about Seoul food visits includes Gwangjang Market. Its audio language has not been verified."
+        }
+      },
+      "verificationMethod": "original-page-metadata"
+    },
+    {
+      "id": "tiktok-7157252775460539650",
+      "marketId": "kr-3847640c11652321",
+      "kind": "social-post",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+      "sourceURL": "https://www.tiktok.com/@wagyu_journal/video/7157252775460539650",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2022-10-22",
+      "title": "A Gwangjang Market food walk",
+      "titleBasis": "Editorial summary of the public caption",
+      "publisher": "WAGYU JOURNAL【和牛ジャーナル】 · @wagyu_journal",
+      "mediaType": "video",
+      "discoveryURL": "https://hamoni.jp/en/shop/2GEbBTY2W8gRLe55b6Ua",
+      "matchEvidence": "Original caption explicitly names 広蔵市場 and 韓国旅行, identifying canonical 광장시장 in Seoul Jongno-gu; discovery page gives its matching 창경궁로 88 address.",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese written caption read in the original public TikTok itemStruct.desc. Spoken, on-screen and subtitle language were not verified. Translated subtitle metadata alone was not used to establish playback language.",
+      "languageNeutral": false,
+      "tags": [
+        "韓国グルメ",
+        "広蔵市場",
+        "韓国旅行",
+        "和牛ジャーナル",
+        "韓国食べ歩き"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 음식 산책 기록",
+          "summary": "2022년 광장시장 음식 방문 기록입니다. 일본어 게시글은 확인했으며 영상의 언어는 추정하지 않습니다."
+        },
+        "en": {
+          "title": "A Gwangjang Market food walk",
+          "summary": "A 2022 food visit to Gwangjang Market. Japanese written text is verified; the video language is unverified."
+        }
+      },
+      "verificationMethod": "original-page-metadata"
+    },
+    {
+      "id": "tiktok-7681275140189031688",
+      "marketId": "kr-3847640c11652321",
+      "kind": "social-post",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+      "sourceURL": "https://www.tiktok.com/@nai_cafe_gram/video/7681275140189031688",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2026-09-03",
+      "title": "A ramen visit at Gwangjang Market",
+      "titleBasis": "Editorial summary of the public caption",
+      "publisher": "ないちゃんグルメ · @nai_cafe_gram",
+      "mediaType": "video",
+      "discoveryURL": "https://hamoni.jp/en/shop/2GEbBTY2W8gRLe55b6Ua",
+      "matchEvidence": "Original caption explicitly places 성미다방 at 広蔵市場 in Seoul, matching canonical 광장시장 in 종로구, not a similarly named restaurant outside the market.",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese written caption read in the original public TikTok itemStruct.desc. Spoken, on-screen and subtitle language were not verified. Translated subtitle metadata alone was not used to establish playback language.",
+      "languageNeutral": false,
+      "tags": [
+        "韓国グルメ",
+        "koreanfood"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 성미다방 라면 방문 기록",
+          "summary": "광장시장 성미다방을 소개한 2026년 방문 게시글입니다. 가격과 운영 정보는 현재 정보로 옮기지 않았습니다."
+        },
+        "en": {
+          "title": "A ramen visit at Gwangjang Market",
+          "summary": "A 2026 post about Seongmi Dabang at Gwangjang Market. Historical prices and hours are not presented as current facts."
+        }
+      },
+      "verificationMethod": "original-page-metadata"
+    },
+    {
+      "id": "tiktok-7241896447363353863",
+      "marketId": "kr-3847640c11652321",
+      "kind": "social-post",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+      "sourceURL": "https://www.tiktok.com/@niikei1022/video/7241896447363353863",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2023-06-07",
+      "title": "A noodle visit at Gwangjang Market",
+      "titleBasis": "Editorial summary of the public caption",
+      "publisher": "にいけい🇰🇷韓国旅行楽しむ人 · @niikei1022",
+      "mediaType": "video",
+      "discoveryURL": "https://hamoni.jp/shop/X2RsEZG3ThpMiBvyjfhQ",
+      "matchEvidence": "Original caption explicitly names 広蔵市場, 고향칼국수 and 서울 종로구 종로32길 5, a food stall within canonical 광장시장 in Jongno-gu.",
+      "language": "ja",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Japanese written caption read in the original public TikTok itemStruct.desc. Spoken, on-screen and subtitle language were not verified. Translated subtitle metadata alone was not used to establish playback language.",
+      "languageNeutral": false,
+      "tags": [
+        "韓国グルメ",
+        "韓国ランチ",
+        "韓国旅行",
+        "渡韓"
+      ],
+      "translations": {
+        "ko": {
+          "title": "광장시장 고향칼국수 방문 기록",
+          "summary": "광장시장 안 고향칼국수를 소개한 2023년 방문 게시글입니다. 방문자의 평가와 당시 영업 정보는 현재 사실로 보장하지 않습니다."
+        },
+        "en": {
+          "title": "A noodle visit at Gwangjang Market",
+          "summary": "A 2023 visitor post about Gohyang Kalguksu inside Gwangjang Market. Opinions and historical business details are not current guarantees."
+        }
+      },
+      "verificationMethod": "original-page-metadata"
+    },
+    {
+      "id": "tiktok-7425629979712458000",
+      "marketId": "kr-829b3c4f9a396a90",
+      "kind": "social-post",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+      "sourceURL": "https://www.tiktok.com/@biteswithlily/video/7425629979712458000",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2024-10-14",
+      "title": "Food at Busan’s Bupyeong Kkangtong Night Market",
+      "titleBasis": "Editorial summary of the public caption",
+      "publisher": "biteswithlily · @biteswithlily",
+      "mediaType": "video",
+      "discoveryURL": "https://hamoni.jp/en/shop/DYtmA0fDDeZiexsi5P8l",
+      "matchEvidence": "Original caption explicitly names Bupyeong Kkangtong Night Market, Busan, South Korea; discovery page gives 39 Bupyeong 1-gil, matching canonical 부평깡통시장 at 부산광역시 중구 부평1길 39, not Incheon Bupyeong markets.",
+      "language": "en",
+      "languageBasis": "caption-only",
+      "languageEvidence": "English written caption read in the original public TikTok itemStruct.desc. Spoken, on-screen and subtitle language were not verified. Translated subtitle metadata alone was not used to establish playback language.",
+      "languageNeutral": false,
+      "tags": [
+        "bupyeong",
+        "market",
+        "nightmarket",
+        "busan",
+        "southkorea",
+        "korean",
+        "food",
+        "foodmarket",
+        "streetfood",
+        "foodreview"
+      ],
+      "translations": {
+        "ko": {
+          "title": "부평깡통시장 야시장 먹거리 기록",
+          "summary": "부산 부평깡통시장 야시장을 소개한 2024년 음식 방문 게시글입니다. 음성 언어는 별도로 확인하지 못했습니다."
+        },
+        "en": {
+          "title": "Food at Busan’s Bupyeong Kkangtong Night Market",
+          "summary": "A 2024 food visit to Bupyeong Kkangtong Night Market in Busan. The audio language has not been independently verified."
+        }
+      },
+      "verificationMethod": "original-page-metadata"
+    },
+    {
+      "id": "x-1039300341089484800",
+      "marketId": "kr-1ce08e352957eaf6",
+      "kind": "social-post",
+      "platform": "x",
+      "url": "https://x.com/bizinfo1357/status/1039300341089484800",
+      "sourceURL": "https://x.com/bizinfo1357/status/1039300341089484800",
+      "checkedAt": "2026-10-26",
+      "publishedAt": "2018-09-10",
+      "title": "A ministry visit to Mangwon Market",
+      "publisher": "중소벤처기업부 · @bizinfo1357",
+      "mediaType": "unverified",
+      "evidenceURL": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fbizinfo1357%2Fstatus%2F1039300341089484800&omit_script=true",
+      "matchEvidence": "Official X oEmbed identifies 서울 망원시장 and its 1970s Mangwon-dong alley origins; matches canonical 망원시장, kr-1ce08e352957eaf6, 서울특별시 마포구 망원로8길 7. It does not identify the separate 망원동월드컵시장.",
+      "language": "ko",
+      "languageBasis": "caption-only",
+      "languageEvidence": "Korean text read from the official public X oEmbed paragraph. The text refers to photographs; attached media type and any video language were not verified.",
+      "languageNeutral": false,
+      "tags": [
+        "망원시장",
+        "전통시장",
+        "나들이"
+      ],
+      "translations": {
+        "ko": {
+          "title": "중소벤처기업부의 망원시장 방문 기록",
+          "summary": "2018년 망원시장 골목과 먹거리를 소개한 부처 게시글입니다. 과거 방문 기록이며 현재 영업 정보로 보장하지 않습니다."
+        },
+        "en": {
+          "title": "A ministry visit to Mangwon Market",
+          "summary": "A 2018 ministry post about Mangwon Market’s alleys and foods. This historical visit does not establish current business information."
+        }
+      },
+      "verificationMethod": "official-oembed"
+    }
+  ],
+  "overrides": [
+    {
+      "id": "instagram-mangwon-kto-india",
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+      "matchEvidence": "Public caption explicitly locates the video at Mangwon Market, Seoul, South Korea. KTO New Delhi's official page https://english.visitkorea.or.kr/svc/br/INDIAoffice links the publisher account.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.2885-15/474491949_18347960998149519_817761656345515926_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gEDT2Wu2nnQLJQfqmEjnv6-6GJwm7hQAINTSMdvzuCOnhC_wmf5cgJ1YxeXE9v2i8I&_nc_ohc=3_KoigmX30wQ7kNvwEPyjRT&_nc_gid=6x5IMChSEgCr3ri7ZsNxig&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOFUg81yDC-ghtNGYH1N7momD065vYln6MX5zloRrI2sA&oe=6AE53144&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.2885-15/474491949_18347960998149519_817761656345515926_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2gEDT2Wu2nnQLJQfqmEjnv6-6GJwm7hQAINTSMdvzuCOnhC_wmf5cgJ1YxeXE9v2i8I&_nc_ohc=3_KoigmX30wQ7kNvwEPyjRT&_nc_gid=6x5IMChSEgCr3ri7ZsNxig&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOFUg81yDC-ghtNGYH1N7momD065vYln6MX5zloRrI2sA&oe=6AE53144&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DFCUgtCvTpK/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDFCUgtCvTpK%2F",
+        "credit": "kto_india",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · 한국관광공사 뉴델리 · @kto_india",
+        "width": 640,
+        "height": 1138,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-gwangjang-baetrip",
+      "marketId": "kr-3847640c11652321",
+      "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DdJDV6RP91U/",
+      "matchEvidence": "Public caption explicitly names Gwangjang Market and Seoul. Exact market identity corroborated by https://english.visitseoul.net/area/Gwangjang-Market/ENP000286.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/799601881_1788513742182888_2578689987228069263_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gFb7fIcbaYosKNjzsAS2B8nnGerUAJeyThE9fxdsIxSWEEmJZhxn1mZBtpSDDxSzCk&_nc_ohc=-J4ODndo3R4Q7kNvwHx40Es&_nc_gid=_lKL93JPpA8dx0PBBCFGXg&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQMKdverTKZ3NqvuHcBO0TK5xv1iebIPX3EE0D3QXteFHg&oe=6AE5399D&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/799601881_1788513742182888_2578689987228069263_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2gFb7fIcbaYosKNjzsAS2B8nnGerUAJeyThE9fxdsIxSWEEmJZhxn1mZBtpSDDxSzCk&_nc_ohc=-J4ODndo3R4Q7kNvwHx40Es&_nc_gid=_lKL93JPpA8dx0PBBCFGXg&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQMKdverTKZ3NqvuHcBO0TK5xv1iebIPX3EE0D3QXteFHg&oe=6AE5399D&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DdJDV6RP91U/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDdJDV6RP91U%2F",
+        "credit": "baetrip_korea",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · Bae · @baetrip_korea",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-mangwon-tteokgalbi-foodies",
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/CxHokcLNx64/",
+      "matchEvidence": "Public caption names 망원떡갈비 inside 망원시장, lists mild/spicy tteokgalbi and address 서울 마포구 포은로8길 25.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503016902_710411554832445_6390109040784833477_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gEkyO7Mj1WDVR5TBBbimy1IiDLwodsOdTP2FQtdRWTeBQPhMXJ4nmPbfG0PXn7StWQ&_nc_ohc=kSGqI5icSmUQ7kNvwHtEmU4&_nc_gid=WUZhE0CyJjKptP0Zoak_bQ&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOowe_H0lfNcmkXXtBqTPc-p0NlehGBU-Xp1z8Pp7FLgQ&oe=6AE52E62&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503016902_710411554832445_6390109040784833477_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gEkyO7Mj1WDVR5TBBbimy1IiDLwodsOdTP2FQtdRWTeBQPhMXJ4nmPbfG0PXn7StWQ&_nc_ohc=kSGqI5icSmUQ7kNvwHtEmU4&_nc_gid=WUZhE0CyJjKptP0Zoak_bQ&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOowe_H0lfNcmkXXtBqTPc-p0NlehGBU-Xp1z8Pp7FLgQ&oe=6AE52E62&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/CxHokcLNx64/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCxHokcLNx64%2F",
+        "credit": "foodies_023",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · 푸디스 · @foodies_023",
+        "width": 640,
+        "height": 1138,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "article-yna-sokcho-pedestrian-20260708",
+      "marketId": "kr-a728adb017db4641",
+      "sourceURL": "https://www.yna.co.kr/view/AKR20260708057400062",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.yna.co.kr/view/AKR20260708057400062",
+      "matchEvidence": "원문이 강원 속초시 속초관광수산시장·상인회를 명시하고 중앙시장로 및 중앙로147번길 보행환경 개선을 보도. 별도 속초종합중앙시장에 중복 배정하지 않음.",
+      "thumbnail": "https://img4.yna.co.kr/etc/inner/KR/2026/07/08/AKR20260708057400062_01_i_P4.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://img4.yna.co.kr/etc/inner/KR/2026/07/08/AKR20260708057400062_01_i_P4.jpg",
+        "sourceURL": "https://www.yna.co.kr/view/AKR20260708057400062",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "basis": "og:image+page-image",
+        "credit": "속초시 제공 · 연합뉴스",
+        "creditBasis": "Caption identifies 속초시 as image source.",
+        "alt": "차 없는 거리 홍보 캠페인",
+        "contentType": "image/jpeg",
+        "byteLength": 903281,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 1200,
+        "height": 900
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://www.yna.co.kr/view/AKR20260708057400062",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.yna.co.kr/view/AKR20260708057400062",
+        "status": "verified-image",
+        "pageTitle": "속초시, 관광수산시장 '시간제 차 없는 거리' 20일부터 시행 | 연합뉴스"
+      }
+    },
+    {
+      "id": "article-yna-gangneung-jungang-20251120",
+      "marketId": "kr-b34558a0f035869e",
+      "sourceURL": "https://www.yna.co.kr/view/AKR20251120048400062",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.yna.co.kr/view/AKR20251120048400062",
+      "matchEvidence": "강릉시 중앙시장, 남대천 공영주차장·곶감전길 주변 정비 기사. canonical 강릉시 금성로21 중앙시장과 도시·시장명 일치. 송고일 확인.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.yna.co.kr/view/AKR20251120048400062",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.yna.co.kr/view/AKR20251120048400062",
+        "status": "unavailable",
+        "reason": "curl: (56) Recv failure: Connection reset by peer"
+      }
+    },
+    {
+      "id": "article-nongmin-danyang-garlic-20250811",
+      "marketId": "kr-6678b712779b7ce3",
+      "sourceURL": "https://www.nongmin.com/article/20250811500144",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.nongmin.com/article/20250811500144",
+      "matchEvidence": "제목·본문·사진의 충북 단양구경시장 마늘 음식 행사. canonical 단양구경시장(단양인정시장)과 일치. 입력일 기준, 수정일2025-08-13과 구분.",
+      "thumbnail": "https://www.nongmin.com/-/raw/srv-nongmin/data2/content/image/2025/08/11/.cache/512/20250811500125.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://www.nongmin.com/-/raw/srv-nongmin/data2/content/image/2025/08/11/.cache/512/20250811500125.jpg",
+        "sourceURL": "https://www.nongmin.com/article/20250811500144",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "basis": "og:image+page-image",
+        "credit": "단양군 · 농민신문",
+        "creditBasis": "Article caption identifies 단양군.",
+        "alt": "보도 1) 단양구경시장(2)",
+        "contentType": "image/jpeg",
+        "byteLength": 423463,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 640,
+        "height": 532
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://www.nongmin.com/article/20250811500144",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.nongmin.com/article/20250811500144",
+        "status": "verified-image",
+        "pageTitle": "드라큘라도 반한 OO…단양구경시장 ‘미식축제’ 흥행"
+      }
+    },
+    {
+      "id": "article-donga-cheongju-yukgeori-20251216",
+      "marketId": "kr-edfc0705b867538d",
+      "sourceURL": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+      "matchEvidence": "충북 청주 육거리종합시장을 명시한 야시장 기사. URL날짜와 달리 본문 입력시각2025-12-16 03:00을 사용.",
+      "thumbnail": "https://dimg.donga.com/wps/NEWS/IMAGE/2025/12/15/132970505.4.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2025/12/15/132970505.4.jpg",
+        "sourceURL": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "basis": "og:image+page-image",
+        "credit": "청주시 제공 · 동아일보",
+        "creditBasis": "Original image alt and caption credit 청주시.",
+        "alt": "주말 야시장이 열리고 있는 충북 청주시 육거리종합시장이 남녀노소 누구나 즐길 수 있는 ‘꿀잼 핫플레이스’로 주목받고 있다. 청주시 제공",
+        "contentType": "image/jpeg",
+        "byteLength": 266779,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 1600,
+        "height": 1145
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.donga.com/news/Society/article/all/20251215/132971008/2",
+        "status": "verified-image",
+        "pageTitle": "육거리 夜시장 시즌3는 ‘포차 페스타’"
+      }
+    },
+    {
+      "id": "article-joongdo-gongju-sanseong-20260721",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "sourceURL": "https://www.joongdo.co.kr/web/view.php?key=20260721010005866",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20260721010005866",
+      "matchEvidence": "공주시 공주산성시장 밤마실야시장 운영 결과·먹거리·휴식공간 계획을 보도. 다른 지역 산성시장과 구분. 원문 승인2026-07-21 09:50 확인.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.joongdo.co.kr/web/view.php?key=20260721010005866",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.joongdo.co.kr/web/view.php?key=20260721010005866",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "article-yna-gwangju-songjeong1913-20250909",
+      "marketId": "kr-950a1459533d7428",
+      "sourceURL": "https://www.yna.co.kr/view/AKR20250909107900054",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.yna.co.kr/view/AKR20250909107900054",
+      "matchEvidence": "본문 행사 장소가 광주 광산구1913송정역시장 일대로 명시. 송정매일시장·송정5일시장과 구분. 송고일 확인.",
+      "thumbnail": "https://img9.yna.co.kr/etc/inner/KR/2025/09/09/AKR20250909107900054_02_i_P4.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://img9.yna.co.kr/etc/inner/KR/2025/09/09/AKR20250909107900054_02_i_P4.jpg",
+        "sourceURL": "https://www.yna.co.kr/view/AKR20250909107900054",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "basis": "og:image+page-image",
+        "credit": "광주 광산구 제공 · 연합뉴스",
+        "creditBasis": "Original caption identifies 광주 광산구.",
+        "alt": "광주 송정 남도 맛 페스티벌",
+        "contentType": "image/jpeg",
+        "byteLength": 549155,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 1200,
+        "height": 850
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://www.yna.co.kr/view/AKR20250909107900054",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.yna.co.kr/view/AKR20250909107900054",
+        "status": "verified-image",
+        "pageTitle": "[광주 광산소식] 12∼13일 광주 송정역시장 주변서 남도맛축제 | 연합뉴스"
+      }
+    },
+    {
+      "id": "guide-visitjeju-dongmun-500745",
+      "marketId": "kr-f106398145bf73bb",
+      "sourceURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+      "matchEvidence": "제주시 관덕로14길20, 이도일동1436-7과 시장명 일치. 동문공설시장·동문수산시장·동문시장(주)와 구분.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-visitjeju-seogwipo-olle-500731",
+      "marketId": "kr-18c50a564b9d8824",
+      "sourceURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+      "matchEvidence": "서귀포시 중앙로62번길18, 서귀동277-1 및 정확한 시장명 일치.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "article-yeongnam-hyeonpung-20260617",
+      "marketId": "kr-3d529cf1dc47c7df",
+      "sourceURL": "https://www.yeongnam.com/web/view.php?key=20260617025385926",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.yeongnam.com/web/view.php?key=20260617025385926",
+      "matchEvidence": "제목·현장 사진·본문에 대구 달성군 현풍읍 현풍백년도깨비시장 내부 청년몰 취재를 명시.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.yeongnam.com/web/view.php?key=20260617025385926",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.yeongnam.com/web/view.php?key=20260617025385926",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-daejeontour-hanmin-25",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "sourceURL": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5",
+      "checkedAt": "2026-10-26",
+      "url": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5",
+      "matchEvidence": "시장명과 대전 서구 도솔로308번길27 일치. 공식 게시 시각2025.09.01 표시.",
+      "articleImageAudit": {
+        "sourceURL": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5",
+        "checkedAt": "2026-10-26T14:48:49+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://daejeontour.co.kr/shop_djt/25?sca=%EC%8B%9C%EC%9E%A5",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-gwangju-songjeong1913-83",
+      "marketId": "kr-950a1459533d7428",
+      "sourceURL": "https://tour.gwangju.go.kr/home/tour/info/shopping/002.cs?act=view&infoId=83",
+      "checkedAt": "2026-10-26",
+      "url": "https://tour.gwangju.go.kr/home/tour/info/shopping/002.cs?act=view&infoId=83",
+      "matchEvidence": "광주송정역 건너 송정역전매일시장이라는 원문 설명으로 식별. 송정로8번길 번지는 원문13/원자료33으로 다름. 별도 송정매일시장·송정5일시장과 구분.",
+      "articleImageAudit": {
+        "sourceURL": "https://tour.gwangju.go.kr/home/tour/info/shopping/002.cs?act=view&infoId=83",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://tour.gwangju.go.kr/home/tour/info/shopping/002.cs?act=view&infoId=83",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-access-gwangju-yangdong",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2b187b38-6b85-48e0-90cb-ceacc640cc84",
+      "checkedAt": "2026-10-26",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2b187b38-6b85-48e0-90cb-ceacc640cc84",
+      "matchEvidence": "광주 서구 천변좌로238과 시장명 일치. 인접 양동복개상가·양동수산전통시장과 구분. 표시된 등록일.",
+      "articleImageAudit": {
+        "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2b187b38-6b85-48e0-90cb-ceacc640cc84",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2b187b38-6b85-48e0-90cb-ceacc640cc84",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-jeonju-nambu-nightmarket-16085",
+      "marketId": "kr-520f9403b2dba5a8",
+      "sourceURL": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16085&menuCd=DOM_000000101006003000&paging=ok&startPage=1",
+      "checkedAt": "2026-10-26",
+      "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16085&menuCd=DOM_000000101006003000&paging=ok&startPage=1",
+      "matchEvidence": "남부시장 내부 야시장 안내. 전주시 완산구 풍남문1길19-3 일치.",
+      "articleImageAudit": {
+        "sourceURL": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16085&menuCd=DOM_000000101006003000&paging=ok&startPage=1",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16085&menuCd=DOM_000000101006003000&paging=ok&startPage=1",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-access-gangneung-jungang",
+      "marketId": "kr-b34558a0f035869e",
+      "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4",
+      "checkedAt": "2026-10-26",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4",
+      "matchEvidence": "강릉시 금성로21(성남동) 일치. 본문 인접 성남시장을 별도로 설명. 등록일 기준.",
+      "articleImageAudit": {
+        "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-kmarket-sokcho",
+      "marketId": "kr-a728adb017db4641",
+      "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=76685407-2662-47bf-a76f-bac4f4383b27",
+      "checkedAt": "2026-10-26",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=76685407-2662-47bf-a76f-bac4f4383b27",
+      "matchEvidence": "속초관광수산시장 및 중앙시장로6길4 일치. 속초종합중앙시장과 구분. 작성2023년6월까지 확인, 게시일 null.",
+      "articleImageAudit": {
+        "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=76685407-2662-47bf-a76f-bac4f4383b27",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=76685407-2662-47bf-a76f-bac4f4383b27",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-incheon-sinpo-ITD21122715161333869",
+      "marketId": "kr-ed403cdd3569f0cd",
+      "sourceURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122715161333869",
+      "checkedAt": "2026-10-26",
+      "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122715161333869",
+      "matchEvidence": "신포시장→신포국제시장 개명 원문 확인. 우현로49번길11-5 일치. 원문 제물포구/원자료 중구는 표기 차이. 최초등록일 기준.",
+      "articleImageAudit": {
+        "sourceURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122715161333869",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122715161333869",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-access-suwon-motgol",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326",
+      "checkedAt": "2026-10-26",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326",
+      "matchEvidence": "수원시 팔달구 지동 못골종합시장. 원문 수원천로258번길10-12/원자료 수원천로254로 주소 표기가 다름. 시장명·지역을 기준으로 연결했으며 주소를 수정하지 않음. 등록일 기준.",
+      "articleImageAudit": {
+        "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9b1c4574-49c2-4d77-b1ff-381baf1c6326",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-kmarket-danyang-gugyeong",
+      "marketId": "kr-6678b712779b7ce3",
+      "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5dd2c5bf-acf8-4461-8080-9ff2636d85e5",
+      "checkedAt": "2026-10-26",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5dd2c5bf-acf8-4461-8080-9ff2636d85e5",
+      "matchEvidence": "단양구경시장과 단양군 단양읍 도전5길31 일치. 작성2023년6월까지만 확인하여 게시일 null.",
+      "articleImageAudit": {
+        "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5dd2c5bf-acf8-4461-8080-9ff2636d85e5",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5dd2c5bf-acf8-4461-8080-9ff2636d85e5",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-chungnam-gongju-sanseong-1374",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "sourceURL": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1374",
+      "checkedAt": "2026-10-26",
+      "url": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1374",
+      "matchEvidence": "공주산성시장 및 공주시 용당길22 일치. 국고개길11 산성시장활성화구역과 구분.",
+      "articleImageAudit": {
+        "sourceURL": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1374",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=1374",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-kto-access-cheongju-yukgeori",
+      "marketId": "kr-edfc0705b867538d",
+      "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99c0742d-6c6b-44fa-8de5-7d979a344032",
+      "checkedAt": "2026-10-26",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99c0742d-6c6b-44fa-8de5-7d979a344032",
+      "matchEvidence": "청주시 상당구 석교동 육거리종합시장 명시. 원문 석교동131/원자료 석교동60-4는 주소 차이. 등록일 기준.",
+      "articleImageAudit": {
+        "sourceURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99c0742d-6c6b-44fa-8de5-7d979a344032",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99c0742d-6c6b-44fa-8de5-7d979a344032",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "guide-yesan-tourstory-market-food",
+      "marketId": "kr-c98556213be66cfd",
+      "sourceURL": "https://www.yesan.go.kr/html/tour_story/story01.html",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.yesan.go.kr/html/tour_story/story01.html",
+      "matchEvidence": "예산시장 전용 절에서 예산군 예산읍 형제고개로967을 명시. 다른 소개시장에 중복배정하지 않음.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.yesan.go.kr/html/tour_story/story01.html",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.yesan.go.kr/html/tour_story/story01.html",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "ganghwa-kakao-june-2025",
+      "marketId": "kr-8146255588559174",
+      "sourceURL": "https://pf.kakao.com/_bxdnHG/109709868",
+      "checkedAt": "2026-10-26",
+      "url": "https://pf.kakao.com/_bxdnHG/109709868",
+      "matchEvidence": "Original Kakao og:title and og:article:author name 강화풍물시장; description locates June 2025 event at that market.",
+      "articleImageAudit": {
+        "sourceURL": "https://pf.kakao.com/_bxdnHG/109709868",
+        "checkedAt": "2026-10-26T14:52:08+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://pf.kakao.com/_bxdnHG/109709868",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "ganghwa-kakao-night-2025",
+      "marketId": "kr-8146255588559174",
+      "sourceURL": "https://pf.kakao.com/_bxdnHG/109158811",
+      "checkedAt": "2026-10-26",
+      "url": "https://pf.kakao.com/_bxdnHG/109158811",
+      "matchEvidence": "Original Kakao metadata identifies 강화풍물시장 and April 25, 2025 opening at 강화풍물시장 앞 광장.",
+      "articleImageAudit": {
+        "sourceURL": "https://pf.kakao.com/_bxdnHG/109158811",
+        "checkedAt": "2026-10-26T14:52:08+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://pf.kakao.com/_bxdnHG/109158811",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "ganghwa-incheon-tour-20240612",
+      "marketId": "kr-8146255588559174",
+      "sourceURL": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA24061216292319067",
+      "checkedAt": "2026-10-26",
+      "url": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA24061216292319067",
+      "matchEvidence": "Publisher identifies 강화풍물시장 at 인천 강화군 강화읍 중앙로 17-9, matching the canonical address.",
+      "articleImageAudit": {
+        "sourceURL": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA24061216292319067",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://itour.incheon.go.kr/thmtour/rcmdtour/detail.do?cotId=ITA24061216292319067",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "gajwa-incheon-tour-20211227",
+      "marketId": "kr-43ace9d1146056c7",
+      "sourceURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122710290336855",
+      "checkedAt": "2026-10-26",
+      "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122710290336855",
+      "matchEvidence": "Official tourism guide identifies 가좌시장 in Incheon 서구/서해구, same public phone 032-584-5006; alternate entrance address 원적로96번길26. No coordinates/address overwritten.",
+      "articleImageAudit": {
+        "sourceURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122710290336855",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122710290336855",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "sourceURL": "https://www.junggu.seoul.kr/news/content.do?cid=1459058425&cmsid=16207&mode=view",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.junggu.seoul.kr/news/content.do?cid=1459058425&cmsid=16207&mode=view",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.junggu.seoul.kr/news/content.do?cid=1459058425&cmsid=16207&mode=view",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.junggu.seoul.kr/news/content.do?cid=1459058425&cmsid=16207&mode=view",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-3847640c11652321",
+      "sourceURL": "https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.seoul.go.kr/news/news_report.do?nttNo=458310&srchCtgry=464",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2014597",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2014597",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2014597",
+        "checkedAt": "2026-10-26T14:48:50+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2014597",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-829b3c4f9a396a90",
+      "sourceURL": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301003001000&uc_seq=400",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301003001000&uc_seq=400",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301003001000&uc_seq=400",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301003001000&uc_seq=400",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-659b702150eb431c",
+      "sourceURL": "https://www.diningcode.com/profile.php?rid=o4R7qcTcQzBY",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.diningcode.com/profile.php?rid=o4R7qcTcQzBY",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.diningcode.com/profile.php?rid=o4R7qcTcQzBY",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.diningcode.com/profile.php?rid=o4R7qcTcQzBY",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "sourceURL": "https://www.instagram.com/namdaemunglobalmarket/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/namdaemunglobalmarket/",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/namdaemunglobalmarket/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      }
+    },
+    {
+      "marketId": "kr-4fbcea9988d9c27c",
+      "sourceURL": "https://blog.naver.com/namdaemunmarket",
+      "checkedAt": "2026-10-26",
+      "url": "https://blog.naver.com/namdaemunmarket",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://blog.naver.com/namdaemunmarket",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      }
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.newspim.com/news/view/20251026000067",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.newspim.com/news/view/20251026000067",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.newspim.com/news/view/20251026000067",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.newspim.com/news/view/20251026000067",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.newspim.com/news/view/20251026000067",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-a01b0b2c9eb24867",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-aa94bb9c6c986937",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-025d45bea9d0c2ef",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-b6b587024939a58e",
+      "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "marketId": "kr-d3938ffdff72e723",
+      "sourceURL": "https://www.seosan.go.kr/www/contents.do?key=1522",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.seosan.go.kr/www/contents.do?key=1522",
+      "matchEvidence": "Same exact marketId and source URL as the existing curated archive record; this override only audits that record’s source image.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.seosan.go.kr/www/contents.do?key=1522",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.seosan.go.kr/www/contents.do?key=1522",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "instagram-gyeongdong-kto-DG2v6v1hJGY",
+      "marketId": "kr-af6138e980db1c11",
+      "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+      "matchEvidence": "Original Instagram caption read publicly without login on 2026-10-05. It explicitly names Kyungdong(Gyeongdong) Market in Seoul and gives 3 Gosanja-ro 36-gil, Dongdaemun-gu, Seoul, matching canonical 경동시장 at 서울특별시 동대문구 고산자로36길 3. The caption also names Starbucks Kyungdong(Gyeongdong) 1960. The original post displays March 6, 2025; tags below are the observed caption hashtags, preserving case. References to Yangnyeong and other markets in the caption are not treated as aliases of 경동시장.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503360860_1196816035556543_6802201105851758866_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gGzybAG_zP2ePTZ3JBhuEXaDxu9PllcX6E2yH_X8Q1cYRnWgvL8uUX7Uw80r_tf9Qw&_nc_ohc=N8YzOWHcuXIQ7kNvwHsTRDl&_nc_gid=zjY6dqIakTTKNEvrjRqD5Q&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQNoxOrxFxvFPHsJLsZp3paib1Fgsx5LJBVD_6LQRNtt6A&oe=6AE52F15&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/503360860_1196816035556543_6802201105851758866_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gGzybAG_zP2ePTZ3JBhuEXaDxu9PllcX6E2yH_X8Q1cYRnWgvL8uUX7Uw80r_tf9Qw&_nc_ohc=N8YzOWHcuXIQ7kNvwHsTRDl&_nc_gid=zjY6dqIakTTKNEvrjRqD5Q&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQNoxOrxFxvFPHsJLsZp3paib1Fgsx5LJBVD_6LQRNtt6A&oe=6AE52F15&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DG2v6v1hJGY/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDG2v6v1hJGY%2F",
+        "credit": "visitkorea.official",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · 한국관광공사 · @visitkorea.official",
+        "width": 640,
+        "height": 1138,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-mangwon-kto-Cy0NsjbonXs",
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+      "matchEvidence": "Original Instagram caption read publicly without login on 2026-10-05. It explicitly names Mangwon Market and lists its address as 1F, 27, Poeun-ro 6-gil, Mapo-gu, Seoul. The exact market name, city and district match canonical 망원시장 in 서울특별시 마포구; the canonical street address differs, so an identical street address is not asserted. The original post displays October 25, 2023. This is a multi-stop itinerary; Photoism Colored (Hongdae branch) is separately located at 36, Wausan-ro 21-gil, Mapo-gu, Seoul and is not claimed to be a Mangwon Market stall. LIFE4CUTS is mentioned without an exact branch. Tags below are observed caption hashtags only.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/500862184_1429953794851629_8445608939633105673_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gGTCgONx0iqzf2l1QRwrEjHPIeAnP1yOG5bfuuIMvmZe8lINak2mPOEyLQ06X9atC4&_nc_ohc=TANgVtBM1BAQ7kNvwGl5Bq5&_nc_gid=Q0ibbwbhj4ZHfRUrExOn3Q&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOiyw1bopw7bSiQghssyjGS0QeT_ZBhy4NjFXaC4qh45Q&oe=6AE54758&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/500862184_1429953794851629_8445608939633105673_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gGTCgONx0iqzf2l1QRwrEjHPIeAnP1yOG5bfuuIMvmZe8lINak2mPOEyLQ06X9atC4&_nc_ohc=TANgVtBM1BAQ7kNvwGl5Bq5&_nc_gid=Q0ibbwbhj4ZHfRUrExOn3Q&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOiyw1bopw7bSiQghssyjGS0QeT_ZBhy4NjFXaC4qh45Q&oe=6AE54758&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/Cy0NsjbonXs/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FCy0NsjbonXs%2F",
+        "credit": "visitkorea.official",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · 한국관광공사 · @visitkorea.official",
+        "width": 640,
+        "height": 1138,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-tongin-intaco-DMwb3tSPp3L",
+      "marketId": "kr-c3650ab71633b636",
+      "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+      "matchEvidence": "Original Instagram caption read publicly without login on 2026-10-05. The caption consists of seven observed hashtags: #통인시장, #통인시장맛집, #인타코, #인타코컵빙수, #서촌맛집, #서울가볼만한곳 and #빙수맛집. These explicitly name 통인시장 and Seoul, with Seochon as additional locality evidence, matching canonical 통인시장 in 서울특별시 종로구. The association is based on these specific names, not a generic market hashtag. The publisher is displayed as 통인시장 공식계정. The post displays July 30, 2025. No shop street address was supplied in this caption.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/525323579_1094867562672101_8836396936424372458_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gEbIfN0m9GBuRnmF5x-cgr4-huCeUllEdLE1ISqZTwxbM4Zulwv7sFnK11nVt8XJJc&_nc_ohc=sms12bw2wKQQ7kNvwGlploc&_nc_gid=aDYMkADNbCpmqgk_X1kPVQ&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQNJIMbzgFUCILpHatzqSO6hTdII6o3jfD2vq_sjQDgB6Q&oe=6AE52AD1&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/525323579_1094867562672101_8836396936424372458_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2gEbIfN0m9GBuRnmF5x-cgr4-huCeUllEdLE1ISqZTwxbM4Zulwv7sFnK11nVt8XJJc&_nc_ohc=sms12bw2wKQQ7kNvwGlploc&_nc_gid=aDYMkADNbCpmqgk_X1kPVQ&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQNJIMbzgFUCILpHatzqSO6hTdII6o3jfD2vq_sjQDgB6Q&oe=6AE52AD1&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DMwb3tSPp3L/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDMwb3tSPp3L%2F",
+        "credit": "tongin_official",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · 통인시장 공식계정 · @tongin_official",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-namdaemun-baetrip-DLcuxk9S5y5",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+      "matchEvidence": "Original Instagram caption read publicly without login on 2026-10-05. It titles the list Namdaemun’s Top 5 Street Foods, explicitly describes a Seoul food trip, includes #NamdaemunMarket and gives Hoehyeon Station Exit 5 as the approach. The named market and Seoul location match canonical 남대문시장 in 서울특별시 중구. The original post displays June 28, 2025. The six tags below are observed in the caption. Food types and unnamed stalls are not converted into shop names.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/514053573_683129471553410_7336503240645450243_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEhmNYX4ZUE6SCce7GKaKpNFx4KKa0v9bhlmzQMccdnaWRlaSAKftJQqvKPmtUegWQ&_nc_ohc=WHj8ms7wxiUQ7kNvwFCGDpY&_nc_gid=oWICFmUN5CN6V0dWkzYyDA&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQN8T0rJdQp2Vg87GD2jeM1Ured71-uu7Rv4zvMF_1tZPQ&oe=6AE536DF&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.71878-15/514053573_683129471553410_7336503240645450243_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEhmNYX4ZUE6SCce7GKaKpNFx4KKa0v9bhlmzQMccdnaWRlaSAKftJQqvKPmtUegWQ&_nc_ohc=WHj8ms7wxiUQ7kNvwFCGDpY&_nc_gid=oWICFmUN5CN6V0dWkzYyDA&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQN8T0rJdQp2Vg87GD2jeM1Ured71-uu7Rv4zvMF_1tZPQ&oe=6AE536DF&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DLcuxk9S5y5/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDLcuxk9S5y5%2F",
+        "credit": "baetrip_korea",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · Bae | South Korea Travel Guide · @baetrip_korea",
+        "width": 640,
+        "height": 1136,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "instagram-gwangjang-sessionrod-DUYUmIcj0bp",
+      "marketId": "kr-3847640c11652321",
+      "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+      "matchEvidence": "Original Instagram caption read publicly without login on 2026-10-05. It explicitly names Gwangjang Market, describes nearby Cheonggyecheon Stream and contains #seoultravel and #seoul, matching canonical 광장시장 in 서울특별시 종로구. The post also covers Hangang; that separate stop is not assigned a market location. The original video label gives February 5, 2026. Only #seoultravel, #korea and #seoul appear in the observed original caption; other tags mixed into search snippets from surrounding posts were excluded.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "status": "not-article",
+        "reason": "Social post/channel; no article thumbnail inferred."
+      },
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/626834847_18562647832032275_8388067773085132134_n.jpg?stp=dst-jpg_e15_s640x640_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gEpDdOfLjzTTNzxvsCHJoTH9dRtP76UISUR1u5ZqVSZtH4heRhZJoqLcUnPeCMjjmU&_nc_ohc=8zTmwnTCzfAQ7kNvwE3Y4gG&_nc_gid=gDcX2kdCrZ-YXCUUQeAStw&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOLsIawZ9ratEdcRsUdHXaWH7GN4PcDhUmJmAA5qfE5WQ&oe=6AE54238&_nc_sid=57e406",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "kind": "social-post-poster",
+        "url": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/626834847_18562647832032275_8388067773085132134_n.jpg?stp=dst-jpg_e15_s640x640_tt6&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_cat=111&_nc_oc=Q6cZ2gEpDdOfLjzTTNzxvsCHJoTH9dRtP76UISUR1u5ZqVSZtH4heRhZJoqLcUnPeCMjjmU&_nc_ohc=8zTmwnTCzfAQ7kNvwE3Y4gG&_nc_gid=gDcX2kdCrZ-YXCUUQeAStw&edm=ALY_pVYBAAAA&ccb=7-5&oh=00_AQOLsIawZ9ratEdcRsUdHXaWH7GN4PcDhUmJmAA5qfE5WQ&oe=6AE54238&_nc_sid=57e406",
+        "sourceURL": "https://www.instagram.com/reel/DUYUmIcj0bp/",
+        "checkedAt": "2026-10-26",
+        "basis": "official-oembed-thumbnail",
+        "evidenceURL": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDUYUmIcj0bp%2F",
+        "credit": "sessionrod",
+        "creditBasis": "Original post author from official public Instagram oEmbed metadata.",
+        "alt": "Original post poster · Rod Martin de Vera · @sessionrod",
+        "width": 640,
+        "height": 360,
+        "contentType": "image/jpeg",
+        "temporaryURL": true,
+        "evidence": "Official unauthenticated Instagram oEmbed returned this exact thumbnail URL and dimensions. The image returned HTTP 200 with an image content type. This poster does not establish the video’s language. Signed CDN URLs may rotate or expire; a failed image is hidden and the source link remains. The returned JPEG was decoded and its actual dimensions were checked."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009989",
+      "marketId": "kr-4d145abe58806c4c",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2009989",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2009989",
+      "matchEvidence": "The original Korean article names 남성사계시장 in the 이수/총신대입구 area and describes its seasonal shopping streets. Matches canonical 남성사계시장 in 동작구, not 남성역골목시장.",
+      "thumbnail": "https://nmedia.eseoul.go.kr/uploads/mediahub/2024/01/ElYpzTkNxgmikgVYbNQTCfpGEOwqomMf.png",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://nmedia.eseoul.go.kr/uploads/mediahub/2024/01/ElYpzTkNxgmikgVYbNQTCfpGEOwqomMf.png",
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2009989",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "basis": "article-body-image",
+        "credit": "서울시 서울사랑 · 박찬일",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "매콤한 소스가 듬뿍 ‘사당동빨간오뎅’",
+        "contentType": "image/png",
+        "byteLength": 515674,
+        "evidence": "Original public HTML includes this image in the full-width Mediahub article body.",
+        "width": 760,
+        "height": 443
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2009989",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2009989",
+        "status": "verified-image",
+        "pageTitle": "일 년 내내 재밌는 맛, 신선한 재료 가득 '남성사계시장'"
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009227",
+      "marketId": "kr-fa4ab6587bb611cc",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2009227",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2009227",
+      "matchEvidence": "The original Korean body explicitly equates 돈암시장 with 돈암제일시장 and places it in 성북구. Matches canonical 돈암시장, whose address record also names 돈암제일시장 고객편의센터.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2009227",
+        "checkedAt": "2026-10-26T14:48:51+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2009227",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008229",
+      "marketId": "kr-af6138e980db1c11",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2008229",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2008229",
+      "matchEvidence": "The original Korean article identifies 경동시장 in 동대문구 by 제기동역 and explicitly distinguishes neighboring markets using 청량리 in their names. Mentions of nearby 서울약령시 restaurants are not treated as shops inside 경동시장.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2008229",
+        "checkedAt": "2026-10-26T14:48:52+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2008229",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009791",
+      "marketId": "kr-9ac3a6aea2f4542f",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2009791",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2009791",
+      "matchEvidence": "The original Korean body places 목동깨비시장 in 목3동 near 등촌역, matching canonical 목동깨비시장 (목3동시장). It is distinct from the separately listed 목2동시장 and 목사랑시장.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2009791",
+        "checkedAt": "2026-10-26T14:48:52+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2009791",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2009077",
+      "marketId": "kr-ef87142191886310",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2009077",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2009077",
+      "matchEvidence": "The original Korean article explicitly calls 독립문영천시장 영천시장 and locates it among 독립문, 천연동 and 현저동. Matches canonical 영천시장 in 서울 서대문구, not a market in 경북 영천.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2009077",
+        "checkedAt": "2026-10-26T14:48:52+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2009077",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008703",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2008703",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2008703",
+      "matchEvidence": "The original Korean article explicitly places 금남시장 in 성동구 금호동. Matches canonical 금남시장. Restaurants described as being around the market are not asserted to be market tenants.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2008703",
+        "checkedAt": "2026-10-26T14:48:52+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2008703",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2008037",
+      "marketId": "kr-c3650ab71633b636",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2008037",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2008037",
+      "matchEvidence": "The original Korean article places 통인시장 in 서촌 beside 경복궁 and distinguishes it from 금천교시장. Matches canonical 통인시장 in 종로구.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2008037",
+        "checkedAt": "2026-10-26T14:48:52+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2008037",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "seoul-mediahub-2016983",
+      "marketId": "kr-9a24bfb3ce7c8966",
+      "sourceURL": "https://mediahub.seoul.go.kr/archives/2016983",
+      "checkedAt": "2026-10-26",
+      "url": "https://mediahub.seoul.go.kr/archives/2016983",
+      "matchEvidence": "The original Korean report repeatedly identifies 서울 노원구 공릉동도깨비시장 and locates the 말베르크 exhibition within its market building. Matches canonical 공릉동도깨비시장, not 방학동도깨비시장.",
+      "articleImageAudit": {
+        "sourceURL": "https://mediahub.seoul.go.kr/archives/2016983",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://mediahub.seoul.go.kr/archives/2016983",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-moranbong-10249-gongdeok-ja",
+      "marketId": "kr-b3ec32dbea41083c",
+      "sourceURL": "https://www.moranbong.co.jp/hanshoku/gourmet/detail/10249.html",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.moranbong.co.jp/hanshoku/gourmet/detail/10249.html",
+      "matchEvidence": "The Japanese article's market section explicitly identifies 孔徳市場 (공덕시장) beside Gongdeok Station in Seoul and describes its jeon street. This record refers to that section; the article also discusses other Seoul markets and restaurants.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.moranbong.co.jp/hanshoku/gourmet/detail/10249.html",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.moranbong.co.jp/hanshoku/gourmet/detail/10249.html",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-konest-27854-ja",
+      "marketId": "kr-3a907ac02a7656bf",
+      "sourceURL": "https://www.konest.com/contents/shop_mise_detail.html?id=27854",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.konest.com/contents/shop_mise_detail.html?id=27854",
+      "matchEvidence": "The original Japanese guide gives the Korean name 신원시장 and places it in Seoul's Gwanak-gu, Sillim-dong. Its listed address is on 신원로3길, the same street as the canonical market; the street number differs, so an identical entrance address is not asserted. The page includes a Japanese visitor account.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.konest.com/contents/shop_mise_detail.html?id=27854",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 406,
+        "finalURL": "https://www.konest.com/contents/shop_mise_detail.html?id=27854",
+        "status": "unavailable",
+        "reason": "Non-200 public response."
+      }
+    },
+    {
+      "id": "web-visitkorea-88363-zh",
+      "marketId": "kr-07b1bcca3eeef45c",
+      "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+      "checkedAt": "2026-10-26",
+      "url": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+      "matchEvidence": "The Traditional Chinese official guide explicitly names 서울 중부시장 and gives 서울특별시 중구 을지로36길 35, matching the canonical Jungbu Market address. It is not a record for the separate 신중부시장.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/46/1984446_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/46/1984446_image2_1.jpg",
+        "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "basis": "og:image+page-image",
+        "credit": "韓國觀光公社 · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 370932,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88363",
+        "status": "verified-image",
+        "pageTitle": "首爾中部市場 (서울 중부시장) : VISITKOREA"
+      }
+    },
+    {
+      "id": "web-pixnet-eraser2407-16143249485",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "sourceURL": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+      "checkedAt": "2026-10-26",
+      "url": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+      "matchEvidence": "The original Traditional Chinese travel diary explicitly names 마장축산물시장 in Seoul's Seongdong area and locates the visit around Majang and Yongdu stations. The author describes buying beef at 자연축산 and taking it to a nearby restaurant for grilling.",
+      "thumbnail": "https://pimg.1px.tw/eraser2407/1710172770-1203423525-g.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://pimg.1px.tw/eraser2407/1710172770-1203423525-g.jpg",
+        "sourceURL": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "basis": "og:image+page-image",
+        "credit": "珍妮花的食飲隨筆 · 珍妮花",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "【韓國首爾｜城東食記】想吃便宜點的韓牛，歡迎來趟馬場洞韓牛一",
+        "contentType": "image/jpeg",
+        "byteLength": 1881066,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 2730,
+        "height": 1536
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://eraser2407.pixnet.net/blog/posts/16143249485",
+        "status": "verified-image",
+        "pageTitle": "【韓國首爾｜城東食記】想吃便宜點的韓牛，歡迎來趟馬場洞韓牛一條街「마장축산물시장」 | 珍妮花的食飲隨筆 | 美食情報分享 | 痞客邦 | PIXNET"
+      }
+    },
+    {
+      "id": "web-koreanet-144985-zh",
+      "marketId": "kr-b167282909dab7a1",
+      "sourceURL": "https://chinese.korea.net/NewsFocus/Society/view?articleId=144985",
+      "checkedAt": "2026-10-26",
+      "url": "https://chinese.korea.net/NewsFocus/Society/view?articleId=144985",
+      "matchEvidence": "The Simplified Chinese original repeatedly identifies 大林中央市场 in Seoul's Daerim-dong and quotes Yeongdeungpo-gu officials. This matches 대림중앙시장, not the similarly named 대림시장 elsewhere in Seoul.",
+      "articleImageAudit": {
+        "sourceURL": "https://chinese.korea.net/NewsFocus/Society/view?articleId=144985",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 302,
+        "finalURL": "https://chinese.korea.net/NewsFocus/Society/view?articleId=144985",
+        "status": "unavailable",
+        "reason": "curl: (47) Maximum (50) redirects followed"
+      }
+    },
+    {
+      "id": "web-elpais-1435673952-207826-es",
+      "marketId": "kr-c3650ab71633b636",
+      "sourceURL": "https://elpais.com/elviajero/2015/06/30/actualidad/1435673952_207826.html",
+      "checkedAt": "2026-10-26",
+      "url": "https://elpais.com/elviajero/2015/06/30/actualidad/1435673952_207826.html",
+      "matchEvidence": "The Spanish report explicitly identifies Tongin Market in Jongno, Seoul, and describes its coin-based lunchbox experience. The displayed publication date is 1 July 2015, not the date in the URL.",
+      "articleImageAudit": {
+        "sourceURL": "https://elpais.com/elviajero/2015/06/30/actualidad/1435673952_207826.html",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://elpais.com/elviajero/2015/06/30/actualidad/1435673952_207826.html",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-visitkorea-71465-es",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+      "checkedAt": "2026-10-26",
+      "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+      "matchEvidence": "The official Spanish-language page names 남대문시장 and gives 21 Namdaemunsijang 4-gil, Jung-gu, Seoul, matching the canonical market address. Its readable Spanish body describes the market's range of goods.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/67/2612867_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/67/2612867_image2_1.jpg",
+        "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "basis": "og:image+page-image",
+        "credit": "Organización de Turismo de Corea · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 519497,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71465",
+        "status": "verified-image",
+        "pageTitle": "Mercado Namdaemun (남대문시장)- VISITKOREA"
+      }
+    },
+    {
+      "id": "web-koreana-121173-mangwon-fr",
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=121173",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=121173",
+      "matchEvidence": "The readable French feature explicitly discusses Mangwon Market in Seoul; a photo caption identifies Mangwon-dong. This record covers the Mangwon section, not every market in the feature. The issue is marked Autumn 2023, but no exact publication day was verified.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=121173",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.koreana.or.kr/koreana/na/ntt/selectNttInfo.do?bbsId=1114&nttSn=121173",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-dantri-20241111155910816-vi",
+      "marketId": "kr-af6138e980db1c11",
+      "sourceURL": "https://dantri.com.vn/cong-nghe/kham-pha-khong-gian-chua-lanh-doc-dao-cua-lg-tai-seoul-20241111155910816.htm",
+      "checkedAt": "2026-10-26",
+      "url": "https://dantri.com.vn/cong-nghe/kham-pha-khong-gian-chua-lanh-doc-dao-cua-lg-tai-seoul-20241111155910816.htm",
+      "matchEvidence": "The original Vietnamese report explicitly locates the former Kyungdong theater and its reused spaces at Gyeongdong Market in Dongdaemun, Seoul. It describes LG's Goldstar Refresh Center and the theater café; this is 경동시장 rather than a merged record for adjacent 서울약령시장.",
+      "articleImageAudit": {
+        "sourceURL": "https://dantri.com.vn/cong-nghe/kham-pha-khong-gian-chua-lanh-doc-dao-cua-lg-tai-seoul-20241111155910816.htm",
+        "checkedAt": "2026-10-26T14:48:53+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://dantri.com.vn/cong-nghe/kham-pha-khong-gian-chua-lanh-doc-dao-cua-lg-tai-seoul-20241111155910816.htm",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-creatrip-4786-vi",
+      "marketId": "kr-fccb4ffe42904596",
+      "sourceURL": "https://creatrip.com/vi/blog/4786",
+      "checkedAt": "2026-10-26",
+      "url": "https://creatrip.com/vi/blog/4786",
+      "matchEvidence": "Despite its English heading, the original /vi/ page has readable Vietnamese body text. Its Seoul section names Yangnyeong Market by Jegidong Station exit 2, describes the market gate and herbal stalls, and treats nearby Gyeongdong separately. The separate Geumsan section is not included in this market match.",
+      "articleImageAudit": {
+        "sourceURL": "https://creatrip.com/vi/blog/4786",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://creatrip.com/vi/blog/4786",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-visitseoul-RUP038195-ru",
+      "marketId": "kr-4d47482ed3095ca5",
+      "sourceURL": "https://russian.visitseoul.net/shopping/%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA-%D0%A7%D1%83%D0%BD%D0%B0%D0%BD/RUP038195",
+      "checkedAt": "2026-10-26",
+      "url": "https://russian.visitseoul.net/shopping/%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA-%D0%A7%D1%83%D0%BD%D0%B0%D0%BD/RUP038195",
+      "matchEvidence": "The official Russian page explicitly names 서울중앙시장 (Seoul Central Market) and gives 36 Toegye-ro 85-gil, Jung-gu, matching the canonical address. The explicit Korean name distinguishes this record from neighboring Hwanghak market records. The page labels 30 July 2021 as publication and 6 July 2026 as modification.",
+      "articleImageAudit": {
+        "sourceURL": "https://russian.visitseoul.net/shopping/%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA-%D0%A7%D1%83%D0%BD%D0%B0%D0%BD/RUP038195",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://russian.visitseoul.net/shopping/%D0%A0%D1%8B%D0%BD%D0%BE%D0%BA-%D0%A7%D1%83%D0%BD%D0%B0%D0%BD/RUP038195",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-jointtravel-27149-th",
+      "marketId": "kr-e14cbb0b4714e0c4",
+      "sourceURL": "https://www.jointtravel.com/south-korea-travel-information/bangsan-wholesale-market.html",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.jointtravel.com/south-korea-travel-information/bangsan-wholesale-market.html",
+      "matchEvidence": "The original Thai guide names 방산 종합시장 and lists 20 Dongho-ro 37-gil, Jung-gu, Seoul, matching the canonical Bangsan market address. It describes packaging and baking supplies and separately mentions walking across Cheonggyecheon toward Gwangjang Market.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.jointtravel.com/south-korea-travel-information/bangsan-wholesale-market.html",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.jointtravel.com/south-korea-travel-information/bangsan-wholesale-market.html",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-travelloop-9902-de",
+      "marketId": "kr-3847640c11652321",
+      "sourceURL": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+      "checkedAt": "2026-10-26",
+      "url": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+      "matchEvidence": "The original German article has a dedicated Gwangjang Market section locating it in Jongno, central Seoul, and recounting food tasting at stalls. Other sections cover Mangwon and Namdaemun; this record refers specifically to 광장시장. The displayed publication date is 7 September 2026.",
+      "thumbnail": "https://travelloop.de/wp-content/uploads/2026/09/Essen-in-Seoul-Titelbild-2.webp",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://travelloop.de/wp-content/uploads/2026/09/Essen-in-Seoul-Titelbild-2.webp",
+        "sourceURL": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "basis": "og:image+page-image",
+        "credit": "travelloop · Tanja",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Du betrachtest gerade Märkte und Essen in Seoul – Unsere Highlights",
+        "contentType": "image/webp",
+        "byteLength": 165558,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 1920,
+        "height": 1080
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://travelloop.de/maerkte-und-essen-in-seoul-unsere-highlights/",
+        "status": "verified-image",
+        "pageTitle": "Märkte und Essen in Seoul - Unsere Highlights - travelloop"
+      }
+    },
+    {
+      "id": "web-national-sinpo",
+      "marketId": "kr-ed403cdd3569f0cd",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174438",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174438",
+      "matchEvidence": "Names Sinpo International Market in Incheon and lists 11-5 Uhyeon-ro 49beon-gil, Jung-gu, matching canonical 신포시장 at 인천광역시 중구 우현로49번길 11-5.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174438",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174438",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-jagalchi",
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+      "matchEvidence": "The guide names 부산 자갈치시장 and gives 부산광역시 중구 자갈치해안로 52, exactly matching the canonical market.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/13/2941313_image2_1.bmp",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/13/2941313_image2_1.bmp",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/bmp",
+        "byteLength": 1768194,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=459&vcontsId=69318",
+        "status": "verified-image",
+        "pageTitle": "Jagalchi Market (부산 자갈치시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-yangdong",
+      "marketId": "kr-749e1de0fc5e1c9d",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174454",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174454",
+      "matchEvidence": "Identifies Yangdong Traditional Market in Gwangju and 238 Cheonbyeonjwa-ro, Seo-gu, matching 광주양동시장 at 광주광역시 서구 천변좌로 238. No separate adjacent Yangdong market is substituted.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174454",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174454",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-sejong",
+      "marketId": "kr-1af727e2cccf2451",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+      "matchEvidence": "Names 세종전통시장 and gives 세종특별자치시 조치원읍 조치원8길 42, matching the canonical entry and distinguishing it from Seoul's Sejong Village.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/30/3505130_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/30/3505130_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 113240,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=219503",
+        "status": "verified-image",
+        "pageTitle": "Sejong Traditional Market (세종전통시장(4, 9일))-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-motgol",
+      "marketId": "kr-5fab3ce2dc7f5ad8",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+      "matchEvidence": "Explicitly names 못골종합시장 in Suwon's Paldal-gu, Jidong. Source address 경기도 수원시 팔달구 수원천로258번길 10-12 differs from canonical 경기도 수원시 팔달구 수원천로 254; the named Suwon market is matched, not an identical entrance or Busan's 못골골목시장.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/38/1998938_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/38/1998938_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 244728,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+        "checkedAt": "2026-10-26T14:48:54+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68834",
+        "status": "verified-image",
+        "pageTitle": "Motgol Market (못골종합시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-gongju",
+      "marketId": "kr-ff0d9a9f36bf1c3d",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+      "matchEvidence": "Names 공주산성시장 and lists 충청남도 공주시 용당길 22, matching the canonical name and street address.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/15/3534915_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/15/3534915_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 162518,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=187097",
+        "status": "verified-image",
+        "pageTitle": "Gongju Sanseong Market (공주산성시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-danyang",
+      "marketId": "kr-6678b712779b7ce3",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174445",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174445",
+      "matchEvidence": "Names Danyang Gugyeong Traditional Market and gives 31 Dojeon 5-gil, Danyang-gun, matching 단양구경시장(단양인정시장) at 충청북도 단양군 단양읍 도전5길 31.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174445",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174445",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-jeonju-nambu",
+      "marketId": "kr-520f9403b2dba5a8",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+      "matchEvidence": "Names 전주 남부시장 and lists 전북특별자치도 전주시 완산구 풍남문1길 19-3, matching the canonical street address; the canonical dataset's province typo is not copied into the source evidence.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/35/3428535_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/35/3428535_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 158520,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=75565",
+        "status": "verified-image",
+        "pageTitle": "Jeonju Nambu Market (전주 남부시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-jeongseon",
+      "marketId": "kr-cc05038851295748",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+      "matchEvidence": "Explicitly equates Jeongseon 5-day Market with 정선아리랑시장 in Jeongseon-eup. Source Korean address 강원특별자치도 정선군 정선읍 5일장길 40 differs from canonical 봉양7길 39; match is the named market in the same town, not an identical entrance.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/50/2395950_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/50/2395950_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 365927,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=106009",
+        "status": "verified-image",
+        "pageTitle": "Jeongseon 5-day Market / Jeongseon Arirang Market (정선5일장 / 정선 아리랑시장 (2, 7일))-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-jeonju-all-day",
+      "marketId": "kr-520f9403b2dba5a8",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+      "matchEvidence": "The report explicitly identifies Jeonju Nambu Market and lists 19-3 Pungnammun 1-gil, Wansan-gu, Jeonju, matching canonical 전주남부시장. Publication and event dates are separately stated.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/84/4109684_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/84/4109684_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Pungnammun 2-gil transformed into a car-free street",
+        "contentType": "image/jpeg",
+        "byteLength": 153167,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&page=1&previewYn=&sContsTtl=&sort=regDt&vcontsId=1593611",
+        "status": "verified-image",
+        "pageTitle": "Eat, Play, and Explore Until Daybreak! An All-Day Adventure at Jeonju Nambu Market-  VISITKOREA :: Traditional Markets"
+      }
+    },
+    {
+      "id": "web-national-jeonju-jungang",
+      "marketId": "kr-be7b38dfbe14d3d5",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+      "matchEvidence": "Names 전주 신중앙시장; Korean address 전북특별자치도 전주시 완산구 태평5길 33 matches the canonical market. The page's English address differs, so the Korean address is the identity evidence.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/60/1164260_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/60/1164260_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 234309,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+        "checkedAt": "2026-10-26T14:48:55+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=228879",
+        "status": "verified-image",
+        "pageTitle": "Jeonju New Jungang Market (전주 신중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-tongyeong",
+      "marketId": "kr-aa128e319666f236",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+      "matchEvidence": "Names 통영 중앙시장 and gives 경상남도 통영시 중앙시장1길 14-16, matching 통영중앙전통시장.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/67/3523867_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/67/3523867_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 186631,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 705
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77738",
+        "status": "verified-image",
+        "pageTitle": "Tongyeong Jungang Market (통영 중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-andong",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+      "matchEvidence": "Names 안동구시장 in Andong's historic downtown and Seobu-dong. Source 경상북도 안동시 번영길 21 (서부동) differs from canonical 번영1길 55 / 서부동 181-1; both identify the old market, not Andong's other markets.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource_photo/88/3497688_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource_photo/88/3497688_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 126193,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174391",
+        "status": "verified-image",
+        "pageTitle": "Andong Gu Market (안동구시장(2, 7일))-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-seogwipo",
+      "marketId": "kr-18c50a564b9d8824",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+      "matchEvidence": "Explicitly names 서귀포매일올레시장 and gives 18 Jungang-ro 62beon-gil, Seogwipo, matching canonical 제주특별자치도 서귀포시 중앙로 62번길 18. Korean lot address is 서귀동 340.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/66/3546866_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/66/3546866_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 136937,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90960",
+        "status": "verified-image",
+        "pageTitle": "Seogwipo Maeil Olle Market (서귀포매일올레시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-bangcheon",
+      "marketId": "kr-36f8bc5ce8bc6cd3",
+      "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6",
+      "checkedAt": "2026-10-26",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6",
+      "matchEvidence": "The Korean article explicitly locates 방천시장 in 대구시 중구 대봉동 beside 수성교, matching the canonical market at 대구광역시 중구 달구벌대로450길16-3 / 대봉동 4-9.",
+      "articleImageAudit": {
+        "sourceURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-ulsan-sinjeong",
+      "marketId": "kr-10bb6aef802ab203",
+      "sourceURL": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+      "checkedAt": "2026-10-26",
+      "url": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+      "matchEvidence": "Names Sinjeong Market near Ulsan City Hall in Nam-gu and explicitly gives 울산 남구 월평로47번길 7, matching canonical (주)신정시장; not Busan's similarly named market.",
+      "thumbnail": "https://ulsanonline.com/wp-content/uploads/2026/03/D79A3342-683x1024.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://ulsanonline.com/wp-content/uploads/2026/03/D79A3342-683x1024.jpg",
+        "sourceURL": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "Ulsan Online · Jason Teale",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 101612,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 683,
+        "height": 1024
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://ulsanonline.com/living-in-ulsan/discover-sinjeong-market-ulsans-hidden-gem-of-food-culture-and-community/",
+        "status": "verified-image",
+        "pageTitle": "Discover Sinjeong Market: Ulsan’s Hidden Gem of Food, Culture, and Community"
+      }
+    },
+    {
+      "id": "web-national-gukje",
+      "marketId": "kr-c2f5b886f880c963",
+      "sourceURL": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=399",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=399",
+      "matchEvidence": "Identifies Gukje Market in Busan Jung-gu beside the Bupyeong/Jagalchi area. Source gives 32 Junggu-ro, while canonical 국제시장 uses 부산광역시 중구 중구로 42, 3층; exact market and district match, but an identical entrance is not claimed.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=399",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=399",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-hanmin",
+      "marketId": "kr-ff5533e144d3ffd3",
+      "sourceURL": "https://www.fnnews.com/news/201901231729180391",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.fnnews.com/news/201901231729180391",
+      "matchEvidence": "The report names 한민시장 at 가장로 in 대전 서구 and describes the market beside the apartment complex. This matches canonical 한민시장 in 대전광역시 서구 괴정동, whose registered address is 도솔로308번길 27; no exact entrance match is asserted.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.fnnews.com/news/201901231729180391",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.fnnews.com/news/201901231729180391",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-suncheon-araetjang",
+      "marketId": "kr-bf0061b3e6ac5ca6",
+      "sourceURL": "https://www.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+      "checkedAt": "2026-10-26",
+      "url": "https://www.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+      "matchEvidence": "The municipal booklet's indexed page 31 explicitly names Araetjang and 60 Jangpyeong-ro, Suncheon-si (Pungdeok-dong), matching 순천시아랫장(순천아랫장) at 전라남도 순천시 장평로 60. The facing Utjang page is not assigned to this record.",
+      "articleImageAudit": {
+        "sourceURL": "https://www.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://www.suncheon.go.kr/tour/common/file/suncheon_tour_comprehensive_booklet_eng.pdf",
+        "status": "unavailable",
+        "reason": "curl: (63) Maximum file size exceeded"
+      }
+    },
+    {
+      "id": "web-national-mangwon-campaign",
+      "marketId": "kr-1ce08e352957eaf6",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1590057",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1590057",
+      "matchEvidence": "The announcement explicitly names Mangwon Market in Seoul and links its market guide; its Mangwon section describes Hangang-linked food visits. This matches canonical 서울 망원시장, not the separately registered 망원동월드컵시장. Scope is the Mangwon passage only.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1590057",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1590057",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-gyeongju",
+      "marketId": "kr-aad4539b8ba62059",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+      "matchEvidence": "Names 경주 중앙시장 and gives 경상북도 경주시 금성로 295, exactly matching canonical 경주중앙시장.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/74/3034074_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/74/3034074_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 415165,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=75563",
+        "status": "verified-image",
+        "pageTitle": "Gyeongju Jungang Market (경주 중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-andong-festival",
+      "marketId": "kr-acf1822c9a9e00b8",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+      "matchEvidence": "Identifies Andong Gu Market's Pungmul Jangteo and gives 서부동 185, 안동시, with nearby 번영1길 and 번영길 addresses. Canonical 안동구시장 is in the same Seobu-dong locality at 번영1길 55; the event venue is not treated as a replacement market address.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/13/3575013_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/13/3575013_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Individual Juansang table ",
+        "contentType": "image/jpeg",
+        "byteLength": 130126,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+        "checkedAt": "2026-10-26T14:48:56+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=234&menuSn=977&vcontsId=251222",
+        "status": "verified-image",
+        "pageTitle": "Decorate Your Own Korean Mask and Savor Juansang! Experience a “time-slip” market festival like no other: Andong Eulsa Jinchan-  VISITKOREA :: Traditional Markets"
+      }
+    },
+    {
+      "id": "web-national-jinju-jungang",
+      "marketId": "kr-aa73dee74279b234",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+      "matchEvidence": "Names 진주중앙시장 and lists 경상남도 진주시 진양호로547번길 8-1, exactly matching its canonical entry and distinguishing it from neighboring 진주논개시장.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/19/3070019_image2_1.JPG",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/19/3070019_image2_1.JPG",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 436756,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=233&menuSn=977&vcontsId=248162",
+        "status": "verified-image",
+        "pageTitle": "Jinju Jungang Market (진주중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-masan",
+      "marketId": "kr-37858ad88b75fce1",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+      "matchEvidence": "Names 마산어시장 in Changwon's Masanhappo-gu. Korean address 경상남도 창원시 마산합포구 복요리로 7 matches the canonical address; the page labels it as the market parking site and also shows a different English address.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/08/1824308_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/08/1824308_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 404709,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215505",
+        "status": "verified-image",
+        "pageTitle": "Masan Fish Market (마산어시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-jinju-nongae",
+      "marketId": "kr-46d724127ce7506e",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174451",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174451",
+      "matchEvidence": "The article separately names Nongae Market and gives 12 Jinyangho-ro 569beon-gil, Jinju, matching 진주논개시장(장대시장) at 경상남도 진주시 진양호로569번길 12. This record covers the Nongae section only.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174451",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=977&vcontsId=174451",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-haeundae",
+      "marketId": "kr-7e8d58ac7778189d",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+      "matchEvidence": "Names 부산 해운대시장 and lists 22-1 Gunam-ro 41beon-gil, matching canonical 부산광역시 해운대구 구남로41번길 22-1. Its separate Korean address 중동1로 42-16 is noted as a source discrepancy, not used to move the market.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/94/1824294_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/94/1824294_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 427280,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=84963",
+        "status": "verified-image",
+        "pageTitle": "Busan Haeundae Market (부산 해운대시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-jeju-dongmun",
+      "marketId": "kr-f106398145bf73bb",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+      "matchEvidence": "Names 동문재래시장 and lists 제주특별자치도 제주시 관덕로14길 20, exactly matching 제주시동문재래시장. The body distinguishes the adjacent fish market, which is not assigned this record.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/38/2678438_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/38/2678438_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 274908,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=91650",
+        "status": "verified-image",
+        "pageTitle": "Dongmun Traditional Market (동문재래시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-gangneung",
+      "marketId": "kr-b34558a0f035869e",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+      "matchEvidence": "Names 강릉 중앙시장 and gives 강원특별자치도 강릉시 금성로 21, matching canonical 중앙시장 in 강릉시. The separately registered 강릉성남시장 is not substituted.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/62/3088262_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/62/3088262_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 656082,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+        "checkedAt": "2026-10-26T14:48:57+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096",
+        "status": "verified-image",
+        "pageTitle": "Gangneung Jungang Market (강릉 중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-chuncheon",
+      "marketId": "kr-0d829a80acab476b",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+      "matchEvidence": "Names 춘천 중앙시장 and locates it beside Chuncheon Myeongdong. Source 강원특별자치도 춘천시 명동길 34 differs from canonical 중앙로77번길 4-4; match is the named Chuncheon market, not an exact entrance address.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/14/4007614_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/14/4007614_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+        "checkedAt": "2026-10-26T14:48:58+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 126001,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 705
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+        "checkedAt": "2026-10-26T14:48:58+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76551",
+        "status": "verified-image",
+        "pageTitle": "Chuncheon Jungang Market (춘천 중앙시장)-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-gwangju-daein",
+      "marketId": "kr-59a08294c7c9b990",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+      "matchEvidence": "The title explicitly names 광주 대인시장 (대인예술시장); source locality is Dong-gu, Daein-dong on 제봉로184번길. Canonical 대인시장 is 광주광역시 동구 제봉로194번길 10 / 대인동 309-3. Street numbers and the source's province label differ; identity uses the explicit market name and Gwangju locality, without changing canonical administrative data.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/15/2488215_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/15/2488215_image2_1.jpg",
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+        "checkedAt": "2026-10-26T14:48:58+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 218134,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 700,
+        "height": 525
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+        "checkedAt": "2026-10-26T14:48:58+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=66161",
+        "status": "verified-image",
+        "pageTitle": "Gwangju Daein Market & Daein Art Market (광주 대인시장 (대인예술시장))-  VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-cheongju-yukgeori",
+      "marketId": "kr-edfc0705b867538d",
+      "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=1591695",
+      "checkedAt": "2026-10-26",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=1591695",
+      "matchEvidence": "Dedicated Cheongju Yukgeori Market section lists Seokgyo-dong, Sangdang-gu, Cheongju. Its lot 131 differs from canonical 육거리종합시장 at 충청북도 청주시 상당구 청남로2197번길 42 / 석교동 60-4; the exact named market and city match, not an individual entrance.",
+      "articleImageAudit": {
+        "sourceURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=1591695",
+        "checkedAt": "2026-10-26T14:48:58+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=1591695",
+        "status": "no-confirmed-image",
+        "reason": "No non-logo og:image also present as a page image."
+      }
+    },
+    {
+      "id": "web-national-tongyeong-ja",
+      "marketId": "kr-aa128e319666f236",
+      "sourceURL": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+      "checkedAt": "2026-10-26",
+      "url": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+      "matchEvidence": "Names 통영중앙전통시장 and gives 경상남도 통영시 중앙시장1길 14-16, exactly matching the canonical market.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/66/3041166_image2_1.JPG",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/66/3041166_image2_1.JPG",
+        "sourceURL": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 475510,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 626
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72246",
+        "status": "verified-image",
+        "pageTitle": "統営中央伝統市場（통영중앙전통시장）- 韓国観光公社公式サイト「VISITKOREA」"
+      }
+    },
+    {
+      "id": "web-national-seogwipo-zh",
+      "marketId": "kr-18c50a564b9d8824",
+      "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+      "checkedAt": "2026-10-26",
+      "url": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+      "matchEvidence": "Names 서귀포매일올레시장; Chinese address specifies 18 Jungang-ro 62beon-gil, Seogwipo, matching canonical 제주특별자치도 서귀포시 중앙로 62번길 18. The Korean lot address shown is 서귀동 340.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/85/2046585_image2_1.jpg",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/85/2046585_image2_1.jpg",
+        "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/jpeg",
+        "byteLength": 108391,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 699,
+        "height": 466
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://big5chinese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91370",
+        "status": "verified-image",
+        "pageTitle": "西歸浦每日偶來市場 (서귀포매일올레시장) : VISITKOREA"
+      }
+    },
+    {
+      "id": "web-national-jagalchi-es",
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+      "checkedAt": "2026-10-26",
+      "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+      "matchEvidence": "Explicitly names 부산 자갈치시장 and gives 부산광역시 중구 자갈치해안로 52, exactly matching the canonical market.",
+      "thumbnail": "https://tong.visitkorea.or.kr/cms/resource/13/2941313_image2_1.bmp",
+      "thumbnailMetadata": {
+        "status": "verified",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/13/2941313_image2_1.bmp",
+        "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "basis": "og:image+page-image",
+        "credit": "한국관광공사 · Korea Tourism Organization · VISITKOREA",
+        "creditBasis": "Source publisher attribution; photographer not inferred.",
+        "alt": "Original image published with the linked article",
+        "contentType": "image/bmp",
+        "byteLength": 1768194,
+        "evidence": "Original public HTML includes this image in both og:image and a page image tag. The article title and image context were reviewed; the image URL returned HTTP 200 with an image content type.",
+        "width": 940,
+        "height": 627
+      },
+      "articleImageAudit": {
+        "sourceURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+        "checkedAt": "2026-10-26T14:48:59+00:00",
+        "httpStatus": 200,
+        "finalURL": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68279",
+        "status": "verified-image",
+        "pageTitle": "Mercado Jagalchi de Busan (부산 자갈치시장)- VISITKOREA"
+      }
+    }
+  ],
+  "coverage": {
+    "status": "completed-bounded-batch",
+    "scope": "Unauthenticated public search, original HTML metadata and official oEmbed only. Not an exhaustive inventory of posts, platforms or markets.",
+    "acceptedSocialPosts": 6,
+    "byPlatform": {
+      "tiktok": 5,
+      "x": 1,
+      "facebook": 0
+    },
+    "marketIds": [
+      "kr-1ce08e352957eaf6",
+      "kr-3847640c11652321",
+      "kr-829b3c4f9a396a90"
+    ],
+    "playbackLanguageVerifiedNewVideos": 0,
+    "newVideoPolicy": "All five new TikTok videos remain caption-only external written cards. Existing eight caption-only Instagram records were not changed. No views, likes, rankings or popularity were copied or inferred.",
+    "queries": [
+      {
+        "platformDomain": "tiktok.com",
+        "query": "site:tiktok.com Gwangjang Market"
+      },
+      {
+        "platformDomain": "tiktok.com",
+        "query": "site:tiktok.com Mangwon"
+      },
+      {
+        "platformDomain": "tiktok.com",
+        "query": "site:tiktok.com Jagalchi"
+      },
+      {
+        "platformDomain": "tiktok.com",
+        "query": "site:tiktok.com 광장시장"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com Gwangjang"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com 망원시장"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com 광장시장"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com 자갈치시장"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com 속초 시장"
+      },
+      {
+        "platformDomain": "x.com",
+        "query": "site:x.com 전통시장 status"
+      },
+      {
+        "platformDomain": "twitter.com",
+        "query": "site:twitter.com Gwangjang status"
+      },
+      {
+        "platformDomain": "twitter.com",
+        "query": "site:twitter.com Mangwon"
+      },
+      {
+        "platformDomain": "twitter.com",
+        "query": "site:twitter.com 남대문시장"
+      },
+      {
+        "platformDomain": "twitter.com",
+        "query": "site:twitter.com 통인시장"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com Mangwon Market posts"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com Gwangjang Market posts"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com 광장시장"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com 망원시장"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com Namdaemun"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com 통인시장"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com 동문시장"
+      },
+      {
+        "platformDomain": "facebook.com",
+        "query": "site:facebook.com Sokcho Market"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp 広蔵市場 TikTok"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp 望遠市場 TikTok"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp 南大門市場 TikTok"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp 釜山 市場 TikTok"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp プチョンユッケ"
+      },
+      {
+        "platformDomain": "hamoni.jp",
+        "query": "site:hamoni.jp スニネピンデトッ"
+      }
+    ],
+    "additionalDiscovery": [
+      "Airial Gwangjang and Jagalchi public pages",
+      "HAMONI original post permalinks and address context",
+      "TikTok tag pages (no post list available without additional access)",
+      "Public TikTok Notes/Lemon8 pages inspected but not counted as TikTok video discoveries"
+    ],
+    "limitations": [
+      "Facebook searches returned no usable exact public post permalinks; no Facebook record added.",
+      "X/Twitter searches yielded one exact original post; verified against official public oEmbed.",
+      "Search and location discovery services may misassign posts; original captions override discovery labels.",
+      "Six credible target-platform posts were verified in this bounded batch; the aspirational seven-post target was not padded with unrelated or unverified posts."
+    ],
+    "rejected": [
+      {
+        "sourceURL": "https://www.tiktok.com/@7318332140637930497/video/7650453482146794772",
+        "checkedAt": "2026-10-26T14:53:33+00:00",
+        "reason": "Discovery service assigned Gwangjang Market, but original caption gives Dongsung-dong and 세계로 달고나. Does not establish an exact Gwangjang Market match."
+      }
+    ],
+    "articleAudit": {
+      "records": 106,
+      "verifiedImages": 33,
+      "statuses": {
+        "no-confirmed-image": 59,
+        "not-article": 10,
+        "unavailable": 4,
+        "verified-image": 33
+      },
+      "policy": "Every one of the 106 original link records has an audit override, including social/non-article records. Thumbnails are added only for reviewed original source images with successful public image responses. Missing, unavailable and non-article images remain explicit. Generic logos and related-story thumbnails are excluded. No generated or downloaded image files. Eight separate original Instagram post posters are recorded as social-post-poster metadata, not counted as article images.",
+      "rerun": "python3 scripts/research_media_sources.py --output /tmp/media-image-audit.json"
+    },
+    "loaderOverrideFields": [
+      "thumbnail",
+      "thumbnailMetadata",
+      "articleImageAudit"
+    ],
+    "socialPosters": {
+      "verified": 8,
+      "platform": "instagram",
+      "basis": "Official unauthenticated oEmbed thumbnail metadata plus HTTP 200 image response",
+      "policy": "Original post posters only, with source link and author credit. Existing caption-only language evidence stays unchanged. No placeholder, stock or generated images. Signed CDN URLs may expire; image failure falls back to the written source card. The public X syndication endpoint returned no media metadata; no X poster was inferred.",
+      "checkedAt": "2026-10-26"
+    }
+  }
+}

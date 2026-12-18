@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketMesh · 점포와 판매 상품</title>
+<meta name="description" content="전통시장 점포의 판매 상품과 가격, 영업시간과 연락처를 한곳에서 확인하세요.">
+<link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
+<meta name="theme-color" content="#faf9f6">
+<link rel="stylesheet" href="assets/css/main.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/cinema.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/refinement.css">
+<link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/vendor-experience.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/vendor-calendar.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
+</head>
+<body class="store-page">
+<a class="skiplink" href="#main" data-i18n="skip"></a>
+<div id="mm-header"></div>
+<main id="main" tabindex="-1">
+
+<div class="wrap">
+  <nav class="crumbs" id="crumbs"></nav>
+  <header class="shop-intro" id="shopIntro"></header>
+</div>
+
+<section class="section--tight">
+  <div class="wrap storelayout">
+    <!-- ------------------------------------------------ live / photo view -->
+    <div>
+
+
+      <div class="panel" style="margin-top:18px">
+        <div class="panel__head">
+          <h2 data-i18n="store.products"></h2>
+          <span class="spacer"></span>
+
+        </div>
+
+        <div id="productList"></div>
+      </div>
+      <section class="panel" id="vendorAbout" aria-label="점포 소개 / Vendor profile"></section>
+      <section class="panel" id="vendorCalendar" aria-label="월별 점포 일정 / Monthly shop calendar"></section>
+      <section class="panel" id="shopGallery" aria-label="점포 사진 / Shop photographs"></section>
+
+      <details class="store-extras"><summary>매대 영상 · 상품 감지 / Counter &amp; detection</summary><div id="viewerHost"></div><p id="detectMeta" class="muted small"></p><div id="detectNote" class="muted small"></div></details>
+
+      <div class="panel">
+        <div class="panel__head">
+          <h3 id="wherePanelTitle"></h3>
+          <span class="spacer"></span>
+          <a class="btn btn--sm btn--ghost" id="whereMapLink" href="map.html" aria-label="시장 지도 / Market map"><img class="ui-icon" src="assets/vendor/lucide/map.svg" width="18" height="18" alt=""></a>
+        </div>
+        <div id="floorHost"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel__head"><h3>예시 후기 / Sample reviews</h3></div>
+        <div class="reviews" id="reviews"></div>
+      </div>
+    </div>
+
+    <!-- ------------------------------------------------------- side panel -->
+    <aside>
+      <div class="panel sticky" id="sidePanel"></div>
+    </aside>
+  </div>
+</section>
+
+<!-- =========================================================== ai picks == -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="picks" id="picksHost"></div>
+  </div>
+</section>
+
+<!-- ======================================================= nearby stalls == -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="shead"><div><h2 id="nearbyTitle"></h2></div></div>
+    <div class="grid-stores" id="nearbyGrid"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="mm-footer"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/cinema.js"></script>
+<script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script>
+<script src="assets/js/owner.js"></script>
+<script src="assets/js/viewer.js"></script>
+<script src="assets/js/floor.js?v=2"></script>
+<script src="assets/js/recommend.js"></script>
+<script src="assets/js/vendors.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/vendor-experience.js"></script>
+<script src="assets/js/kr-holidays.js"></script>
+<script src="assets/js/schedule.js"></script>
+<script src="assets/js/vendor-calendar.js"></script>
+</body>
+</html>

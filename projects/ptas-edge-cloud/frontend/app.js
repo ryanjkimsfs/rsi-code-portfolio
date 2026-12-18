@@ -1,66 +1,61 @@
+import { Scheduler, dispatch, summarize } from './policy.mjs';
 import { emptySummary, toExperimentJson } from './metrics-schema.js';
 
-// ─── Config ─────────────────────────────────────────────────────────────
-
+// ─── Config ──────────────────────────────────────────────────────────────────
 const CONFIG = {
-  modelUrl: '/models/object_detection.onnx',
-  inputTensorName: 'images',
-  inputSize: 640,
-  // When true, edgeInference returns hard-coded demo boxes.
-  useEdgeStub: false,
-  // When true, use server /infer (DETR). When false, use edge (ONNX or empty).
-  preferServer: true,
-  fps: 5,
+  modelUrl: './models/detr-resnet-50.onnx',
+
+  scoreThreshold: 0.35,
+
 };
 
-// ─── DOM refs ────────────────────────────────────────────────────────────
-
-const startBtn = document.getElementById('startBtn');
-const stopBtn = document.getElementById('stopBtn');
-const statusEl = document.getElementById('status');
-const videoEl = document.getElementById('preview');
-const overlay = document.getElementById('overlay');
-const resultsEl = document.getElementById('results');
-
-const startBenchmarkBtn = document.getElementById('startBenchmarkBtn');
-const stopBenchmarkBtn = document.getElementById('stopBenchmarkBtn');
-const downloadJsonBtn = document.getElementById('downloadJsonBtn');
-const clearLogsBtn = document.getElementById('clearLogsBtn');
-const summaryEl = document.getElementById('summaryBox');
-const logTableBody = document.getElementById('logTableBody');
-const logTableHeader = document.getElementById('logTableHeader');
+import { parseDetrOutput } from './detr.mjs';
+// ─── DOM refs ─────────────────────────────────────────────────────────────────
+const startBtn           = document.getElementById('startBtn');
+const stopBtn            = document.getElementById('stopBtn');
+const statusEl           = document.getElementById('status');
+const videoEl            = document.getElementById('preview');
+const overlay            = document.getElementById('overlay');
+const startBenchmarkBtn  = document.getElementById('startBenchmarkBtn');
+const stopBenchmarkBtn   = document.getElementById('stopBenchmarkBtn');
+const downloadJsonBtn    = document.getElementById('downloadJsonBtn');
+const downloadCsvBtn     = document.getElementById('downloadCsvBtn');
+const clearLogsBtn       = document.getElementById('clearLogsBtn');
+const summaryEl          = document.getElementById('summaryBox');
+const logTableBody       = document.getElementById('logTableBody');
+const logTableHeader     = document.getElementById('logTableHeader');
 
 const captureCanvas = document.createElement('canvas');
-const captureCtx = captureCanvas.getContext('2d');
+const captureCtx    = captureCanvas.getContext('2d');
 
-let stream = null;
-let loopTimer = null;
-let running = false;
+// ─── State ────────────────────────────────────────────────────────────────────
+let stream          = null;
+let loopTimer       = null;
+let running         = false;
 let benchmarkActive = false;
 let benchmarkSamples = [];
-let envSnapshot = null;
+let envSnapshot     = null;
 
-// ─── Helpers ─────────────────────────────────────────────────────────────
+// ─── ONNX session (lazy-loaded on first edge inference) ───────────────────────
+let ortSession = null;
 
+async function loadOrtSession() {
+  if (ortSession) return ortSession;
+  if (!window.ort) throw new Error('ONNX Runtime Web not loaded.');
+  setStatus('Loading ONNX model…');
+  ortSession = await ort.InferenceSession.create(CONFIG.modelUrl, {
+    executionProviders: ['wasm'],
+  });
+
+  return ortSession;
+}
+
+// ─── Helpers ──────────────────────────────────────────────────────────────────
 function round(n, d = 2) {
   if (!isFinite(n)) return null;
-  const m = Math.pow(10, d);
-  return Math.round(n * m) / m;
-
+  return Math.round(n * Math.pow(10, d)) / Math.pow(10, d);
 }
-
-function mean(arr) {
-  if (!arr.length) return 0;
-  return arr.reduce((a, b) => a + b, 0) / arr.length;
-}
-
-function percentile(arr, p) {
-  if (!arr.length) return 0;
-  const s = [...arr].sort((a, b) => a - b);
-
-  const idx = Math.min(Math.floor(p * (s.length - 1)), s.length - 1);
-  return s[Math.max(0, idx)];
-}
+function setStatus(text) { if (statusEl) statusEl.textContent = text; }
 
 function takeEnvSnapshot() {
   return {
@@ -68,382 +63,262 @@ function takeEnvSnapshot() {
     timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
     userAgent: navigator.userAgent,
     platform: navigator.platform,
-
+    language: navigator.language,
     hardwareConcurrency: navigator.hardwareConcurrency,
     deviceMemory: navigator.deviceMemory ?? null,
-
+    screen: { width: screen.width, height: screen.height, dpr: window.devicePixelRatio },
     viewport: { width: window.innerWidth, height: window.innerHeight },
-    network: navigator.connection
-      ? {
-          effectiveType: navigator.connection.effectiveType,
-          rtt: navigator.connection.rtt,
-          downlink: navigator.connection.downlink,
-          saveData: navigator.connection.saveData,
-        }
-      : null,
+    network: navigator.connection ? {
+      effectiveType: navigator.connection.effectiveType,
+      rtt: navigator.connection.rtt,
+      downlink: navigator.connection.downlink,
+      saveData: navigator.connection.saveData,
+    } : null,
   };
 }
 
-
-// ─── Camera lifecycle ─────────────────────────────────────────────────────
-
+// ─── Camera lifecycle ─────────────────────────────────────────────────────────
+let session, policy, trial, sensor, sensorTime;
+const field = id => document.getElementById(id);
+const number = (id,min,max) => Math.max(min, Math.min(max, Math.floor(+field(id).value) || min));
 async function startCamera() {
-  if (!videoEl) {
-    setStatus('Video element not found.');
+  if (!videoEl) { setStatus('Video element not found.'); return; }
+  if (!navigator.mediaDevices?.getUserMedia) {
+    setStatus('Camera error: getUserMedia is not available. The page must be served over HTTPS or localhost.');
     return;
   }
   try {
-
+    startBtn.disabled = true;
     const constraints = [
       { video: { facingMode: 'environment', width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false },
-      { video: { facingMode: 'user', width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false },
+      { video: { facingMode: 'user',        width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false },
       { video: true, audio: false },
     ];
     let lastErr;
     for (const c of constraints) {
-      try {
-        stream = await navigator.mediaDevices.getUserMedia(c);
-        break;
-      } catch (e) {
-        lastErr = e;
-      }
+      try { stream = await navigator.mediaDevices.getUserMedia(c); break; }
+      catch (e) { lastErr = e; }
     }
-    if (!stream) {
-      throw lastErr || new Error('No camera access');
-    }
+    if (!stream) throw lastErr || new Error('No camera access');
     videoEl.srcObject = stream;
-    await videoEl.play();
-
-    if (startBtn) startBtn.disabled = true;
-    if (stopBtn) stopBtn.disabled = false;
+    await videoEl.play().catch(err => {
+      // AbortError is expected when the browser's autoplay races with play(); ignore it.
+      if (err.name !== 'AbortError') throw err;
+    });
+    startBtn.disabled = true;
+    stopBtn.disabled  = false;
     running = true;
+    session = new AbortController();
+    policy = new Scheduler();
+    field('route').disabled = field('sensor').disabled = true;
+    sensorTime = sensor = null;
+    startBenchmarkBtn.disabled = false;
     setStatus('Camera running — inference active.');
     syncOverlaySize();
-    inferenceLoop();
+    inferenceLoop(session.signal);
   } catch (err) {
-    console.error(err);
+    stopCamera();
     setStatus(`Camera error: ${err.message}`);
-
   }
 }
 
 function stopCamera() {
-
-  running = false;
-  benchmarkActive = false;
-  if (loopTimer) {
-    clearTimeout(loopTimer);
-    loopTimer = null;
-  }
-
-  if (stream) {
-    stream.getTracks().forEach((t) => t.stop());
-    stream = null;
-  }
-
+  running         = false;
+  session?.abort();
+  stopBenchmark();
+  startBenchmarkBtn.disabled = true;
+  field('route').disabled = field('sensor').disabled = false;
+  if (loopTimer) { clearTimeout(loopTimer); loopTimer = null; }
+  if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; }
   if (videoEl) videoEl.srcObject = null;
-  if (overlay) {
-    const ctx = overlay.getContext('2d');
-    if (ctx) ctx.clearRect(0, 0, overlay.width, overlay.height);
-  }
-  if (resultsEl) resultsEl.textContent = 'No predictions yet.';
-  if (startBtn) startBtn.disabled = false;
-  if (stopBtn) stopBtn.disabled = true;
+  if (overlay) { const ctx = overlay.getContext('2d'); ctx?.clearRect(0, 0, overlay.width, overlay.height); }
+  startBtn.disabled = false;
+  stopBtn.disabled  = true;
   setStatus('Camera off.');
 }
 
-// ─── Frame capture ───────────────────────────────────────────────────────
-
+// ─── Frame capture ────────────────────────────────────────────────────────────
 async function captureFrame() {
   if (!videoEl.videoWidth || !videoEl.videoHeight) return null;
-  captureCanvas.width = videoEl.videoWidth;
+  captureCanvas.width  = videoEl.videoWidth;
   captureCanvas.height = videoEl.videoHeight;
   captureCtx.drawImage(videoEl, 0, 0);
-
-  const t0 = performance.now();
-  const blob = await new Promise((resolve) => {
-    captureCanvas.toBlob((b) => resolve(b), 'image/jpeg', 0.85);
-  });
-  const encodeMs = performance.now() - t0;
-
-  return blob
-    ? { blob, encodeMs, blobBytes: blob.size }
-    : null;
+  const t0   = performance.now();
+  const blob = await new Promise(r => captureCanvas.toBlob(r, 'image/jpeg', 0.85));
+  return blob ? { blob, encodeMs: performance.now() - t0, blobBytes: blob.size } : null;
 }
 
-// ─── Scheduler (on-device <-> server, latency-based) ──────────────────────
+// ─── DETR ONNX pre/post-processing ───────────────────────────────────────────
+// DETR expects float32 pixel_values [1, 3, H, W], normalised with ImageNet stats.
+// pixel_mask [1, H, W] (all 1s — full image).
+const IMAGENET_MEAN = [0.485, 0.456, 0.406];
+const IMAGENET_STD  = [0.229, 0.224, 0.225];
 
-class BaselineScheduler {
-  constructor() {
-    this.mode = 'edge';
-    this.edgeEma = null;
-    this.serverEma = null;
+// Match the fixed edge graph while preserving the camera aspect ratio.
+async function blobToDetrTensors(blob) {
+  const bmp = await createImageBitmap(blob);
+  const dstW=864, dstH=640;
+  const scale=Math.min(dstW/bmp.width,dstH/bmp.height);
+  const w=Math.max(1,Math.round(bmp.width*scale));
+  const h=Math.max(1,Math.round(bmp.height*scale));
+  const dx=Math.floor((dstW-w)/2), dy=Math.floor((dstH-h)/2);
+  const offscreen = new OffscreenCanvas(dstW, dstH);
+  const ctx2d = offscreen.getContext('2d');
+  ctx2d.fillStyle='rgb(124,116,104)';
+  ctx2d.fillRect(0,0,dstW,dstH);
+  ctx2d.drawImage(bmp,dx,dy,w,h);
+  bmp.close();
+  const unpad = (n,k) => Math.max(0,Math.min(1,k%2 ? (n*dstH-dy)/h : (n*dstW-dx)/w));
 
-    this.alpha = 0.2;
-    this.lastSwitchAt = 0;
-    this.minSwitchIntervalMs = 2500;
-    this.serverCooldownUntil = 0;
-  }
+  const imageData = ctx2d.getImageData(0, 0, dstW, dstH);
+  const { data }  = imageData; // RGBA uint8
 
-  decide() {
-    // Use CONFIG.preferServer: true to run DETR on the server; false for edge (ONNX or empty).
-    return CONFIG.preferServer ? 'server' : 'edge';
-  }
-
-  reset() {
-    this.mode = 'edge';
-    this.edgeEma = null;
-    this.serverEma = null;
-    this.lastSwitchAt = 0;
-    this.serverCooldownUntil = 0;
-
-  }
-
-  report(mode, ms, ok) {
-    const field = mode === "edge" ? "edgeEma" : "serverEma";
-    if (ok) {
-      const prev = this[field];
-      this[field] = prev == null ? ms : prev * (1 - this.alpha) + ms * this.alpha;
-    } else if (mode === "server") {
-      this.serverCooldownUntil = performance.now() + 5000;
-    }
-  }
-
-  async run(blob, edgeFn, serverFn) {
-    const chosenMode = this.decide();
-
-    // Primary attempt
-    const p0 = performance.now();
-    try {
-      const resp = chosenMode === "edge" ? await edgeFn(blob) : await serverFn(blob);
-      const inferenceMs = performance.now() - p0;
-      this.report(chosenMode, inferenceMs, true);
-
-      return {
-        chosenMode,
-        finalMode: chosenMode,
-        fallbackUsed: false,
-        primaryInferenceMs: inferenceMs,
-        fallbackInferenceMs: 0,
-        totalInferenceMs: inferenceMs,
-        ok: !!resp?.ok,
-        error: "",
-      };
-    } catch (e) {
-      const inferenceMs = performance.now() - p0;
-      this.report(chosenMode, inferenceMs, false);
-
-      // Edge => fallback to server
-      if (chosenMode === "edge") {
-        const f0 = performance.now();
-        const resp2 = await serverFn(blob);
-        const fallbackMs = performance.now() - f0;
-        this.report("server", fallbackMs, true);
-
-        return {
-          chosenMode,
-          finalMode: "server",
-          fallbackUsed: true,
-          primaryInferenceMs: inferenceMs,
-          fallbackInferenceMs: fallbackMs,
-          totalInferenceMs: inferenceMs + fallbackMs,
-          ok: !!resp2?.ok,
-          error: "",
-        };
+  // Build CHW float32 (channels-first), normalised
+  const pixelValues = new Float32Array(3 * dstH * dstW);
+  for (let y = 0; y < dstH; y++) {
+    for (let x = 0; x < dstW; x++) {
+      const src = (y * dstW + x) * 4;
+      for (let c = 0; c < 3; c++) {
+        const val = data[src + c] / 255;
+        pixelValues[c * dstH * dstW + y * dstW + x] =
+          (val - IMAGENET_MEAN[c]) / IMAGENET_STD[c];
       }
-
-      // Server failed (no fallback path here)
-      return {
-        chosenMode,
-        finalMode: "error",
-        fallbackUsed: false,
-        primaryInferenceMs: inferenceMs,
-        fallbackInferenceMs: 0,
-        totalInferenceMs: inferenceMs,
-        ok: false,
-        error: e?.message ?? "Server inference failed",
-      };
     }
   }
+
+  // pixel_mask: all 1s [1, H, W]
+  const pixelMask = new BigInt64Array(dstH * dstW).fill(1n);
+
+  const pixelValuesTensor = new ort.Tensor('float32', pixelValues, [1, 3, dstH, dstW]);
+  const pixelMaskTensor   = new ort.Tensor('int64',   pixelMask,   [1, dstH, dstW]);
+
+  return { pixelValuesTensor, pixelMaskTensor, unpad };
 }
 
-const scheduler = new BaselineScheduler();
-
-
-// ─── On-Device Object Detector ────────────────────────────────────────────
-
-async function edgeInference(blobOrFrame) {
-  const frame = blobOrFrame?.blob ? blobOrFrame : { blob: blobOrFrame, encodeMs: 0, blobBytes: 0 };
-  const blob = frame.blob;
+// ─── Edge inference (ONNX DETR) ───────────────────────────────────────────────
+async function edgeInference(frame) {
+  const blob = frame?.blob ?? frame;
 
   const t0 = performance.now();
-  let result;
+  const session = await loadOrtSession();
+  const { pixelValuesTensor, pixelMaskTensor, unpad } = await blobToDetrTensors(blob);
 
-  if (CONFIG.useEdgeStub) {
-    result = { mode: 'edge', detections: stubDetections() };
-  } else if (!window.ort) {
-    // ONNX runtime not wired yet: run with no detections instead of demo boxes.
-    result = { mode: 'edge', detections: [] };
-  } else {
-    // TODO: Wire your ONNX preprocessing/postprocessing here and
-    // populate `detections` from the real model.
-    result = { mode: 'edge', detections: [] };
-  }
+  // DETR HuggingFace ONNX export uses these input names
+  const inputs = {
+    pixel_values: pixelValuesTensor,
+    pixel_mask:   pixelMaskTensor,
+  };
 
-  const latencyMs = performance.now() - t0;
-  return { ...result, latencyMs };
+  const feeds = Object.fromEntries(session.inputNames.map(k=>[k,inputs[k]]));
+  const results = await session.run(feeds);
+  const latencyMs  = performance.now() - t0;
+
+  // Output names from HuggingFace DETR ONNX export
+  const logitsTensor = results['logits'];
+  const boxesTensor  = results['pred_boxes'];
+
+  const detections = parseDetrOutput(logitsTensor, boxesTensor, CONFIG.scoreThreshold)
+    .map(d => ({...d,box:d.box.map(unpad)}))
+    .filter(d => d.box[2] > d.box[0] && d.box[3] > d.box[1]);
+
+  return { mode: 'edge', detections, latencyMs };
 }
 
-// ─── Server-side Object Detector Hook ─────────────────────────────────────
-
-async function serverInference(blobOrFrame) {
-  const frame = blobOrFrame?.blob ? blobOrFrame : { blob: blobOrFrame, encodeMs: 0, blobBytes: 0 };
-  const blob = frame.blob;
+// ─── Server inference ─────────────────────────────────────────────────────────
+async function serverInference(frame, signal) {
+  const blob = frame?.blob ?? frame;
 
   const formData = new FormData();
   formData.append('file', blob, 'frame.jpg');
 
-  const t0 = performance.now();
-  // Use /api/infer instead of /infer to avoid clashing with static file routing.
-  const res = await fetch('/api/infer', { method: 'POST', body: formData });
+  const t0  = performance.now();
+  const res = await fetch('/infer', { method: 'POST', body: formData, signal: AbortSignal.any([signal, AbortSignal.timeout(12000)]) });
   const latencyMs = performance.now() - t0;
 
-  if (!res.ok) {
-    const msg = await res.text();
-    throw new Error(msg || 'Server returned an error.');
-  }
+  if (!res.ok) throw new Error('Server HTTP ' + res.status);
 
-  const data = await res.json();
-  const serverMs = data.inference_ms != null ? data.inference_ms : latencyMs;
-  return {
-    mode: 'server',
-    detections: data.detections || [],
-    latencyMs,
-    serverMs,
-  };
+  const data      = await res.json();
+  if (!Number.isFinite(data.inference_ms) || data.inference_ms < 0) throw Error('Missing server timing');
+  const serverMs = data.inference_ms;
+  return { mode: data.mode, detections: data.detections, latencyMs, serverMs };
 }
 
-// ─── Inference loop (Scheduler drives edge vs server) ─────────────────────
 
-async function inferenceLoop() {
-  if (!running) return;
-
-  const mode = scheduler.decide();
-
+async function inferenceLoop(signal) {
+  if (signal.aborted) return;
+  const startMs = performance.now();
+  const deadlineMs = 1000 / number('targetFps',1,60);
+  const activeTrial = trial;
   try {
+    if (field('sensor').checked && (sensorTime === null || startMs - sensorTime >= 1000)) {
+      try {
+        const r = await fetch('/sensors',{cache:'no-store',signal:AbortSignal.any([signal,AbortSignal.timeout(500)])});
+        sensor = r.ok ? (await r.json()).cpu_temp_c : null;
+      } catch { sensor = null; }
+      if (signal.aborted) return;
+      sensorTime = performance.now();
+    }
+    const heat = policy.observe(sensor,sensorTime,performance.now());
     const frame = await captureFrame();
-    if (!frame) {
-      scheduleNext();
-      return;
+    if (!frame || signal.aborted) return;
+    if (videoEl.srcObject !== stream) return;
+    const result = await dispatch(policy,field('route').value,
+      k => k === 'edge' ? edgeInference(frame) : serverInference(frame,signal),
+      ()=>performance.now(),signal);
+    if (signal.aborted) return;
+    const endMs = performance.now();
+    const error = result.attempts.filter(a=>!a.ok).map(a=>a.route+' · '+a.error).join(', ');
+    const row = {
+      iteration: benchmarkSamples.length+1, ts:new Date().toISOString(),
+      startMs,endMs,deadlineMs,latencyMs:endMs-startMs,encodeMs:frame.encodeMs,
+      chosenMode:result.chosenMode, finalMode:result.mode, serverMs:result.serverMs ?? null,
+      uploadBytes:result.attempts.some(a=>a.route==='server') ? frame.blobBytes : 0,
+      heat,tempC:heat==='unknown' ? null : sensor, reason:result.reason, attempts:result.attempts,
+      numDetections:result.detections.length,ok:result.ok,error
+    };
+    drawDetections(result.detections);
+    setStatus([result.mode, result.reason, Math.round(row.latencyMs)+' ms',row.numDetections+' objects', error].filter(Boolean).join(' · '));
+    if (benchmarkActive && activeTrial === trial) {
+      if (trial.warmup > 0) trial.warmup--;
+      else {
+        benchmarkSamples.push(row);
+        if (benchmarkSamples.length >= trial.count) stopBenchmark();
+      }
+      renderMetricsSummary(); renderLogTable();
     }
-
-    let response;
-    if (mode === 'edge') {
-      response = await edgeInference(frame);
-    } else {
-      response = await serverInference(frame);
-    }
-
-    scheduler.report(response.mode, response.latencyMs, true);
-
-    renderResults(response.detections, response.mode);
-    drawDetections(response.detections);
-
-    if (benchmarkActive && startBenchmarkBtn) {
-      benchmarkSamples.push({
-        iteration: benchmarkSamples.length,
-        ts: new Date().toISOString(),
-        chosenMode: mode,
-        finalMode: response.mode,
-        latencyMs: response.latencyMs,
-        blobBytes: frame.blobBytes,
-        ok: true,
-        error: '',
-      });
-      renderMetricsSummary();
-      renderLogTable();
-    }
-  } catch (err) {
-    console.error(err);
-    setStatus(`Inference error: ${err.message}`);
-    scheduler.report(mode, 0, false);
-
-    if (benchmarkActive && startBenchmarkBtn) {
-      benchmarkSamples.push({
-        iteration: benchmarkSamples.length,
-        ts: new Date().toISOString(),
-        chosenMode: mode,
-        finalMode: 'error',
-        latencyMs: 0,
-        blobBytes: 0,
-        ok: false,
-        error: err?.message ?? 'Inference failed',
-      });
-      renderMetricsSummary();
-      renderLogTable();
+  } catch(e) {
+    if (!signal.aborted) setStatus(e.message);
+  } finally {
+    if (!signal.aborted) {
+      const hold = policy.order(performance.now(),field('route').value).routes.length ? 0 : 500;
+      loopTimer = setTimeout(()=>inferenceLoop(signal),Math.max(hold, deadlineMs - (performance.now()-startMs)));
     }
   }
-
-  scheduleNext();
-}
-
-function scheduleNext() {
-  if (!running) return;
-  const fps = benchmarkActive
-    ? Math.max(1, parseInt(document.getElementById('targetFps')?.value || CONFIG.fps, 10))
-    : CONFIG.fps;
-  loopTimer = setTimeout(inferenceLoop, 1000 / fps);
-}
-
-// ─── Stubs & rendering ────────────────────────────────────────────────────
-
-function stubDetections() {
-  return [
-    { label: 'demo-person', score: 0.92, box: [0.15, 0.2, 0.55, 0.85] },
-    { label: 'demo-bike', score: 0.81, box: [0.45, 0.35, 0.9, 0.75] },
-  ];
-}
-
-function setStatus(text) {
-  if (statusEl) statusEl.textContent = text;
-}
-
-function renderResults(detections, mode) {
-  if (!resultsEl) return;
-  if (!detections?.length) {
-    resultsEl.textContent = 'No detections.';
-    return;
-  }
-  resultsEl.innerHTML = '';
-  detections.forEach((det, idx) => {
-    const item = document.createElement('div');
-    item.className = 'result-item';
-    item.textContent = `${idx + 1}. [${mode}] ${det.label} — ${(det.score * 100).toFixed(1)}%`;
-    resultsEl.appendChild(item);
-  });
 }
 
 function drawDetections(detections) {
-  if (!detections?.length || !overlay) return;
+  if (!overlay) return;
   syncOverlaySize();
   const ctx = overlay.getContext('2d');
   ctx.clearRect(0, 0, overlay.width, overlay.height);
-  ctx.strokeStyle = '#3dd68c';
-  ctx.lineWidth = 3;
-  ctx.font = '14px Space Grotesk, sans-serif';
-  ctx.fillStyle = 'rgba(61, 214, 140, 0.15)';
+  if (!detections?.length) return;
 
-  detections.forEach((det) => {
+  ctx.strokeStyle = '#3dd68c';
+  ctx.lineWidth   = 3;
+  ctx.font        = '14px ui-sans-serif, system-ui, sans-serif';
+
+  detections.forEach(det => {
     const [x1, y1, x2, y2] = det.box;
-    const px = x1 * overlay.width;
-    const py = y1 * overlay.height;
-    const w = (x2 - x1) * overlay.width;
-    const h = (y2 - y1) * overlay.height;
+    const px = x1 * overlay.width,  py = y1 * overlay.height;
+    const w  = (x2 - x1) * overlay.width, h = (y2 - y1) * overlay.height;
+    ctx.fillStyle = 'rgba(61,214,140,0.12)';
     ctx.fillRect(px, py, w, h);
     ctx.strokeRect(px, py, w, h);
+    const label = `${det.label} ${(det.score * 100).toFixed(0)}%`;
+    ctx.fillStyle = 'rgba(0,0,0,0.55)';
+    ctx.fillRect(px, py - 20, ctx.measureText(label).width + 12, 20);
     ctx.fillStyle = '#d1fae5';
-    ctx.fillText(`${det.label} ${(det.score * 100).toFixed(0)}%`, px + 6, py + 18);
-    ctx.fillStyle = 'rgba(61, 214, 140, 0.15)';
+    ctx.fillText(label, px + 6, py - 5);
   });
 }
 
@@ -451,156 +326,103 @@ function syncOverlaySize() {
   if (!videoEl || !overlay) return;
   const rect = videoEl.getBoundingClientRect();
   if (!rect.width || !rect.height) return;
-  overlay.width = rect.width;
+  overlay.width  = rect.width;
   overlay.height = rect.height;
-  overlay.style.width = `${rect.width}px`;
+  overlay.style.width  = `${rect.width}px`;
   overlay.style.height = `${rect.height}px`;
 }
 
-// ─── Metrics summary & JSON export ────────────────────────────────────────
 
-function computeMetricsSummary() {
-  const samples = benchmarkSamples.filter((s) => s.latencyMs != null && s.latencyMs > 0);
-  const okSamples = benchmarkSamples.filter((s) => s.ok);
-  const latencyArr = samples.map((s) => s.latencyMs);
-  const bytesArr = benchmarkSamples.map((s) => s.blobBytes).filter((b) => b > 0);
-  const totalBytes = bytesArr.reduce((a, b) => a + b, 0);
-  const totalDurationMs = benchmarkSamples.length > 0
-    ? (new Date(benchmarkSamples[benchmarkSamples.length - 1].ts) - new Date(benchmarkSamples[0].ts)) || 1
-    : 1;
-  const bandwidthBytesPerSec = totalBytes / (totalDurationMs / 1000);
-  const bandwidthMbS = bandwidthBytesPerSec / (1024 * 1024);
-
-  const summary = {
-    ...emptySummary(),
-    avg_latency_ms: latencyArr.length ? round(mean(latencyArr)) : null,
-    p95_latency_ms: latencyArr.length ? round(percentile(latencyArr, 0.95)) : null,
-    deadline_success_pct: benchmarkSamples.length
-      ? round((okSamples.length / benchmarkSamples.length) * 100, 2)
-      : null,
-    bandwidth_mb_s: round(bandwidthMbS, 4),
-  };
-  return summary;
-}
-
+function computeMetricsSummary() { return summarize(benchmarkSamples); }
 function renderMetricsSummary() {
-  if (!summaryEl) return;
-  if (!benchmarkSamples.length) {
-    summaryEl.textContent = JSON.stringify({ note: 'No samples yet. Start camera and Start Benchmark.' }, null, 2);
-    return;
-  }
-  const summary = computeMetricsSummary();
-  const out = {
-    samples: benchmarkSamples.length,
-    metrics_summary: summary,
-    scheduler: {
-      mode: scheduler.mode,
-      edgeEma: scheduler.edgeEma != null ? round(scheduler.edgeEma) : null,
-      serverEma: scheduler.serverEma != null ? round(scheduler.serverEma) : null,
-    },
-  };
-  summaryEl.textContent = JSON.stringify(out, null, 2);
+  const m = computeMetricsSummary();
+  const fmt = v => v==null ? '—' : round(v);
+  summaryEl.textContent = [
+    trial ? (trial.warmup ? 'Warmup · '+trial.warmup+' remaining' : m.frames+' / '+trial.count+' frames') : m.frames+' frames',
+    m.failed+' failed',m.fallbacks+' recovered',
+    'Mean '+fmt(m.avg_latency_ms)+' ms','P95 '+fmt(m.p95_latency_ms)+' ms',
+    'On time '+fmt(m.deadline_success_pct)+'%','Peak '+fmt(m.tmax_c)+' °C',
+    'JPEG payload '+fmt(m.bandwidth_mb_s)+' MB/s'
+  ].join('   ·   ');
+  downloadCsvBtn.disabled = downloadJsonBtn.disabled = !benchmarkSamples.length;
 }
 
 function renderLogTable() {
   if (!logTableHeader || !logTableBody) return;
-  const cols = ['iteration', 'chosenMode', 'finalMode', 'latencyMs', 'blobBytes', 'ok', 'error'];
+  const cols = ['iteration','chosenMode','finalMode','latencyMs','serverMs','encodeMs','uploadBytes','reason','numDetections','ok','error'];
   logTableHeader.innerHTML = '';
-  cols.forEach((c) => {
+  cols.forEach(c => {
     const th = document.createElement('th');
-    th.textContent = c;
-    th.style.textAlign = 'left';
-    th.style.padding = '8px';
-    th.style.borderBottom = '1px solid rgba(255,255,255,0.14)';
+    th.textContent = c; th.style.cssText = 'text-align:left;padding:8px;border-bottom:1px solid rgba(255,255,255,0.14);';
     logTableHeader.appendChild(th);
   });
   logTableBody.innerHTML = '';
-  const view = benchmarkSamples.slice(-50);
-  view.forEach((row) => {
+  const displayRows = Math.max(5, parseInt(document.getElementById('displayRows')?.value || '30', 10));
+  benchmarkSamples.slice(-displayRows).forEach(row => {
     const tr = document.createElement('tr');
-    cols.forEach((c) => {
+    cols.forEach(c => {
       const td = document.createElement('td');
       let v = row[c];
       if (typeof v === 'number') v = round(v, 2);
       if (typeof v === 'boolean') v = v ? '1' : '0';
       td.textContent = v ?? '';
-      td.style.padding = '6px 8px';
-      td.style.borderBottom = '1px solid rgba(255,255,255,0.08)';
-      td.style.color = c === 'error' && row.error ? 'rgba(255,180,180,0.95)' : 'rgba(255,255,255,0.82)';
+      td.style.cssText = `padding:6px 8px;border-bottom:1px solid rgba(255,255,255,0.08);color:${c === 'error' && row.error ? 'rgba(255,180,180,0.95)' : 'rgba(255,255,255,0.82)'};`;
       tr.appendChild(td);
     });
     logTableBody.appendChild(tr);
   });
 }
 
-function downloadMetricsJson() {
-  const runName = (document.getElementById('runName')?.value || 'run_1').trim();
-  const summary = computeMetricsSummary();
-  const payload = toExperimentJson({
-    runName,
-    timestamp: envSnapshot?.timestamp || new Date().toISOString(),
-    env: envSnapshot,
-    summary,
-    samples: benchmarkSamples,
-  });
-  const name = (envSnapshot?.timestamp || 'run').replace(/[:.]/g, '-');
-  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `ptas_metrics_${name}.json`;
-
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
+// ─── Downloads ────────────────────────────────────────────────────────────────
+function downloadBlob(filename, content, mime) {
+  const blob = new Blob([content], { type: mime });
+  const url  = URL.createObjectURL(blob);
+  const a    = Object.assign(document.createElement('a'), { href: url, download: filename });
+  document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
 }
 
+function downloadMetricsJson() {
+  const runName  = (document.getElementById('runName')?.value || 'run_1').trim();
+  const summary  = computeMetricsSummary();
+  const payload  = toExperimentJson({ runName, timestamp: envSnapshot?.timestamp || new Date().toISOString(), env: envSnapshot, summary, samples: benchmarkSamples });
+  const name     = (envSnapshot?.timestamp || 'run').replace(/[:.]/g, '-');
+  downloadBlob(`ptas_metrics_${name}.json`, JSON.stringify(payload, null, 2), 'application/json');
+}
 
-// ─── Benchmark controls ───────────────────────────────────────────────────
+function downloadMetricsCsv() {
+  if (!benchmarkSamples.length) return;
+  const cols = Object.keys(benchmarkSamples[0]);
+  const esc  = v => { const s = String(Array.isArray(v) ? JSON.stringify(v) : v ?? ''); return /[,"\n]/.test(s) ? `"${s.replace(/"/g,'""')}"` : s; };
+  const csv  = [cols.join(','), ...benchmarkSamples.map(r => cols.map(k => esc(r[k])).join(','))].join('\n');
+  const name = (envSnapshot?.timestamp || 'run').replace(/[:.]/g, '-');
+  downloadBlob(`ptas_metrics_${name}.csv`, csv, 'text/csv');
+}
+
 
 function startBenchmark() {
-  if (!stream) {
-    setStatus('Start camera first.');
-    return;
-  }
-  benchmarkSamples = [];
-  envSnapshot = takeEnvSnapshot();
-  scheduler.reset();
-  benchmarkActive = true;
-  if (startBenchmarkBtn) startBenchmarkBtn.disabled = true;
-  if (stopBenchmarkBtn) stopBenchmarkBtn.disabled = false;
-  setStatus('Benchmark running — samples collected each inference.');
-  renderMetricsSummary();
-  renderLogTable();
+  if (!running || benchmarkActive) return;
+  trial={warmup:number('warmupIters',0,10000),count:number('measureIters',1,10000)};
+  benchmarkActive=true;
+  benchmarkSamples=[];
+  envSnapshot={...takeEnvSnapshot(),...trial,route:field('route').value,localSensor:field('sensor').checked};
+  startBenchmarkBtn.disabled=clearLogsBtn.disabled=true;
+  stopBenchmarkBtn.disabled=false;
+  renderMetricsSummary();renderLogTable();
 }
-
 function stopBenchmark() {
-  benchmarkActive = false;
-  if (startBenchmarkBtn) startBenchmarkBtn.disabled = false;
-  if (stopBenchmarkBtn) stopBenchmarkBtn.disabled = true;
-  setStatus('Benchmark stopped.');
-  renderMetricsSummary();
-  renderLogTable();
+  benchmarkActive=false;
+  trial=null;
+  startBenchmarkBtn.disabled=!running;
+  stopBenchmarkBtn.disabled=true;
+  clearLogsBtn.disabled=false;
 }
-
-function clearLogs() {
-  benchmarkSamples = [];
-  envSnapshot = takeEnvSnapshot();
-  renderMetricsSummary();
-  renderLogTable();
-}
-
-// ─── Event bindings ───────────────────────────────────────────────────────
-
-if (startBtn) startBtn.addEventListener('click', startCamera);
-if (stopBtn) stopBtn.addEventListener('click', stopCamera);
-window.addEventListener('resize', syncOverlaySize);
-
-if (startBenchmarkBtn) startBenchmarkBtn.addEventListener('click', startBenchmark);
-if (stopBenchmarkBtn) stopBenchmarkBtn.addEventListener('click', stopBenchmark);
-if (downloadJsonBtn) downloadJsonBtn.addEventListener('click', downloadMetricsJson);
-if (clearLogsBtn) clearLogsBtn.addEventListener('click', clearLogs);
-
-// Initial summary
-if (summaryEl) summaryEl.textContent = JSON.stringify({ note: 'Start camera, then Start Benchmark to collect metrics.' }, null, 2);
+startBtn.onclick=startCamera;
+stopBtn.onclick=stopCamera;
+window.addEventListener('pagehide',stopCamera);
+startBenchmarkBtn.onclick=startBenchmark;
+stopBenchmarkBtn.onclick=stopBenchmark;
+clearLogsBtn.onclick=()=>{ benchmarkSamples=[]; renderMetricsSummary();renderLogTable(); };
+downloadJsonBtn.onclick=downloadMetricsJson;
+downloadCsvBtn.onclick=downloadMetricsCsv;
+startBenchmarkBtn.disabled=true;
+renderMetricsSummary();renderLogTable();

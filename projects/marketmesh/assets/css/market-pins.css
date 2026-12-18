@@ -1,0 +1,8 @@
+.market-pin { color: var(--green, #354d38); background: none; border: 0; filter: drop-shadow(0 2px 2px #24352626); }
+.market-pin svg { width: 44px; height: 48px; display: block; }
+.market-pin.is-selected { color: #a14d2b; z-index: 1000; }
+.market-pin:hover { filter: drop-shadow(0 3px 4px #24352644); }
+.market-pin--group > span { position: absolute; right: -3px; top: -3px; min-width: 23px; height: 23px; border-radius: 50%; border: 2px solid #fff; background: #354d38; color: #fff; font: 700 11px/19px var(--font, sans-serif); text-align: center; padding: 0 3px; }
+.market-pin:focus-visible { outline: 3px solid #a14d2b; outline-offset: 2px; border-radius: 8px; }
+.market-pin-legend { display: inline-flex; align-items: center; gap: 6px; }
+.market-pin-legend svg { width: 22px; height: 25px; color: var(--green); }

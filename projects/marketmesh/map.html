@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketMesh · 시장 지도</title>
+<meta name="description" content="지역과 취급품목으로 전국 전통시장을 찾고, 내 위치에서 가까운 시장을 확인하세요.">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/css/main.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/refinement.css"><link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/national.css?v=20261102-merge">
+<link rel="stylesheet" href="assets/css/market-archive.css"><link rel="stylesheet" href="assets/css/media-rail.css?v=20261028-language-search"><link rel="stylesheet" href="assets/css/national-map.css?v=20261118-filters">
+<link rel="stylesheet" href="assets/css/market-photos.css?v=20261027">
+<link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
+<link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
+<link rel="stylesheet" href="assets/css/market-sites.css?v=20261118-market-page">
+<link rel="stylesheet" href="assets/css/stall-observations.css?v=20261117-product-names">
+<link rel="stylesheet" href="assets/css/market-map-hover.css?v=20261117">
+</head>
+<body class="map-page national-map national-page">
+<a class="skiplink" href="#main" data-i18n="skip">본문으로</a><div id="mm-header"></div>
+<main id="main" class="wrap section--tight" tabindex="-1">
+  <header class="map-intro"><div><h1 data-ko="찾으시는 상품이나 시장이 있나요?" data-en="Looking for a product or a market?">찾으시는 상품이나 시장이 있나요?</h1><p id="mapSub" class="muted" data-ko="시장 불러오는 중…" data-en="Loading markets…">시장 불러오는 중…</p></div></header>
+  <div class="map-workspace">
+    <aside class="map-sidebar" aria-label="시장 검색 / Market search">
+      <form id="mapSearchForm" role="search">
+        <label for="mapSearch" data-ko="시장명·지역·취급품목" data-en="Market, area or goods">시장명·지역·취급품목</label>
+        <div class="map-search-field"><input type="search" id="mapSearch" autocomplete="off"><button class="btn btn--primary" type="submit" data-ko="검색" data-en="Search">검색</button></div>
+        <label for="mapProvince" data-ko="시·도" data-en="Province / city">시·도</label><select id="mapProvince"><option value="서울특별시">서울특별시</option></select>
+      </form>
+      <div class="map-filter-actions"><button type="button" class="text-button" id="allMarkets" data-ko="전국 · 필터 해제" data-en="All regions · clear filters">전국 · 필터 해제</button></div>
+      <p id="mapResults" role="status" aria-live="polite"></p>
+      <div class="map-results-scroll"><div id="marketList" class="mlist" aria-busy="true"></div><button class="btn" id="moreMarkets" type="button" hidden></button></div>
+    </aside>
+    <section class="map-main" aria-label="시장 지도와 주변 시장 / Map and nearby markets">
+      <section id="discoveryPreview" class="discovery-preview" aria-label="상세 미리보기 / Detail preview" hidden><div class="preview-toolbar"><button id="backToMap" class="btn" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg><span data-ko="검색 메뉴 및 리스트로 돌아가기" data-en="Back to search and results">검색 메뉴 및 리스트로 돌아가기</span></button><span class="preview-label" data-ko="시장 정보" data-en="Market details">시장 정보</span></div><div id="previewContent" class="preview-content"></div></section><div id="discoveryMapSurface"><div class="map-toolbar"><p id="mapStatus" role="status" aria-live="polite" data-ko="지도 연결 중…" data-en="Connecting map…">지도 연결 중…</p><div><button class="btn" id="locateBtn" type="button" data-ko="내 위치" data-en="My location">내 위치</button><button class="btn" id="fitMarkets" type="button" data-ko="결과 전체 보기" data-en="Fit results">결과 전체 보기</button><button class="btn" id="retryMap" type="button" hidden data-ko="다시 시도" data-en="Retry">다시 시도</button></div></div>
+      <div class="mapframe"><div id="leafletMap" role="region" aria-label="전국 시장 지도 / Market map" tabindex="0"></div></div>
+      <p id="locationStatus" role="status" aria-live="polite"></p>
+      <section class="map-nearby" aria-labelledby="nearbyTitle"><div class="nearby-heading"><h2 id="nearbyTitle" data-ko="내 주변 시장" data-en="Markets near you">내 주변 시장</h2><label for="nearbyRadius"><span data-ko="반경" data-en="Radius">반경</span><select id="nearbyRadius"><option value="1">1 km</option><option value="5" selected>5 km</option><option value="10">10 km</option><option value="25">25 km</option></select></label></div><p id="nearbyStatus" class="muted"></p><div id="nearbyList" class="nearby-list"></div></section>
+    </div></section>
+  </div>
+  <p class="map-data-note" data-ko="출처에서 제공한 시장 좌표만 표시합니다. 좌표가 없는 시장도 목록에 포함되며, 핀은 개별 점포 위치가 아닙니다." data-en="Pins use source-provided market coordinates, not individual shop locations. Markets without coordinates remain in the list.">출처에서 제공한 시장 좌표만 표시합니다. 좌표가 없는 시장도 목록에 포함되며, 핀은 개별 점포 위치가 아닙니다.</p><a class="national-source-link" href="docs/market-data.html" data-ko="데이터 출처·제공 범위" data-en="Sources and coverage">데이터 출처·제공 범위</a>
+</main>
+<div id="mm-footer"></div>
+<script src="assets/vendor/leaflet/leaflet.js"></script><script src="assets/js/data.js"></script><script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script><script src="assets/js/stall-observations.js?v=20261117-face-privacy"></script><script src="assets/js/national-data.js?v=20261118-media-api"></script><script src="assets/js/shop-photography.js?v=20261116-photos"></script><script src="assets/js/market-photos.js?v=20261117-face-privacy"></script><script src="assets/js/market-map-hover.js?v=20261117"></script><script src="assets/js/market-map.js?v=20261117-hover"></script><script src="assets/js/public-engagement.js?v=20261103-events"></script><script src="assets/js/market-profiles.js?v=20261118-site-finish"></script><script src="assets/js/market-sites.js?v=20261118-site-finish"></script><script src="assets/js/nearby-markets.js?v=20261117-product-names"></script><script src="assets/js/media-locale.js?v=20261118-media-api"></script><script src="assets/js/media-rail.js"></script><script src="assets/js/market-media.js?v=20261118-media-api"></script><script src="assets/js/market-archive.js?v=20261118-media-api"></script><script src="assets/js/discovery-preview.js?v=20261118-media-api"></script><script src="assets/js/national-map.js?v=20261118-filters"></script>
+</body></html>

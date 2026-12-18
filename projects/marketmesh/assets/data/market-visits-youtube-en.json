@@ -1,0 +1,798 @@
+{
+  "checkedAt": "2026-10-28",
+  "posts": [
+    {
+      "id": "youtube-UBtGhwEHRVg",
+      "marketId": "kr-af6138e980db1c11",
+      "platform": "youtube",
+      "videoId": "UBtGhwEHRVg",
+      "title": "Doobydobap visits Gwangjang Market Dupe | Gyeongdong Market, local foods, Korean traditional market",
+      "author": "VisitSeoul TV",
+      "source": "https://www.youtube.com/watch?v=UBtGhwEHRVg",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-05-24",
+      "matchEvidence": "The original VisitSeoul TV description explicitly names Gyeongdong Market and gives 3 Gosanja-ro 36-gil, Dongdaemun-gu, Seoul, matching 경동시장. Gwangjang in the title is a comparison, not this visit location. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). English is the only source ASR language listed; any additional supplied subtitle languages are not used to infer the spoken language. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "두비두밥과 함께 걷는 경동시장",
+          "summary": "두비두밥이 경동시장의 먹거리와 가게를 소개하는 서울관광 공식 협업 영상입니다."
+        },
+        "en": {
+          "title": "Doobydobap explores Gyeongdong Market",
+          "summary": "An official VisitSeoul collaboration in which Doobydobap explores food and shops at Gyeongdong Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "두비두밥",
+            "nameEn": "Doobydobap"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=UBtGhwEHRVg",
+        "basis": "original-creator-description",
+        "evidence": "The original publisher identifies this as a VisitSeoul TV collaboration with Tina (@Doobydobap) and says she gives the market tour. Doobydobap is an established creator: her original channel watch pages display a verified badge and about 4.51 million subscribers; VisitSeoul TV is also verified. The named visitor is Doobydobap, not every person or channel mentioned."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=UBtGhwEHRVg",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=UBtGhwEHRVg&format=json",
+        "authorURL": "https://www.youtube.com/@VisitSeoulTV",
+        "channelId": "UCtlz8pU3IiHf77V8s740-pQ",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          ".vi",
+          ".es",
+          ".en",
+          "a.en",
+          ".id",
+          ".ja",
+          ".zh-HK",
+          ".th",
+          ".ko"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": null,
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-GalLzn7Tyzo",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "GalLzn7Tyzo",
+      "title": "Korean Street Food - NETFLIX SEOUL - I Ate Everything From the Episode! | Gwangjang Market!",
+      "author": "Mark Wiens",
+      "source": "https://www.youtube.com/watch?v=GalLzn7Tyzo",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2019-06-26",
+      "matchEvidence": "The original description explicitly identifies Gwangjang Market in Seoul and names its noodle, banchan and pancake stalls. This association covers those market segments only; the later Dongdaemun Food Street waffle stop is outside this market. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English transcript in the public browser: at 00:28 Mark introduces himself and Seoul, at 00:41 he explains the food tour, and at 01:48-02:16 he discusses Gwangjang Market and its food. The original player lists supplied English .en and source ASR a.en, alongside other supplied translations. English player captions were also observed during playback; title/description language is not the evidence.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스의 광장시장 음식 탐방",
+          "summary": "마크 윈스가 광장시장에서 칼국수와 반찬, 빈대떡 등을 맛봅니다. 후반의 동대문 방문은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Mark Wiens visits the Gwangjang Market food stalls",
+          "summary": "Mark Wiens tries noodles, banchan and mung-bean pancakes at Gwangjang Market. The later Dongdaemun stop is a separate location."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=GalLzn7Tyzo",
+        "basis": "original-creator-description",
+        "evidence": "Mark Wiens publishes the first-person market visit on his original verified channel. He identifies himself at 00:28 in the public transcript, and the description explains his visit with Dan Gray. The watch page displays about 12 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=GalLzn7Tyzo",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=GalLzn7Tyzo&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiens",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          ".en",
+          "a.en",
+          ".pt",
+          ".fr"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": null,
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-SYE0eTOIyYs",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "SYE0eTOIyYs",
+      "title": "KOREAN STREET FOOD VLOG #1// Gwangjang Market, Seoul",
+      "author": "Doobydobap",
+      "source": "https://www.youtube.com/watch?v=SYE0eTOIyYs",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2021-04-18",
+      "matchEvidence": "The original title and location section both explicitly identify Gwangjang Market in Seoul, matching 광장시장 in 종로구. Historical opening-hour/Covid notes are not presented as current information. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en-US.4 as 영어 (US) 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "두비두밥의 광장시장 길거리 음식",
+          "summary": "두비두밥이 광장시장에서 자신이 좋아하는 길거리 음식과 튀김을 소개합니다."
+        },
+        "en": {
+          "title": "Doobydobap’s Gwangjang Market street-food visit",
+          "summary": "Doobydobap visits Gwangjang Market and shares her favorite street-food and fried-food stops."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "두비두밥",
+            "nameEn": "Doobydobap"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=SYE0eTOIyYs",
+        "basis": "original-creator-description",
+        "evidence": "The first-person original upload is by Doobydobap, whose watch page displays a verified badge and about 4.51 million subscribers. Her original description introduces her own favorite market food stops."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=SYE0eTOIyYs",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=SYE0eTOIyYs&format=json",
+        "authorURL": "https://www.youtube.com/@Doobydobap",
+        "channelId": "UCh8gHdtzO2tXd593_bjErWg",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-nXGVX5LJCag",
+      "marketId": "kr-815c67e01b389c78",
+      "platform": "youtube",
+      "videoId": "nXGVX5LJCag",
+      "title": "TRADITIONAL Korean Market FOOD TOUR: “Five Day Market” in South Korea",
+      "author": "Strictly Dumpling",
+      "source": "https://www.youtube.com/watch?v=nXGVX5LJCag",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2018-10-21",
+      "matchEvidence": "The original creator description links its location specifically as Jeju City Traditional Five Day Market, not just a generic Jeju-island market. This identifies 제주시민속오일시장 at 오일장서길 26, rather than 서귀포향토오일시장 or a Dongmun market. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en-US.4 as 영어 (US) 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry. The inspected Korea-locale response selected an automatic Korean dub by default; English original remains available under Audio track.",
+      "translations": {
+        "ko": {
+          "title": "마이크 첸의 제주시민속오일시장 탐방",
+          "summary": "마이크 첸이 제주시민속오일시장의 먹거리를 둘러봅니다. 플레이어가 다른 더빙을 선택하면 영어 원본 음성으로 바꿀 수 있습니다."
+        },
+        "en": {
+          "title": "Mike Chen at Jeju City’s traditional five-day market",
+          "summary": "Mike Chen explores food at Jeju City’s traditional five-day market. Select the original English audio if YouTube starts another dub."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마이크 첸",
+            "nameEn": "Mike Chen"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=nXGVX5LJCag",
+        "basis": "original-creator-description",
+        "evidence": "Strictly Dumpling’s original first-person visit is published by its verified channel, with about 4.29 million subscribers. The same description identifies Mike Chen through its Mike fan page, Mikey Chen accounts and creator contact name."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=nXGVX5LJCag",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=nXGVX5LJCag&format=json",
+        "authorURL": "https://www.youtube.com/@strictlydumpling",
+        "channelId": "UCXOKEdfOFxsHO_-Su3K8SHg",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.nl-NL",
+          "a.de-DE",
+          "a.ru",
+          "a.ml",
+          "a.bn",
+          "a.es-US",
+          "a.ar",
+          ".en",
+          "a.en",
+          "a.uk",
+          "a.it",
+          "a.id",
+          "a.ja",
+          "a.ta",
+          "a.te",
+          "a.pa",
+          "a.pt-BR",
+          "a.pl",
+          "a.fr-FR",
+          "a.ko",
+          "a.iw",
+          "a.hi"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      },
+      "languageMode": "audio-option"
+    },
+    {
+      "id": "youtube-1JIOAUEPYLQ",
+      "marketId": "kr-3f7dd7f6aabc22ed",
+      "platform": "youtube",
+      "videoId": "1JIOAUEPYLQ",
+      "title": "Korean Street Food - EXTREME SEAFOOD + Must Eat Food in Busan, South Korea!! 🇰🇷",
+      "author": "Mark Wiens",
+      "source": "https://www.youtube.com/watch?v=1JIOAUEPYLQ",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-11-22",
+      "matchEvidence": "The original description explicitly names Jagalchi Market, Busan, and describes buying seafood downstairs and eating upstairs, matching 자갈치시장 in 부산 중구. Gukje Market, Gukje Milmyeon, Baekhwa Yang-gobchang and Amnam Park are separate itinerary stops and are not attributed to Jagalchi. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en.4 as 영어 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스의 부산 자갈치시장 해산물 탐방",
+          "summary": "마크 윈스가 자갈치시장에서 해산물을 고르고 시장 위층에서 먹습니다. 영상의 다른 부산 음식점은 이 시장에 포함하지 않습니다."
+        },
+        "en": {
+          "title": "Mark Wiens explores seafood at Jagalchi Market",
+          "summary": "Mark Wiens selects seafood at Jagalchi Market and eats upstairs. Other Busan restaurant stops in this video are separate locations."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=1JIOAUEPYLQ",
+        "basis": "original-creator-description",
+        "evidence": "The original verified Mark Wiens channel publishes his first-person Busan food tour and describes his seafood purchase at Jagalchi. Its watch page displays about 12 million subscribers. The publisher discloses Korea Tourism Organization sponsorship."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=1JIOAUEPYLQ",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=1JIOAUEPYLQ&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiens",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          ".es",
+          ".ar",
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-aooIpwlyTJY",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "aooIpwlyTJY",
+      "title": "24hr KOREAN STREET FOOD like a local",
+      "author": "Doobydobap",
+      "source": "https://www.youtube.com/watch?v=aooIpwlyTJY",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-03-16",
+      "matchEvidence": "The original description lists Namdaemun Kalguksu Alley at 42-1 Namdaemunsijang 4-gil, Gamekol at 42 and Hyojason at 14, all explicitly identifying 남대문시장. Only these stops are associated; other Chungmuro, Inhyeon-dong and Euljiro venues are not market venues here. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en-US.4 as 영어 (US) 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "두비두밥의 남대문시장 칼국수와 만두",
+          "summary": "두비두밥의 하루 음식 여행 중 남대문시장 칼국수골목과 만두 가게를 소개하는 구간입니다. 이후 충무로·을지로 등은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Doobydobap visits Namdaemun’s noodle and dumpling stops",
+          "summary": "The Namdaemun portion of Doobydobap’s day of eating visits the noodle alley and dumpling shops. Later Chungmuro and Euljiro stops are elsewhere."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "두비두밥",
+            "nameEn": "Doobydobap"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=aooIpwlyTJY",
+        "basis": "original-creator-description",
+        "evidence": "Doobydobap’s original verified channel publishes this first-person food itinerary and describes the places she ate. The watch page displays about 4.51 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=aooIpwlyTJY",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=aooIpwlyTJY&format=json",
+        "authorURL": "https://www.youtube.com/@Doobydobap",
+        "channelId": "UCh8gHdtzO2tXd593_bjErWg",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-RxoFjb0-xKA",
+      "marketId": "kr-815c67e01b389c78",
+      "platform": "youtube",
+      "videoId": "RxoFjb0-xKA",
+      "title": "KOREAN STREET FOOD VLOG #3 | Jeju 5 Day Market",
+      "author": "Doobydobap",
+      "source": "https://www.youtube.com/watch?v=RxoFjb0-xKA",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2021-06-05",
+      "matchEvidence": "The original transcript at 00:13 identifies Jeju’s traditional five-day market, at 00:23 specifies the 2nd/7th-day schedule, and at 00:49 explicitly locates the food stand in Jeju City. The publisher’s description repeats that schedule. Together these identify 제주시민속오일시장 in 제주시 with canonical schedule 2일+7일, not the Seogwipo market. The later Jeju Beer Company visit is outside the market. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "transcript",
+      "languageEvidence": "Read the original YouTube English transcript in the public browser: 00:13 introduces the traditional five-day market, 00:23 explains its schedule, 00:49 identifies the food stand in Jeju City, and 01:05-01:35 discusses fried vegetables and sauce in English. Source track a.en and original English audio en-US.4 are both present in the original player metadata; translated auto dubs are separate.",
+      "translations": {
+        "ko": {
+          "title": "두비두밥의 제주시민속오일시장 먹거리",
+          "summary": "두비두밥이 제주시민속오일시장에서 튀김과 시장 음식을 맛봅니다. 영상에 포함된 양조장 방문은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Doobydobap explores Jeju City’s five-day market",
+          "summary": "Doobydobap samples fried snacks and market food at Jeju City’s five-day market. The brewery visit in the same video is a separate stop."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "두비두밥",
+            "nameEn": "Doobydobap"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=RxoFjb0-xKA",
+        "basis": "original-creator-description",
+        "evidence": "Doobydobap’s original verified channel publishes her own market visit; her English transcript introduces being at the market and her food tasting. The watch page displays about 4.51 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=RxoFjb0-xKA",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=RxoFjb0-xKA&format=json",
+        "authorURL": "https://www.youtube.com/@Doobydobap",
+        "channelId": "UCh8gHdtzO2tXd593_bjErWg",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-BmEFZYOMCgI",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "BmEFZYOMCgI",
+      "title": "Korean TRADITIONAL Market Street Food Tour in Seoul",
+      "author": "Strictly Dumpling",
+      "source": "https://www.youtube.com/watch?v=BmEFZYOMCgI",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2017-07-02",
+      "matchEvidence": "The original description’s Locations section explicitly links a page whose path identifies Gwangjang_Market-Seoul. This catalogue association covers that named Gwangjang stop only. A second itinerary link is not treated as another Gwangjang venue or guessed as a different market. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en-US.4 as 영어 (US) 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마이크 첸의 서울 전통시장 음식 여행",
+          "summary": "마이크 첸이 서울 전통시장 음식을 맛보는 영상으로, 원본 설명에 광장시장 방문 장소가 명시되어 있습니다. 다른 시장 구간은 별도입니다."
+        },
+        "en": {
+          "title": "Mike Chen’s Seoul market tour: Gwangjang stop",
+          "summary": "Mike Chen explores Seoul market food; the original itinerary explicitly identifies Gwangjang Market. Other market segments remain separate."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마이크 첸",
+            "nameEn": "Mike Chen"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=BmEFZYOMCgI",
+        "basis": "original-creator-description",
+        "evidence": "The original first-person street-food tour is published by verified Strictly Dumpling, with about 4.29 million subscribers. The same description identifies its creator as Mike Chen through his linked accounts and creator contact name."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=BmEFZYOMCgI",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=BmEFZYOMCgI&format=json",
+        "authorURL": "https://www.youtube.com/@strictlydumpling",
+        "channelId": "UCXOKEdfOFxsHO_-Su3K8SHg",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          ".en",
+          "a.en",
+          ".id"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-ueEHwyV_WZo",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "ueEHwyV_WZo",
+      "title": "Seoul Street Food at Gwangjang Market",
+      "author": "Mark Wiens",
+      "source": "https://www.youtube.com/watch?v=ueEHwyV_WZo",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2012-04-16",
+      "matchEvidence": "The original title and first-person description explicitly locate the visit at Gwangjang Market in Seoul and describe walking and eating at its stalls, matching 광장시장. Prices in the old upload are not treated as current. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). English is the only source ASR language listed; any additional supplied subtitle languages are not used to infer the spoken language. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스의 2012년 광장시장 방문",
+          "summary": "마크 윈스가 광장시장에서 떡볶이, 김밥, 순대와 빈대떡을 맛본 2012년 방문 기록입니다."
+        },
+        "en": {
+          "title": "Mark Wiens’ 2012 Gwangjang Market visit",
+          "summary": "An archive of Mark Wiens’ 2012 visit for tteokbokki, gimbap, sundae and mung-bean pancakes at Gwangjang Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=ueEHwyV_WZo",
+        "basis": "original-creator-description",
+        "evidence": "Mark Wiens’ original verified channel publishes his first-person market walk and food tasting; the description says he heads to this market and sits at its stalls. The watch page displays about 12 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=ueEHwyV_WZo",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ueEHwyV_WZo&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiens",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": null,
+        "method": "public-watch-page-player-metadata"
+      }
+    },
+    {
+      "id": "youtube-1N2loINKkTA",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "1N2loINKkTA",
+      "title": "Best Korean Street Food in Seoul at Gwangjang Market: She Fed Me! (Day 5)",
+      "author": "Mark Wiens",
+      "source": "https://www.youtube.com/watch?v=1N2loINKkTA",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2016-07-13",
+      "matchEvidence": "The original publisher description explicitly marks 6:28 Gwangjang Market 광장시장 and gives Jongno-5 station exits. This maps to 광장시장 in 종로구. Its earlier Jinjujip/Namdaemun meal and later Hanchu restaurant are separate stops. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). English is the only source ASR language listed; any additional supplied subtitle languages are not used to infer the spoken language. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스와 광장시장 포장마차 음식",
+          "summary": "게시자가 표시한 6분 28초부터 광장시장 구간이 시작됩니다. 남대문 식사와 이후 치킨집 방문은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Mark Wiens eats at Gwangjang’s market stalls",
+          "summary": "The publisher’s Gwangjang segment starts at 6:28. The earlier Namdaemun meal and later fried-chicken restaurant are separate stops."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=1N2loINKkTA",
+        "basis": "original-creator-description",
+        "evidence": "The original verified Mark Wiens channel publishes his own market visit, and the description recounts ordering and being fed at a Gwangjang stall. The watch page displays about 12 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=1N2loINKkTA",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=1N2loINKkTA&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiens",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": null,
+        "method": "public-watch-page-player-metadata"
+      },
+      "startSeconds": 388,
+      "startEvidence": "The original publisher description explicitly timestamps Gwangjang Market 광장시장 at 6:28. 6*60+28 = 388. This is a publisher-written timestamp, not an inferred scene time or an automatic chapter. The 12:35 Hanchu chapter is a separate location."
+    },
+    {
+      "id": "youtube-b38wnCBfbbU",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "platform": "youtube",
+      "videoId": "b38wnCBfbbU",
+      "title": "Korean BBQ! (Day 3)",
+      "author": "Mark Wiens",
+      "source": "https://www.youtube.com/watch?v=b38wnCBfbbU",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2016-07-06",
+      "matchEvidence": "The original publisher description explicitly marks 5:31 Namdaemun Market (남대문시장) and describes shopping there, matching 남대문시장 in 중구. Insadong and the later 예송숯불갈비 restaurant near Seoul Station are outside this association; the BBQ title does not locate that meal in Namdaemun. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). English is the only source ASR language listed; any additional supplied subtitle languages are not used to infer the spoken language. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스의 남대문시장 산책",
+          "summary": "게시자가 표시한 5분 31초부터 남대문시장 산책과 쇼핑 구간이 시작됩니다. 인사동 식사와 서울역 부근 고깃집은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Mark Wiens walks through Namdaemun Market",
+          "summary": "The publisher’s Namdaemun walk and shopping segment begins at 5:31. Insadong lunch and the later barbecue near Seoul Station are separate stops."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=b38wnCBfbbU",
+        "basis": "original-creator-description",
+        "evidence": "Mark Wiens’ original verified channel publishes this first-person Seoul itinerary. The publisher explicitly says they walked and shopped at Namdaemun Market. The watch page displays about 12 million subscribers."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=b38wnCBfbbU",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=b38wnCBfbbU&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiens",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en",
+          ".zh-Hans"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": null,
+        "method": "public-watch-page-player-metadata"
+      },
+      "startSeconds": 331,
+      "startEvidence": "The original publisher description explicitly timestamps Namdaemun Market (남대문시장) at 5:31. 5*60+31 = 331. This is a publisher-written timestamp, not an inferred scene time or an automatic chapter. The 7:21 barbecue chapter is a separate location."
+    },
+    {
+      "id": "youtube-lKYXAUQuIG4",
+      "marketId": "kr-3847640c11652321",
+      "platform": "youtube",
+      "videoId": "lKYXAUQuIG4",
+      "title": "Tour of Seoul - Market Shopping, Taking the Subway + Eel BBQ in South Korea!",
+      "author": "Mark Wiens Abroad",
+      "source": "https://www.youtube.com/watch?v=lKYXAUQuIG4",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2019-09-30",
+      "matchEvidence": "The original first-person description explicitly names Gwangjang Market as the shopping stop and describes buying a grill. This maps to 광장시장. Cheonggyecheon Stream and Poong Chun Jang Eo Restaurant are separate itinerary stops, not market venues. Original public watch-page metadata and YouTube oEmbed agree on the exact video title and uploader.",
+      "language": "en",
+      "languageBasis": "subtitles",
+      "languageEvidence": "Public original YouTube watch-page player metadata identifies the source English automatic-caption track a.en (languageCode en; kind asr). The same player labels audio en-US.4 as 영어 (US) 원본 (English original), distinct from translated or automatically dubbed tracks. This is primary caption/audio metadata evidence, not an inference from the English title or description. Caption text was not retrieved for this entry.",
+      "translations": {
+        "ko": {
+          "title": "마크 윈스의 광장시장 쇼핑 산책",
+          "summary": "마크 윈스가 광장시장에서 조리도구와 생활용품을 살펴봅니다. 청계천 산책과 장어 식당은 별도 장소입니다."
+        },
+        "en": {
+          "title": "Mark Wiens shops at Gwangjang Market",
+          "summary": "Mark Wiens explores cooking supplies and shopping at Gwangjang Market. The stream walk and eel restaurant are separate stops."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "마크 윈스",
+            "nameEn": "Mark Wiens"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=lKYXAUQuIG4",
+        "basis": "original-creator-description",
+        "evidence": "The original Mark Wiens Abroad watch page links @MarkWiens as its main food channel and shows about 1.14 million subscribers. Conversely the verified main-channel GalLzn7Tyzo page links @MarkWiensAbroad as Channel 2. The same original description identifies this as his market shopping visit."
+      },
+      "sourceMetadata": {
+        "method": "public-watch-page-and-oembed",
+        "url": "https://www.youtube.com/watch?v=lKYXAUQuIG4",
+        "oEmbedURL": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=lKYXAUQuIG4&format=json",
+        "authorURL": "https://www.youtube.com/@MarkWiensAbroad",
+        "channelId": "UCxkF42nqXoZ0sZP-GqU-Cww",
+        "checkedAt": "2026-10-28",
+        "playabilityStatus": "OK",
+        "playableInEmbed": true
+      },
+      "languageMetadata": {
+        "captionTrackIds": [
+          "a.en"
+        ],
+        "sourceAsrTrackId": "a.en",
+        "originalAudioTrackId": "en-US.4",
+        "method": "public-watch-page-player-metadata"
+      }
+    }
+  ],
+  "links": [],
+  "overrides": [
+    {
+      "source": "https://www.youtube.com/watch?v=zPuLGkluoTY",
+      "marketId": "kr-10879e8e5fbb8604",
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "두비두밥",
+            "nameEn": "Doobydobap"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=zPuLGkluoTY",
+        "basis": "original-creator-description",
+        "evidence": "The original verified Doobydobap upload describes her own visit to Shinchang Market and explicitly gives its Dobong-gu location. The watch page displays about 4.51 million subscribers. Featured status applies to the existing Shinchang association; no Gwangjang duplicate is added."
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=08nKl5wylj8",
+      "marketId": "kr-1ce08e352957eaf6",
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "저맷 네오",
+            "nameEn": "Zermatt Neo"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=08nKl5wylj8",
+        "basis": "original-creator-description",
+        "evidence": "The original verified Zermatt Neo upload describes his own Mangwon food tour with Jimmy Kim and explicitly names Mangwon Market. The page displays about 4.58 million subscribers. Only Zermatt is listed here as the established visiting creator."
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=89zeh0nmUn0",
+      "marketId": "kr-7ed1bdea5a8df47b",
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "영국남자",
+            "nameEn": "Korean Englishman"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=89zeh0nmUn0",
+        "basis": "original-creator-description",
+        "evidence": "The original verified Korean Englishman channel describes taking the British students to Majang Meat Market and filming at Daegwang Sikpum there. Its watch page displays about 6.19 million subscribers. The featured identity is the established creator team Korean Englishman; this does not claim the student guests are celebrities."
+      }
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=OPeuAL-hUDw",
+      "marketId": "kr-1ce08e352957eaf6",
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "미스 미나",
+            "nameEn": "Miss Mina"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=OPeuAL-hUDw",
+        "basis": "original-creator-description",
+        "evidence": "The original verified sweetandtastyTV upload identifies its creator through @missminaoh and her linked Miss Mina channel, and describes their first Mangwon Market visit. Its watch page displays about 1.13 million subscribers. The existing English transcript verification identifies Mina introducing that visit; her own source links establish the creator identity."
+      }
+    }
+  ],
+  "coverage": {
+    "scope": "Independent English-language original YouTube market visits; featured means an established visiting creator, not every uploader. Existing language evidence is preserved by featured-only overrides.",
+    "newPosts": 12,
+    "featuredNewPosts": 12,
+    "featuredOverrides": 4,
+    "featuredEnglishTotal": 16,
+    "distinctFeaturedVideos": 16,
+    "newMarketCount": 5,
+    "featuredMarketCount": 8,
+    "sourceVerification": {
+      "method": "Unauthenticated public YouTube watch pages, original descriptions, player metadata and official YouTube oEmbed; public browser transcript inspection for two new videos. No media downloaded or rehosted.",
+      "newOEmbedConfirmed": 12,
+      "newEmbedAllowed": 12,
+      "existingOverrideEmbedRechecked": 4,
+      "newTranscriptTextInspected": [
+        "GalLzn7Tyzo",
+        "RxoFjb0-xKA"
+      ],
+      "otherNewLanguageMethod": "English source-ASR caption metadata; original English audio labels when available. Caption text was not retrieved for these ten entries.",
+      "publisherTimestampVideos": [
+        "b38wnCBfbbU",
+        "1N2loINKkTA"
+      ]
+    },
+    "limitations": [
+      "Embed permission and public availability were checked in metadata; uninterrupted playback, every region and every device were not tested.",
+      "Historical visits span 2012–2024. Old prices, stall availability and hours are not current recommendations.",
+      "Multi-stop videos are associated only with the explicitly identified market segment; other restaurants or markets in the same trip are not attributed to that market.",
+      "YouTube may select a regional dub. Strictly Dumpling’s Jeju upload exposed original English but selected an automatic Korean dub in the inspected Korea-locale response; this entry is marked audio-option.",
+      "Featured-only overrides intentionally retain all previously verified language fields; Miss Mina’s rechecked player also offers an original English track alongside regional auto dubs.",
+      "Direct public caption-file requests returned empty responses. No alternate client, login, access bypass or third-party transcript service was used. Two samples were instead read from YouTube’s normal public transcript UI.",
+      "The collection is intentionally limited to established creator identities; other English uploads in existing packs are not automatically promoted."
+    ],
+    "excluded": [
+      {
+        "source": "https://www.youtube.com/watch?v=E9pWjqKjxR8",
+        "reason": "Excluded as specified: a third-party clip discussing Gordon Ramsay’s visit is not evidence that he is the visitor in that clip. It is not featured or added."
+      }
+    ]
+  }
+}

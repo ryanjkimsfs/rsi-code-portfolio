@@ -1,0 +1,2407 @@
+{
+  "checkedAt": "2026-10-06",
+  "vendors": [
+    {
+      "id": "wonju-store-1042",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "중앙한복이불",
+      "category": "clothing",
+      "products": [
+        "한복",
+        "침구류"
+      ],
+      "address": null,
+      "stall": "가동 1층 1-1호",
+      "phone": "033-742-2807",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 중앙한복이불",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 중앙한복이불, 가동 1층 1-1호; 상세 취급품목 “한복, 침구류” (storeInfoNo=1042).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungang Hanbok Ibul",
+          "products": [
+            "Hanbok",
+            "Bedding"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1032",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "금성수예점 뜨개방",
+      "category": "clothing",
+      "products": [
+        "의류 잡화"
+      ],
+      "address": null,
+      "stall": "가동 1층 2호",
+      "phone": "033-742-2989",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 금성수예점 뜨개방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 금성수예점 뜨개방, 가동 1층 2호; 상세 취급품목 “의류 잡화” (storeInfoNo=1032).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Geumseong Suyejeom Tteugaebang",
+          "products": [
+            "Clothing and accessories"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1027",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "노블젠",
+      "category": "clothing",
+      "products": [
+        "남성의류"
+      ],
+      "address": null,
+      "stall": "가동 1층 3호",
+      "phone": "033-745-9602",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 노블젠",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 노블젠, 가동 1층 3호; 상세 취급품목 “남성의류” (storeInfoNo=1027).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nobeuljen",
+          "products": [
+            "Men's clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1021",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "루나핸드백",
+      "category": "clothing",
+      "products": [
+        "가방"
+      ],
+      "address": null,
+      "stall": "가동 1층 4호",
+      "phone": "033-744-2542",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 루나핸드백",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 루나핸드백, 가동 1층 4호; 상세 취급품목 “가방” (storeInfoNo=1021).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Luna Handbag",
+          "products": [
+            "Bags"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1011",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "백년가약 우리옷",
+      "category": "clothing",
+      "products": [
+        "한복"
+      ],
+      "address": null,
+      "stall": "가동 1층 5호",
+      "phone": "033-744-5467",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 백년가약 우리옷",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 백년가약 우리옷, 가동 1층 5호; 상세 취급품목 “한복” (storeInfoNo=1011).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Baengnyeongayak Uriot",
+          "products": [
+            "Hanbok"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1001",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "M힐링좌훈",
+      "category": "other",
+      "products": [
+        "좌훈기 등 의료기기"
+      ],
+      "address": null,
+      "stall": "가동 1층 6호",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / M힐링좌훈",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: M힐링좌훈, 가동 1층 6호; 상세 취급품목 “좌훈기 등 의료기기” (storeInfoNo=1001).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "M Healing Jwahun",
+          "products": [
+            "Sitz steamers and other medical devices"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1000",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "마코",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "가동 1층 6-2호",
+      "phone": "033-734-7359",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 마코",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 마코, 가동 1층 6-2호; 상세 취급품목 “의류” (storeInfoNo=1000).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mako",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-999",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "부인모사",
+      "category": "other",
+      "products": [
+        "직물 잡화"
+      ],
+      "address": null,
+      "stall": "가동 1층 6-3호",
+      "phone": "033-742-5567",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 부인모사",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 부인모사, 가동 1층 6-3호; 상세 취급품목 “직물 잡화” (storeInfoNo=999).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Buin Mosa",
+          "products": [
+            "Textiles and sundries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1041",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "유성떡집",
+      "category": "food",
+      "products": [
+        "떡"
+      ],
+      "address": null,
+      "stall": "가동 1층 10호",
+      "phone": "033-745-9950",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 유성떡집",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 유성떡집, 가동 1층 10호; 상세 취급품목 “떡” (storeInfoNo=1041).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yuseong Tteokjip",
+          "products": [
+            "Rice cakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1040",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "수입속옷",
+      "category": "clothing",
+      "products": [
+        "수입 속옷",
+        "잡화"
+      ],
+      "address": null,
+      "stall": "가동 1층 13호",
+      "phone": "033-742-1683",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 수입속옷",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 수입속옷, 가동 1층 13호; 상세 취급품목 “수입 속옷, 잡화” (storeInfoNo=1040).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Suip Sogot",
+          "products": [
+            "Imported underwear",
+            "Sundries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1039",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "바바",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "가동 1층 14호",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 바바",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 바바, 가동 1층 14호; 상세 취급품목 “의류” (storeInfoNo=1039).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Baba",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1038",
+      "marketId": "kr-edd62056884eb1c2",
+      "name": "샛별양행",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "가동 1층 15호",
+      "phone": "033-743-0939",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내 / 샛별양행",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주중앙시장 공식 점포안내: 샛별양행, 가동 1층 15호; 상세 취급품목 “의류” (storeInfoNo=1038).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Saetbyeol Yanghaeng",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-945",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "엘지유플러스",
+      "category": "other",
+      "products": [
+        "휴대폰"
+      ],
+      "address": null,
+      "stall": "1층 1-1호",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 엘지유플러스",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 엘지유플러스, 1층 1-1호; 상세 취급품목 “휴대폰” (storeInfoNo=945).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "LG Uplus",
+          "products": [
+            "Mobile phones"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-942",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "GS25",
+      "category": "grocery",
+      "products": [],
+      "address": null,
+      "stall": "1층 1-2호",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / GS25",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: GS25, 1층 1-2호; 상세 취급품목 “편의점” (storeInfoNo=942). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "GS25",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-939",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "문막순대",
+      "category": "food",
+      "products": [
+        "순대"
+      ],
+      "menu": [
+        "순대"
+      ],
+      "address": null,
+      "stall": "1층 1-3A호",
+      "phone": "033-731-1045",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 문막순대",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 문막순대, 1층 1-3A호; 상세 취급품목 “순대” (storeInfoNo=939).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Munmak Sundae",
+          "products": [
+            "Korean blood sausage"
+          ],
+          "menu": [
+            "Korean blood sausage"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-937",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "청실홍실",
+      "category": "home",
+      "products": [
+        "그룻"
+      ],
+      "address": null,
+      "stall": "1층 1-3C호",
+      "phone": "033-746-4957",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 청실홍실",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 청실홍실, 1층 1-3C호; 상세 취급품목 “그룻” (storeInfoNo=937).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Cheongsil Hongsil",
+          "products": [
+            "Tableware"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-936",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "장원순대",
+      "category": "food",
+      "products": [
+        "순대"
+      ],
+      "menu": [
+        "순대"
+      ],
+      "address": null,
+      "stall": "1층 1-3D호",
+      "phone": "033-744-6932",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 장원순대",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 장원순대, 1층 1-3D호; 상세 취급품목 “순대” (storeInfoNo=936).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jangwon Sundae",
+          "products": [
+            "Korean blood sausage"
+          ],
+          "menu": [
+            "Korean blood sausage"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-934",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "신평화상회",
+      "category": "grocery",
+      "products": [
+        "제사음식",
+        "제사용품"
+      ],
+      "address": null,
+      "stall": "1층 1-4A호",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 신평화상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 신평화상회, 1층 1-4A호; 상세 취급품목 “제사음식, 제사용품” (storeInfoNo=934).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sinpyeonghwa Sanghoe",
+          "products": [
+            "Ancestral-rite food",
+            "Ancestral-rite supplies"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-929",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "원주건어물",
+      "category": "seafood",
+      "products": [
+        "건어물"
+      ],
+      "address": null,
+      "stall": "1층 1-5A호",
+      "phone": "033-743-6396",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 원주건어물",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 원주건어물, 1층 1-5A호; 상세 취급품목 “건어물” (storeInfoNo=929).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wonju Geoneomul",
+          "products": [
+            "Dried seafood"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-928",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "개나리방",
+      "category": "other",
+      "products": [
+        "잡화"
+      ],
+      "address": null,
+      "stall": "1층 1-5B호",
+      "phone": "033-745-3206",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 개나리방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 개나리방, 1층 1-5B호; 상세 취급품목 “잡화” (storeInfoNo=928).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gaenaribang",
+          "products": [
+            "Sundries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-927",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "도시인",
+      "category": "clothing",
+      "products": [
+        "가방",
+        "신발"
+      ],
+      "address": null,
+      "stall": "1층 1-6A호",
+      "phone": "033-747-8801",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 도시인",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 도시인, 1층 1-6A호; 상세 취급품목 “가방, 신발” (storeInfoNo=927).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dosiin",
+          "products": [
+            "Bags",
+            "Shoes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-926",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "주희네",
+      "category": "clothing",
+      "products": [
+        "의류",
+        "신발",
+        "잡화"
+      ],
+      "address": null,
+      "stall": "1층 1-8호",
+      "phone": "033-748-0917",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 주희네",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 주희네, 1층 1-8호; 상세 취급품목 “의류, 신발, 잡화” (storeInfoNo=926).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Juhuine",
+          "products": [
+            "Clothing",
+            "Shoes",
+            "Sundries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-924",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "클라라",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "1층 1-9호",
+      "phone": "033-761-0345",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 클라라",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 클라라, 1층 1-9호; 상세 취급품목 “기타” (storeInfoNo=924). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Clara",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-871",
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "name": "전원섭상회",
+      "category": "grocery",
+      "products": [
+        "식품"
+      ],
+      "address": null,
+      "stall": "1층 2-1A호",
+      "phone": "033-742-7295",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내 / 전원섭상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주 자유시장 공식 점포안내: 전원섭상회, 1층 2-1A호; 상세 취급품목 “식품” (storeInfoNo=871).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jeon Wonseop Sanghoe",
+          "products": [
+            "Food products"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1080",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "오란다제과",
+      "category": "food",
+      "products": [
+        "찹쌀꽈배기",
+        "찹쌀도너츠",
+        "대왕꽈배기",
+        "케익",
+        "생과자",
+        "야채빵"
+      ],
+      "menu": [
+        "찹쌀꽈배기",
+        "찹쌀도너츠",
+        "대왕꽈배기",
+        "케익",
+        "생과자",
+        "야채빵"
+      ],
+      "address": null,
+      "stall": "1층 1호",
+      "phone": "033-745-6076",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 오란다제과",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 오란다제과, 1층 1호; 상세 취급품목 “찹쌀꽈배기, 찹쌀도너츠, 대왕꽈배기, 케익, 생과자, 야채빵” (storeInfoNo=1080).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Oranda Bakery",
+          "products": [
+            "Glutinous-rice twisted doughnuts",
+            "Glutinous-rice doughnuts",
+            "Giant twisted doughnuts",
+            "Cakes",
+            "Fresh pastries",
+            "Vegetable bread"
+          ],
+          "menu": [
+            "Glutinous-rice twisted doughnuts",
+            "Glutinous-rice doughnuts",
+            "Giant twisted doughnuts",
+            "Cakes",
+            "Fresh pastries",
+            "Vegetable bread"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-43",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "생활용품 DC백화점",
+      "category": "home",
+      "products": [
+        "생활용품"
+      ],
+      "address": null,
+      "stall": "1층 2호",
+      "phone": "033-746-7512",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 생활용품 DC백화점",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 생활용품 DC백화점, 1층 2호; 상세 취급품목 “생활용품” (storeInfoNo=43).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Saenghwal Yongpum DC Baekhwajeom",
+          "products": [
+            "Household goods"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-44",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "미래의류",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "1층 3호",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 미래의류",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 미래의류, 1층 3호; 상세 취급품목 “의류” (storeInfoNo=44).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mirae Uiryu",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1047",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "종로의류",
+      "category": "clothing",
+      "products": [
+        "의류잡화"
+      ],
+      "address": null,
+      "stall": "1층 4호",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 종로의류",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 종로의류, 1층 4호; 상세 취급품목 “의류잡화” (storeInfoNo=1047).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jongno Uiryu",
+          "products": [
+            "Clothing and accessories"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-47",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "대영상회",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "1층 6호",
+      "phone": "033-743-1717",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 대영상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 대영상회, 1층 6호; 상세 취급품목 “기타” (storeInfoNo=47). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daeyeong Sanghoe",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-48",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "그린청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": null,
+      "stall": "1층 7호",
+      "phone": "033-743-4660",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 그린청과",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 그린청과, 1층 7호; 상세 취급품목 “과일” (storeInfoNo=48).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Green Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-49",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "소일메밀부침",
+      "category": "food",
+      "products": [
+        "메밀전병",
+        "부침"
+      ],
+      "menu": [
+        "메밀전병"
+      ],
+      "address": null,
+      "stall": "1층 8호",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 소일메밀부침",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 소일메밀부침, 1층 8호; 상세 취급품목 “메밀전병, 부침” (storeInfoNo=49).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Soil Memil Buchim",
+          "products": [
+            "Buckwheat crepe rolls",
+            "Pan-fried pancakes"
+          ],
+          "menu": [
+            "Buckwheat crepe rolls"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-56",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "삐삐네메밀부침",
+      "category": "food",
+      "products": [
+        "메밀부침",
+        "부침"
+      ],
+      "menu": [
+        "메밀부침"
+      ],
+      "address": null,
+      "stall": "1층 10호",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 삐삐네메밀부침",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 삐삐네메밀부침, 1층 10호; 상세 취급품목 “메밀부침, 부침” (storeInfoNo=56).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ppipine Memil Buchim",
+          "products": [
+            "Buckwheat pancakes",
+            "Pan-fried pancakes"
+          ],
+          "menu": [
+            "Buckwheat pancakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-57",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "삐삐반찬",
+      "category": "grocery",
+      "products": [
+        "김치",
+        "반찬"
+      ],
+      "address": null,
+      "stall": "1층 11호",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 삐삐반찬",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 삐삐반찬, 1층 11호; 상세 취급품목 “김치, 반찬” (storeInfoNo=57).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ppippi Banchan",
+          "products": [
+            "Kimchi",
+            "Side dishes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-50",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "한양닭집",
+      "category": "meat",
+      "products": [
+        "닭고기"
+      ],
+      "address": null,
+      "stall": "1층 12호",
+      "phone": "033-742-8670",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 한양닭집",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 한양닭집, 1층 12호; 상세 취급품목 “닭고기” (storeInfoNo=50).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hanyang Dakjip",
+          "products": [
+            "Chicken meat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-51",
+      "marketId": "kr-840430e12cb1c895",
+      "name": "이천기름집",
+      "category": "grocery",
+      "products": [
+        "들기름",
+        "참기름"
+      ],
+      "address": null,
+      "stall": "1층 13호",
+      "phone": "033-742-7014",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내 / 이천기름집",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 도래미시장 공식 점포안내: 이천기름집, 1층 13호; 상세 취급품목 “들기름, 참기름” (storeInfoNo=51).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Icheon Gireumjip",
+          "products": [
+            "Perilla oil",
+            "Sesame oil"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1053",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "진영슈퍼",
+      "category": "grocery",
+      "products": [
+        "식품 등 잡화"
+      ],
+      "address": null,
+      "stall": "가동 1층 1호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 진영슈퍼",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 진영슈퍼, 가동 1층 1호; 상세 취급품목 “식품 등 잡화” (storeInfoNo=1053).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jinyeong Super",
+          "products": [
+            "Food products and sundries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-130",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "새벽두부",
+      "category": "grocery",
+      "products": [
+        "두부"
+      ],
+      "address": null,
+      "stall": "가동 1층 3호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 새벽두부",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 새벽두부, 가동 1층 3호; 상세 취급품목 “두부” (storeInfoNo=130).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Saebyeok Dubu",
+          "products": [
+            "Tofu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-131",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "만물상회",
+      "category": "produce",
+      "products": [
+        "각종 야채"
+      ],
+      "address": null,
+      "stall": "가동 1층 4호",
+      "phone": "033-766-7935",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 만물상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 만물상회, 가동 1층 4호; 상세 취급품목 “각종 야채” (storeInfoNo=131).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Manmul Sanghoe",
+          "products": [
+            "Assorted vegetables"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-132",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "민정상회",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 6호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 민정상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 민정상회, 가동 1층 6호; 상세 취급품목 “기타” (storeInfoNo=132). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Minjeong Sanghoe",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-133",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "소사리",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 7호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 소사리",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 소사리, 가동 1층 7호; 상세 취급품목 “기타” (storeInfoNo=133). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sosari",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-134",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "싱싱청과",
+      "category": "produce",
+      "products": [
+        "과일"
+      ],
+      "address": null,
+      "stall": "가동 1층 8호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 싱싱청과",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 싱싱청과, 가동 1층 8호; 상세 취급품목 “과일” (storeInfoNo=134).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Singsing Cheonggwa",
+          "products": [
+            "Fruit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-135",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "실상회",
+      "category": "other",
+      "products": [
+        "실"
+      ],
+      "address": null,
+      "stall": "가동 1층 9호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 실상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 실상회, 가동 1층 9호; 상세 취급품목 “실” (storeInfoNo=135).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sil Sanghoe",
+          "products": [
+            "Thread"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-136",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "대화식품",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 10호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 대화식품",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 대화식품, 가동 1층 10호; 상세 취급품목 “기타” (storeInfoNo=136). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Daehwa Sikpum",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-137",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "99팔팔",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 12호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 99팔팔",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 99팔팔, 가동 1층 12호; 상세 취급품목 “기타” (storeInfoNo=137). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "99 Palpal",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-138",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "햄버거",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 13호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 햄버거",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 햄버거, 가동 1층 13호; 상세 취급품목 “기타” (storeInfoNo=138). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hamburger",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-139",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "떡집",
+      "category": "food",
+      "products": [
+        "떡"
+      ],
+      "address": null,
+      "stall": "가동 1층 14호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 떡집",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 떡집, 가동 1층 14호; 상세 취급품목 “떡” (storeInfoNo=139).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Tteokjip",
+          "products": [
+            "Rice cakes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-140",
+      "marketId": "kr-a01b0b2c9eb24867",
+      "name": "신토불이",
+      "category": "other",
+      "products": [],
+      "address": null,
+      "stall": "가동 1층 15호",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내 / 신토불이",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 민속풍물시장 공식 점포안내: 신토불이, 가동 1층 15호; 상세 취급품목 “기타” (storeInfoNo=140). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Sintoburi",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-40",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "R.S통신",
+      "category": "other",
+      "products": [
+        "핸드폰",
+        "통신"
+      ],
+      "address": null,
+      "stall": "1층 1호",
+      "phone": "033-761-7646",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / R.S통신",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: R.S통신, 1층 1호; 상세 취급품목 “핸드폰, 통신” (storeInfoNo=40).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "R.S Tongsin",
+          "products": [
+            "Mobile phones",
+            "Telecommunications"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-252",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "남부명찰",
+      "category": "other",
+      "products": [
+        "도장",
+        "명찰"
+      ],
+      "address": null,
+      "stall": "1층 4호",
+      "phone": "033-764-3605",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 남부명찰",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 남부명찰, 1층 4호; 상세 취급품목 “도장, 명찰” (storeInfoNo=252).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Nambu Myeongchal",
+          "products": [
+            "Seals",
+            "Name badges"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-253",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "로즈",
+      "category": "clothing",
+      "products": [
+        "여성의류"
+      ],
+      "address": null,
+      "stall": "1층 5호",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 로즈",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 로즈, 1층 5호; 상세 취급품목 “여성의류” (storeInfoNo=253).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Rose",
+          "products": [
+            "Women's clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-255",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "홍천철물",
+      "category": "home",
+      "products": [],
+      "address": null,
+      "stall": "1층 6호",
+      "phone": "033-765-0985",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 홍천철물",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 홍천철물, 1층 6호; 상세 취급품목 “철물점” (storeInfoNo=255). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hongcheon Cheolmul",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-256",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "쌍방울",
+      "category": "clothing",
+      "products": [
+        "여성속옷 및 의류"
+      ],
+      "address": null,
+      "stall": "1층 7호",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 쌍방울",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 쌍방울, 1층 7호; 상세 취급품목 “여성속옷 및 의류” (storeInfoNo=256).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ssangbangwool",
+          "products": [
+            "Women's underwear and clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-258",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "원앙상사",
+      "category": "clothing",
+      "products": [
+        "속옷"
+      ],
+      "address": null,
+      "stall": "1층 8호",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 원앙상사",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 원앙상사, 1층 8호; 상세 취급품목 “속옷” (storeInfoNo=258).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wonang Sangsa",
+          "products": [
+            "Underwear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-259",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "바다신발",
+      "category": "clothing",
+      "products": [
+        "신발"
+      ],
+      "address": null,
+      "stall": "1층 9호",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 바다신발",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 바다신발, 1층 9호; 상세 취급품목 “신발” (storeInfoNo=259).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bada Sinbal",
+          "products": [
+            "Shoes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-263",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "아름금방",
+      "category": "services",
+      "products": [
+        "금 거래"
+      ],
+      "address": null,
+      "stall": "1층 13호",
+      "phone": "033-765-5500",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 아름금방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 아름금방, 1층 13호; 상세 취급품목 “금 거래” (storeInfoNo=263).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Areum Geumbang",
+          "products": [
+            "Gold trading"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-264",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "옷짱",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "1층 14호",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 옷짱",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 옷짱, 1층 14호; 상세 취급품목 “의류” (storeInfoNo=264).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Otjjang",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-265",
+      "marketId": "kr-aa94bb9c6c986937",
+      "name": "하나통신",
+      "category": "other",
+      "products": [
+        "휴대폰",
+        "인터넷"
+      ],
+      "address": null,
+      "stall": "1층 15호",
+      "phone": "033-747-8877",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내 / 하나통신",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 원주남부시장 공식 점포안내: 하나통신, 1층 15호; 상세 취급품목 “휴대폰, 인터넷” (storeInfoNo=265).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Hana Tongsin",
+          "products": [
+            "Mobile phones",
+            "Internet services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-234",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "떡카페 청춘",
+      "category": "food",
+      "products": [
+        "떡",
+        "곡물라떼"
+      ],
+      "menu": [
+        "곡물라떼"
+      ],
+      "address": null,
+      "stall": "1층 2호",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 떡카페 청춘",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 떡카페 청춘, 1층 2호; 상세 취급품목 “떡, 곡물라떼 등” (storeInfoNo=234).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Tteok Cafe Cheongchun",
+          "products": [
+            "Rice cakes",
+            "Grain latte"
+          ],
+          "menu": [
+            "Grain latte"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-236",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "태산지업사",
+      "category": "home",
+      "products": [
+        "장판",
+        "벽지"
+      ],
+      "address": null,
+      "stall": "1층 2-1호",
+      "phone": "033-744-8823",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 태산지업사",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 태산지업사, 1층 2-1호; 상세 취급품목 “장판, 벽지 등” (storeInfoNo=236).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Taesan Jieopsa",
+          "products": [
+            "Floor coverings",
+            "Wallpaper"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-237",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "제닉스",
+      "category": "home",
+      "products": [
+        "의자"
+      ],
+      "address": null,
+      "stall": "1층 5호",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 제닉스",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 제닉스, 1층 5호; 상세 취급품목 “의자” (storeInfoNo=237).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jenikseu",
+          "products": [
+            "Chairs"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-238",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "동네미용실",
+      "category": "services",
+      "products": [
+        "미용"
+      ],
+      "address": null,
+      "stall": "1층 6-1호",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 동네미용실",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 동네미용실, 1층 6-1호; 상세 취급품목 “미용” (storeInfoNo=238).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Dongne Miyongsil",
+          "products": [
+            "Beauty services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1068",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "땡창고",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "1층 7호",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 땡창고",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 땡창고, 1층 7호; 상세 취급품목 “의류” (storeInfoNo=1068).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Ttaeng Changgo",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-242",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "북원컴퓨터",
+      "category": "services",
+      "products": [
+        "컴퓨터 수리 및 판매"
+      ],
+      "address": null,
+      "stall": "1층 10호",
+      "phone": "033-744-5808",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 북원컴퓨터",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 북원컴퓨터, 1층 10호; 상세 취급품목 “컴퓨터 수리 및 판매” (storeInfoNo=242).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Bukwon Computer",
+          "products": [
+            "Computer repairs and sales"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1069",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "쥬니크 스튜디오",
+      "category": "services",
+      "products": [],
+      "address": null,
+      "stall": "1층 11-1호",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 쥬니크 스튜디오",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 쥬니크 스튜디오, 1층 11-1호; 상세 취급품목 “스튜디오” (storeInfoNo=1069). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Junique Studio",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-243",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "토탈란제리",
+      "category": "clothing",
+      "products": [
+        "의류 및 속옷"
+      ],
+      "address": null,
+      "stall": "1층 14호",
+      "phone": "033-731-7606",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 토탈란제리",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 토탈란제리, 1층 14호; 상세 취급품목 “의류 및 속옷” (storeInfoNo=243).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Total Lingerie",
+          "products": [
+            "Clothing and underwear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-244",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "영월정육점",
+      "category": "meat",
+      "products": [
+        "축산물"
+      ],
+      "address": null,
+      "stall": "1층 15호",
+      "phone": "033-743-6685",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 영월정육점",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 영월정육점, 1층 15호; 상세 취급품목 “축산물” (storeInfoNo=244).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeongwol Jeongyukjeom",
+          "products": [
+            "Meat products"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-246",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "종합신발",
+      "category": "clothing",
+      "products": [
+        "신발"
+      ],
+      "address": null,
+      "stall": "1층 18호",
+      "phone": "033-731-3491",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 종합신발",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 종합신발, 1층 18호; 상세 취급품목 “신발” (storeInfoNo=246).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jonghap Sinbal",
+          "products": [
+            "Shoes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-248",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "토탈패션노벨",
+      "category": "clothing",
+      "products": [
+        "의류"
+      ],
+      "address": null,
+      "stall": "1층 20호",
+      "phone": "033-743-5639",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 토탈패션노벨",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 토탈패션노벨, 1층 20호; 상세 취급품목 “의류” (storeInfoNo=248).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Total Fashion Nobel",
+          "products": [
+            "Clothing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-250",
+      "marketId": "kr-025d45bea9d0c2ef",
+      "name": "명품보석",
+      "category": "other",
+      "products": [
+        "보석"
+      ],
+      "address": null,
+      "stall": "1층 24-1호",
+      "phone": "033-731-7606",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내 / 명품보석",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 북원상가시장 공식 점포안내: 명품보석, 1층 24-1호; 상세 취급품목 “보석” (storeInfoNo=250).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Myeongpum Boseok",
+          "products": [
+            "Jewelry"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1064",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "섬강개발중기",
+      "category": "services",
+      "products": [
+        "토목공사",
+        "골재운반",
+        "장비대여"
+      ],
+      "address": null,
+      "stall": "1층 1호",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 섬강개발중기",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 섬강개발중기, 1층 1호; 상세 취급품목 “토목공사, 골재운반, 장비대여” (storeInfoNo=1064).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Seomgang Gaebal Junggi",
+          "products": [
+            "Civil engineering work",
+            "Aggregate transport",
+            "Equipment rental"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-533",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "장터추어탕",
+      "category": "food",
+      "products": [
+        "추어탕"
+      ],
+      "menu": [
+        "추어탕"
+      ],
+      "address": null,
+      "stall": "1층 3호",
+      "phone": "033-735-2025",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 장터추어탕",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 장터추어탕, 1층 3호; 상세 취급품목 “추어탕” (storeInfoNo=533).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jangteo Chueotang",
+          "products": [
+            "Loach soup"
+          ],
+          "menu": [
+            "Loach soup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-508",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "까치방",
+      "category": "home",
+      "products": [
+        "커튼",
+        "침구"
+      ],
+      "address": null,
+      "stall": "1층 4호",
+      "phone": "033-735-1045",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 까치방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 까치방, 1층 4호; 상세 취급품목 “커튼, 침구” (storeInfoNo=508).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Kkachibang",
+          "products": [
+            "Curtains",
+            "Bedding"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-501",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "여주쌀상회",
+      "category": "grocery",
+      "products": [
+        "쌀"
+      ],
+      "address": null,
+      "stall": "1층 5호",
+      "phone": "033-734-7342",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 여주쌀상회",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 여주쌀상회, 1층 5호; 상세 취급품목 “쌀” (storeInfoNo=501).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Yeoju Ssal Sanghoe",
+          "products": [
+            "Rice"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-480",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "마트 아시아",
+      "category": "food",
+      "products": [
+        "베트남 쌀국수"
+      ],
+      "menu": [
+        "베트남 쌀국수"
+      ],
+      "address": null,
+      "stall": "1층 6호",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 마트 아시아",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 마트 아시아, 1층 6호; 상세 취급품목 “베트남 쌀국수” (storeInfoNo=480).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Mart Asia",
+          "products": [
+            "Vietnamese rice noodles"
+          ],
+          "menu": [
+            "Vietnamese rice noodles"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-1065",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "궁전다방",
+      "category": "food",
+      "products": [
+        "커피",
+        "음료"
+      ],
+      "address": null,
+      "stall": "1층 7호",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 궁전다방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 궁전다방, 1층 7호; 상세 취급품목 “커피, 음료” (storeInfoNo=1065).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Gungjeon Dabang",
+          "products": [
+            "Coffee",
+            "Beverages"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-419",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "하림닭 문막대리점",
+      "category": "meat",
+      "products": [
+        "닭"
+      ],
+      "address": null,
+      "stall": "1층 8호",
+      "phone": "033-735-1530",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 하림닭 문막대리점",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 하림닭 문막대리점, 1층 8호; 상세 취급품목 “닭” (storeInfoNo=419).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Harim Dak Munmak Daerijeom",
+          "products": [
+            "Chicken"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-418",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "원주제분소",
+      "category": "grocery",
+      "products": [
+        "쌀",
+        "잡곡"
+      ],
+      "address": null,
+      "stall": "1층 9호",
+      "phone": "033-735-7078",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 원주제분소",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 원주제분소, 1층 9호; 상세 취급품목 “쌀, 잡곡” (storeInfoNo=418).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Wonju Jebunso",
+          "products": [
+            "Rice",
+            "Mixed grains"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-580",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "중앙헤어샵",
+      "category": "services",
+      "products": [
+        "미용"
+      ],
+      "address": null,
+      "stall": "1층 10호",
+      "phone": "033-734-7322",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 중앙헤어샵",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 중앙헤어샵, 1층 10호; 상세 취급품목 “미용” (storeInfoNo=580).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Jungang Hair Shop",
+          "products": [
+            "Beauty services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-578",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "CU",
+      "category": "grocery",
+      "products": [],
+      "address": null,
+      "stall": "1층 11호",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / CU",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: CU, 1층 11호; 상세 취급품목 “편의점” (storeInfoNo=578). 구체적인 상품명은 기재되지 않아 products는 비워 둠.",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "CU",
+          "products": []
+        }
+      }
+    },
+    {
+      "id": "wonju-store-576",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "문막다방",
+      "category": "food",
+      "products": [
+        "커피",
+        "차"
+      ],
+      "address": null,
+      "stall": "1층 12호",
+      "phone": "033-734-7042",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 문막다방",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 문막다방, 1층 12호; 상세 취급품목 “커피, 차” (storeInfoNo=576).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Munmak Dabang",
+          "products": [
+            "Coffee",
+            "Tea"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wonju-store-573",
+      "marketId": "kr-b6b587024939a58e",
+      "name": "버르장머리",
+      "category": "services",
+      "products": [
+        "미용"
+      ],
+      "address": null,
+      "stall": "1층 13호",
+      "phone": "033-764-6836",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내 / 버르장머리",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "evidence": "원주시 문막시장 공식 점포안내: 버르장머리, 1층 13호; 상세 취급품목 “미용” (storeInfoNo=573).",
+      "lat": null,
+      "lng": null,
+      "translations": {
+        "en": {
+          "name": "Beoreujangmeori",
+          "products": [
+            "Beauty services"
+          ]
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "marketId": "kr-edd62056884eb1c2",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 원주중앙시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6069&marketNo=1"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "중앙시장(미로예술원주중앙시장), 원주시 중앙시장길 6을 공식 오시는길과 대조. 첫 페이지의 12개 상세 패널만 확인했으며 나머지 페이지와 점포는 미조사. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 12 shops on the first directory page; other pages and shops were not reviewed. The market matches official directions at 6 Jungangsijang-gil, Wonju. Individual shop addresses are unavailable; only explicitly listed goods and menu items are included. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-6e3f1f08e90e95ce",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 원주 자유시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6070&marketNo=2"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "자유시장, 원주시 중앙시장길 11을 공식 오시는길과 대조. 첫 페이지 12개 점포만 확인했으며 다른 페이지는 미조사. GS25의 취급품목은 '편의점', 클라라는 '기타'뿐이므로 구체적인 상품은 기재하지 않음. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 12 shops on the first directory page; other pages were not reviewed. The market matches official directions at 11 Jungangsijang-gil, Wonju. GS25 lists only 'convenience store' and Clara only 'other', so their products remain unspecified. Individual shop addresses are unavailable and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-840430e12cb1c895",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 도래미시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6076&marketNo=3"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "도래미시장이라는 명칭과 원주시 지역, 기존 market-archive.json의 공식 marketNo=3 연결로 식별. 공식 오시는길은 중앙시장길 31-3, canonical 주소는 자유시장길 26으로 달라 개별 점포 주소를 추정하지 않음. 첫 페이지에서 11개 상호 수록; 5호의 동명 '미래의류'(storeInfoNo=1048)는 3호와 별개 업체인지 확인되지 않아 중복 수록을 보류. 나머지 페이지는 미조사. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 11 shop names from the first page; other pages were not reviewed. Identification uses the Doraemi name, Wonju region and official marketNo=3 link. Official directions give 31-3 Jungangsijang-gil, while the canonical record gives 26 Jayusijang-gil; shop addresses are not inferred. The second Mirae Uiryu listing at stall 5 was omitted because its independence from stall 3 is unconfirmed. Unspecified goods remain unknown and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-a01b0b2c9eb24867",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 민속풍물시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6083&marketNo=4&searchFloor=%EC%A2%8C%EC%B8%A1"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "민속풍물시장, 원주시 풍물시장길 30을 공식 오시는길과 대조. 첫 페이지 12개 점포만 확인. 지도 링크의 searchFloor=좌측과 별개로 점포 카드에는 가동 1층으로 표시되어 카드 표기를 보존. 취급품목이 '기타'인 점포는 상품을 추정하지 않음. 나머지 페이지는 미조사. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 12 shops on the first directory page; other pages were not reviewed. The market matches official directions at 30 Pungmulsijang-gil, Wonju. Stall cards say Building Ga, floor 1, despite the map link's 'left side' filter; card locations are retained. Goods listed only as 'other' remain unspecified. Individual shop addresses are unavailable and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-aa94bb9c6c986937",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 원주남부시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6089&marketNo=5"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "원주남부시장, 원주시 치악로 1803을 공식 오시는길과 대조. 첫 페이지 중 상세 취급품목을 확인한 10개 점포만 수록. 남부 부동산(260), 시즌글라스(262)는 상세 내용을 안정적으로 확인하지 못해 제외. 나머지 페이지는 미조사. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 10 shops with readable goods or service details from the first page; other pages were not reviewed. The market matches official directions at 1803 Chiak-ro, Wonju. Nambu Budongsan (260) and Season Glass (262) were omitted because their details could not be reliably read. Unspecified goods remain unknown; individual shop addresses are unavailable and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-025d45bea9d0c2ef",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 북원상가시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6095&marketNo=6"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "북원상가시장, 원주시 북원상가길 13(태장동)을 공식 오시는길과 대조. 기본 목록의 12개 점포 상세 패널을 확인했으나 실제 입점 전체를 조사한 것은 아님. '스튜디오'처럼 업종만 기재된 경우 구체적인 상품을 추정하지 않음. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 12 shop details from the default first-page directory, not a complete survey of current tenants. The market matches official directions at 13 Bugwonsangga-gil, Taejang-dong, Wonju. Goods remain unspecified where only a business type such as 'studio' is listed. Individual shop addresses are unavailable and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    },
+    {
+      "marketId": "kr-b6b587024939a58e",
+      "status": "partial",
+      "source": {
+        "title": "원주시 전통시장 — 문막시장 점포안내",
+        "url": "https://www.wonju.go.kr/tdmarket/selectStoreListU.do?key=6106&marketNo=7"
+      },
+      "checkedAt": "2026-10-06",
+      "note": "문막시장, 원주시 문막읍 문막시장1길 52-10을 공식 오시는길과 대조. 첫 페이지 12개 점포만 확인했으며 나머지 페이지는 미조사. CU의 취급품목은 '편의점'뿐이므로 구체적인 상품은 기재하지 않음. 점포명·호수·취급품목·공개 연락처는 공식 디렉터리와 자세히보기 패널에서 확인. 개별 점포 도로명주소는 미제공으로 null. 메뉴는 명시된 음식명만 수록했으며 전체 메뉴가 아님. 디렉터리 등재는 현재 영업·재고·가격을 보증하지 않음.",
+      "translations": {
+        "en": {
+          "note": "Partial coverage: 12 shops on the first directory page; other pages were not reviewed. The market matches official directions at 52-10 Munmaksijang 1-gil, Munmak-eup, Wonju. CU lists only 'convenience store', so its products remain unspecified. Individual shop addresses are unavailable and menus are incomplete. Directory listings do not confirm current operation, stock, or prices."
+        }
+      }
+    }
+  ]
+}

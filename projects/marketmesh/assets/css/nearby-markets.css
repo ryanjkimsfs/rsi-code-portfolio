@@ -1,0 +1,34 @@
+.nearby-control { border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: 8px; padding: 20px 22px; margin-bottom: 20px; background: var(--card); }
+.nearby-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.nearby-actions label { margin-left: 8px; font-size: .8rem; color: var(--muted); }
+.nearby-actions select { font: inherit; font-size: .85rem; min-height: 44px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 5px; color: var(--ink); background: var(--card); }
+.nearby-actions .text-button { min-height: 44px; font-size: .82rem; }
+#browseAll { margin-left: auto; }
+#locationStatus { margin: 12px 0 0; color: var(--muted); font-size: .79rem; line-height: 1.7; }
+.discovery-views { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border-bottom: 1px solid var(--line-2); margin-top: 28px; }
+.discovery-views button { font: inherit; font-size: .95rem; font-weight: 650; cursor: pointer; color: var(--muted); padding: 16px 18px; min-height: 48px; border: 0; border-bottom: 3px solid transparent; background: transparent; }
+.discovery-views button[aria-pressed="true"] { color: var(--green); border-bottom-color: var(--green); }
+#discoveryScope { margin-left: auto; padding: 12px 0; color: var(--muted); font-size: .8rem; }
+.national-page .national-stories { margin: 28px 0; }
+.national-page [hidden] { display: none !important; }
+.discovery-provenance { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+.discovery-provenance summary { cursor: pointer; padding: 10px 0; }
+.market-distance { color: var(--green); font-weight: 650; white-space: nowrap; }
+.market-stories-link { margin-bottom: 12px; color: var(--green); font-size: .78rem; align-self: start; min-height: 36px; }
+.national-empty h3 { color: var(--ink); margin: 0 0 8px; }
+.national-empty p { margin: 0; }
+.national-card__goods { color: var(--muted); line-height: 1.6; font-size: .8rem; margin: 0 0 12px; }
+.hashtag-search { padding: 16px 0; border-top: 1px solid var(--line); }
+.hashtag-search label { display: block; font-size: .78rem; font-weight: 650; margin-bottom: 8px; }
+.hashtag-search > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.hashtag-search input { min-width: 0; max-width: 280px; flex: 1; border: 1px solid var(--line-2); border-radius: 5px; min-height: 44px; padding: 0 12px; font: inherit; font-size: .85rem; background: var(--card); color: var(--ink); }
+.hashtag-search small { display: block; color: var(--muted); line-height: 1.6; margin-top: 8px; font-size: .75rem; }
+@media(max-width:600px) {
+  .nearby-control { padding: 16px; }
+  .nearby-actions { gap: 8px; }
+  .nearby-actions .btn { flex: 1 1 100%; }
+  .nearby-actions label { margin-left: 0; }
+  #discoveryScope { flex: 1 1 100%; padding: 8px 0 12px; }
+  .discovery-views button { padding: 14px 16px; }
+  .national-page .media-player { min-height: 0; }
+}

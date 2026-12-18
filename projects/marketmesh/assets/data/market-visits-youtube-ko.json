@@ -1,0 +1,1052 @@
+{
+  "checkedAt": "2026-10-28",
+  "posts": [
+    {
+      "id": "youtube-88bZ-7BkKWo",
+      "platform": "youtube",
+      "videoId": "88bZ-7BkKWo",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "title": "[#놀면뭐하니?] 어묵🍢도 먹고~ 문방구🖍️도 가고~ 돈도 뜯기고💸~LP판💽도 보고~ 남대문시장 나들이 | #유재석 #김석훈 #이이경 MBC240113방송",
+      "author": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+      "source": "https://www.youtube.com/watch?v=88bZ-7BkKWo",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-01-18",
+      "matchEvidence": "The original title explicitly identifies 남대문시장, matching the Seoul Jung-gu record.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:33: Korean on-screen text reads “석훈아 미안한데 이것 좀”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "유재석·김석훈·이이경의 남대문시장 나들이",
+          "summary": "남대문시장에서 어묵을 먹고 문방구와 음반 가게 등을 둘러보는 MBC 방문 영상입니다."
+        },
+        "en": {
+          "title": "Yoo Jae-suk, Kim Seok-hoon and Lee Yi-kyung at Namdaemun",
+          "summary": "An MBC outing follows market snacks and stops at stationery and record shops."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "유재석",
+            "nameEn": "Yoo Jae-suk"
+          },
+          {
+            "name": "김석훈",
+            "nameEn": "Kim Seok-hoon"
+          },
+          {
+            "name": "이이경",
+            "nameEn": "Lee Yi-kyung"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=88bZ-7BkKWo",
+        "basis": "original-title",
+        "evidence": "The original MBC title names all three visitors and explicitly calls this a 남대문시장 outing."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D88bZ-7BkKWo&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+        "authorURL": "https://www.youtube.com/@MBC_officialchannel",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCiwQRG2sCcfjKkgxMEdJGPg"
+    },
+    {
+      "id": "youtube-2n2pcobA6DI",
+      "platform": "youtube",
+      "videoId": "2n2pcobA6DI",
+      "marketId": "kr-0330e4db4460ef82",
+      "title": "[님아 그 시장을 가오_곡성] “여기 진짜 제대로네요” 국물 한 입에 느껴지는 역대급 진한 맛",
+      "author": "백종원 PAIK JONG WON",
+      "source": "https://www.youtube.com/watch?v=2n2pcobA6DI",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-08-12",
+      "matchEvidence": "The creator description explicitly says 곡성에 있는 석곡 전통 시장, matching 석곡전통시장 in 곡성군; this is not an association based merely on the series title.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 02:32: Korean on-screen text reads “재래시장만이 가질 수 있는 독특한 감성”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "백종원의 곡성 석곡전통시장 방문",
+          "summary": "곡성 석곡전통시장을 둘러보고 콩국수를 먹으며 시장 이야기를 나눕니다."
+        },
+        "en": {
+          "title": "Paik Jong-won visits Seokgok Market",
+          "summary": "Paik explores Seokgok Traditional Market in Gokseong and visits for cold soybean noodles."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "백종원",
+            "nameEn": "Paik Jong-won"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=2n2pcobA6DI",
+        "basis": "original-description",
+        "evidence": "The original creator description names 백종원 in its hashtags and states that he has come to 석곡 전통 시장 in 곡성."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D2n2pcobA6DI&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "백종원 PAIK JONG WON",
+        "authorURL": "https://www.youtube.com/@paik_jongwon",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCyn-K7rZLXjGl7VXGweIlcA"
+    },
+    {
+      "id": "youtube-6T7fWf5EA0s",
+      "platform": "youtube",
+      "videoId": "6T7fWf5EA0s",
+      "marketId": "kr-af6138e980db1c11",
+      "title": "[sub] 성시경의 먹을텐데 l 경동시장 안동집, 김제식당",
+      "author": "성시경 SUNG SI KYUNG",
+      "source": "https://www.youtube.com/watch?v=6T7fWf5EA0s",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-10-23",
+      "matchEvidence": "The original description gives both shops at 서울 동대문구 고산자로36길 3 신관 지하1층, exactly the canonical 경동시장 address; adjacent Cheongnyangni markets are not substituted.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:32: Korean on-screen text reads “너무 좋아x2”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "성시경의 경동시장 안동집·김제식당 방문",
+          "summary": "경동시장 신관 지하의 안동집과 김제식당에서 음식을 맛보는 먹을텐데 편입니다."
+        },
+        "en": {
+          "title": "Sung Si-kyung at Andongjip and Gimje Sikdang",
+          "summary": "A food visit to two restaurants in the basement of Gyeongdong Market’s new building."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "성시경",
+            "nameEn": "Sung Si-kyung"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=6T7fWf5EA0s",
+        "basis": "original-title",
+        "evidence": "The original title names 성시경 and 경동시장 안동집, 김제식당."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6T7fWf5EA0s&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "성시경 SUNG SI KYUNG",
+        "authorURL": "https://www.youtube.com/@sungsikyung",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCl23-Cci_SMqyGXE1T_LYUg"
+    },
+    {
+      "id": "youtube-IUfQCYRP6b0",
+      "platform": "youtube",
+      "videoId": "IUfQCYRP6b0",
+      "marketId": "kr-edfc0705b867538d",
+      "title": "시장에서 한끼에 10000kcal 가능할까..?🤔 육거리시장 떡볶이 칼국수 만두 닭강정 길거리음식 먹방",
+      "author": "tzuyang쯔양",
+      "source": "https://www.youtube.com/watch?v=IUfQCYRP6b0",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-09",
+      "matchEvidence": "The original title explicitly names 육거리시장, the distinctive short name of the canonical 육거리종합시장 in 청주시. No other 육거리 market is present in the two canonical data files.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 01:30: Korean on-screen text reads “제가 잠깐 나왔습니다”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "쯔양의 청주 육거리시장 먹거리 방문",
+          "summary": "육거리시장에서 떡볶이·칼국수·만두·닭강정 등 먹거리를 찾아가는 방문 영상입니다. 식품의약품안전처 제작 지원이 공개되어 있습니다."
+        },
+        "en": {
+          "title": "Tzuyang explores Yukgeori Market",
+          "summary": "A Yukgeori Market food visit covering tteokbokki, noodles, dumplings and chicken. The creator discloses production support from Korea’s food safety ministry."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "쯔양",
+            "nameEn": "Tzuyang"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=IUfQCYRP6b0",
+        "basis": "original-description",
+        "evidence": "The original publisher is tzuyang쯔양, confirmed by watch-page channelId and YouTube oEmbed; the creator description self-identifies 쯔양 through 쯔양의 식품몰 and 쯔양의 의류몰. This is a visit on her own original channel, not identity inferred from appearance."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DIUfQCYRP6b0&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "tzuyang쯔양",
+        "authorURL": "https://www.youtube.com/@tzuyang6145",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCfpaSruWW3S4dibonKXENjA"
+    },
+    {
+      "id": "youtube-eU0b0BgrfsE",
+      "platform": "youtube",
+      "videoId": "eU0b0BgrfsE",
+      "marketId": "kr-3847640c11652321",
+      "title": "풍자 광장시장 모든 맛집 먹방 | 또간집 EP.3",
+      "author": "스튜디오 수제",
+      "source": "https://www.youtube.com/watch?v=eU0b0BgrfsE",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-05-20",
+      "matchEvidence": "Original title and creator description explicitly name 광장시장. The playing frame also shows the market entrance; this matches the Jongno-gu record.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:30: Korean on-screen text reads “생각 못했는데 감사합니다”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "풍자의 광장시장 먹거리 방문",
+          "summary": "또간집 3화에서 풍자가 광장시장의 시장 음식을 맛봅니다."
+        },
+        "en": {
+          "title": "Pungja explores Gwangjang Market",
+          "summary": "Episode 3 of Ttoganjip follows Pungja trying food at Gwangjang Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "풍자",
+            "nameEn": "Pungja"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=eU0b0BgrfsE",
+        "basis": "original-title",
+        "evidence": "The original Studio Suze title explicitly names 풍자 and 광장시장; the creator description also names the visitor."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DeU0b0BgrfsE&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "스튜디오 수제",
+        "authorURL": "https://www.youtube.com/@STUDIO_SUZE",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UC4ZA57iJrf73bJlApKFeLRw"
+    },
+    {
+      "id": "youtube-AmglRFeyyTE",
+      "platform": "youtube",
+      "videoId": "AmglRFeyyTE",
+      "marketId": "kr-063301c6f671b50e",
+      "title": "[#나혼자산다] ✌안녕하세요 인.왕시장 인.싸입니다~✌ 가는 곳마다 인기 폭발 김대호 | #김대호 #인왕시장 #인왕산 MBC230721방송",
+      "author": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+      "source": "https://www.youtube.com/watch?v=AmglRFeyyTE",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-07-25",
+      "matchEvidence": "The original MBC title explicitly identifies 인왕시장 and 인왕산, matching the Inwang Market record in Seoul Seodaemun-gu.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:30: Korean on-screen text reads “가파른 계단에서 전력 질주”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "김대호의 인왕시장 나들이",
+          "summary": "나 혼자 산다에서 김대호가 동네 인왕시장을 찾는 방문 기록입니다."
+        },
+        "en": {
+          "title": "Kim Dae-ho visits Inwang Market",
+          "summary": "An I Live Alone segment follows Kim Dae-ho’s neighborhood visit to Inwang Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "김대호",
+            "nameEn": "Kim Dae-ho"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=AmglRFeyyTE",
+        "basis": "original-title",
+        "evidence": "The original MBC title names 김대호 and 인왕시장."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DAmglRFeyyTE&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+        "authorURL": "https://www.youtube.com/@MBC_officialchannel",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCiwQRG2sCcfjKkgxMEdJGPg"
+    },
+    {
+      "id": "youtube-kXoJ1WQ3Zzw",
+      "platform": "youtube",
+      "videoId": "kXoJ1WQ3Zzw",
+      "marketId": "kr-9af0cdffe6692993",
+      "title": "[#나혼자산다] 목포 종합 수산시장, 소갈비 수육 무침, 콩물까지 정복했는데도 아직 🌞아점🌞인 건에 대하여. | #전현무 #박나래 #이장우 #팜유 MBC230623방송",
+      "author": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+      "source": "https://www.youtube.com/watch?v=kXoJ1WQ3Zzw",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-06-26",
+      "matchEvidence": "Original title explicitly names 목포 종합 수산시장, matching 목포종합수산시장 on 해안로 in 목포시. The episode also includes non-market meals; those stops are not assigned to the market as vendors.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:30: Korean on-screen text reads “소갈비·비빔국수”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "전현무·박나래·이장우의 목포종합수산시장 방문",
+          "summary": "팜유 세 사람의 목포 먹거리 여정 중 종합수산시장 방문을 포함한 MBC 영상입니다. 시장 밖 식사 장면도 함께 담겨 있습니다."
+        },
+        "en": {
+          "title": "Jun Hyun-moo, Park Na-rae and Lee Jang-woo in Mokpo",
+          "summary": "An MBC food outing includes Mokpo General Fish Market alongside other dining stops in the city."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "전현무",
+            "nameEn": "Jun Hyun-moo"
+          },
+          {
+            "name": "박나래",
+            "nameEn": "Park Na-rae"
+          },
+          {
+            "name": "이장우",
+            "nameEn": "Lee Jang-woo"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=kXoJ1WQ3Zzw",
+        "basis": "original-title",
+        "evidence": "The original MBC title names 전현무, 박나래 and 이장우 and explicitly includes 목포 종합 수산시장 among their stops."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DkXoJ1WQ3Zzw&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "엠뚜루마뚜루 : MBC 공식 종합 채널",
+        "authorURL": "https://www.youtube.com/@MBC_officialchannel",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCiwQRG2sCcfjKkgxMEdJGPg"
+    },
+    {
+      "id": "youtube-2K1vdTeHZRw",
+      "platform": "youtube",
+      "videoId": "2K1vdTeHZRw",
+      "marketId": "kr-1ce08e352957eaf6",
+      "title": "하루에 10끼 가능? 망원시장이니까 가능! 추억의 칼국수부터 고추튀김❤까지~ [꼬시장💕/ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=2K1vdTeHZRw",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-10-20",
+      "matchEvidence": "The original title and description explicitly identify 망원시장; the distinct 망원동월드컵시장 record is not used.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:32: Korean on-screen text reads “그렇게 하는 거잖아요”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 망원시장 먹거리 순회",
+          "summary": "망원시장에서 칼국수와 고추튀김 등 여러 먹거리를 찾아다니는 꼬시장 편입니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il at Mangwon",
+          "summary": "A Kko Market visit sampling kalguksu, stuffed fried peppers and other market foods."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=2K1vdTeHZRw",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천 and 이원일 with 망원시장 and describes their market eating tour."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D2K1vdTeHZRw&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-8BrSRaK71Zo",
+      "platform": "youtube",
+      "videoId": "8BrSRaK71Zo",
+      "marketId": "kr-3847640c11652321",
+      "title": "SUB) 종로 광장시장 털러온 히밥이 \"제가 다 먹어드릴게요\" 이모님들 반응잌ㅋㅋㅋㅋ korean mukbang eating show 히밥",
+      "author": "히밥heebab",
+      "source": "https://www.youtube.com/watch?v=8BrSRaK71Zo",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2021-05-06",
+      "matchEvidence": "The original title states 종로 광장시장, exactly matching 광장시장 in 종로구.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:37: Korean on-screen text reads “매니저님이 무슨”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "히밥의 종로 광장시장 먹방",
+          "summary": "히밥의 원본 채널에서 광장시장을 돌아보며 시장 음식을 먹는 영상입니다."
+        },
+        "en": {
+          "title": "Heebab’s Gwangjang Market food visit",
+          "summary": "Heebab’s original video follows a food visit to Gwangjang Market in Jongno."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "히밥",
+            "nameEn": "Heebab"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=8BrSRaK71Zo",
+        "basis": "original-title",
+        "evidence": "The original title explicitly names 히밥 visiting 종로 광장시장; YouTube oEmbed identifies the original 히밥heebab publisher."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8BrSRaK71Zo&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "히밥heebab",
+        "authorURL": "https://www.youtube.com/@heebab",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCA6KBBX8cLwYZNepxlE_7SA"
+    },
+    {
+      "id": "youtube-D8vj6tzb4tM",
+      "platform": "youtube",
+      "videoId": "D8vj6tzb4tM",
+      "marketId": "kr-1ce08e352957eaf6",
+      "title": "망원동(X) 맛원동(O)이라고 부를래요😆 | 망원동•망원시장•길거리음식",
+      "author": "박영탁",
+      "source": "https://www.youtube.com/watch?v=D8vj6tzb4tM",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-02",
+      "matchEvidence": "The original title names 망원시장 and the first-person description explicitly describes visiting that market. Association is to 망원시장, not the separate 망원동월드컵시장; the video also includes neighborhood stops.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at around 00:30: Korean on-screen text reads “만 원에 가방 득템”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "영탁의 망원동·망원시장 산책",
+          "summary": "영탁의 원본 채널에서 망원동 골목과 망원시장 먹거리를 둘러보는 방문기입니다."
+        },
+        "en": {
+          "title": "Young Tak visits Mangwon Market",
+          "summary": "Young Tak’s original channel follows food and alley stops around Mangwon-dong and Mangwon Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "영탁",
+            "nameEn": "Young Tak"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=D8vj6tzb4tM",
+        "basis": "original-description",
+        "evidence": "The original creator description names 영탁 in its hashtags and says he walked Mangwon’s alleys and captured 망원시장; the original publisher is 박영탁."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DD8vj6tzb4tM&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "박영탁",
+        "authorURL": "https://www.youtube.com/@ytakkkkk",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UC64an3odo04jj5-WJfeSZjw"
+    },
+    {
+      "id": "youtube-sFx-bv_2lD4",
+      "platform": "youtube",
+      "videoId": "sFx-bv_2lD4",
+      "marketId": "kr-af6138e980db1c11",
+      "title": "팜유왕자 은퇴하고 마켓프린스로 복귀한 이장우(ft. 수육, 칼국수, 전요리, 옛날통닭, 떡볶이, 튀김, 회)",
+      "author": "살찐삼촌 이장우",
+      "source": "https://www.youtube.com/watch?v=sFx-bv_2lD4",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-08",
+      "matchEvidence": "The creator description explicitly identifies 경동시장, and the visit footage includes the hand-cut noodle meal around 05:00. This is an episode-level market association, not a claim that every featured vendor belongs to the same canonical market.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 05:00: Korean on-screen text reads “얼갈이배추와 국수만으로 담백하게 끓여낸 손국시”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "이장우의 경동시장 먹거리 방문",
+          "summary": "이장우가 경동시장 먹거리를 찾아가는 원본 채널 영상입니다. 제작물에 미닉스 협업 안내가 포함되어 있습니다."
+        },
+        "en": {
+          "title": "Lee Jang-woo explores Gyeongdong Market",
+          "summary": "Lee Jang-woo’s original market-food visit includes a disclosed Minix collaboration."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "이장우",
+            "nameEn": "Lee Jang-woo"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=sFx-bv_2lD4",
+        "basis": "original-title",
+        "evidence": "The original title names 이장우 and the creator description explicitly names 경동시장 with the creator’s own name."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsFx-bv_2lD4&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "살찐삼촌 이장우",
+        "authorURL": "https://www.youtube.com/@zzin_uncle",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UC5MZs2casDzHQp--if0etzA"
+    },
+    {
+      "id": "youtube-HzzE6BxCuFQ",
+      "platform": "youtube",
+      "videoId": "HzzE6BxCuFQ",
+      "marketId": "kr-76497350320a4966",
+      "title": "홍석천! 부천자유시장에서 👑금목걸이 FLEX 🚆기찻길 찐노포 감성 숯불 갈비! (🍙이원일 최애 간식 레시피 대공개!!!) [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=HzzE6BxCuFQ",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-11-10",
+      "matchEvidence": "Original title and description explicitly say 부천자유시장, matching the 부천시 자유로 record rather than other cities’ 자유시장 records.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 01:02: Korean on-screen text reads “청과물 시장으로 시작했다가”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 부천자유시장 방문",
+          "summary": "부천자유시장에서 국수와 시장 간식 등을 맛보는 꼬시장 방문기입니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il at Bucheon Jayu",
+          "summary": "A Kko Market food visit to Bucheon Jayu Market, including noodles and market snacks."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=HzzE6BxCuFQ",
+        "basis": "original-title",
+        "evidence": "The original title explicitly names 홍석천 and 이원일 at 부천자유시장; the creator description names both again."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHzzE6BxCuFQ&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-xGzUPV1lqNw",
+      "platform": "youtube",
+      "videoId": "xGzUPV1lqNw",
+      "marketId": "kr-4fbcea9988d9c27c",
+      "title": "대한민국 최대 규모 남대문 시장에서 눈에 보이는 거 입에 다 넣었습니다 | 또간집 EP.86",
+      "author": "스튜디오 수제",
+      "source": "https://www.youtube.com/watch?v=xGzUPV1lqNw",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-10",
+      "matchEvidence": "The original title and description explicitly name 남대문 시장, matching the Seoul Jung-gu record. Claims of market size in the original title are retained verbatim but not independently endorsed.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at around 00:30: Korean on-screen text reads “제대로 황금 연휴였던 이번 추석”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "풍자의 남대문시장 방문",
+          "summary": "또간집 86화에서 풍자가 남대문시장 길거리 음식과 식당들을 둘러봅니다."
+        },
+        "en": {
+          "title": "Pungja’s Namdaemun Market visit",
+          "summary": "Episode 86 of Ttoganjip visits street-food stalls and restaurants around Namdaemun Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "풍자",
+            "nameEn": "Pungja"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=xGzUPV1lqNw",
+        "basis": "original-description",
+        "evidence": "The original creator description explicitly names 풍자 and says this episode tours 남대문 시장, with street food and market restaurants."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxGzUPV1lqNw&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "스튜디오 수제",
+        "authorURL": "https://www.youtube.com/@STUDIO_SUZE",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UC4ZA57iJrf73bJlApKFeLRw"
+    },
+    {
+      "id": "youtube-UhlyCAVklLE",
+      "platform": "youtube",
+      "videoId": "UhlyCAVklLE",
+      "marketId": "kr-af6138e980db1c11",
+      "title": "[sub] 성시경의 먹을텐데 l 경동시장 권영수 대가전골",
+      "author": "성시경 SUNG SI KYUNG",
+      "source": "https://www.youtube.com/watch?v=UhlyCAVklLE",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-01-15",
+      "matchEvidence": "The original description gives 서울 동대문구 고산자로36길 3 본관1층 10057호, exactly the canonical 경동시장 address; this is not a nearby Cheongnyangni market.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 01:02: Korean on-screen text reads “곱창”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "성시경의 경동시장 권영수 대가전골 방문",
+          "summary": "경동시장 본관의 권영수 대가전골을 방문한 먹을텐데 편입니다."
+        },
+        "en": {
+          "title": "Sung Si-kyung at Kwon Young-soo Daega Jeongol",
+          "summary": "A visit to a hotpot restaurant in Gyeongdong Market’s main building."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "성시경",
+            "nameEn": "Sung Si-kyung"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=UhlyCAVklLE",
+        "basis": "original-title",
+        "evidence": "The original title names 성시경 and 경동시장 권영수 대가전골."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUhlyCAVklLE&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "성시경 SUNG SI KYUNG",
+        "authorURL": "https://www.youtube.com/@sungsikyung",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCl23-Cci_SMqyGXE1T_LYUg"
+    },
+    {
+      "id": "youtube-Jg6ynS-a4Ao",
+      "platform": "youtube",
+      "videoId": "Jg6ynS-a4Ao",
+      "marketId": "kr-ef87142191886310",
+      "title": "독립문영천시장 이번에는 꼭 다 먹을 거야!! 최초로 시장 다시 꼬시기 ❤ (떡볶이, 김밥, 쌀국수, 꽈배기, 짜조, 분짜) [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=Jg6ynS-a4Ao",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-06",
+      "matchEvidence": "The original title and description explicitly say 독립문영천시장 / 독립문 영천시장. Dongnimmun disambiguates Seoul’s 영천시장 in Seodaemun-gu from 영천공설시장 in Gyeongsangbuk-do.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:30: Korean on-screen text reads “댓글에 여기 쌀국수집 안 갔다고”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 영천시장 재방문",
+          "summary": "독립문 영천시장을 다시 찾아 떡볶이·김밥·쌀국수 등 먹거리를 둘러봅니다."
+        },
+        "en": {
+          "title": "A return visit to Yeongcheon Market",
+          "summary": "Hong Seok-cheon and Lee Won-il return to Yeongcheon Market near Dongnimmun for snacks and meals."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=Jg6ynS-a4Ao",
+        "basis": "original-description",
+        "evidence": "The original creator description explicitly names 홍석천, 이원일 and 독립문영천시장, and describes a repeat visit."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJg6ynS-a4Ao&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-IgQrNVrsQU4",
+      "platform": "youtube",
+      "videoId": "IgQrNVrsQU4",
+      "marketId": "kr-0c17d4e326cf7fb9",
+      "title": "광명시장에 꼬심 당했ㄷr💋 이렇게 저렴한데 광명시장 안 올 거야~?!! 💕 (짜장면 짬뽕 탕수육 칼제비 떡볶이 닭강정 국화빵 벌꿀아이스크림 코코넛) [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=IgQrNVrsQU4",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-02",
+      "matchEvidence": "Original title and description explicitly name 광명시장, the main 광명전통시장 record. The separately named 광명새마을시장 is not used.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:32: Korean on-screen text reads “칼국수는 얼마야?”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 광명전통시장 방문",
+          "summary": "광명시장에서 칼제비와 분식 등 여러 시장 음식을 맛보는 꼬시장 편입니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il in Gwangmyeong",
+          "summary": "A Kko Market food visit around Gwangmyeong Traditional Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=IgQrNVrsQU4",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천 and 이원일 with 광명시장 and describes eating around the market."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DIgQrNVrsQU4&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-FilYu5YL2KY",
+      "platform": "youtube",
+      "videoId": "FilYu5YL2KY",
+      "marketId": "kr-52700c5e53ec647e",
+      "title": "폭염 극복은 폭식으로🔥 아현시장 맛집 대방출",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=FilYu5YL2KY",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-21",
+      "matchEvidence": "The original title and description explicitly identify 아현시장, matching the Seoul Mapo-gu record on 굴레방로7길.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:31: Korean on-screen text reads “진정한 숨은 맛집이다”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 아현시장 방문",
+          "summary": "아현시장의 호떡·만두 등 시장 먹거리를 찾아가는 방문 영상입니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il at Ahyeon",
+          "summary": "A visit exploring Ahyeon Market’s food shops, including hotteok and dumplings."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=FilYu5YL2KY",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천, 이원일 and 아현시장 and describes visiting its food shops."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DFilYu5YL2KY&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-RmgvYhW9PNI",
+      "platform": "youtube",
+      "videoId": "RmgvYhW9PNI",
+      "marketId": "kr-c3650ab71633b636",
+      "title": "새해는 통인시장에서 시작~😁기름떡볶이는 기본~ 꼭 들러야하는 빵집🍞부터 한식 한상까지~ 시장을 꼬시장❤ [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=RmgvYhW9PNI",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-02",
+      "matchEvidence": "Original title and description explicitly name 통인시장 and 종로, matching Tongin Market in Seoul Jongno-gu. Nearby bakery stops remain part of the episode, not verified market-vendor records.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 02:02: Korean on-screen text reads “벌써 다 먹고 디저트로 가는 거예요?”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 통인시장 새해 방문",
+          "summary": "통인시장에서 기름떡볶이와 한식 등 먹거리를 살펴보는 새해 방문기입니다."
+        },
+        "en": {
+          "title": "A New Year visit to Tongin Market",
+          "summary": "Hong Seok-cheon and Lee Won-il explore Tongin Market food, including oil-fried tteokbokki and Korean meals."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=RmgvYhW9PNI",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천 and 이원일 alongside 통인시장, and describes their New Year visit."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DRmgvYhW9PNI&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-6e2qb_9w4TE",
+      "platform": "youtube",
+      "videoId": "6e2qb_9w4TE",
+      "marketId": "kr-9a24bfb3ce7c8966",
+      "title": "Since 1939) 끝없는 맛집들로 꽉❕꽉❕ 채워진 노원구 공릉동 👹도깨비시장 (꽈배기, 육개장, 닭발) [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=6e2qb_9w4TE",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-25",
+      "matchEvidence": "The original title specifies 노원구 공릉동 도깨비시장, exactly distinguishing 공릉동도깨비시장 from 방학동 and other Dokkaebi markets.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:32: Korean on-screen text reads “저희 매니저가”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 공릉동도깨비시장 방문",
+          "summary": "노원구 공릉동도깨비시장에서 꽈배기·육개장·닭발 등 먹거리를 찾습니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il in Gongneung",
+          "summary": "A food visit to Gongneung-dong Dokkaebi Market in Nowon-gu."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=6e2qb_9w4TE",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천 and 이원일 and explicitly locates their visit at 공릉동 도깨비시장."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6e2qb_9w4TE&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    },
+    {
+      "id": "youtube-B3FqooRZZMc",
+      "platform": "youtube",
+      "videoId": "B3FqooRZZMc",
+      "marketId": "kr-9d7d1f40d7d2c892",
+      "title": "금남시장 맛집! 남들 한 곳 갈 때 우리는 전부 다 간다!!! (냉면, 칼국수, 보쌈) [ENG]",
+      "author": "홍석천이원일",
+      "source": "https://www.youtube.com/watch?v=B3FqooRZZMc",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-11",
+      "matchEvidence": "The original title and description identify 금남시장. The inspected 00:32 frame shows the 금남시장 entrance sign, corroborating the canonical Seongdong-gu market.",
+      "language": "ko",
+      "languageBasis": "on-screen",
+      "languageEvidence": "Original YouTube watch-player footage inspected publicly at 00:32: Korean on-screen text reads “이름이 형이랑 안 어울리게”. This is text in the video frame, not a title/description inference. The original player metadata also exposes a Korean caption track; a transcript was not retrieved.",
+      "languageNeutral": false,
+      "translations": {
+        "ko": {
+          "title": "홍석천·이원일의 금남시장 방문",
+          "summary": "금남시장의 냉면·칼국수·보쌈 등 먹거리를 둘러보는 방문기입니다."
+        },
+        "en": {
+          "title": "Hong Seok-cheon and Lee Won-il at Geumnam",
+          "summary": "A visit exploring noodles and bossam at Geumnam Market."
+        }
+      },
+      "featuredVisit": {
+        "people": [
+          {
+            "name": "홍석천",
+            "nameEn": "Hong Seok-cheon"
+          },
+          {
+            "name": "이원일",
+            "nameEn": "Lee Won-il"
+          }
+        ],
+        "evidenceURL": "https://www.youtube.com/watch?v=B3FqooRZZMc",
+        "basis": "original-description",
+        "evidence": "The original creator description names 홍석천 and 이원일 and says they visited 금남시장 food shops."
+      },
+      "sourceAccess": "original-page-metadata",
+      "embedStatus": "available-at-check",
+      "embedEvidence": "Original watch-page player metadata returned status OK and playableInEmbed=true. Official YouTube oEmbed returned video metadata and a matching original author. Watch-page footage was visually inspected; availability in every website/browser/region is not guaranteed.",
+      "oEmbed": {
+        "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DB3FqooRZZMc&format=json",
+        "providerName": "YouTube",
+        "type": "video",
+        "authorName": "홍석천이원일",
+        "authorURL": "https://www.youtube.com/@gaypig1111",
+        "checkedAt": "2026-10-28"
+      },
+      "originalChannelId": "UCIP3hSJruPL4dIi95lsuCZA"
+    }
+  ],
+  "links": [],
+  "overrides": [],
+  "coverage": {
+    "scope": "Korean YouTube original-channel traditional-market visits; editorial featured-person selection, not a popularity ranking.",
+    "featuredPosts": 20,
+    "ordinaryPosts": 0,
+    "markets": 15,
+    "namedPeople": 15,
+    "languageVerification": "All posts use directly observed Korean on-screen video text. No creator-name/title-only language inference and no claimed retrieved transcripts.",
+    "playbackVerification": "All selected original watch pages returned OK and playableInEmbed=true; all official oEmbed authors matched. Original watch-page video frames were inspected. Site iframe playback was not exhaustively tested; a direct standalone embed URL produced a player-configuration error in the research browser.",
+    "selection": "Established visitors named in the original title/description, with original-channel attribution for the self-published Tzuyang visit. No face identification, views, likes, recommendation claims, or numeric popularity scores.",
+    "limitations": [
+      "Bounded selection, not an exhaustive Korean YouTube census.",
+      "Some episodes include nearby shops or non-market meals; no individual vendor membership is inferred from episode association.",
+      "Original publication dates use watch-page publishDate converted to Asia/Seoul, not broadcast dates in titles.",
+      "Excluded videos with embedding disabled, existing duplicate IDs, missing canonical markets, or unresolved multi-market associations.",
+      "English translations describe Korean footage; they do not assert English audio or English playback eligibility."
+    ]
+  }
+}
