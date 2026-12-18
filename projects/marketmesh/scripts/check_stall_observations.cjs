@@ -90,11 +90,14 @@ claim('orphan name evidence',false,e=>{e.prices[0].nameEvidenceText='사과';});
   assert.equal(records.vendors.length,1,'Reuse exact identities');
   assert.deepEqual(Array.from(vendor.products),['과일','사과']);
   const prices=app.stallObservations.prices(vendor);
-  assert(prices.includes('5,000') && prices.includes('Selling unit unconfirmed'));
+  assert(prices.includes('₩5,000') && !prices.includes('Selling unit unconfirmed'));
   assert(!prices.includes('1kg') && !prices.includes('In stock'));
-  assert(prices.includes('2026-11-02') && prices.includes('Confirm current prices'));
-  for(const [lang,label] of [['ko','판매 단위 미확인'],['en','Selling unit unconfirmed'],['ja','販売単位未確認'],['zh','销售单位未确认']]) {
+  assert(prices.includes('Nov 2026 prices') && !prices.includes('On the sign'));
+  for(const [lang,label] of [['ko','2026년 11월 가격'],['en','Nov 2026 prices'],['ja','2026年11月の価格'],['zh','2026年11月价格']]) {
     app.i18n.lang=lang;assert(app.stallObservations.prices(vendor).includes(label));
+    const ui = app.stallObservations.gallery(vendor)+app.stallObservations.prices(vendor)+app.stallObservations.teaser(vendor);
+    assert(!/Photographed|photo analysis|촬영일|撮影日|拍摄于|미확인|未確認|unconfirmed|未确认|<time|15:00/.test(ui));
+    assert(ui.includes('Test fixture'), 'Credit external images');
   }
   app.i18n.lang='en';
   const changed={...vendor,name:'Another stall'};
@@ -116,7 +119,7 @@ claim('orphan name evidence',false,e=>{e.prices[0].nameEvidenceText='사과';});
     assert(app.stallObservations.valid(stall),stall.name);assert(!identities.has(stall.vendorId));identities.add(stall.vendorId);
     for(const photo of stall.photos){assert(fs.existsSync(path.join(root,photo.url)));if(photo.fullUrl)assert(fs.existsSync(path.join(root,photo.fullUrl)));}
   }
-  console.log('PASS: '+claims.length+' shared claim cases, Python -O gates, privacy overwrite protection and dry-run, local privacy gallery links, canonical identity, lazy retry, mixed dates, phone evidence, unchanged existing phones, 4 unit labels, and '+actual.stalls.length+' published stalls.');
+  console.log('PASS: '+claims.length+' shared claim cases, Python -O gates, privacy overwrite protection and dry-run, local privacy gallery links, canonical identity, lazy retry, mixed dates, phone evidence, unchanged existing phones, price month in four languages, and '+actual.stalls.length+' published stalls.');
 })().catch(e=>{console.error(e);process.exitCode=1});
 
 async function testSpecificProductNames() {
@@ -135,24 +138,25 @@ async function testSpecificProductNames() {
   await app.stallObservations.attach(records,{schemaVersion:1,stalls:[entry]});
   for(const query of ['사과','시나노골드','시나노 골드','시나노골드 사과','apple','りんご','苹果'])assert.deepEqual(select(query),[vendor.id],query+' finds the enriched shop');
   assert.deepEqual(select('감홍'),[],'Do not assign another variety');
-  assert(app.stallObservations.prices(vendor).includes('<h3>시나노 골드</h3>'));
-  assert(app.stallObservations.prices(vendor).includes('class="observed-price-category">사과</p>'));
+  assert(app.stallObservations.prices(vendor).includes('class="observed-price-unit">시나노 골드</span>'));
+  assert(app.stallObservations.prices(vendor).includes('<h3>사과</h3>'));
   assert(vendor.products.includes('사과'),'Keep the broad product category');
-  app.i18n.lang='en';assert(app.stallObservations.prices(vendor).includes('class="observed-price-category">Apple</p>'));
+  app.i18n.lang='en';assert(app.stallObservations.prices(vendor).includes('<h3>Apple</h3>'));
   assert(app.marketProfiles.searchText(vendor).includes('시나노 골드'),'Market/shop searches use the same alias');
 }
 
 async function testDatesAndPhone() {
   const entry=structuredClone(fixture);
-  entry.photos.push({...entry.photos[0],id:'p2',capturedAt:'2026-11-03T15:00:00'});
+  entry.photos.push({...entry.photos[0],id:'p2',capturedAt:'2026-12-03T15:00:00'});
   entry.prices[0].photoId='p2';
   const vendor={id:entry.vendorId,marketId:entry.marketId,name:entry.name,products:[],phone:'02-9999-8888'};
   const records={vendors:[vendor],byId:{[entry.marketId]:{id:entry.marketId}}};
   async function render() {await app.stallObservations.attach(records,{schemaVersion:1,stalls:[entry]});return app.stallObservations.prices(vendor);}
-  let html=await render();assert(!html.includes('2026-11-02'),'Unreferenced first photo must not date a price');assert(html.includes('<time datetime="2026-11-03'));
+  let html=await render();assert(!html.includes('2026-11-02'),'Unreferenced first photo must not date a price');assert(html.includes('Dec 2026 prices') && !html.includes('Nov 2026'));
   entry.prices.push({...entry.prices[0],photoId:'p1'});html=await render();
-  assert(html.includes('Capture dates vary')&&html.includes('2026-11-02')&&html.includes('2026-11-03'));
-  entry.photos[1].capturedAt=null;html=await render();assert(html.includes('Capture date unknown')&&html.includes('Capture dates vary'));
+  assert(html.includes('Guide prices') && !html.includes('Dec 2026') && !html.includes('2026-11-02'));
+  assert.equal(html.split('₩5,000').length,2,'One row per distinct offer');
+  entry.photos[1].capturedAt=null;html=await render();assert(html.includes('Guide prices') && !html.includes('Capture date unknown'));
   entry.phone='02-1234-5678';entry.phoneEvidence=[{photoId:'p1',text:'02-1234-5678',reason:'Shop sign'}];
   await render();app.stallObservations.reconcile(records);app.stallObservations.reconcile(records);
   assert.equal(vendor.phone,'02-9999-8888');assert.equal(records.stallObservations.length,1);assert.deepEqual(Array.from(vendor.products),['사과']);

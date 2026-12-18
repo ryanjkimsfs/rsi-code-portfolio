@@ -77,21 +77,22 @@
     card: function (vendor, market) {
       var entry = app.shopPhotography.get(vendor);
       if (!entry || !market || market.id !== entry.marketId) return '';
-      var english = app.i18n && app.i18n.lang === 'en';
-      var translated = entry.translations && entry.translations.en;
-      var summary = english && translated ? translated.summary : entry.summary;
+      var lang = app.i18n && app.i18n.lang || 'ko';
+      var translated = entry.translations && entry.translations[lang];
+      var summary = translated ? translated.summary : entry.summary;
+      var details = { ko: '가게 보기', en: 'Shop details', ja: '店舗を見る', zh: '查看店铺' }[lang];
+      var credit = { ko: '사진', en: 'Photo', ja: '写真', zh: '照片' }[lang];
       var href = 'shop.html?s=' + encodeURIComponent(entry.vendorId);
       var image = entry.image;
+      var alt = entry.observation ? entry.name : image.alt;
       return '<article class="shop-photo-card" data-vendor-id="' + escape(entry.vendorId) + '">' +
-        '<a class="shop-photo-card__photo" href="' + href + '"><img src="' + escape(image.url) + '" alt="' + escape(image.alt) + '" title="' + escape(image.title) + '" width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' +
-        '<div class="shop-photo-card__body">' + (entry.observation ? '<p class="shop-photo-card__capture">' + escape(app.stallObservations.date(image)) + '</p>' : '') + '<h3 class="shop-photo-card__name"><a href="' + href + '">' + escape(entry.name) + '</a></h3>' +
+        '<a class="shop-photo-card__photo" href="' + href + '"><img src="' + escape(image.url) + '" alt="' + escape(alt) + '" width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' +
+        '<div class="shop-photo-card__body"><h3 class="shop-photo-card__name"><a href="' + href + '">' + escape(entry.name) + '</a></h3>' +
         '<p class="shop-photo-card__market">' + (app.national && app.national.regionTone && market.province ? '<span class="region-tag" data-tone="' + app.national.regionTone(market.province) + '">' + escape(app.national.regionShort(market.province)) + '</span>' : '') + escape(market.name) + '</p>' +
-        '<p class="shop-photo-card__goods">' + escape(summary || (english ? 'The source does not specify goods or a menu.' : '출처에 취급품목·메뉴가 명시되어 있지 않습니다.')) + '</p>' +
-        '<a class="shop-photo-card__detail" href="' + href + '" aria-label="' + escape((english ? 'Shop details: ' : '점포 상세: ') + entry.name) + '">' + (english ? 'Shop details' : '점포 상세') + '</a>' +
-        '<p class="shop-photo-card__credit"><a href="' + escape(image.source) + '" target="_blank" rel="noopener noreferrer">' + escape((english ? 'Photo source: ' : '사진 출처: ') + image.credit) + '</a></p>' +
-        '<ul class="shop-photo-card__sources">' + entry.sources.map(function (source) {
-          return '<li><a href="' + escape(source.url) + '" target="_blank" rel="noopener noreferrer">' + escape(source.title) + '</a></li>';
-        }).join('') + '</ul></div></article>';
+        (summary ? '<p class="shop-photo-card__goods">' + escape(summary) + '</p>' : '') +
+        '<a class="shop-photo-card__detail" href="' + href + '" aria-label="' + escape(details + ' · ' + entry.name) + '">' + details + '</a>' +
+        (https(image.source) ? '<p class="shop-photo-card__credit"><a href="' + escape(image.source) + '" target="_blank" rel="noopener noreferrer">' + escape(credit + ' · ' + image.credit) + '</a></p>' : '') +
+        '</div></article>';
     }
   };
 })();

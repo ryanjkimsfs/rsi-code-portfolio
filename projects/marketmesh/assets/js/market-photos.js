@@ -2,7 +2,7 @@
   'use strict';
   var app = window.MM;
   var photos = {
-    'kr-2c8996b19cecae92': { url: 'assets/img/markets/cheongnyangni-overview-private.webp', alt: '청량리청과물시장 내부 전경 · 2018년', credit: '동대문구청 · 동대문구 기억여행 · 2018 · 얼굴 흐림 처리: MarketMesh', source: 'https://memory.ddm.go.kr/files/show/366', overviewOnly: true },
+    'kr-2c8996b19cecae92': { url: 'assets/img/markets/cheongnyangni-overview-private.webp', alt: '청량리청과물시장 내부 전경 · 2018년', credit: '동대문구청 · 동대문구 기억여행 · 2018', source: 'https://memory.ddm.go.kr/files/show/366', overviewOnly: true },
     'kr-4fbcea9988d9c27c': { url: 'assets/img/markets/namdaemun.jpg', alt: '남대문시장 골목, 2013년', credit: 'Adbar · CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg' },
     'kr-3847640c11652321': { url: 'assets/img/markets/gwangjang.jpg', alt: '광장시장 내부, 2015년', credit: 'Jocelyndurrey · CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Gwangjangmarket_inside.jpg' }
   };
@@ -59,21 +59,25 @@
     function show() {
       var photo = items[index];
       frame.classList.remove('is-unavailable'); original.hidden = false; error.hidden = true;
-      original.href = photo.url;
+      original.href = photo.privacy ? photo.source : photo.url;
       original.setAttribute('aria-label', text('사진 크게 보기: ', 'Open full-size photo: ') + photo.label);
       var image = document.createElement('img');
-      image.alt = photo.alt; image.width = 640; image.height = 400;
+      image.alt = photo.privacy ? photo.label : photo.alt; image.width = 640; image.height = 400;
       image.decoding = 'async'; image.referrerPolicy = 'no-referrer';
       image.onerror = function () {
         if (image.parentNode !== original) return;
         original.hidden = true; frame.classList.add('is-unavailable'); error.hidden = false;
-        error.textContent = text('사진을 불러올 수 없습니다. 아래 출처에서 확인해주세요.', 'This photo could not load. You can open its source below.');
+        error.textContent = safeURL(photo.source)
+          ? text('사진을 불러올 수 없습니다. 아래 출처에서 확인해주세요.', 'This photo could not load. You can open its source below.')
+          : ({ ko: '사진을 불러올 수 없습니다.', en: 'Photo unavailable.', ja: '写真を読み込めません。', zh: '无法加载照片。' })[app.i18n.lang];
       };
       original.replaceChildren(image); image.src = photo.url;
       host.querySelector('.place-photo-kind').textContent = photo.kind === 'shop' ? text('시장 안 가게', 'Shop in this market') : text('시장 사진', 'Market photo');
       host.querySelector('.place-photo-label').textContent = photo.label;
       var source = host.querySelector('.place-photo-source');
-      source.href = photo.source; source.textContent = text('사진 출처: ', 'Photo source: ') + photo.credit + (photo.capturedAt && app.stallObservations ? ' · ' + app.stallObservations.date(photo) : '');
+      source.hidden = !safeURL(photo.source);
+      source.href = photo.source;
+      source.textContent = source.hidden ? '' : text('사진: ', 'Photo: ') + photo.credit;
       host.querySelector('output').textContent = (index + 1) + ' / ' + items.length;
       previous.disabled = index === 0; next.disabled = index === items.length - 1;
     }

@@ -1,25 +1,93 @@
-// The gallery and price components are shared with shop.html.
-(function(){
+// Reuse the same product gallery and prices as the full shop and market views.
+(function () {
   'use strict';
-  const {stalls,regions}=window.photoPreview;
-  const app=window.MM={i18n:{lang:'en'},embeddedRegions:regions,dom:{esc(value){
-    return String(value).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+  const {stalls} = window.photoPreview;
+  const picker = document.getElementById('stall');
+  const language = document.getElementById('language');
+  const host = document.getElementById('detail');
+  const prev = document.getElementById('prev'), next = document.getElementById('next');
+  const copy = {
+    en:['Shop','Previous shop','Next shop','Language'],
+    ko:['가게','이전 가게','다음 가게','언어'],
+    ja:['店舗','前の店舗','次の店舗','言語'],
+    zh:['店铺','上一家','下一家','语言']
+  };
+  const served = /^https?:$/.test(location.protocol);
+  if (served) {
+    try {
+      const saved = JSON.parse(localStorage.getItem('mm.v1.lang'));
+      if (Object.hasOwn(copy, saved)) language.value = saved;
+      else if (document.referrer.startsWith(location.origin + '/')) language.value = 'ko';
+    } catch (_) { /* The gallery also works with storage disabled. */ }
+    const brand = document.querySelector('header img'), link = document.createElement('a');
+    link.href = 'index.html';
+    link.onclick = rememberLanguage;
+    brand.replaceWith(link);
+    link.append(brand);
+  }
+  function rememberLanguage() {
+    if (!served) return;
+    try { localStorage.setItem('mm.v1.lang', JSON.stringify(language.value)); } catch (_) {}
+  }
+  const app = window.MM = {i18n:{lang:language.value}, dom:{esc(value) {
+    return String(value).replace(/[&<>"']/g, k => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
   }}};
-  window.addEventListener('DOMContentLoaded',()=>{
-    const picker=document.getElementById('stall'), host=document.getElementById('detail');
-    const rank=p=>(regions[p.id]?.regions || []).reduce((sum,r)=>sum+({product:5,amount:3,store:1}[r.kind] || 0),0);
-    for(const s of stalls) s.photos.sort((a,b)=>rank(b)-rank(a));
-    stalls.sort((a,b)=>rank(b.photos[0])-rank(a.photos[0]));
-    for(const s of stalls) picker.add(new Option(s.name+' · '+s.photos.length+' photo'+(s.photos.length===1?'':'s'),s.vendorId));
-    const item=vendor=>stalls.find(s=>s.vendorId===vendor.id);
-    app.stallObservations.lookupPreview=item;
-    function render(){
-      const s=stalls[picker.selectedIndex], vendor={id:s.vendorId,name:s.name,marketId:s.marketId};
-      document.title='MarketMesh · '+s.name;
-      host.innerHTML=app.stallObservations.gallery(vendor)+'<section><h1>'+app.dom.esc(s.name)+'</h1>'+app.stallObservations.prices(vendor)+'</section>';
-      app.stallObservations.bind(host,vendor);
+  window.addEventListener('DOMContentLoaded', () => {
+    const counts = new Map();
+    for (const item of window.marketMeshProducts || []) {
+      if (!counts.has(item.vendor)) counts.set(item.vendor, new Set());
+      counts.get(item.vendor).add(item.product);
     }
-    picker.onchange=render;
+    const count = s => counts.get(s.vendorId)?.size || 0;
+    stalls.sort((a,b) => count(b) - count(a) || a.name.localeCompare(b.name,'ko'));
+    for (const s of stalls) picker.add(new Option(s.name, s.vendorId));
+    const first = stalls.find(s => s.name === '복실청과') || stalls[0];
+    const initial = new URLSearchParams(location.search).get('s');
+    picker.value = stalls.find(s => s.vendorId === initial)?.vendorId || first.vendorId;
+    app.stallObservations.lookupPreview = vendor => stalls.find(s => s.vendorId === vendor.id);
+
+    function render() {
+      const s = stalls[picker.selectedIndex], vendor = {id:s.vendorId, name:s.name, marketId:s.marketId};
+      const lang = language.value;
+      app.i18n.lang = document.documentElement.lang = lang;
+      const [label, back, forward, languages] = copy[lang];
+      document.querySelector('label[for="stall"]').textContent = label;
+      prev.setAttribute('aria-label', back);
+      next.setAttribute('aria-label', forward);
+      language.setAttribute('aria-label', languages);
+      document.title = 'MarketMesh · ' + s.name;
+      const heading = '<div class="shop-title" aria-live="polite" aria-atomic="true"><p lang="ko">' +
+        app.dom.esc(s.marketName) + '</p><h1 lang="ko">' + app.dom.esc(s.name) + '</h1></div>';
+      host.innerHTML = heading + app.stallObservations.gallery(vendor) + app.stallObservations.prices(vendor);
+      if (served) {
+        const link = document.createElement('a');
+        link.className = 'shop-link';
+        link.onclick = rememberLanguage;
+        link.href = 'shop.html?s=' + encodeURIComponent(s.vendorId);
+        link.textContent = {ko:'가게 정보', en:'Shop details', ja:'店舗情報', zh:'店铺详情'}[lang] + ' →';
+        host.querySelector('.shop-title').append(link);
+      }
+      app.stallObservations.bind(host, vendor);
+    }
+    function step(direction) {
+      picker.selectedIndex = (picker.selectedIndex + direction + stalls.length) % stalls.length;
+      selectShop();
+    }
+    function selectShop() {
+      if (served) {
+        const url = new URL(location.href);
+        url.searchParams.set('s', picker.value);
+        history.replaceState(null, '', url);
+      }
+      render();
+    }
+    prev.onclick = () => step(-1);
+    next.onclick = () => step(1);
+    picker.onchange = selectShop;
+    language.onchange = () => {
+      rememberLanguage();
+      render();
+    };
     render();
   });
 })();

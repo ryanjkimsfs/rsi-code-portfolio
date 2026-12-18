@@ -83,7 +83,9 @@ function environment() {
   const newVendor = records.vendors.find(vendor => vendor.id.includes('-onnuri-'));
   const card = app.marketProfiles.vendorCard(newVendor, records.byId[newVendor.marketId], null, false, true);
   assert(card.includes('<h1>'));
-  assert(card.includes('Street address unavailable'));
+  assert(!card.includes('Street address unavailable'), 'Omit a missing street address');
+  assert(!card.includes('class="vendor-essentials"'), 'Do not infer location or hours for a blank record');
+  assert(card.includes('https://map.naver.com/p/search/'), 'Allow a map search by name');
   assert(!card.includes('href="tel:'));
   assert.equal((await app.national.loadVendors(records)).length, combinedCount);
   assert.equal(records.vendors.length, combinedCount, 'Repeated loads must be additive/idempotent');

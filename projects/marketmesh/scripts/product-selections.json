@@ -1,0 +1,662 @@
+[
+  {
+    "photoId": "photo-003",
+    "product": "석류",
+    "box": [
+      0.56563,
+      0.57188,
+      0.68437,
+      0.6125
+    ],
+    "sha256": "3ca0989781d090c73ecec6633f49d0f492695c5613967c88bf6aa96ba4bac025"
+  },
+  {
+    "photoId": "photo-003",
+    "product": "포도",
+    "box": [
+      0.65938,
+      0.63125,
+      0.78438,
+      0.675
+    ],
+    "sha256": "3ca0989781d090c73ecec6633f49d0f492695c5613967c88bf6aa96ba4bac025"
+  },
+  {
+    "photoId": "photo-003",
+    "product": "자두",
+    "box": [
+      0.53,
+      0.665,
+      0.582,
+      0.709
+    ],
+    "sha256": "3ca0989781d090c73ecec6633f49d0f492695c5613967c88bf6aa96ba4bac025"
+  },
+  {
+    "photoId": "photo-019",
+    "product": "배추",
+    "box": [
+      0.33125,
+      0.60938,
+      0.39375,
+      0.675
+    ],
+    "sha256": "bfc74cb14685820ca4421ab54a5b6d1a50c5e30623a5e59af5c3f8a9fd2c7bd6"
+  },
+  {
+    "photoId": "photo-021",
+    "product": "무",
+    "box": [
+      0.0875,
+      0.82813,
+      0.275,
+      0.9
+    ],
+    "sha256": "695cdbaf276e91fd5d4cce5e0999845a99f510d12f230d83c01c3b08a5125bba"
+  },
+  {
+    "photoId": "photo-021",
+    "product": "배추",
+    "box": [
+      0.05937,
+      0.63438,
+      0.2125,
+      0.70937
+    ],
+    "sha256": "695cdbaf276e91fd5d4cce5e0999845a99f510d12f230d83c01c3b08a5125bba"
+  },
+  {
+    "photoId": "photo-025",
+    "product": "양파",
+    "box": [
+      0.275,
+      0.5875,
+      0.3375,
+      0.62813
+    ],
+    "sha256": "afe3bcc828e05aa0a9b43c3986035bbecc25fc5adfe8e354ae49749b6cdab74a"
+  },
+  {
+    "photoId": "photo-025",
+    "product": "고구마",
+    "box": [
+      0.8375,
+      0.72188,
+      0.90938,
+      0.75938
+    ],
+    "sha256": "afe3bcc828e05aa0a9b43c3986035bbecc25fc5adfe8e354ae49749b6cdab74a"
+  },
+  {
+    "photoId": "photo-026",
+    "product": "감",
+    "box": [
+      0.56875,
+      0.64375,
+      0.66875,
+      0.68437
+    ],
+    "sha256": "716fa2ba90ef31ac671abdea0af98ae8ee0b429ce067ae912fabe6aa29f647f3"
+  },
+  {
+    "photoId": "photo-026",
+    "product": "귤",
+    "box": [
+      0.64375,
+      0.70625,
+      0.77812,
+      0.74375
+    ],
+    "sha256": "716fa2ba90ef31ac671abdea0af98ae8ee0b429ce067ae912fabe6aa29f647f3"
+  },
+  {
+    "photoId": "photo-032",
+    "product": "아보카도",
+    "box": [
+      0.36875,
+      0.68125,
+      0.45,
+      0.73438
+    ],
+    "sha256": "6331d136867dc96b6e90c45ec252d1b2d641dd915e7de522e8cfc376bd8d48db"
+  },
+  {
+    "photoId": "photo-033",
+    "product": "토마토",
+    "box": [
+      0.86875,
+      0.7875,
+      0.97188,
+      0.825
+    ],
+    "sha256": "ac9fe5b3b575ce41b2af29b80cb0f675712d7353c6629855687aaf38e0efc7d0"
+  },
+  {
+    "photoId": "photo-033",
+    "product": "포도",
+    "box": [
+      0.4875,
+      0.70625,
+      0.60625,
+      0.7625
+    ],
+    "sha256": "ac9fe5b3b575ce41b2af29b80cb0f675712d7353c6629855687aaf38e0efc7d0"
+  },
+  {
+    "photoId": "photo-033",
+    "product": "감",
+    "box": [
+      0.32188,
+      0.77187,
+      0.36875,
+      0.8
+    ],
+    "sha256": "ac9fe5b3b575ce41b2af29b80cb0f675712d7353c6629855687aaf38e0efc7d0"
+  },
+  {
+    "photoId": "photo-038",
+    "product": "귤",
+    "box": [
+      0.48438,
+      0.62187,
+      0.55,
+      0.65312
+    ],
+    "sha256": "769ca615f22f5ed5a6843c31825a4657a4ba92141ad60bdef18aa10de51df252"
+  },
+  {
+    "photoId": "photo-038",
+    "product": "방울토마토",
+    "box": [
+      0.61383,
+      0.64545,
+      0.68404,
+      0.65845
+    ],
+    "sha256": "769ca615f22f5ed5a6843c31825a4657a4ba92141ad60bdef18aa10de51df252"
+  },
+  {
+    "photoId": "photo-038",
+    "product": "포도",
+    "box": [
+      0.05312,
+      0.74687,
+      0.1375,
+      0.7875
+    ],
+    "sha256": "769ca615f22f5ed5a6843c31825a4657a4ba92141ad60bdef18aa10de51df252"
+  },
+  {
+    "photoId": "photo-038",
+    "product": "아보카도",
+    "box": [
+      0.54688,
+      0.8125,
+      0.64375,
+      0.8375
+    ],
+    "sha256": "769ca615f22f5ed5a6843c31825a4657a4ba92141ad60bdef18aa10de51df252"
+  },
+  {
+    "photoId": "photo-039",
+    "product": "감",
+    "box": [
+      0.57872,
+      0.73527,
+      0.71809,
+      0.80027
+    ],
+    "sha256": "8ae25aa0a35b76605d96cca5712a1bb3634e916e026048ceb7ac5abd2f8ec405"
+  },
+  {
+    "photoId": "photo-039",
+    "product": "귤",
+    "box": [
+      0.86562,
+      0.77187,
+      0.94063,
+      0.825
+    ],
+    "sha256": "8ae25aa0a35b76605d96cca5712a1bb3634e916e026048ceb7ac5abd2f8ec405"
+  },
+  {
+    "photoId": "photo-043",
+    "product": "고구마",
+    "box": [
+      0.19894,
+      0.636,
+      0.28723,
+      0.662
+    ],
+    "sha256": "8556a3e5f0b86fd4d865c9e47f0f9d067661a0912cb5221df964a5f4e6f41a5d"
+  },
+  {
+    "photoId": "photo-048",
+    "product": "감",
+    "box": [
+      0.68125,
+      0.71562,
+      0.88125,
+      0.7625
+    ],
+    "sha256": "6a051b45f74b73511913c2f3549d683987d0857e808baeaf1835df168652e03e"
+  },
+  {
+    "photoId": "photo-051",
+    "product": "감",
+    "box": [
+      0.50313,
+      0.74375,
+      0.64375,
+      0.775
+    ],
+    "sha256": "21a1bc7b1d441b8b584d0e6e89b15563c49e15fff9f6c17dadfbf54f507ed6aa"
+  },
+  {
+    "photoId": "photo-051",
+    "product": "배",
+    "box": [
+      0.73125,
+      0.69375,
+      0.85938,
+      0.7375
+    ],
+    "sha256": "21a1bc7b1d441b8b584d0e6e89b15563c49e15fff9f6c17dadfbf54f507ed6aa"
+  },
+  {
+    "photoId": "photo-051",
+    "product": "파인애플",
+    "box": [
+      0.225,
+      0.61875,
+      0.3125,
+      0.64687
+    ],
+    "sha256": "21a1bc7b1d441b8b584d0e6e89b15563c49e15fff9f6c17dadfbf54f507ed6aa"
+  },
+  {
+    "photoId": "photo-052",
+    "product": "감",
+    "box": [
+      0.6375,
+      0.69688,
+      0.72188,
+      0.74687
+    ],
+    "sha256": "731bd4c79c83d4a7f2e3ee9fd1ba86e12634692caced2233a19d7ca2aef1f31a"
+  },
+  {
+    "photoId": "photo-063",
+    "product": "감자",
+    "box": [
+      0.44062,
+      0.68437,
+      0.50625,
+      0.73125
+    ],
+    "sha256": "c726d23de440c046d7611a20bcf898efaa4a4f5836dbe418c99684fc3cd57f39"
+  },
+  {
+    "photoId": "photo-063",
+    "product": "고구마",
+    "box": [
+      0.5375,
+      0.69063,
+      0.60625,
+      0.74062
+    ],
+    "sha256": "c726d23de440c046d7611a20bcf898efaa4a4f5836dbe418c99684fc3cd57f39"
+  },
+  {
+    "photoId": "photo-071",
+    "product": "감",
+    "box": [
+      0.64687,
+      0.77187,
+      0.8,
+      0.80937
+    ],
+    "sha256": "571bea64e8262de678e33852547f116d5d498d2a02b006d05e4a051df037224e"
+  },
+  {
+    "photoId": "photo-085",
+    "product": "방울토마토",
+    "box": [
+      0.09255,
+      0.66082,
+      0.15957,
+      0.70218
+    ],
+    "sha256": "530ad71103fffd0f7c8eb5fe491ffd3b74e4c033402c9826bab67a3529f451da"
+  },
+  {
+    "photoId": "photo-085",
+    "product": "오렌지",
+    "box": [
+      0.45,
+      0.62891,
+      0.5383,
+      0.67264
+    ],
+    "sha256": "530ad71103fffd0f7c8eb5fe491ffd3b74e4c033402c9826bab67a3529f451da"
+  },
+  {
+    "photoId": "photo-085",
+    "product": "라임",
+    "box": [
+      0.59894,
+      0.63955,
+      0.64468,
+      0.66555
+    ],
+    "sha256": "530ad71103fffd0f7c8eb5fe491ffd3b74e4c033402c9826bab67a3529f451da"
+  },
+  {
+    "photoId": "photo-084",
+    "product": "감",
+    "box": [
+      0.68617,
+      0.88418,
+      0.83617,
+      0.95864
+    ],
+    "sha256": "11bb70d8559e7a6be98b3266d4961f9dd608058563317166e208dc12688d3f1f"
+  },
+  {
+    "photoId": "photo-087",
+    "product": "토마토",
+    "box": [
+      0.39043,
+      0.60055,
+      0.47021,
+      0.64664
+    ],
+    "sha256": "827c5f8b45a89ed35bd56338f804f8c52a540c9e072814b81ce5955bb86f0ff5"
+  },
+  {
+    "photoId": "photo-090",
+    "product": "감",
+    "box": [
+      0.3883,
+      0.50955,
+      0.44255,
+      0.532
+    ],
+    "sha256": "9d42d0c22e03bcca0e2314af88fa1aa5a1868cd9d8d7ab566968e4fda798a5a8"
+  },
+  {
+    "photoId": "photo-092",
+    "product": "배",
+    "box": [
+      0.35938,
+      0.525,
+      0.4375,
+      0.56875
+    ],
+    "sha256": "4a0102d2f120e4de86b28e0268796e961ecc76e63e2d7d5f687b76e9133f2fa1"
+  },
+  {
+    "photoId": "photo-094",
+    "product": "포도",
+    "box": [
+      0.40313,
+      0.60625,
+      0.48125,
+      0.6375
+    ],
+    "sha256": "2981b10bc31a74ca4297b280ac953d56a8387464617a7fa959d7e19aa6dbfbd6"
+  },
+  {
+    "photoId": "photo-097",
+    "product": "포도",
+    "box": [
+      0.38298,
+      0.54618,
+      0.43298,
+      0.56391
+    ],
+    "sha256": "3b5bbc0b73aeaa81f2e3b0aef61461e1723bea66757a3fad7539a6ddfec016ed"
+  },
+  {
+    "photoId": "photo-099",
+    "product": "포도",
+    "box": [
+      0.47766,
+      0.74236,
+      0.5617,
+      0.78609
+    ],
+    "sha256": "733d082460f4b4ad4ebe12d2c927bf2fac2de651abd311dd03277f8007ebe33d"
+  },
+  {
+    "photoId": "photo-099",
+    "product": "아보카도",
+    "box": [
+      0.58437,
+      0.79688,
+      0.71562,
+      0.85625
+    ],
+    "sha256": "733d082460f4b4ad4ebe12d2c927bf2fac2de651abd311dd03277f8007ebe33d"
+  },
+  {
+    "photoId": "photo-099",
+    "product": "레몬",
+    "box": [
+      0.89375,
+      0.7875,
+      0.99062,
+      0.84688
+    ],
+    "sha256": "733d082460f4b4ad4ebe12d2c927bf2fac2de651abd311dd03277f8007ebe33d"
+  },
+  {
+    "photoId": "photo-100",
+    "product": "레몬",
+    "box": [
+      0.47234,
+      0.68209,
+      0.55106,
+      0.72464
+    ],
+    "sha256": "33cc6ef0516c59ffd679f0affe2df3952f0d537fc5a2408671aefc6fb875c8d5"
+  },
+  {
+    "photoId": "photo-100",
+    "product": "아보카도",
+    "box": [
+      0.60625,
+      0.70937,
+      0.725,
+      0.74687
+    ],
+    "sha256": "33cc6ef0516c59ffd679f0affe2df3952f0d537fc5a2408671aefc6fb875c8d5"
+  },
+  {
+    "photoId": "photo-100",
+    "product": "키위",
+    "box": [
+      0.79255,
+      0.71518,
+      0.8617,
+      0.75773
+    ],
+    "sha256": "33cc6ef0516c59ffd679f0affe2df3952f0d537fc5a2408671aefc6fb875c8d5"
+  },
+  {
+    "photoId": "photo-102",
+    "product": "토마토",
+    "box": [
+      0.81875,
+      0.64687,
+      0.9125,
+      0.68125
+    ],
+    "sha256": "2905c37c17e11ecbd65a13096ab40fbffe85758fa22262494e837255520c5b56"
+  },
+  {
+    "photoId": "photo-102",
+    "product": "방울토마토",
+    "box": [
+      0.42812,
+      0.66875,
+      0.56563,
+      0.70625
+    ],
+    "sha256": "2905c37c17e11ecbd65a13096ab40fbffe85758fa22262494e837255520c5b56"
+  },
+  {
+    "photoId": "photo-104",
+    "product": "용과",
+    "box": [
+      0.64687,
+      0.8375,
+      0.80625,
+      0.9125
+    ],
+    "sha256": "2685c5d2d28a976d63f1bf4cc2c10831624e3d9eb8ebbced8bb28e23e87e0264"
+  },
+  {
+    "photoId": "photo-105",
+    "product": "배",
+    "box": [
+      0.14375,
+      0.8875,
+      0.25625,
+      0.96875
+    ],
+    "sha256": "efe8f7f3cac716afe0ba8d8311afc88b37fe50967ba510630d6287b9debcdb58"
+  },
+  {
+    "photoId": "photo-105",
+    "product": "감",
+    "box": [
+      0.56563,
+      0.85938,
+      0.61875,
+      0.925
+    ],
+    "sha256": "efe8f7f3cac716afe0ba8d8311afc88b37fe50967ba510630d6287b9debcdb58"
+  },
+  {
+    "photoId": "photo-111",
+    "product": "수박",
+    "box": [
+      0.18125,
+      0.64687,
+      0.25938,
+      0.72188
+    ],
+    "sha256": "715877d5fe06693eedc45c937e08e7ab7bf98681cf5d72363353bbd94f720181"
+  },
+  {
+    "photoId": "photo-111",
+    "product": "키위",
+    "box": [
+      0.57813,
+      0.61562,
+      0.68437,
+      0.67812
+    ],
+    "sha256": "715877d5fe06693eedc45c937e08e7ab7bf98681cf5d72363353bbd94f720181"
+  },
+  {
+    "photoId": "photo-111",
+    "product": "석류",
+    "box": [
+      0.4,
+      0.64687,
+      0.47187,
+      0.68125
+    ],
+    "sha256": "715877d5fe06693eedc45c937e08e7ab7bf98681cf5d72363353bbd94f720181"
+  },
+  {
+    "photoId": "photo-111",
+    "product": "레몬",
+    "box": [
+      0.30312,
+      0.65,
+      0.36875,
+      0.68437
+    ],
+    "sha256": "715877d5fe06693eedc45c937e08e7ab7bf98681cf5d72363353bbd94f720181"
+  },
+  {
+    "photoId": "photo-121",
+    "product": "포도",
+    "box": [
+      0.5883,
+      0.61709,
+      0.66702,
+      0.65136
+    ],
+    "sha256": "f5a6dcfe106992f948ac654e5a8de9cee5f38ead180fa9a93ee60f99ca655dd2"
+  },
+  {
+    "photoId": "photo-121",
+    "product": "감",
+    "box": [
+      0.43191,
+      0.73764,
+      0.49894,
+      0.76955
+    ],
+    "sha256": "f5a6dcfe106992f948ac654e5a8de9cee5f38ead180fa9a93ee60f99ca655dd2"
+  },
+  {
+    "photoId": "photo-122",
+    "product": "귤",
+    "box": [
+      0.79063,
+      0.65938,
+      0.96562,
+      0.72188
+    ],
+    "sha256": "9cd4be553d83673b9f01fb1e3f1b13bcbdab39db2465217c2292c7c6734f531d"
+  },
+  {
+    "photoId": "photo-125",
+    "product": "귤",
+    "box": [
+      0.51875,
+      0.62187,
+      0.61562,
+      0.67188
+    ],
+    "sha256": "e7c28e962cf5c3c21c4ec56075422289b4462ee8e49e43518438fccd6dc009d9"
+  },
+  {
+    "photoId": "photo-125",
+    "product": "감",
+    "box": [
+      0.68437,
+      0.63438,
+      0.78125,
+      0.66875
+    ],
+    "sha256": "e7c28e962cf5c3c21c4ec56075422289b4462ee8e49e43518438fccd6dc009d9"
+  },
+  {
+    "photoId": "photo-143",
+    "product": "감",
+    "box": [
+      0.24149,
+      0.65018,
+      0.43298,
+      0.73645
+    ],
+    "sha256": "932dd3c74939f2eecb072aa8e439a8d0df3744b2edc437881e9ca49c7fb7b7bf"
+  },
+  {
+    "photoId": "photo-085",
+    "product": "파파야",
+    "box": [
+      0.64894,
+      0.61945,
+      0.71489,
+      0.66318
+    ],
+    "sha256": "530ad71103fffd0f7c8eb5fe491ffd3b74e4c033402c9826bab67a3529f451da"
+  }
+]

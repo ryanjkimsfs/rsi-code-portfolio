@@ -1,13 +1,12 @@
 """Attribute-driven diffusion dynamics on the persona graph.
 
-Three interchangeable models share the same transmission kernel so results are
-comparable:
+Independent cascade and SIR use the per-contact probability in _recipient_prob.
+With tie strength t, recipient susceptibility s and message affinity a, it is
 
-    p(u -> v) = base * tie_strength(u,v) * susceptibility(v) * (0.3 + 0.7*affinity(v))
+    clip(base * (0.6 + 0.8*t) * (0.5 + 0.9*s) * (0.55 + 0.9*a), 0, 1)
 
-i.e. spread depends on *who* is connected to *whom* (homophily edge weight),
-*who* the recipient is (susceptibility from age/interests/education) and *what*
-the message is (topic + demographic affinity).
+Linear threshold accumulates influence from active neighbours. After reaching
+the threshold, a recipient adopts with probability 0.45 + 0.55*a.
 
 States: 0 = susceptible, 1 = active/infected (this round it can transmit),
 2 = recovered/settled (adopted but no longer transmitting).

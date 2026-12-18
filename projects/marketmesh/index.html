@@ -10,11 +10,11 @@
 <link rel="stylesheet" href="assets/css/main.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/platform.css?v=20261102-merge">
 <link rel="stylesheet" href="assets/css/national.css?v=20261102-merge"><link rel="stylesheet" href="assets/css/market-archive.css">
 <link rel="stylesheet" href="assets/css/media-rail.css?v=20261028-language-search"><link rel="stylesheet" href="assets/css/seoul-home.css?v=20261118-video-groups">
-<link rel="stylesheet" href="assets/css/market-photos.css?v=20261027">
+<link rel="stylesheet" href="assets/css/market-photos.css?v=20261218-products-v2">
 <link rel="icon" type="image/png" href="assets/img/brand/marketmesh-icon.png">
 <link rel="stylesheet" href="assets/css/unified.css?v=20261118-site-finish">
 <link rel="stylesheet" href="assets/css/market-sites.css?v=20261118-market-page">
-<link rel="stylesheet" href="assets/css/stall-observations.css?v=20261117-product-names">
+<link rel="stylesheet" href="assets/css/stall-observations.css?v=20261218-products-v2">
 <link rel="stylesheet" href="assets/css/market-map-hover.css?v=20261117">
 </head>
 <body class="national-page discovery-home">
@@ -23,10 +23,7 @@
 <section class="discovery-intro" aria-labelledby="homeTitle">
 <div class="discovery-intro-copy"><h1 id="homeTitle" data-ko="찾으시는 상품이나 시장이 있나요?" data-en="Looking for a product or a market?">찾으시는 상품이나 시장이 있나요?</h1>
 <p data-ko="필요한 상품을 찾고, 가까운 시장을 둘러보세요." data-en="Find what you need at markets near you.">필요한 상품을 찾고, 가까운 시장을 둘러보세요.</p></div>
-<div class="site-counts">
-<div id="siteVisitorCount" class="site-view-count" role="status" aria-live="polite" aria-atomic="true"><span data-ko="방문자수" data-en="Visitors">방문자수</span><strong data-site-total>—</strong></div>
-<div id="siteViewCount" class="site-view-count" aria-live="polite"><span data-ko="조회수" data-en="Views">조회수</span><strong data-site-views>—</strong></div>
-</div>
+<a class="btn" href="photo-preview.html" data-ko="상품 사진 보기" data-en="Browse product photos">상품 사진 보기</a>
 </section>
 <section class="discovery-search" aria-label="시장 검색 / Market search">
 <form id="marketSearch" role="search">
@@ -88,11 +85,15 @@
 <button type="button" id="clearTag" class="text-button" hidden data-ko="태그 해제" data-en="Clear tag">태그 해제</button></form></div>
 <div id="hashtagSuggestions" class="hashtag-suggestions" role="group" aria-label="태그 예시 / Hashtag examples"></div><p id="hashtagStatus" class="section-note" role="status" aria-live="polite"></p><section id="liveSocialSearch" class="live-social-search" aria-label="Hashtag search results" hidden></section><h3 id="savedSocialTitle" class="saved-social-title" hidden data-ko="이 지역의 게시물" data-en="Posts from these markets" data-ja="この地域の投稿" data-zh="这些市场的帖子">이 지역의 게시물</h3><div id="homeSocial" class="media-grid"></div></section>
 <section class="home-reading" aria-labelledby="readingTitle"><div class="home-section-heading"><h2 id="readingTitle" data-ko="글/기사로 만나는 시장" data-en="Explore markets through stories">글/기사로 만나는 시장</h2></div><div id="homeReading" class="media-grid"></div></section>
+<div class="site-counts">
+<div id="siteVisitorCount" class="site-view-count" role="status" aria-live="polite" aria-atomic="true"><span data-ko="방문자수" data-en="Visitors">방문자수</span><strong data-site-total>—</strong></div>
+<div id="siteViewCount" class="site-view-count" aria-live="polite"><span data-ko="조회수" data-en="Views">조회수</span><strong data-site-views>—</strong></div>
+</div>
 </main>
 <div id="mm-footer"></div>
-<script src="assets/vendor/leaflet/leaflet.js"></script><script src="assets/js/data.js"></script><script src="assets/js/core.js?v=20261118-site-finish"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script>
-<script src="assets/js/stall-observations.js?v=20261117-face-privacy"></script><script src="assets/js/national-data.js?v=20261118-media-api"></script><script src="assets/js/public-engagement.js?v=20261103-events"></script>
+<script src="assets/vendor/leaflet/leaflet.js"></script><script src="assets/js/data.js"></script><script src="assets/js/core.js?v=20261218-products-v2"></script><script src="assets/js/site-visits.js?v=20261118-page-visitors"></script><script src="assets/js/site-views.js?v=20261118-page-visitors"></script>
+<script src="assets/js/product-snapshots.js?v=20261218-products-v2"></script><script src="assets/js/stall-observations.js?v=20261218-products-v2"></script><script src="assets/js/national-data.js?v=20261118-media-api"></script><script src="assets/js/public-engagement.js?v=20261103-events"></script>
 <script src="assets/js/media-locale.js?v=20261118-media-api"></script><script src="assets/js/media-rail.js"></script><script src="assets/js/market-media.js?v=20261118-media-api"></script><script src="assets/js/market-archive.js?v=20261118-media-api"></script>
-<script src="assets/js/market-profiles.js?v=20261118-site-finish"></script><script src="assets/js/market-sites.js?v=20261118-site-finish"></script><script src="assets/js/nearby-markets.js?v=20261117-product-names"></script><script src="assets/js/market-map-hover.js?v=20261117"></script><script src="assets/js/market-map.js?v=20261117-hover"></script><script src="assets/js/market-photos.js?v=20261117-face-privacy"></script><script src="assets/js/shop-photography.js?v=20261116-photos"></script><script src="assets/js/social-search.js?v=20261118-site-finish"></script><script src="assets/js/discovery-preview.js?v=20261118-media-api"></script><script src="assets/js/national-directory.js?v=20261118-media-api"></script>
+<script src="assets/js/market-profiles.js?v=20261218-products-v2"></script><script src="assets/js/market-sites.js?v=20261118-site-finish"></script><script src="assets/js/nearby-markets.js?v=20261117-product-names"></script><script src="assets/js/market-map-hover.js?v=20261117"></script><script src="assets/js/market-map.js?v=20261117-hover"></script><script src="assets/js/market-photos.js?v=20261218-products-v2"></script><script src="assets/js/shop-photography.js?v=20261218-products-v2"></script><script src="assets/js/social-search.js?v=20261118-site-finish"></script><script src="assets/js/discovery-preview.js?v=20261118-media-api"></script><script src="assets/js/national-directory.js?v=20261118-media-api"></script>
 </body>
 </html>

@@ -51,10 +51,11 @@ function environment(failure, tamper) {
     for (const match of card.matchAll(/href="tel:([^\"]+)"/g)) {
       assert.match(match[1], /^\+?\d{7,15}$/, 'Do not join multiple public phone numbers: ' + vendor.name);
     }
-    if (!vendor.products.length) assert(card.includes('Specific goods not provided'));
-    if (!vendor.address) assert(card.includes('Street address unavailable'));
-    if (vendor.sourceYear) assert(card.includes('Historical source: ' + vendor.sourceYear));
-    if (vendor.sourceAccess === 'search-index-only') assert(card.includes('Full source not accessed'));
+    if (!vendor.products.length) assert(!card.includes('class="vendor-products"'));
+    if (!vendor.address && !vendor.stall) assert(!card.includes('Street address unavailable'));
+    if (vendor.sourceYear) assert(card.includes(' · ' + vendor.sourceYear));
+    assert(!/Search-index evidence|Full source not accessed|Specific goods not provided/.test(card));
+    assert(card.includes('class="vendor-source"'), 'Show the original directory credit');
   }
   const seafood = records.vendors.find(vendor => vendor.id === 'yeongdeungpo-haeju-kkotge');
   const hostile = { ...seafood, name: '<img onerror=alert(1)>', products: ['<script>bad</script>'], menu: ['<svg onload=alert(1)>'] };

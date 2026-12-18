@@ -1,117 +1,73 @@
-# Nemotron Social-Diffusion Simulation
+# Social diffusion with Nemotron personas
 
-An agent-based simulation of how information spreads through social media when a
-**selected few** individuals are seeded with it. The population is drawn from
-**NVIDIA's [Nemotron-Personas](https://huggingface.co/collections/nvidia/nemotron-personas)
-datasets** — synthetic people aligned to real demographic distributions — across
-**all 10 published locales**:
+**If a campaign can reach only a few people directly, who should hear its message first?** This simulation compares how far a message spreads when the first recipients are highly connected, especially interested in the topic, or chosen at random.
 
-> USA · Brazil · France · Japan · Korea · Singapore · Vietnam · El-Salvador · Belgium · India
+## Research background
 
-Each persona carries real attributes (age, sex, education, occupation, location,
-hobbies/interests, personality text). Those attributes drive **who is connected
-to whom** and **who re-shares what**, so the dynamics are grounded in the data
-rather than invented.
+This project draws on [*Generative Agents*](https://hci.stanford.edu/publications/paper.php?id=482), a 2023 study by Stanford’s Joon Sung Park and colleagues. The researchers used a language model to help 25 simulated residents remember conversations, reflect on events and plan their days. Two pieces of news each began with one resident. After two simulated days, 13 residents knew about Isabella’s party and eight knew about Sam’s run for mayor ([Section 7.1.2](https://arxiv.org/html/2304.03442v2)).
 
----
+Both the news and the person who shared it differed in those examples. To study the role of the initial audience, this project holds the message and network fixed while changing who receives the message first. It uses synthetic profiles from [NVIDIA Nemotron-Personas](https://huggingface.co/collections/nvidia/nemotron-personas) and explicit rules for sharing. This makes it possible to track each adoption and repeat the comparison without generating conversations.
 
-## Pipeline
+### Reference
 
-```
-Nemotron-Personas (HF, all locales)
-        │  stream + sample + normalise schemas
-        ▼
-   Agent population  ──►  Features (susceptibility, interest vectors, trait codes)
-        │                        │
-        │                        ▼
-        │           Message affinity (topic + demographic resonance)
-        ▼
-Homophily + scale-free network   ──►  Seed the "selected few"  ──►  Diffusion
- (preferential attachment              (influencers / hubs /        (Independent
-  modulated by similarity)              targeted / random)           Cascade · LT · SIR)
-        │
-        ▼
- Metrics + plots + per-agent trace
-```
+Park, J. S., O’Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023). [Generative Agents: Interactive Simulacra of Human Behavior](https://doi.org/10.1145/3586183.3606763). *Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology* (UIST ’23). [Open access](https://arxiv.org/abs/2304.03442)
 
-### 1. Population (`nemotron_sim/data.py`)
-Streams `--per-locale` personas from each locale and projects the differing
-per-country schemas (e.g. `state` vs `prefecture` vs `province`) onto one common
-schema. Cached to `data/population.parquet`.
+## How the simulation works
 
-### 2. Features (`nemotron_sim/features.py`)
-Derives from persona fields:
-- **Susceptibility** — baseline propensity to engage/re-share (younger + more
-  interests + information-seeking → higher).
-- **Interest vectors** — hashed bag of `hobbies_and_interests_list`.
-- **Trait codes** — locale, region, education (ordinal), occupation, age.
+| Step | Implementation |
+| --- | --- |
+| [Population](nemotron_sim/data.py) | Read the first requested records from each locale, standardize fields such as age and region, and cache the profiles as Parquet files. |
+| [Profiles](nemotron_sim/features.py) | Estimate each agent’s tendency to share from age, education, number of interests and random variation. Score message affinity using topic overlap and proximity to the target age. |
+| [Network](nemotron_sim/network.py) | Give well-connected agents more opportunities to form ties. Favor connections between people with similar locations, ages, education, occupations and interests. |
+| [First recipients](nemotron_sim/seeding.py) | Compare five strategies based on connection count, neighbors’ connections, engagement and topic fit, demographic targeting, or random selection. |
+| [Diffusion](nemotron_sim/diffusion.py) | Track adoption round by round under one of three models. |
+| [Outcomes](nemotron_sim/metrics.py) | Measure adoption by group, the round when adoption peaks, and how many rounds it takes to reach 10%, 25% or 50% of the population. |
 
-### 3. Network (`nemotron_sim/network.py`)
-Barabási–Albert-style **preferential attachment modulated by attribute
-similarity** → heavy-tailed degree distribution (a few influencers) **and**
-homophily/community structure. Edge weight = tie strength = pairwise similarity.
+The **independent cascade** model gives each new adopter one chance to pass the message to each neighbor. In the **susceptible–infectious–recovered (SIR)** model, adopters can keep sharing until they stop being active. Both models adjust the probability of transmission for each contact using tie strength, the recipient’s tendency to share and message affinity.
 
-### 4. Message (`--tags`, `--age-center`, `--age-spread`)
-The content has a topic (interest tags) and a target demographic. Each agent's
-**affinity** blends topical overlap with age resonance.
+The **linear threshold** model accumulates influence from neighbors who have adopted the message. Once that influence reaches the recipient’s threshold, message affinity determines the probability of adoption.
 
-### 5. Seeding (`nemotron_sim/seeding.py`)
-Choose the selected few: `influencers` (reach × propensity × affinity), `hubs`
-(top degree), `central`, `targeted` (by age/locale), or `random`.
+## Run a comparison
 
-### 6. Diffusion (`nemotron_sim/diffusion.py`)
-Shared transmission kernel:
-
-```
-p(u → v) = base · tie_strength(u,v) · susceptibility(v) · (0.3 + 0.7·affinity(v))
-```
-
-- **independent_cascade** — each newly-active node gets one chance to convert each neighbour.
-- **linear_threshold** — a node adopts once weighted active-neighbour influence crosses its threshold.
-- **sir** — active nodes keep transmitting until they recover (`--recovery`).
-
----
-
-## Install & run
+From this directory, install the dependencies and run the same message on the same network with two different groups of initial recipients.
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 
-# Full run: all 10 locales, 400 personas each (~4k agents)
-python run.py --per-locale 400 --seeds 10 --strategy influencers \
-              --model independent_cascade --tags technology,gaming,music --age-center 24
-
-# A tech/gaming post seeded only in Korea & Japan youth
-python run.py --locales Korea,Japan --strategy targeted --target-age 18-28 \
-              --tags gaming,anime,technology --age-center 22
-
-# Compare dynamics
-python run.py --model linear_threshold
-python run.py --model sir --recovery 0.15
+python run.py --locales Korea,Japan --per-locale 400 --seed 42 \
+  --seeds 10 --strategy hubs --outputs outputs/hubs
+python run.py --locales Korea,Japan --per-locale 400 --seed 42 \
+  --seeds 10 --strategy random --outputs outputs/random
 ```
 
-### Key flags
-| flag | meaning | default |
-|---|---|---|
-| `--locales` | `all` or comma list | `all` |
-| `--per-locale` | personas sampled per locale | `400` |
-| `--seeds` | size of the selected few | `10` |
-| `--strategy` | influencers·hubs·central·targeted·random | `influencers` |
-| `--model` | independent_cascade·linear_threshold·sir | `independent_cascade` |
-| `--base-p` | base transmissibility | `0.14` |
-| `--homophily` | 0 = pure hubs, 1 = pure similarity | `0.75` |
-| `--tags` | message interest tags | `technology,music,sports,food` |
-| `--age-center` / `--age-spread` | message's target demographic | `28` / `18` |
-| `--seed` | master RNG seed (reproducible) | `42` |
+The first run needs access to Hugging Face. Check the population count in the log because the loader can continue if a locale is unavailable. Each output folder contains the configuration, `metrics.json`, a per-agent adoption history in `agent_trace.csv` and four plots. Compare `penetration_pct` for the share of agents who adopted the message and `peak_round` for when adoption was fastest. The initial recipients count as adopters in round zero.
 
-## Outputs (`outputs/`)
-- `metrics.json` — penetration, amplification-per-seed, time-to-X%, breakdowns by locale/age/education
-- `agent_trace.csv` — per-agent seed/adopted/adoption-round
-- `adoption_curve.png`, `demographics.png`, `age_curve.png`, `network.png`
-- `config.json` — exact config used
+For repeated trials, [experiments.py](experiments.py) runs six simulations per setting. It holds the network fixed when comparing the five strategies and rebuilds it when varying the preference for similar contacts.
 
-## Notes
-- Nemotron-Personas is licensed **CC-BY-4.0**; personas are synthetic.
-- Default sampling takes the head of each (shuffled) stream; use
-  `--shuffle-buffer 20000` for stronger randomisation, or raise `--per-locale`
-  to scale up (network build is near-linear).
+```bash
+mkdir -p outputs
+python experiments.py
+```
+
+Open `outputs/results_summary.csv` and compare the rows labeled `strategy`. The `cross_locale_pct_mean` column measures the average share of adopters who live in locales with no initial recipients.
+
+## Main options for `run.py`
+
+| Option | Meaning | Default |
+| --- | --- | --- |
+| `--locales` | All ten configured locales or a comma-separated list | `all` |
+| `--per-locale` | Profiles to load per locale | `400` |
+| `--seeds` | Number of initial recipients | `10` |
+| `--strategy` | `influencers`, `hubs`, `central`, `targeted`, `random` | `influencers` |
+| `--model` | `independent_cascade`, `linear_threshold`, `sir` | `independent_cascade` |
+| `--base-p` | Baseline probability per contact for cascade and SIR | `0.15` |
+| `--homophily` | Preference for similar contacts during network construction | `0.75` |
+| `--tags` | Message topics | `technology,music,sports,food` |
+| `--age-center` / `--age-spread` | Center and spread of the target age distribution | `28` / `18` |
+| `--seed` | Random seed | `42` |
+
+## Data and interpretation
+
+The [configuration](nemotron_sim/config.py) includes USA, Brazil, France, Japan, Korea, Singapore, Vietnam, El-Salvador, Belgium and India. NVIDIA publishes the synthetic personas under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The network and sharing behavior are model assumptions. Reported rates describe simulated outcomes.
+
+A separate [campaign experiment](campaign_experiment.py) uses a logistic model to simulate how personas respond to three campaign formats. Its responses are synthetic.

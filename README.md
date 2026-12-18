@@ -20,9 +20,9 @@ A detector can locate a bundle of greens and still name it incorrectly. This exp
 
 ### [traditional market website beta testing (MarketMesh)](projects/marketmesh)
 
-Browse stalls, inspect Korean signs and trace a price back to the photograph where it appeared. The beta includes 65 photographs from 46 stalls and a gallery that opens offline.
+Browse 46 stalls and compare prices by variety and quantity. The offline gallery pairs storefront photographs with 85 product close-ups from 33 of those stalls.
 
-[Download the portfolio ZIP](https://github.com/ryanjkimsfs/rsi-code-portfolio/archive/refs/heads/main.zip) · [Gallery source](projects/marketmesh/photo-preview.html) · [How the annotations work](projects/marketmesh/docs/photo-analysis.md)
+[Download the portfolio ZIP](https://github.com/ryanjkimsfs/rsi-code-portfolio/archive/refs/heads/main.zip) · [Gallery source](projects/marketmesh/photo-preview.html) · [How snapshots are made](projects/marketmesh/docs/photo-analysis.md)
 
 ## Engineering
 
@@ -35,7 +35,7 @@ Browse stalls, inspect Korean signs and trace a price back to the photograph whe
 
 ## Modeling and analysis
 
-- [Social diffusion](projects/social-diffusion-simulation) models how information travels through networks of synthetic personas.
+- [Social diffusion](projects/social-diffusion-simulation) draws on [Park et al.’s *Generative Agents* study](https://arxiv.org/abs/2304.03442) to ask how the first people to hear a message affect its reach in a network of synthetic personas.
 - [Box-office analysis](projects/box-office-analysis) explores movie revenue and genre data with Python.
 
 Each project has its own setup instructions. To explore the MarketMesh photographs without installing dependencies, download the repository, extract it and open `projects/marketmesh/photo-preview.html`.

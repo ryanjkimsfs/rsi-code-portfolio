@@ -108,6 +108,15 @@ function records() {
   const escaped = hostile.app.shopPhotography.card(vendor, { id: vendor.marketId, name: '<script>market</script>' });
   assert(!escaped.includes('<script>') && !escaped.includes('<svg') && !escaped.includes('<img src=x'));
   assert(escaped.includes('&lt;script&gt;') && escaped.includes('&quot;'));
+  assert.equal(card.split(shop.image.source.replaceAll('&', '&amp;')).length - 1, 1, 'One credit per external photo');
+  const local = environment().app;
+  const image = { url:'assets/img/stalls/observed/fruit.webp', source:'assets/img/stalls/observed/fruit-full.webp', capturedAt:'2026-11-02T12:30', credit:'Internal collection', alt:vendor.name };
+  local.stallObservations = { get: () => true, photoEntry: () => ({ observation:true, vendorId:vendor.id, name:vendor.name, marketId:vendor.marketId, image, summary:'Apples' }) };
+  const observed = local.shopPhotography.card(vendor, market);
+  assert(observed.includes('Apples') && observed.includes(image.url));
+  assert(!/Internal collection|capturedAt|Photographed|2026-11-02|shop-photo-card__capture/.test(observed));
+  const directory = read('shops.html') + read('assets/js/shop-discovery.js');
+  assert(!/withRegions|photo-regions\.json|Photo analysis|사진 분석/.test(directory));
   const report = JSON.parse(read('assets/data/research/shop-photography-report.json'));
   assert.equal(report.coverage.photographedShops, pack.shops.length);
   for (const entry of pack.shops) {

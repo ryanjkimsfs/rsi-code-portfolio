@@ -26,8 +26,8 @@ storefronts have photographs but no approved product or price claims.
 
 Every published photo was captured on **November 2, 2026**. Price observations
 are individual visible signs, not a count of unique products or current offers.
-The UI retains literal sign text alongside translated generic product labels;
-unreadable words and missing units remain explicitly unconfirmed.
+The review data preserves literal sign text. The product list shows translated
+product names, legible varieties and any known quantities.
 
 ## Publication
 
@@ -46,7 +46,7 @@ Published data is `assets/data/stall-observations.json`. Selected images are ori
 - Existing shop identities are enriched where the match is resolved. Other supported storefront records have their own page.
 - Market lists and homepage shop previews prioritize these actual stall photos. The market map and existing return-to-map behavior remain in place.
 - Galleries provide keyboard-accessible thumbnails and full-resolution viewing.
-- Each price links to its supporting photograph. `사진 속 가격` is a historical observation, not a checkout offer or an availability promise.
+- The data links each price to its supporting photograph. Prices are grouped by product, variety and unit. A shared month heading distinguishes the observations from live offers.
 - A missing unit means unconfirmed, not “one item,” “one kilogram,” or a quantity estimated from the picture.
 - Only full, readable business phone numbers are added. Missing area codes are not inferred. Each optional `additionalPhones` entry has its own `phoneEvidence`; both validators reject duplicates or evidence from another photo. Existing directory contact values are preserved, and the UI deduplicates call links by digits. Historical sign numbers (including 011/017) are transcribed literally, not asserted to still work. Nine stalls have no qualifying full number.
 - Unresolved same-name Onnuri rows without distinct address, stall, coordinates, phone or photographed identity are grouped for display. Their source records remain unchanged and the UI explains they may represent different businesses.
@@ -86,8 +86,8 @@ name. A photograph's appearance alone cannot establish an apple cultivar.
 
 Price cards show the specific name with its broad product. Other languages
 retain the original Korean sign name alongside the translated broad category,
-avoiding an invented cultivar translation. The original sign and source photo
-remain available. If no specific name is readable, the general name stays.
+avoiding an invented cultivar translation. The original sign text remains in the review data. The stall gallery
+shows the full photograph. If no specific name is readable, the general name stays.
 
 Reviewed specific names become additional shop search aliases; they never
 replace the broad product evidence. Thus both `시나노 골드` and `사과` can find

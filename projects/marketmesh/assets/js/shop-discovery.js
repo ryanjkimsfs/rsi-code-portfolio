@@ -3,8 +3,6 @@
   var app = window.MM;
   var escape = app.dom.esc;
   var records, vendors = [], origin = null, limit = 18, timer, composing = false, locationRequest = 0;
-  var regionVendors = new Set();
-  var analysisFilter = document.getElementById('withRegions');
   var failedPhotos = new Set();
   var params = new URLSearchParams(location.search);
   function find(id) { return document.getElementById(id); }
@@ -33,7 +31,7 @@
     var results = vendors.filter(function (vendor) {
       var market = records.byId[vendor.marketId];
       var haystack = normalize(app.marketProfiles.searchText(vendor) + ' ' + market.name + ' ' + market.province + ' ' + app.national.provinceName(market.province, 'en') + ' ' + market.district + ' ' + app.marketProfiles.name(market));
-      return (!analysisFilter || !analysisFilter.checked || regionVendors.has(vendor.id)) && !failedPhotos.has(vendor.id) && (!province || market.province === province) && (!marketId || vendor.marketId === marketId) && (!category || vendor.category === category) && terms.every(function (term) { return haystack.includes(term); });
+      return !failedPhotos.has(vendor.id) && (!province || market.province === province) && (!marketId || vendor.marketId === marketId) && (!category || vendor.category === category) && terms.every(function (term) { return haystack.includes(term); });
     }).map(function (vendor) { var market = records.byId[vendor.marketId]; return { vendor: vendor, market: market, distance: origin && app.national.positioned(market) ? app.geo.haversine(origin, market) : null }; });
     results.sort(function (left, right) {
       if (origin) { var difference = (left.distance === null ? Infinity : left.distance) - (right.distance === null ? Infinity : right.distance); if (difference && !Number.isNaN(difference)) return difference; }
@@ -43,15 +41,11 @@
     var previous = append ? host.children.length : 0;
     var html = results.slice(previous, limit).map(function (entry) {
       var card = app.shopPhotography.card(entry.vendor, entry.market);
-      if (regionVendors.has(entry.vendor.id)) {
-        var label = {ko:'사진 분석',en:'Photo analysis',ja:'写真分析',zh:'照片分析'}[app.i18n.lang] || '사진 분석';
-        card = card.replace('<img ', '<span class="mm-photo-label">'+label+'</span><img ');
-      }
       if (Number.isFinite(entry.distance)) card = card.replace('<h3 ', '<p class="photo-shop-distance">' + entry.distance.toFixed(1) + text(' km · 시장까지 직선거리', ' km · to market, straight line') + '</p><h3 ');
       return card;
     }).join('');
     if (append) host.insertAdjacentHTML('beforeend', html);
-    else host.innerHTML = html || '<p class="national-empty">' + text('조건에 맞는 사진이 있는 가게가 아직 없습니다. 전체 시장 검색에서 더 많은 가게를 찾을 수 있어요.', 'No photographed shops match these filters yet. Search all markets for more shop listings.') + '</p>';
+    else host.innerHTML = html || '<p class="national-empty">' + text('일치하는 점포가 없습니다. 다른 상품명으로 검색하거나 필터를 초기화하세요.', 'No matching shops. Try another product or clear the filters.') + '</p>';
     find('photoShopCount').textContent = results.length.toLocaleString() + text('개 가게', ' shops');
     host.setAttribute('aria-busy', 'false');
     find('photoShopMore').hidden = limit >= results.length;
@@ -71,7 +65,7 @@
   ['photoShopMarket', 'photoShopCategory'].forEach(function (id) { find(id).addEventListener('change', function () { limit = 18; render(); }); });
   find('photoShopMore').addEventListener('click', function () { limit += 18; render(true); });
   find('photoShopResults').addEventListener('error', function (event) { if (!event.target.matches('img')) return; var card = event.target.closest('[data-vendor-id]'); if (card && !failedPhotos.has(card.dataset.vendorId)) { failedPhotos.add(card.dataset.vendorId); render(); } }, true);
-  find('photoShopReset').addEventListener('click', function () { if (analysisFilter) analysisFilter.checked = false; locationRequest++; origin = null; find('photoNearMe').disabled = false; find('marketQuery').value = ''; find('photoShopProvince').value = ''; find('photoShopCategory').value = ''; find('photoShopMarket').value = ''; find('photoLocationStatus').textContent = ''; marketOptions(); limit = 18; render(); });
+  find('photoShopReset').addEventListener('click', function () { locationRequest++; origin = null; find('photoNearMe').disabled = false; find('marketQuery').value = ''; find('photoShopProvince').value = ''; find('photoShopCategory').value = ''; find('photoShopMarket').value = ''; find('photoLocationStatus').textContent = ''; marketOptions(); limit = 18; render(); });
   find('photoNearMe').addEventListener('click', function () {
     var request = ++locationRequest;
     find('photoNearMe').disabled = true;
@@ -84,23 +78,6 @@
     try {
       records = await app.national.load();
       await app.shopPhotography.load(records);
-      if (analysisFilter) {
-        analysisFilter.onchange = function () { limit=18; render(); };
-        fetch('assets/data/photo-regions.json').then(function(r){return r.ok ? r.json() : {};}).then(function(index){
-          records.stallObservations.forEach(function(stall) {
-            if (stall.photos.some(function(p) {
-              var item=index[p.id];
-              return item && item.vendor===(stall.sourceVendorId || stall.vendorId) && item.regions.length;
-            })) regionVendors.add(stall.vendorId);
-          });
-          if(!regionVendors.size) return;
-          analysisFilter.parentElement.querySelector('span').textContent = ({
-            ko:'사진 분석이 있는 가게만 보기',en:'Only shops with photo analysis',ja:'写真分析のある店舗のみ',zh:'仅显示有照片分析的店铺'
-          })[app.i18n.lang] || '사진 분석이 있는 가게만 보기';
-          analysisFilter.parentElement.hidden=false;
-          render();
-        }).catch(function(){ analysisFilter.checked=false; analysisFilter.parentElement.hidden=true; });
-      }
       vendors = records.vendors.filter(function (vendor) { return app.shopPhotography.get(vendor); });
       var provinces = Array.from(new Set(records.markets.map(function (market) { return market.province; }))).sort(function (left, right) { return left.localeCompare(right, 'ko'); });
       find('photoShopProvince').innerHTML = '<option value="">' + text('지역 선택', 'Choose an area') + '</option>' + provinces.map(function (province) { return '<option value="' + escape(province) + '">' + escape(app.national.provinceName(province)) + '</option>'; }).join('');

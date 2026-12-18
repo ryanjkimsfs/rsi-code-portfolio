@@ -19,7 +19,7 @@
         vendor = records.vendors.find(function (item) { return item.id === shopId; });
       }
       if (!vendor) {
-        host.innerHTML = '<section class="national-empty"><h1>' + text('점포 정보를 찾을 수 없습니다', 'Shop information unavailable') + '</h1><p>' + (records.vendorsUnavailable ? text('일부 점포 자료를 불러오지 못했습니다. 새로고침해 다시 시도해주세요.', 'Some shop records failed to load. Refresh to try again.') : text('유효한 점포 링크인지 확인해주세요. 다른 점포로 대신 연결하지 않습니다.', 'Check the shop link. We will not substitute a different shop.')) + '</p><a href="index.html">' + text('점포 다시 찾기', 'Find a shop') + '</a></section>';
+        host.innerHTML = '<section class="national-empty"><h1>' + text('점포 정보를 찾을 수 없습니다', 'Shop information unavailable') + '</h1><p>' + (records.vendorsUnavailable ? text('일부 점포 자료를 불러오지 못했습니다. 새로고침해 다시 시도해주세요.', 'Some shop records failed to load. Refresh to try again.') : text('점포 링크를 확인해주세요.', 'Check the shop link.')) + '</p><a href="index.html">' + text('점포 다시 찾기', 'Find a shop') + '</a></section>';
         host.setAttribute('aria-busy', 'false'); return;
       }
       var market = records.byId[vendor.marketId];
@@ -35,8 +35,7 @@
       var observed = app.stallObservations && app.stallObservations.get(vendor);
       host.innerHTML = '<nav class="crumbs"><a href="index.html">' + text('시장 찾기', 'Markets') + '</a><span aria-hidden="true"> / </span><a href="' + app.national.href(market) + '#marketShops">' + escape(app.marketProfiles.name(market)) + '</a></nav>' + app.marketProfiles.vendorCard(vendor, market, null, plans.length > 0, true) +
         (observed ? app.stallObservations.gallery(vendor) + app.stallObservations.prices(vendor) : photo ? '<figure class="shop-source-photo"><img src="' + escape(photo.image.url) + '" alt="' + escape(photo.image.alt) + '" width="600" height="450" loading="lazy" referrerpolicy="no-referrer"><figcaption><a href="' + escape(photo.image.source) + '" target="_blank" rel="noopener noreferrer">' + text('사진 출처: ', 'Photo: ') + escape(photo.image.credit) + '</a></figcaption></figure>' : '') +
-        '<p class="national-note">' + text('공개 출처를 정리한 점포 안내입니다. 확인일은 자료를 살펴본 날짜이며 사장님의 확인, 현재 재고·가격·영업을 의미하지 않습니다.', 'This listing summarizes public sources. The check date is not merchant confirmation or a guarantee of current stock, prices or opening.') + '</p>' +
-        '<section id="shopLayout" class="national-facts"></section><section class="national-stories"><h2>' + text('이 점포가 있는 시장 이야기', 'Stories from this shop’s market') + '</h2><p class="national-note">' + text('같은 시장에 연결된 자료입니다. 이 점포가 영상·기사에 등장한다는 뜻은 아닙니다.', 'Matched to this market, not a claim that this particular shop appears in the video or article.') + '</p><div id="shopVideos" class="media-grid"></div><div id="shopReading"></div></section>';
+        '<section id="shopLayout" class="national-facts"></section><section class="national-stories"><h2>' + text('이 점포가 있는 시장 이야기', 'Stories from this shop’s market') + '</h2><div id="shopVideos" class="media-grid"></div><div id="shopReading"></div></section>';
       app.marketProfiles.bindActions(records);
       if (observed) app.stallObservations.bind(host, vendor);
       if (photo && !observed) host.querySelector('.shop-source-photo img').addEventListener('error', function () { this.closest('figure').hidden = true; });

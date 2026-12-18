@@ -115,15 +115,24 @@
     var saved = app.storage ? app.storage.get('saved-vendors', []) : [];
     return Array.isArray(saved) ? saved.filter(function (id) { return typeof id === 'string'; }) : [];
   }
-  function voucherInfo(vendor) {
+  var shopCopy = {
+    confirmVoucher: ['사용 가능 여부는 가게에 문의하세요.', 'Ask the shop about voucher acceptance.', 'ご利用の際は店舗にご確認ください。', '请向店铺确认能否使用。'],
+    callForHours: ['방문 전 전화로 문의하세요.', 'Call for hours', '営業時間はお電話でご確認ください。', '请致电咨询营业时间。'],
+    map: ['네이버 지도', 'Naver Map', 'Naverマップ', 'Naver 地图'],
+    menu: ['메뉴', 'Menu', 'メニュー', '菜单'],
+    sameName: ['같은 이름의 가게가 여러 곳입니다. 위치를 확인하세요.', 'Check the location. Other shops share this name.', '同名の店舗があるため、場所をご確認ください。', '有多家同名店铺，请确认地址。'],
+    saved: ['이 브라우저에 저장했습니다.', 'Saved in this browser.', 'このブラウザに保存しました。', '已保存在此浏览器中。']
+  };
+  function shopText(key) { return shopCopy[key][Math.max(0, ['ko', 'en', 'ja', 'zh'].indexOf(app.i18n.lang))]; }
+  function voucherInfo(vendor, source) {
     var entries = Array.isArray(vendor.voucherEvidence) ? vendor.voucherEvidence : [];
-    if (!entries.length) return '';
     var flags = [];
     if (entries.some(function (entry) { return entry.paperVoucher === 'Y'; })) flags.push(text('지류', 'Paper'));
     if (entries.some(function (entry) { return entry.digitalVoucher === 'Y'; })) flags.push(text('디지털', 'Digital'));
-    return '<details class="vendor-vouchers"><summary>' + text('온누리 가맹자료', 'Onnuri records') + (flags.length ? ' · ' + escape(flags.join(' · ')) : '') + '</summary><p>' + text('공공 가맹점 자료 기준입니다. 현재 사용 가능 여부는 가게에 확인해주세요. 등록년도는 개업연도가 아닙니다.', 'Based on public merchant records. Confirm current acceptance with the shop. Registration year is not the opening year.') + '</p>' + entries.map(function (entry) {
-      return '<p>' + text('가맹 등록 ', 'Registered ') + escape(entry.registrationYear || text('미제공', 'unknown')) + '<br><a href="' + escape(app.national.safeLink(entry.source.url)) + '" target="_blank" rel="noopener noreferrer">' + text('온누리 원본 자료', 'Original Onnuri data') + '</a></p>';
-    }).join('') + '<p>' + text('2026-07-31은 제공 페이지에 표시된 기준일입니다. 페이지 건수와 다운로드 건수가 달라 개별 행의 기준일은 확인되지 않았습니다.', '2026-07-31 is the date shown on the dataset page. Its row count differs from the download, so individual record dates remain unverified.') + '</p></details>';
+    if (!flags.length) return source;
+    const useVoucherSource = entries.some(e => e.dataset === 'onnuri' && e.source?.url === vendor.source?.url);
+    return '<details class="vendor-vouchers"><summary>' + text('온누리상품권', 'Onnuri voucher') + ' · ' + escape(flags.join(' · ')) +
+      '</summary><p>' + shopText('confirmVoucher') + '</p>' + (useVoucherSource ? source : '') + '</details>' + (useVoucherSource ? '' : source);
   }
   var actionsBound = false;
   function bindActions(records) {
@@ -148,7 +157,7 @@
           control.setAttribute('aria-pressed', String(keeping));
           control.textContent = keeping ? text('저장됨', 'Saved') : text('저장', 'Save');
         });
-        status.textContent = keeping ? text('이 브라우저에 저장했습니다. 계정과 동기화되지 않습니다.', 'Saved on this browser only; not synced to an account.') : text('저장을 해제했습니다.', 'Removed from saved shops.');
+        status.textContent = keeping ? shopText('saved') : text('저장을 해제했습니다.', 'Removed from saved shops.');
         button.dispatchEvent(new Event('mm:vendor-saved', { bubbles: true }));
       } else {
         var url = new URL(shopHref(vendor), location.href).href;
@@ -157,33 +166,73 @@
       }
     });
   }
+  function vendorSource(vendor) {
+    // Only external directories need attribution here. In-house photos already open from the gallery.
+    var url = vendor.source && app.national.safeLink(vendor.source.url);
+    if (!url) return '';
+    var voucher = (vendor.voucherEvidence || []).find(function (item) {
+      return item.dataset === 'onnuri' && item.source && item.source.url === vendor.source.url;
+    });
+    var title = voucher ? text('온누리상품권', 'Onnuri voucher') : vendor.source.title;
+    return '<small class="vendor-source">' + text('출처: ', 'Source: ') + '<a href="' + escape(url) +
+      '" target="_blank" rel="noopener noreferrer">' + escape(title) + '</a>' +
+      (vendor.sourceYear ? ' · ' + escape(vendor.sourceYear) : '') + '</small>';
+  }
+  function vendorFacts(vendor, detail, canCall) {
+    var location = [];
+    if (vendor.address) location.push(escape(vendor.address));
+    if (vendor.stall) location.push(text('점포 위치 · ', 'Stall · ') + escape(vendor.stall));
+    var hours = typeof vendor.hours === 'string' ? vendor.hours.trim() : '';
+    if (!hours && detail && canCall && !location.length) {
+      return '<div class="vendor-essentials"><p class="hours-by-phone">' + shopText('callForHours') + '</p></div>';
+    }
+    if (!hours && detail && canCall) hours = shopText('callForHours');
+    if (!location.length && !hours) return '';
+    return '<div class="vendor-essentials">' +
+      (location.length ? '<p><strong>' + text('위치', 'Location') + '</strong><br>' + location.join('<br>') + '</p>' : '') +
+      (hours ? '<p><strong>' + text('영업시간', 'Opening hours') + '</strong><br>' + escape(hours) + '</p>' : '') +
+      '</div>';
+  }
   function vendorCard(vendor, market, distance, hasLayout, detail) {
     var originalName = vendor.name;
+    var listing = detail && app.stallObservations && app.stallObservations.get(vendor);
     var photograph = !detail && app.stallObservations ? app.stallObservations.teaser(vendor) : '';
-    var observedContact = app.stallObservations && app.stallObservations.get(vendor);
     var directions = 'https://map.naver.com/p/search/' + encodeURIComponent(market.name + ' ' + vendor.name + ' ' + (vendor.address || ''));
     var label = category(vendor);
     var numbers = phoneNumbers(vendor);
-    var photoSource = observedContact && observedContact.photos.some(function (photo) { return photo.privacy && photo.source === vendor.source.url; });
-    var sourceURL = photoSource ? vendor.source.url : app.national.safeLink(vendor.source.url);
+    var source = vendorSource(vendor);
     vendor = localized(vendor);
-    var phoneLinks = numbers.length ? Array.from(new Set(numbers)).map(function (number) { return '<a class="btn btn--primary" href="tel:' + number.replace(/[^+\d]/g, '') + '">' + text('전화 · ', 'Call · ') + escape(number) + '</a>'; }).join('') : '<button class="btn" type="button" disabled>' + text('전화번호 미확인', 'Phone unavailable') + '</button>';
+    var phoneLinks = numbers.map(function (number) {
+      return '<a class="btn btn--primary" href="tel:' + number.replace(/[^+\d]/g, '') + '">' + text('전화 · ', 'Call · ') + escape(number) + '</a>';
+    }).join('');
     var menu = Array.isArray(vendor.menu) ? vendor.menu : [];
     var saved = savedIds().includes(vendor.id);
-    return '<article class="verified-vendor' + (detail ? ' shop-detail' : '') + '" tabindex="-1">' + photograph + '<small><a href="' + app.national.href(market) + '#marketShops">' + escape(name(market)) + '</a>' + (Number.isFinite(distance) ? ' · ' + text('시장 기준 약 ', 'Market approx. ') + distance.toFixed(1) + ' km' : '') + '</small>' + (detail ? '<h1>' + escape(vendor.name) + '</h1>' : '<h3><a href="' + shopHref(vendor) + '">' + escape(vendor.name) + '</a></h3>') + (vendor.name !== originalName ? '<small lang="ko">' + escape(originalName) + '</small>' : '') +
-      '<p class="vendor-freshness">' + (vendor.sourceYear ? '<strong>' + text('기록 기준 ', 'Historical source: ') + escape(vendor.sourceYear) + '</strong>' : '') + (vendor.sourceAccess === 'search-index-only' ? '<br>' + text('검색 색인으로만 확인 · 원문 직접 열람 안 됨', 'Search-index evidence only · Full source not accessed') : '') + '</p><span class="vendor-category">' + escape(text(label[0], label[1])) + '</span><p class="vendor-products"><strong>' + text('판매 품목', 'What they sell') + '</strong><br>' + escape(vendor.products.length ? vendor.products.join(' · ') : text('구체적인 취급품목 미제공', 'Specific goods not provided')) + '</p>' +
-      '<div class="vendor-essentials"><p><strong>' + text('위치', 'Location') + '</strong><br>' + escape(vendor.address || text('상세 주소 미제공 · 원문에서 위치를 확인하세요', 'Street address unavailable · check the original directory')) + (vendor.stall ? '<br>' + text('점포 위치 · ', 'Stall · ') + escape(vendor.stall) : '') + '</p><p><strong>' + text('영업시간', 'Opening hours') + '</strong><br>' + text('확인된 영업시간이 없습니다. 방문 전 점포에 확인하세요.', 'Hours unverified. Confirm with the shop before visiting.') + '</p></div>' +
-      '<div class="vendor-actions">' + phoneLinks + '<a class="btn" href="' + directions + '" target="_blank" rel="noopener noreferrer">' + text('길찾기 ↗', 'Directions ↗') + '</a><button class="btn" type="button" data-save-vendor="' + escape(vendor.id) + '" aria-pressed="' + saved + '">' + (saved ? text('저장됨', 'Saved') : text('저장', 'Save')) + '</button><button class="btn" type="button" data-share-vendor="' + escape(vendor.id) + '">' + text('링크 공유', 'Share link') + '</button></div><p class="vendor-action-status" role="status" aria-live="polite"></p>' +
-      (observedContact && observedContact.phone ? '<p class="national-note">' + text('사진 속 간판에서 확인한 전화번호입니다. 현재 사용 여부는 확인되지 않았습니다.', 'Phone numbers transcribed from the photographed sign; current availability is unverified.') + '</p>' : '') + '<small>' + text('길찾기는 네이버 점포명 검색으로 연결됩니다. 정확한 점포 핀이나 현재 영업을 보장하지 않습니다.', 'Directions opens a Naver shop search, not a verified stall pin or live opening status.') + '</small>' + (menu.length ? '<details class="vendor-menu"' + (detail ? ' open' : '') + '><summary>' + text('출처에 소개된 메뉴', 'Source-listed menu') + ' · ' + menu.length + '</summary><ul>' + menu.map(function (item) { return '<li>' + escape(item) + '</li>'; }).join('') + '</ul></details>' : '') +
-      voucherInfo(vendor) + (vendor.matchReview === 'ambiguous-name' ? '<p class="national-note">' + (vendor.groupedVendorIds && vendor.groupedVendorIds.length > 1 ? text('같은 이름의 자료 ', 'Grouped ') + vendor.groupedVendorIds.length + text('건을 모았습니다. 서로 다른 가게일 수 있습니다.', ' same-name records. These may refer to different businesses.') : text('동명 가게가 있어 기존 점포와의 연결을 확인 중입니다.', 'Same-name records need review before linking to an existing shop.')) + '</p>' : '') + (hasLayout ? '<div class="vendor-links"><button type="button" class="vendor-layout-button" data-vendor-layout="' + escape(vendor.id) + '" aria-haspopup="dialog">' + text('시장 안내도', 'Market layout') + '</button></div>' : '') + '<small class="vendor-source">' + text('출처: ', 'Source: ') + '<a href="' + escape(sourceURL) + '" target="_blank" rel="noopener noreferrer">' + escape(vendor.source.title) + '</a></small></article>';
+    return '<article class="verified-vendor' + (detail ? ' shop-detail' : '') + '" tabindex="-1">' + photograph +
+      '<small><a href="' + app.national.href(market) + '#marketShops">' + escape(name(market)) + '</a>' +
+      (Number.isFinite(distance) ? ' · ' + text('시장 기준 약 ', 'Market approx. ') + distance.toFixed(1) + ' km' : '') + '</small>' +
+      (detail ? '<h1>' + escape(vendor.name) + '</h1>' : '<h3><a href="' + shopHref(vendor) + '">' + escape(vendor.name) + '</a></h3>') +
+      (vendor.name !== originalName ? '<small lang="ko">' + escape(originalName) + '</small>' : '') +
+      '<span class="vendor-category">' + escape(text(label[0], label[1])) + '</span>' +
+      (!listing?.products?.length && vendor.products.length ? '<p class="vendor-products">' + escape(vendor.products.join(' · ')) + '</p>' : '') +
+      vendorFacts(vendor, detail, numbers.length > 0) +
+      '<div class="vendor-actions">' + phoneLinks +
+      '<a class="btn" href="' + directions + '" target="_blank" rel="noopener noreferrer">' + shopText('map') + '</a>' +
+      '<button class="btn" type="button" data-save-vendor="' + escape(vendor.id) + '" aria-pressed="' + saved + '">' + (saved ? text('저장됨', 'Saved') : text('저장', 'Save')) + '</button>' +
+      '<button class="btn" type="button" data-share-vendor="' + escape(vendor.id) + '">' + text('링크 공유', 'Share link') + '</button></div>' +
+      '<p class="vendor-action-status" role="status" aria-live="polite"></p>' +
+      (menu.length ? '<details class="vendor-menu"' + (detail ? ' open' : '') + '><summary>' + shopText('menu') + ' · ' + menu.length +
+        '</summary><ul>' + menu.map(function (item) { return '<li>' + escape(item) + '</li>'; }).join('') + '</ul></details>' : '') +
+
+      (vendor.matchReview === 'ambiguous-name' ? '<p class="national-note">' + shopText('sameName') + '</p>' : '') +
+      (hasLayout ? '<div class="vendor-links"><button type="button" class="vendor-layout-button" data-vendor-layout="' + escape(vendor.id) + '" aria-haspopup="dialog">' + text('시장 안내도', 'Market layout') + '</button></div>' : '') +
+      voucherInfo(vendor, source) + '</article>';
   }
   function mountShops(market, records, host) {
     var vendors = listVendors(records, market.id).sort(function (left, right) { return (app.stallObservations ? Number(!!app.stallObservations.get(right)) - Number(!!app.stallObservations.get(left)) : 0) || left.name.localeCompare(right.name, 'ko'); });
-    var coverage = (records.vendorCoverage || []).filter(function (entry) { return entry.marketId === market.id; });
     var hasLayout = app.marketArchive.layouts(market, records).length > 0;
     var available = Object.keys(categories).filter(function (key) { return vendors.some(function (vendor) { return (vendor.category || 'other') === key; }); });
     var limit = 24;
-    host.innerHTML = '<div class="national-section-heading"><h2>' + text('시장 내 가게들', 'Shops inside the market') + '</h2><span>' + vendors.length + text('개 점포 목록', ' shop listings') + '</span></div><p class="national-note">' + text('무엇을 파는지 먼저 살펴보세요. 아래는 출처에서 확인한 일부 점포이며 전체 입점 명부가 아닙니다. 메뉴·영업·가격은 방문 전 점포에 확인해주세요.', 'Find what each shop sells. These are source-listed shops, not a complete tenant register. Confirm menus, opening and prices before visiting.') + '</p>' + (records.vendorsUnavailable ? '<p role="status" class="national-note">' + text('일부 점포 자료를 불러오지 못했습니다. 새로고침하면 다시 시도합니다.', 'Some shop files could not load. Refresh to try again.') + '</p>' : '') + (vendors.length ? '<form class="vendor-filters" role="search"><label>' + text('점포·상품·메뉴 검색', 'Search shops, products or menus') + '<input type="search" name="shop" placeholder="' + text('예: 생선, 반찬, 칼국수', 'e.g. fish, side dishes, noodles') + '" autocomplete="off"></label><label>' + text('취급 분류', 'Category') + '<select name="category"><option value="">' + text('전체 분류', 'All categories') + '</option>' + available.map(function (key) { return '<option value="' + key + '">' + text(categories[key][0], categories[key][1]) + '</option>'; }).join('') + '</select></label><button class="btn" type="reset">' + text('초기화', 'Clear filters') + '</button></form><p class="vendor-results national-note" role="status" aria-live="polite"></p><div class="verified-vendors shop-directory"></div><button type="button" class="btn vendor-more">' + text('점포 더 보기', 'Show more shops') + '</button>' : '<div class="national-empty"><h3>' + text('점포 목록을 확인 중입니다', 'Shop listings are not available yet') + '</h3><p>' + text('시장 정보는 있지만 개별 점포·품목을 확인할 공개 자료가 아직 등록되지 않았습니다. 예시 점포로 채우지 않습니다.', 'We have a market record, but no verified shop-and-product listings yet. We do not fill this gap with sample shops.') + '</p></div>') + (coverage.length ? '<details class="vendor-coverage"><summary>' + text('점포 자료 범위·출처', 'Shop coverage & sources') + '</summary>' + coverage.map(function (entry) { return '<p><a target="_blank" rel="noopener noreferrer" href="' + escape(entry.source.url) + '">' + escape(entry.source.title) + '</a> · ' + escape(entry.checkedAt) + '</p><p>' + escape(localized(entry).note) + '</p>'; }).join('') + '</details>' : '');
+    host.innerHTML = '<div class="national-section-heading"><h2>' + text('시장 내 가게들', 'Shops inside the market') + '</h2><span>' + vendors.length + text('개 점포 목록', ' shop listings') + '</span></div>' + (records.vendorsUnavailable ? '<p role="status" class="national-note">' + text('일부 점포 자료를 불러오지 못했습니다. 새로고침하면 다시 시도합니다.', 'Some shop files could not load. Refresh to try again.') + '</p>' : '') + (vendors.length ? '<form class="vendor-filters" role="search"><label>' + text('점포·상품·메뉴 검색', 'Search shops, products or menus') + '<input type="search" name="shop" placeholder="' + text('예: 생선, 반찬, 칼국수', 'e.g. fish, side dishes, noodles') + '" autocomplete="off"></label><label>' + text('취급 분류', 'Category') + '<select name="category"><option value="">' + text('전체 분류', 'All categories') + '</option>' + available.map(function (key) { return '<option value="' + key + '">' + text(categories[key][0], categories[key][1]) + '</option>'; }).join('') + '</select></label><button class="btn" type="reset">' + text('초기화', 'Clear filters') + '</button></form><p class="vendor-results national-note" role="status" aria-live="polite"></p><div class="verified-vendors shop-directory"></div><button type="button" class="btn vendor-more">' + text('점포 더 보기', 'Show more shops') + '</button>' : '<div class="national-empty"><h3>' + text('점포 목록을 확인 중입니다', 'Shop listings are not available yet') + '</h3></div>');
     if (!vendors.length) return;
     var form = host.querySelector('form');
     form.insertAdjacentHTML('beforeend', '<label class="vendor-saved-filter"><input type="checkbox" name="saved">' + text('이 시장의 저장한 점포', 'Saved shops in this market') + '</label>');

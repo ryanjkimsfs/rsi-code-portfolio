@@ -42,9 +42,6 @@
       nameText(price.nameEvidenceText).includes(nameText(price.specificName)) &&
       nameText(price.signText).includes(nameText(price.nameEvidenceText));
   }
-  function priceName(price, locale) {
-    return price.specificName || productLabel(price.product, locale);
-  }
   function localPhoto(url) { return typeof url === 'string' && /^assets\/img\/stalls\/observed\/[a-z0-9-]+\.(?:jpg|webp)$/.test(url); }
   function source(url) { try { var parsed = new URL(url); return parsed.protocol === 'https:' && !parsed.username && !parsed.password; } catch (error) { return false; } }
   function photoSourceValid(photo) {
@@ -143,60 +140,191 @@
     var entry = vendor && (entries.get(vendor.id) || app.stallObservations.lookupPreview?.(vendor));
     return entry && entry.marketId === vendor.marketId && entry.name === vendor.name ? entry : null;
   }
-  function date(photo) {
-    if (!photo.capturedAt) return text('촬영일 미확인', 'Capture date unknown', '撮影日不明', '拍摄日期不详');
-    return text('촬영 ', 'Photographed ', '撮影 ', '拍摄于 ') + photo.capturedAt.slice(0, 10).replace(/-/g, '.') + ' · ' + photo.capturedAt.slice(11, 16);
-  }
   function photoEntry(vendor) {
     var entry = get(vendor);
     if (!entry) return null;
     var image = Object.assign({}, entry.photos[0], { title: entry.name, checkedAt: entry.reviewedAt });
-    return { vendorId: entry.vendorId, marketId: entry.marketId, name: entry.name, image: image, summary: entry.products.map(function (value) { return productLabel(value); }).join(' · '), sources: [{ title: text('제공받은 점포 사진', 'Supplied stall photograph', '提供された店舗写真', '提供的摊位照片'), url: image.source }], observation: true };
+    return { vendorId:entry.vendorId, marketId:entry.marketId, name:entry.name, image:image,
+      summary:entry.products.map(function (value) { return productLabel(value); }).join(' · '),
+      sources:[{title:entry.name, url:image.source}], observation:true };
   }
   function gallery(vendor) {
-    var entry = get(vendor);
+    const entry = get(vendor);
     if (!entry) return '';
-    var photo = entry.photos[0];
-    return '<section class="stall-photo-gallery" data-stall-gallery="' + esc(entry.vendorId) + '" aria-label="' + esc(text('가게 사진', 'Stall photographs', '店舗の写真', '摊位照片')) + '"><figure><a class="stall-photo-full" href="' + esc(photo.fullUrl || photo.url) + '" target="_blank" rel="noopener" aria-label="' + esc(text('사진 크게 보기', 'Open full photograph', '写真を拡大', '查看大图')) + '"><img src="' + esc(photo.url) + '" alt="' + esc(photo.alt) + '" width="' + photo.width + '" height="' + photo.height + '" decoding="async"></a><figcaption><time data-stall-photo-date datetime="' + esc(photo.capturedAt || '') + '">' + esc(date(photo)) + '</time><a data-stall-photo-source href="' + esc(photo.source) + '" target="_blank" rel="noopener noreferrer">' + esc(photo.credit) + '</a></figcaption></figure>' + (entry.photos.length > 1 ? '<div class="stall-photo-thumbnails" role="group" aria-label="' + esc(text('사진 선택', 'Choose a photograph', '写真を選択', '选择照片')) + '">' + entry.photos.map(function (item, index) { return '<button type="button" data-stall-photo="' + esc(item.id) + '" aria-pressed="' + (index === 0) + '" aria-label="' + esc(text('사진 ', 'Photograph ', '写真 ', '照片 ') + (index + 1)) + '"><img src="' + esc(item.url) + '" alt="" width="100" height="80" loading="lazy"></button>'; }).join('') + '</div>' : '') + '</section>';
+    const photo = entry.photos[0];
+    const thumbs = entry.photos.length === 1 ? '' : '<div class="stall-photo-thumbnails" role="group" aria-label="' +
+      text('사진 선택', 'Choose a photo', '写真を選択', '选择照片') + '">' +
+      entry.photos.map((item,i) => '<button type="button" data-stall-photo="' + esc(item.id) +
+        '" aria-pressed="' + (i === 0) + '" aria-label="' + text('사진 ', 'Photo ', '写真 ', '照片 ') +
+        (i+1) + '"><img src="' + esc(item.url) + '" alt="" width="100" height="80" loading="lazy"></button>').join('') + '</div>';
+    return '<section class="stall-photo-gallery" data-stall-gallery="' + esc(entry.vendorId) + '" aria-label="' +
+      text('가게 사진', 'Shop photos', '店舗の写真', '店铺照片') + '"><figure>' +
+      '<a class="stall-photo-full" href="' + esc(photo.fullUrl || photo.url) + '" target="_blank" rel="noopener" aria-label="' +
+      text('사진 크게 보기', 'Enlarge photo', '写真を拡大', '查看大图') + '"><img src="' + esc(photo.url) +
+      '" alt="' + esc(entry.name) + '" width="' + photo.width + '" height="' + photo.height + '" decoding="async"></a>' +
+      '<figcaption' + (source(photo.source) ? '' : ' hidden') + '><a data-stall-photo-source href="' +
+      esc(photo.source) + '" target="_blank" rel="noopener noreferrer">' + (source(photo.source) ? esc(photo.credit) : '') +
+      '</a></figcaption></figure>' + thumbs + '</section>';
   }
-  function prices(vendor) {
-    var entry = get(vendor);
-    if (!entry) return '';
-    var heading = text('사진 속 가격', 'Prices in the photos', '写真の値札', '照片中的价格');
-    var note = text('촬영 당시 가격입니다. 현재 가격과 판매 여부는 가게에 확인해주세요.', 'Prices at the time of the photograph. Confirm current prices and availability with the stall.', '撮影時の価格です。現在の価格・販売状況は店舗にご確認ください。', '这是拍摄时的价格。请向商家确认现价和是否有售。');
-    var photos = new Map(entry.photos.map(function (photo) { return [photo.id, photo]; }));
-    var dates = new Set(entry.prices.map(function (price) { var photo = photos.get(price.photoId); return photo.capturedAt ? photo.capturedAt.slice(0, 10) : null; }));
-    var commonDate = dates.size === 1 ? Array.from(dates)[0] : null;
-    var dateLabel = dates.size > 1 ? text('촬영일이 서로 다릅니다', 'Capture dates vary', '撮影日が異なります', '拍摄日期不同') : commonDate || text('촬영일 미확인', 'Capture date unknown', '撮影日不明', '拍摄日期不详');
-    return '<section class="observed-prices"><div class="observed-prices-heading"><h2>' + esc(heading) + '</h2><span>' + esc(dateLabel) + '</span></div><p class="observed-prices-note">' + esc(note) + '</p>' + (entry.prices.length ? '<div class="observed-price-grid">' + entry.prices.map(function (price) {
-      var photo = photos.get(price.photoId);
-      return '<article class="observed-price"><h3>' + esc(priceName(price)) + '</h3>' + (price.specificName ? '<p class="observed-price-category">' + esc(productLabel(price.product)) + '</p>' : '') + '<p class="observed-price-amount">' + price.amountWon.toLocaleString(app.i18n.lang) + '<span>' + text('원', ' KRW', 'ウォン', '韩元') + '</span></p><p class="observed-price-unit">' + esc(price.unitText || text('판매 단위 미확인', 'Selling unit unconfirmed', '販売単位未確認', '销售单位未确认')) + '</p><p class="observed-price-sign"><span>' + esc(text('사진 표기', 'On the sign', '写真の表記', '价签原文')) + '</span><q>' + esc(price.signText.replace(/\s+/g, ' ').trim()) + '</q></p><p class="observed-price-date"><time' + (photo.capturedAt ? ' datetime="' + esc(photo.capturedAt) + '"' : '') + '>' + esc(date(photo)) + '</time></p><button type="button" class="observed-price-evidence" data-amount="' + price.amountWon + '" data-observed-price-photo="' + esc(price.photoId) + '">' + esc(text('가격표 사진 보기', 'See the price sign', '値札の写真を見る', '查看价签照片')) + '</button></article>';
-    }).join('') + '</div>' : '<p class="observed-prices-empty">' + esc(text('이 가게 사진에서 확인할 수 있는 가격표가 없습니다.', 'No price sign could be confirmed in these stall photographs.', 'この店舗の写真では値札を確認できません。', '无法在这些摊位照片中确认价签。')) + '</p>') + '</section>';
-  }
-  function teaser(vendor) {
-    var entry = get(vendor);
-    if (!entry) return '';
-    var photo = entry.photos[0];
-    return '<a class="observed-stall-teaser" href="shop.html?s=' + encodeURIComponent(vendor.id) + '"><img src="' + esc(photo.url) + '" alt="' + esc(photo.alt) + '" width="600" height="450" loading="lazy"><time datetime="' + esc(photo.capturedAt || '') + '">' + esc(date(photo)) + '</time></a>';
-  }
-  function bind(host, vendor) {
-    var entry = get(vendor), galleryHost = host.querySelector('[data-stall-gallery]');
-    if (!entry || !galleryHost) return;
-    var inspect = app.photoRegions && app.photoRegions(galleryHost,entry,productLabel);
-    function show(id, focus, amount) {
-      var photo = entry.photos.find(function (item) { return item.id === id; });
-      if (!photo) return;
-      var link = galleryHost.querySelector('.stall-photo-full'), image = link.querySelector('img');
-      link.href = photo.fullUrl || photo.url; image.hidden = false; image.src = photo.url; image.alt = photo.alt; image.width = photo.width; image.height = photo.height;
-      var time = galleryHost.querySelector('[data-stall-photo-date]'); time.textContent = date(photo); time.dateTime = photo.capturedAt || '';
-      var credit = galleryHost.querySelector('[data-stall-photo-source]'); credit.textContent = photo.credit; credit.href = photo.source;
-      galleryHost.querySelectorAll('[data-stall-photo]').forEach(function (button) { button.setAttribute('aria-pressed', String(button.dataset.stallPhoto === id)); });
-      if (inspect) inspect(photo,amount);
-      if (focus) link.focus({ preventScroll: true });
+
+  // A picture represents the product at this stall, never a specific offer or quantity.
+  function snapshots(entry) {
+    const photos = new Set(entry.photos.map(p => p.id));
+    const owner = entry.sourceVendorId || entry.vendorId;
+    const groups = new Map();
+    for (const item of window.marketMeshProducts || []) {
+      if (item.vendor !== owner || !photos.has(item.photo) || !entry.products.includes(item.product) ||
+          !/^assets\/img\/stalls\/products\/photo-\d+-[a-f0-9]{12}\.webp$/.test(item.url)) continue;
+      if (!groups.has(item.product)) groups.set(item.product, []);
+      groups.get(item.product).push(item);
     }
-    galleryHost.querySelectorAll('[data-stall-photo]').forEach(function (button) { button.addEventListener('click', function () { show(button.dataset.stallPhoto, false); }); });
-    host.querySelectorAll('[data-observed-price-photo]').forEach(function (button) { button.addEventListener('click', function () { show(button.dataset.observedPricePhoto, true, Number(button.dataset.amount)); galleryHost.scrollIntoView({ block: 'nearest', behavior: 'auto' }); }); });
-    galleryHost.querySelectorAll('img').forEach(function (image) { image.addEventListener('error', function () { image.hidden = true; }); });
+    for (const items of groups.values()) items.sort((a,b) => b.size - a.size);
+    return groups;
+  }
+
+  function unitLabel(raw) {
+    if (!raw || app.i18n.lang === 'ko') return raw || '';
+    const unit = raw.replace(/^한/, '1').replace('상자','박스');
+    if (unit === '반마리') return text(raw, 'Half duck', '半羽', '半只');
+    if (unit === '1접시+소주') return text(raw, '1 plate + soju', '1皿と焼酎', '1盘和烧酒');
+    const match = unit.match(/^(\d+)(.+)$/);
+    if (!match) return raw;
+    const n = Number(match[1]);
+    const names = {
+      '개':['piece','pieces','個','个'], '알':['piece','pieces','個','个'],
+      '송이':['bunch','bunches','房','串'], '팩':['pack','packs','パック','盒'],
+      '박스':['box','boxes','箱','箱'], '바구니':['basket','baskets','かご','篮'],
+      '무더기':['pile','piles','山','堆'], '근':['geun','geun','斤','韩斤'],
+      'kg':['kg','kg','kg','公斤'], '마리':['duck','ducks','羽','只']
+    }[match[2]];
+    return names ? text(raw, n + ' ' + names[n === 1 ? 0 : 1], n + names[2], n + names[3]) : raw;
+  }
+
+  function pricePeriod(entry) {
+    if (!entry.prices.length) return '';
+    const months = new Map(entry.photos.map(p => [p.id, p.capturedAt?.slice(0,7)]));
+    const offered = new Set(entry.prices.map(p => months.get(p.photoId)));
+    const month = Array.from(offered)[0];
+    if (offered.size !== 1 || !month) return text('참고 가격','Guide prices','参考価格','参考价格');
+    const [year,num] = month.split('-').map(Number);
+    if (!(num >= 1 && num <= 12)) return text('참고 가격','Guide prices','参考価格','参考价格');
+    const en = new Date(year, num-1, 1).toLocaleDateString('en-US', {month:'short', year:'numeric'});
+    return text(year + '년 ' + num + '월 가격', en + ' prices', year + '年' + num + '月の価格', year + '年' + num + '月价格');
+  }
+
+  function offerList(offers) {
+    const groups = new Map();
+    for (const offer of offers) {
+      const label = [offer.specificName, unitLabel(offer.unitText)].filter(Boolean).join(' · ');
+      if (!groups.has(label)) groups.set(label, new Set());
+      groups.get(label).add(offer.amountWon);
+    }
+    const rows = Array.from(groups, ([label, amounts]) => {
+      const prices = Array.from(amounts).sort((a,b) => a-b).map(n =>
+        '<span class="observed-price-amount">' + (app.i18n.lang === 'ko'
+          ? n.toLocaleString('ko-KR') + '원' : '₩' + n.toLocaleString('en-US')) + '</span>');
+      return '<div class="observed-offer">' + (label ? '<span class="observed-price-unit">' + esc(label) + '</span>' : '') +
+        '<span class="observed-amounts">' + prices.join('<span class="price-dot"> · </span>') + '</span></div>';
+    });
+    if (rows.length <= 3) return rows.join('');
+    return rows.slice(0,2).join('') + '<details class="observed-more"><summary>' +
+      text('가격 더 보기', 'More prices', '他の価格', '更多价格') + ' (' + (rows.length-2) + ')</summary>' + rows.slice(2).join('') + '</details>';
+  }
+
+  function prices(vendor) {
+    const entry = get(vendor);
+    if (!entry || !entry.products.length) return '';
+    const pics = snapshots(entry);
+    const products = Array.from(new Set(entry.products)).map(name => ({
+      name, pictures:pics.get(name) || [], offers:entry.prices.filter(p => p.product === name)
+    })).sort((a,b) => Number(!!b.pictures.length)-Number(!!a.pictures.length) || Number(!!b.offers.length)-Number(!!a.offers.length));
+    const period = pricePeriod(entry);
+    return '<section class="observed-prices"><div class="observed-prices-heading"><h2>' +
+      text('판매 품목','Products','商品','商品') + '</h2>' + (period ? '<span>' + esc(period) + '</span>' : '') +
+      '</div><div class="observed-price-grid">' + products.map(item => {
+        const label = esc(productLabel(item.name)), thumb = item.pictures[0];
+        const photo = thumb ? '<button type="button" class="product-snapshot" data-product="' + esc(item.name) +
+          '" aria-label="' + esc(text('사진 크게 보기', 'Enlarge', '拡大', '放大')) + ' · ' + label +
+          '"><img width="112" height="112" src="' + esc(thumb.url) + '" alt="' + label + '" loading="lazy"></button>' : '';
+        return '<article class="observed-price">' + photo + '<div class="observed-product"><h3>' + label +
+          '</h3>' + offerList(item.offers) + '</div></article>';
+      }).join('') + '</div></section>';
+  }
+
+  function teaser(vendor) {
+    const entry = get(vendor);
+    if (!entry) return '';
+    return '<a class="observed-stall-teaser" href="shop.html?s=' + encodeURIComponent(vendor.id) +
+      '"><img src="' + esc(entry.photos[0].url) + '" alt="' + esc(entry.name) + '" width="600" height="450" loading="lazy"></a>';
+  }
+
+  function enlarge(trigger, photos) {
+    if (!photos?.length) return;
+    const dialog = document.createElement('dialog');
+    dialog.className = 'product-lightbox';
+    const name = productLabel(trigger.dataset.product);
+    dialog.setAttribute('aria-label', name);
+    dialog.innerHTML = '<div class="product-lightbox-head"><strong>' + esc(name) +
+      '</strong><button type="button" autofocus aria-label="' + text('닫기','Close','閉じる','关闭') +
+      '">×</button></div><img alt="' + esc(name) + '" width="400" height="400">' +
+      (photos.length > 1 ? '<div class="product-lightbox-controls"><button type="button" aria-label="' +
+        text('이전 사진','Previous photo','前の写真','上一张') + '">‹</button><span aria-live="polite"></span>' +
+        '<button type="button" aria-label="' + text('다음 사진','Next photo','次の写真','下一张') + '">›</button></div>' : '');
+    const [close, prev, next] = dialog.querySelectorAll('button');
+    let index = 0;
+    function move(step) {
+      index = (index + step + photos.length) % photos.length;
+      dialog.querySelector('img').src = photos[index].url;
+      if (prev) dialog.querySelector('span').textContent = (index + 1) + ' / ' + photos.length;
+    }
+    if (prev) {
+      prev.onclick = () => move(-1);
+      next.onclick = () => move(1);
+      dialog.onkeydown = e => {
+        if (e.key === 'ArrowLeft') move(-1);
+        if (e.key === 'ArrowRight') move(1);
+      };
+    }
+    close.onclick = () => dialog.close();
+    dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
+    dialog.onclose = () => { dialog.remove(); if (trigger.isConnected) trigger.focus({preventScroll:true}); };
+    document.body.append(dialog);
+    move(0);
+    dialog.showModal();
+  }
+
+  function bind(host, vendor) {
+    const entry = get(vendor), galleryHost = host.querySelector('[data-stall-gallery]');
+    if (!entry || !galleryHost) return;
+    const pictures = snapshots(entry);
+    host.querySelectorAll('.product-snapshot').forEach(button => {
+      button.onclick = () => enlarge(button, pictures.get(button.dataset.product));
+      const img = button.querySelector('img');
+      const hide = () => { button.hidden = true; };
+      img.onerror = hide;
+      if (img.complete && !img.naturalWidth) hide();
+    });
+    const link = galleryHost.querySelector('.stall-photo-full'), image = link.querySelector('img');
+    const credit = galleryHost.querySelector('[data-stall-photo-source]');
+    const thumbs = galleryHost.querySelectorAll('[data-stall-photo]');
+    thumbs.forEach(button => {
+      button.onclick = () => {
+        const photo = entry.photos.find(p => p.id === button.dataset.stallPhoto);
+        if (!photo) return;
+        link.href = photo.fullUrl || photo.url;
+        image.hidden = false;
+        image.src = photo.url;
+        image.width = photo.width;
+        image.height = photo.height;
+        credit.parentElement.hidden = !source(photo.source);
+        credit.textContent = source(photo.source) ? photo.credit : '';
+        credit.href = photo.source;
+        thumbs.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      };
+    });
+    galleryHost.querySelectorAll('img').forEach(img => {
+      img.onerror = () => { img.hidden = true; };
+    });
   }
   function reconcile(records) {
     var state = states.get(records);
@@ -242,7 +370,7 @@
     return records;
   }
   app.stallObservations = {
-    valid: valid, get: get, photoEntry: photoEntry, gallery: gallery, prices: prices, teaser: teaser, bind: bind, date: date, reconcile: reconcile,
+    valid: valid, get: get, photoEntry: photoEntry, gallery: gallery, prices: prices, teaser: teaser, bind: bind, reconcile: reconcile,
     attach: async function (records, pack) {
       activeRecords = records; entries = new Map();
       var accepted = pack && pack.schemaVersion === 1 && Array.isArray(pack.stalls) ? pack.stalls.filter(function (entry) { return valid(entry) && records.byId[entry.marketId]; }) : [];
