@@ -1,12 +1,10 @@
 import { Scheduler, dispatch, summarize } from './policy.mjs';
-import { emptySummary, toExperimentJson } from './metrics-schema.js';
+import { toExperimentJson } from './metrics-schema.js';
 
 // ─── Config ──────────────────────────────────────────────────────────────────
 const CONFIG = {
   modelUrl: './models/detr-resnet-50.onnx',
-
   scoreThreshold: 0.35,
-
 };
 
 import { parseDetrOutput } from './detr.mjs';
@@ -233,11 +231,10 @@ async function serverInference(frame, signal) {
 
   const t0  = performance.now();
   const res = await fetch('/infer', { method: 'POST', body: formData, signal: AbortSignal.any([signal, AbortSignal.timeout(12000)]) });
-  const latencyMs = performance.now() - t0;
-
   if (!res.ok) throw new Error('Server HTTP ' + res.status);
 
-  const data      = await res.json();
+  const data = await res.json();
+  const latencyMs = performance.now() - t0;
   if (!Number.isFinite(data.inference_ms) || data.inference_ms < 0) throw Error('Missing server timing');
   const serverMs = data.inference_ms;
   return { mode: data.mode, detections: data.detections, latencyMs, serverMs };
@@ -290,7 +287,7 @@ async function inferenceLoop(signal) {
     if (!signal.aborted) setStatus(e.message);
   } finally {
     if (!signal.aborted) {
-      const hold = policy.order(performance.now(),field('route').value).routes.length ? 0 : 500;
+      const hold = policy.available(performance.now(),field('route').value).length ? 0 : 500;
       loopTimer = setTimeout(()=>inferenceLoop(signal),Math.max(hold, deadlineMs - (performance.now()-startMs)));
     }
   }

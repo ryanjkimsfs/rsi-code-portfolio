@@ -67,3 +67,23 @@ test('DETR uses COCO IDs directly, skips background and clips boxes',()=>{
   assert.deepEqual(found.map(x=>x.label),['person','apple']);
   assert.deepEqual(found[0].box,[0,0,1,1]);
 });
+
+test('valid first readings are logged throughout the hysteresis band', () => {
+  const p = new Scheduler();
+  assert.equal(p.observe(75, 1, 1), 'normal');
+  assert.equal(p.observe(78, 2, 2), 'hot');
+  assert.equal(p.observe(undefined, 3, 3), 'unknown');
+  assert.equal(p.observe(73, 4, 4), 'hot');
+  assert.equal(p.observe(72, 5, 5), 'hot');
+  assert.equal(p.observe(72, 6, 6), 'normal');
+});
+
+test('checking readiness before a new frame never selects a route', () => {
+  const p = new Scheduler();
+  p.report('edge', 180, true, 10);
+  p.report('server', 70, true, 20);
+  assert.deepEqual(p.available(25), ['edge', 'server']);
+  assert.equal(p.preferred, 'edge');
+  assert.equal(p.order(50).routes[0], 'server');
+  assert.equal(p.switched, 50);
+});

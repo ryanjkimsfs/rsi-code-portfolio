@@ -4,6 +4,7 @@ export class Scheduler {
     this.routes = {edge: {}, server: {}};
     this.preferred = 'edge';
     this.heat = 'unknown';
+    this.hot = false;
     this.fresh = 0;
     this.switched = -Infinity;
   }
@@ -15,6 +16,7 @@ export class Scheduler {
     }
     if (value >= 78) {
       this.fresh = 0;
+      this.lastReading = timestamp;
       this.hot = true;
       return this.heat = 'hot';
     }
@@ -22,16 +24,16 @@ export class Scheduler {
       this.lastReading = timestamp;
       this.fresh = value <= 72 ? this.fresh + 1 : 0;
     }
-    if (this.fresh >= 2) {
-      this.hot = false;
-      this.heat = 'normal';
-    }
-    return this.heat;
+    if (this.fresh >= 2) this.hot = false;
+    return this.heat = this.hot ? 'hot' : 'normal';
   }
-  order(now, mode = 'auto') {
-    const available = ['edge','server'].filter(k =>
+  available(now, mode = 'auto') {
+    return ['edge','server'].filter(k =>
       (mode === 'auto' || mode === k) && (this.routes[k].retryAt ?? 0) <= now &&
       !(this.hot && k === 'edge'));
+  }
+  order(now, mode = 'auto') {
+    const available = this.available(now, mode);
     const pick = (route, reason) => ({
       routes: route ? [route,...available.filter(k => k !== route)] : [], reason
     });
