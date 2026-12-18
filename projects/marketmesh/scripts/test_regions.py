@@ -1,5 +1,5 @@
 import unittest
-from build_photo_regions import iou, won, product_regions, text_regions
+from build_photo_regions import iou, won, product_regions, text_regions, reviewed_products
 
 
 class RegionTest(unittest.TestCase):
@@ -15,6 +15,19 @@ class RegionTest(unittest.TestCase):
         self.assertFalse(product_regions(a,a,{'포도'}))
         b=dict(candidates=[dict(label='apple',score=.56,bbox_normalized_xyxy=[.5,.5,.8,.8])])
         self.assertFalse(product_regions(a,b,{'사과'}))
+
+    def test_printed_fruit_and_low_confidence_read(self):
+        products = [dict(product='사과'), dict(product='포도')]
+        decisions = dict(excludeProducts={'포도':'Box artwork'})
+        self.assertEqual(reviewed_products(products, decisions), products[:1])
+        self.assertEqual(reviewed_products(products, {}), products)
+        stall=dict(name='A',prices=[dict(photoId='p',amountWon=5000)])
+        obs=dict(observations=[dict(confidence=.3,raw_text='5,000',bounding_box=dict(x=.1,y=.3,width=.3,height=.1))])
+        self.assertFalse(text_regions(obs,stall,'p'))
+        self.assertFalse(text_regions(obs,stall,'p',[4000]))
+        self.assertEqual(text_regions(obs,stall,'p',[5000])[0]['won'],5000)
+        obs['observations']*=2
+        self.assertFalse(text_regions(obs,stall,'p',[5000]))
 
     def test_duplicate_and_unreviewed_signs(self):
         stall=dict(name='A',prices=[dict(photoId='p',amountWon=5000)])

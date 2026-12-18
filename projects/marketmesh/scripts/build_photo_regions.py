@@ -36,14 +36,16 @@ def won(token):
             return amount
 
 
-def text_regions(ocr,stall,pid):
+def text_regions(ocr,stall,pid, reviewed_amounts=()):
     prices=Counter(p['amountWon'] for p in stall['prices'] if p['photoId']==pid)
     options=[]
     for obs in ocr['observations']:
-        if obs['confidence'] < .5:
-            continue
         value=obs['raw_text']
         amount=won(value)
+        # Lower-confidence reads need an explicit crop review for this image.
+        if not .5 <= obs['confidence'] <= 1:
+            if amount not in reviewed_amounts or not .30 <= obs['confidence'] < .5:
+                continue
         if amount and prices[amount]==1:
             tag='amount'
         elif ''.join(value.split())==''.join(stall['name'].split()):
@@ -96,7 +98,13 @@ def load(folder,sha):
     return results
 
 
+def reviewed_products(rows, decisions):
+    rejected = decisions.get('excludeProducts', {})
+    return [r for r in rows if r['product'] not in rejected]
+
+
 def build(review,owl_folder):
+    decisions=json.loads((ROOT/'scripts'/'region-review.json').read_text())
     dino=load(review/'detections',lambda d:d.get('source',{}).get('sha256'))
     ocr=load(review/'ocr',lambda d:d.get('source_sha256'))
     out={}
@@ -105,13 +113,21 @@ def build(review,owl_folder):
         if p['privacy']['status']!='reviewed' or stall['status']!='reviewed':
             continue
         key=p['sha256']
-        assert dino[key]['status']=='completed' and ocr[key]['status']=='ok'
-        regions=text_regions(ocr[key],stall,pid)
+        if dino[key]['status']!='completed' or ocr[key]['status']!='ok':
+            raise ValueError(f'Incomplete detection or OCR record for {pid}')
+        decision = decisions.get(key,{})
+        regions=text_regions(ocr[key],stall,pid,decision.get('reviewedAmounts',[]))
+        excluded = decision.get('excludeAmounts', {})
+        regions=[r for r in regions if str(r.get('won')) not in excluded]
         path=owl_folder/(pid+'.json')
-        if path.exists():
-            second=json.loads(path.read_text())
-            assert second['sha256'] in (key,p['processedSha256']['fullUrl'])
-            regions+=product_regions(dino[key],second,set(stall['products']))
+        second=json.loads(path.read_text())
+        if second['sha256'] not in (key,p['processedSha256']['fullUrl']):
+            raise ValueError(f'Unexpected source digest for {pid}')
+        if second.get('status')=='skipped_no_matching_proposal' and list(
+                proposals(dino[key],set(stall['products']),DINO_MIN)):
+            raise ValueError(f'Run the proposal filter again for {pid}')
+        objects=product_regions(dino[key],second,set(stall['products']))
+        regions+=reviewed_products(objects,decision)
         if regions:
             out[pid]={'vendor':stall['vendorId'],'regions':regions}
     return out

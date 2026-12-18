@@ -1,0 +1,83 @@
+{
+  "572c2a61b92994442fe9091b0ebc11aa5eb1a539c6a8e57b65a270e0ed524a8e": {
+    "photo": "photo-002",
+    "reviewedAmounts": [
+      4000
+    ]
+  },
+  "3ca0989781d090c73ecec6633f49d0f492695c5613967c88bf6aa96ba4bac025": {
+    "photo": "photo-003",
+    "reviewedAmounts": [
+      7000
+    ],
+    "excludeProducts": {
+      "포도": "Grapes printed on a carton"
+    }
+  },
+  "716fa2ba90ef31ac671abdea0af98ae8ee0b429ce067ae912fabe6aa29f647f3": {
+    "photo": "photo-026",
+    "excludeProducts": {
+      "포도": "Grapes printed on a stack of cartons"
+    }
+  },
+  "769ca615f22f5ed5a6843c31825a4657a4ba92141ad60bdef18aa10de51df252": {
+    "photo": "photo-038",
+    "reviewedAmounts": [
+      2000
+    ]
+  },
+  "8ae25aa0a35b76605d96cca5712a1bb3634e916e026048ceb7ac5abd2f8ec405": {
+    "photo": "photo-039",
+    "reviewedAmounts": [
+      4000
+    ]
+  },
+  "3c76c87671995da21ad7234e5bb89dd44ee9ba74f88ea29c530a5eb2c7d93061": {
+    "photo": "photo-040",
+    "reviewedAmounts": [
+      6000
+    ]
+  },
+  "21a1bc7b1d441b8b584d0e6e89b15563c49e15fff9f6c17dadfbf54f507ed6aa": {
+    "photo": "photo-051",
+    "excludeProducts": {
+      "배": "Yellow fruit beside the apples is ambiguous"
+    }
+  },
+  "c726d23de440c046d7611a20bcf898efaa4a4f5836dbe418c99684fc3cd57f39": {
+    "photo": "photo-063",
+    "excludeAmounts": {
+      "1000": "This sign is behind the peppers. The spring onion sign with the same price is elsewhere in the picture."
+    }
+  },
+  "4a0102d2f120e4de86b28e0268796e961ecc76e63e2d7d5f687b76e9133f2fa1": {
+    "photo": "photo-092",
+    "excludeProducts": {
+      "배": "Occluded fruit behind a pedestrian"
+    }
+  },
+  "733d082460f4b4ad4ebe12d2c927bf2fac2de651abd311dd03277f8007ebe33d": {
+    "photo": "photo-099",
+    "excludeProducts": {
+      "포도": "Printed bunch on the front of a grape box"
+    }
+  },
+  "d4ae9aec96b4e7e627063a1b64ce3ebafe904774f0427bc89233147715318bd7": {
+    "photo": "photo-103",
+    "excludeProducts": {
+      "배": "Pear artwork on stacked cartons"
+    }
+  },
+  "2685c5d2d28a976d63f1bf4cc2c10831624e3d9eb8ebbced8bb28e23e87e0264": {
+    "photo": "photo-104",
+    "excludeProducts": {
+      "배": "Green fruit outside the pear display"
+    }
+  },
+  "f0b7f017d9c72142b18ab1e3ddbef88e7beb199d4130e50b170d717e7f5b7153": {
+    "photo": "photo-106",
+    "excludeProducts": {
+      "사과": "Green fruit away from the apple crates. Shape and color are ambiguous."
+    }
+  }
+}

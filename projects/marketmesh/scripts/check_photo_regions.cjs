@@ -4,6 +4,7 @@ const root=path.join(__dirname,'..');
 const read=f=>fs.readFileSync(path.join(root,f));
 const regions=JSON.parse(read('assets/data/photo-regions.json'));
 const stalls=JSON.parse(read('assets/data/stall-observations.json')).stalls;
+const review=JSON.parse(read('scripts/region-review.json'));
 const ctx={window:{}};
 vm.runInNewContext(read('assets/js/preview-data.js').toString(),ctx);
 assert.deepEqual(JSON.parse(JSON.stringify(ctx.window.photoPreview.regions)),regions);
@@ -14,6 +15,14 @@ for(const stall of stalls) for(const photo of stall.photos){
   assert.equal(photo.privacy.status,'reviewed');
   for(const size of ['url','fullUrl'])
     assert.equal(crypto.createHash('sha256').update(read(photo[size])).digest('hex'),photo.processedSha256[size]);
+  const decision=review[photo.sha256];
+  if(decision) {
+    assert.equal(decision.photo, photo.id);
+    for(const r of regions[photo.id]?.regions || []) {
+      assert(!decision.excludeProducts?.[r.product]);
+      assert(!decision.excludeAmounts?.[r.won]);
+    }
+  }
   const row=regions[photo.id]; if(!row) continue;
   assert.equal(row.vendor,stall.vendorId);
   for(const r of row.regions) {

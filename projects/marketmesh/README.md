@@ -6,7 +6,7 @@ MarketMesh helps shoppers find a Korean traditional market, see what a stall dis
 
 [Download the portfolio ZIP](https://github.com/ryanjkimsfs/rsi-code-portfolio/archive/refs/heads/main.zip), extract it and open [photo-preview.html](photo-preview.html) under `projects/marketmesh` in a browser. The gallery works offline. Choose a stall, select **Show photo analysis**, then choose a numbered label to inspect the photographed region. **See the price sign** returns to the source photograph.
 
-The November 2, 2026 collection contains **65 photographs, 46 stalls and 187 transcribed prices**. The prices describe the day of the visit. A shopper can inspect the source even when the software cannot isolate a particular sign.
+The November 2, 2026 collection contains **65 photographs, 46 stalls and 187 transcribed prices**. The prices describe the day of the visit. On 47 photographs from 36 stalls, the gallery highlights 32 shop names, 25 examples of produce and 17 price signs. A shopper can inspect the source even when the software cannot isolate a particular sign.
 
 ## Run the full website
 
